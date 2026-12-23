@@ -3,11 +3,11 @@
   "key": "t6-7",
   "status": "published",
   "keywords": ["gieo gối vụ", "rau ăn lá", "gieo từng đợt", "thu hoạch rải"],
-  "needs": ["Hạt rau phù hợp mùa", "Luống hoặc khay", "Lịch ghi ngày gieo"],
+  "needs": ["Hạt rau hợp mùa", "Luống hoặc khay trồng", "Que đánh dấu và bút"],
   "without": ["điện", "thiết bị chuyên dụng"],
-  "alternative": "Chia hạt vào ba phong bì ghi sẵn ngày gieo.",
-  "limit": "Cần chừa đất cho lần gieo sau. Khoảng cách giữa các đợt tùy giống và mùa.",
-  "why": "Đừng gieo hết gói hạt ngay lần đầu.",
+  "alternative": "Chia hạt vào ba gói nhỏ và ghi ngày gieo lên từng gói.",
+  "limit": "Cần chừa chỗ cho lần gieo sau. Khoảng cách giữa các lần gieo tùy loại rau và thời tiết.",
+  "why": "Gieo cùng một loại rau vào những ngày khác nhau giúp rau lớn và thu hoạch lệch đợt.",
   "source": "https://ucanr.edu/site/uc-master-gardeners-placer-county/article/succession-planting",
   "publisher": "University of California Agriculture and Natural Resources",
   "reviewed": "2026-12-23",
@@ -15,43 +15,43 @@
     {
       "id": "step-1",
       "title": "Chọn rau hợp mùa",
-      "body": "Chọn loại rau nhanh lớn, đang đúng mùa. Xem số ngày từ gieo đến thu trên gói.",
-      "alt": "Người xem gói hạt rau trong vườn, chữ không rõ",
+      "body": "Chọn rau có thể trồng trong mùa hiện tại. Xem trên gói hạt khoảng ngày tới khi thu hoạch.",
+      "alt": "Người làm vườn xem gói hạt rau",
       "image": "/lessons/t6-7/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Chia luống thành phần",
-      "body": "Chia luống thành ba ô. Có thể thay bằng ba chậu.",
-      "alt": "Luống rau được chia thành các đoạn nhỏ bằng que trơn",
+      "title": "Chia chỗ trồng",
+      "body": "Chia luống thành ba phần hoặc dùng ba chậu.",
+      "alt": "Dây chia luống thành từng ô",
       "image": "/lessons/t6-7/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Gieo đợt đầu vừa đủ",
-      "body": "Chỉ gieo ô đầu. Để trống hai ô còn lại.",
-      "alt": "Người gieo thưa hạt rau ở đoạn luống đầu",
+      "title": "Gieo phần đầu",
+      "body": "Gieo hạt vào phần đầu theo hướng dẫn trên gói. Để hai phần còn lại trống.",
+      "alt": "Hạt được gieo vào rãnh đất đầu tiên",
       "image": "/lessons/t6-7/3.webp"
     },
     {
       "id": "step-4",
       "title": "Ghi ngày gieo",
-      "body": "Ghi ngày gieo lên que cắm bên cạnh.",
-      "alt": "Que đánh dấu trơn bên cạnh sổ ghi ngày, chữ không đọc rõ",
+      "body": "Ghi ngày gieo lên que đánh dấu rồi cắm cạnh phần đã gieo.",
+      "alt": "Bút chì viết lên que đánh dấu cạnh luống",
       "image": "/lessons/t6-7/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Chờ khoảng phù hợp",
-      "body": "Ví dụ muốn mỗi tuần có một lứa, hãy cách nhau một tuần nếu giống và thời tiết cho phép.",
-      "alt": "Người xem luống đầu đang nảy mầm trước khi gieo tiếp",
+      "title": "Chọn lúc gieo tiếp",
+      "body": "Xem lịch để chọn ngày gieo tiếp. Ví dụ muốn thu cách nhau một tuần, thử gieo cách nhau một tuần nếu đúng mùa.",
+      "alt": "Người trồng rau xem lịch",
       "image": "/lessons/t6-7/5.webp"
     },
     {
       "id": "step-6",
-      "title": "Gieo đợt kế bên cạnh",
-      "body": "Gieo ô thứ hai, tuần kế gieo ô thứ ba. Lần sau điều chỉnh theo ngày thu thật.",
-      "alt": "Hai đoạn luống rau gieo ở các thời điểm khác nhau",
+      "title": "Gieo các phần còn lại",
+      "body": "Đến ngày đã hẹn, gieo ô thứ hai. Nếu chọn cách nhau một tuần, chờ thêm một tuần rồi mới gieo ô cuối.",
+      "alt": "Hạt mới được gieo cạnh hàng cây đã mọc",
       "image": "/lessons/t6-7/6.webp"
     }
   ],

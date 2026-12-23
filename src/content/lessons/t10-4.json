@@ -6,45 +6,45 @@
   "needs": ["Bản đồ", "La bàn có chỉnh độ lệch"],
   "without": ["điện", "Internet"],
   "alternative": "Đưa chúng ra xa rồi kiểm tra lại hướng kim.",
-  "limit": "Cần người biết dùng la bàn chỉnh sẵn độ lệch giữa hướng kim và hướng bắc trên bản đồ. Tập ở nơi quen cùng người lớn.",
-  "why": "Chìa khóa và điện thoại gần la bàn có thể làm kim chỉ sai.",
+  "limit": "Tập ở nơi quen thuộc, có người lớn đi cùng. Nhờ người biết chỉnh la bàn theo độ lệch giữa bắc thật và hướng kim tại nơi này.",
+  "why": "Kim la bàn chỉ về phía bắc từ. Hướng đó có thể hơi khác bắc thật trên bản đồ. Vì vậy cần chỉnh trước khi dùng.",
   "source": "https://www.rei.com/learn/expert-advice/navigation-basics.html",
   "publisher": "rei.com",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Mặt phẳng",
-      "body": "Trải bản đồ phẳng, xa ô tô, điện thoại và đồ sắt lớn.",
-      "alt": "Mặt phẳng",
+      "title": "Trải bản đồ",
+      "body": "Trải bản đồ phẳng. Để điện thoại, chìa khóa và đồ sắt ra xa la bàn.",
+      "alt": "Bản đồ mở phẳng trên bàn",
       "image": "/lessons/t10-4/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Hướng bắc",
-      "body": "Tìm mũi tên chỉ hướng bắc thật trên bản đồ. Đừng tự đoán phía trên giấy là bắc.",
-      "alt": "Hướng bắc",
+      "title": "Tìm hướng bắc",
+      "body": "Tìm mũi tên bắc thật trên bản đồ. Chữ N là viết tắt của hướng bắc. Nếu không rõ loại mũi tên, hãy hỏi người lớn.",
+      "alt": "Mũi tên chỉ bắc có chữ N trên bản đồ",
       "image": "/lessons/t10-4/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Đặt đế",
-      "body": "Dùng la bàn đã chỉnh cho nơi này. Đặt số 0 ở vạch đọc. Cho cạnh dài nằm dọc hướng bắc, đầu mũi tên đi đường chỉ về bắc bản đồ.",
-      "alt": "Đặt đế",
+      "title": "Đặt la bàn",
+      "body": "Dùng la bàn đã chỉnh. Xoay vòng số để chữ N trùng mũi tên đi đường. Đặt cạnh dài dọc hướng bắc thật, đầu mũi tên chỉ về bắc trên giấy.",
+      "alt": "Chữ N trên vòng la bàn thẳng với mũi tên đi đường",
       "image": "/lessons/t10-4/3.webp"
     },
     {
       "id": "step-4",
       "title": "Xoay bản đồ",
-      "body": "Giữ la bàn trên giấy. Xoay cả hai đến khi đầu kim bắc trùng mũi tên bắc trong vòng tròn.",
-      "alt": "Xoay bản đồ",
+      "body": "Giữ la bàn sát giấy, xoay cả hai cùng lúc. Dừng khi đầu bắc của kim nằm trong mũi tên bắc ở đáy la bàn.",
+      "alt": "La bàn và bản đồ cùng xoay, đầu kim bắc nằm trong mũi tên",
       "image": "/lessons/t10-4/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Mốc thực địa",
-      "body": "So hai mốc như cầu và ngã rẽ với cảnh thật. Nếu không khớp, dừng và nhờ kiểm tra lại.",
-      "alt": "Mốc thực địa",
+      "title": "So mốc quanh mình",
+      "body": "So hai mốc, như ngã rẽ và ngọn đồi, với cảnh trước mặt. Nếu không khớp thì dừng lại, nhờ người lớn kiểm tra.",
+      "alt": "Đối chiếu bản đồ với đồi núi trước mặt",
       "image": "/lessons/t10-4/5.webp"
     }
   ],

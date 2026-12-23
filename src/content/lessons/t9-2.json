@@ -6,51 +6,51 @@
   "needs": ["Kim", "Chỉ", "Cúc áo"],
   "without": ["máy may"],
   "alternative": "Tìm cúc dự phòng ở gấu áo.",
-  "limit": "Cúc quá sát vải sẽ khó cài. Nhờ người lớn hướng dẫn dùng kim và cất cúc xa em nhỏ.",
+  "limit": "Kim và kéo nhọn. Người lớn xỏ kim, cắt chỉ và cất dụng cụ. Khâu chậm, tránh để vải nhăn.",
   "why": "Chừa một khe nhỏ dưới cúc để mép khuy lọt qua mà áo không nhăn.",
-  "source": "https://www.ifixit.com/Guide/How%2Bdo%2BI%2Bsew%2Ba%2Bbutton%2Bonto%2Bmy%2BVaude%2Bshirt-/69208",
-  "publisher": "iFixit",
+  "source": "https://ask.ifas.ufl.edu/publication/4H414.pdf#page=3",
+  "publisher": "University of Florida IFAS",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
       "title": "Chọn cúc",
-      "body": "Lấy cúc bốn lỗ vừa khuy áo.",
+      "body": "Chọn cúc vừa khuy áo.",
       "alt": "Cúc đỏ cạnh áo xanh",
       "image": "/lessons/t9-2/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Căn vị trí",
-      "body": "Đặt tâm cúc lên dấu chỉ cũ, ngang khuy đối diện.",
+      "title": "Đặt cúc đúng chỗ",
+      "body": "Đặt cúc lên dấu may cũ, ngang với khuy đối diện.",
       "alt": "Cúc trên dấu khâu cũ",
       "image": "/lessons/t9-2/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Xỏ kim",
-      "body": "Luồn chỉ qua kim, chập hai đầu và thắt nút.",
+      "title": "Chuẩn bị kim chỉ",
+      "body": "Người lớn xỏ kim và thắt nút chỉ.",
       "alt": "Kim và sợi chỉ",
       "image": "/lessons/t9-2/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Khâu cặp lỗ đầu",
-      "body": "Đâm từ mặt trái lên một lỗ, xuống lỗ bên cạnh. Lặp vài lượt.",
+      "title": "Khâu hai lỗ",
+      "body": "Đưa kim từ mặt trái lên qua một lỗ, rồi xuống lỗ bên cạnh. Lặp lại vài lần.",
       "alt": "Kim đi qua lỗ cúc",
       "image": "/lessons/t9-2/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Khâu cặp còn lại",
-      "body": "Lặp lại ở hai lỗ kia. Để cúc hơi nhấc được khỏi vải.",
+      "title": "Khâu hai lỗ kia",
+      "body": "Lặp lại với cặp lỗ còn lại. Để cúc hơi nhấc khỏi mặt vải.",
       "alt": "Hai đường chỉ trên cúc",
       "image": "/lessons/t9-2/5.webp"
     },
     {
       "id": "step-6",
       "title": "Khóa chỉ",
-      "body": "Ở mặt trái, luồn kim dưới mũi cuối, qua vòng chỉ rồi kéo gọn. Lặp lại và cắt chỉ.",
+      "body": "Ở mặt trái, người lớn buộc nút chỉ, cắt phần thừa và cất kim.",
       "alt": "Chỉ thắt ở mặt trái",
       "image": "/lessons/t9-2/6.webp"
     }

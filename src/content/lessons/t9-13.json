@@ -3,48 +3,48 @@
   "slug": "t9-13",
   "status": "published",
   "keywords": ["Kiểm tra góc vuông", "Thước vuông"],
-  "needs": ["Thước chữ L", "Bút chì"],
+  "needs": ["Thước chữ L", "Bút chì", "Tấm gỗ có mép thẳng"],
   "without": ["Internet"],
   "alternative": "Vẽ hai đường sau khi lật thước trên cùng cạnh để phát hiện sai lệch.",
-  "limit": "Cạnh gỗ cong hoặc thước bị vênh sẽ làm nét kẻ lệch.",
+  "limit": "Dùng thước nguyên vẹn trên mép thẳng. Người lớn cất thước kim loại nếu cạnh sắc.",
   "why": "Chân thước bị hở làm sai hướng lưỡi thước.",
-  "source": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf",
-  "publisher": "OSHA",
+  "source": "https://bconstructive.co.nz/sites/default/files/2020-11/Hand%20Tools%20STUDENT%2012927.pdf#page=14",
+  "publisher": "BCITO · Hand Tools",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Kiểm tra thước vuông",
-      "body": "Chọn một mép gỗ thẳng. Phủi sạch vụn gỗ.",
-      "alt": "Kiểm tra thước vuông",
+      "title": "Chọn mép thẳng",
+      "body": "Chọn một cạnh gỗ thẳng, sạch và phẳng.",
+      "alt": "Mép gỗ thẳng và thước hình chữ L",
       "image": "/lessons/t9-13/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Ép cạnh chuẩn",
-      "body": "Áp cạnh dày của thước chữ L sát mép đó.",
-      "alt": "Ép cạnh chuẩn",
+      "title": "Tì thước",
+      "body": "Đặt cạnh ngắn của thước sát mép gỗ.",
+      "alt": "Cạnh ngắn của thước tì sát vào mép gỗ",
       "image": "/lessons/t9-13/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Đặt lưỡi thước",
-      "body": "Để cạnh dài nằm phẳng trên tấm gỗ. Không để hở ở góc.",
-      "alt": "Đặt lưỡi thước",
+      "title": "Kiểm tra góc",
+      "body": "Đặt cạnh dài nằm trên mặt gỗ. Hai cạnh phải áp sát, không hở.",
+      "alt": "Cạnh dài nằm phẳng trên tấm gỗ",
       "image": "/lessons/t9-13/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Vạch đường ngang",
-      "body": "Giữ thước yên rồi kẻ một nét chì dọc cạnh dài.",
-      "alt": "Vạch đường ngang",
+      "title": "Kẻ đường",
+      "body": "Giữ thước yên. Người lớn kẻ một đường chì dọc cạnh dài.",
+      "alt": "Bút chì kẻ sát lưỡi thước",
       "image": "/lessons/t9-13/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Đối chiếu lại",
-      "body": "Lật thước sang phía kia của nét, vẫn tì vào mép cũ. Hai đường phải trùng nhau.",
-      "alt": "Đối chiếu lại",
+      "title": "Thử lại",
+      "body": "Lật thước sang bên kia nét chì, vẫn tì vào cùng mép gỗ. Nếu lưỡi thước không trùng nét chì, hãy kiểm tra lại mép gỗ và thước.",
+      "alt": "Thước được lật lại để so với nét chì",
       "image": "/lessons/t9-13/5.webp"
     }
   ],

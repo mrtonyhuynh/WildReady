@@ -3,48 +3,48 @@
   "slug": "t6-10",
   "status": "published",
   "keywords": ["Thử", "độ", "nảy"],
-  "needs": ["Hạt giống", "khăn ẩm"],
+  "needs": ["10 hạt cùng loại", "Khăn giấy sạch", "Nước", "Hộp có nắp"],
   "without": ["điện lưới"],
-  "alternative": "Nếu có nhiều hạt, thử thêm một nhóm để so sánh.",
-  "limit": "Mười hạt chỉ cho kết quả gần đúng. Không ăn hạt thử. Nhờ người lớn xử lý hạt có phủ thuốc.",
-  "why": "Mỗi hạt trong mẫu 10 hạt tương ứng với 10%.",
-  "source": "https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden",
-  "publisher": "Utah State University Extension",
+  "alternative": "Muốn kết quả chắc hơn, thử thêm hạt cùng loại.",
+  "limit": "Mười hạt chỉ cho biết gần đúng. Chọn hạt không tẩm thuốc. Không ăn hạt đã thử.",
+  "why": "Nhìn vào đầu hạt. Sợi trắng nhỏ nhú ra chính là rễ đầu tiên.",
+  "source": "https://extension.illinois.edu/blogs/good-growing/2023-01-20-are-my-seeds-still-good-testing-seed-germination",
+  "publisher": "University of Illinois Extension",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
       "title": "Lấy mẫu",
-      "body": "Lấy ngẫu nhiên 10 hạt cùng loại từ một gói.",
-      "alt": "Lấy mẫu",
+      "body": "Lấy 10 hạt cùng loại, không chỉ chọn hạt to. Ví dụ trong ảnh dùng hạt hướng dương.",
+      "alt": "Lấy hạt hướng dương từ bát",
       "image": "/lessons/t6-10/1.webp"
     },
     {
       "id": "step-2",
       "title": "Làm ẩm khăn",
-      "body": "Làm ướt khăn giấy sạch rồi vắt để khăn không nhỏ nước.",
-      "alt": "Làm ẩm khăn",
+      "body": "Thấm nước vào khăn giấy rồi vắt nhẹ. Khăn còn ẩm nhưng không nhỏ giọt.",
+      "alt": "Đôi tay vắt nước khỏi khăn giấy",
       "image": "/lessons/t6-10/2.webp"
     },
     {
       "id": "step-3",
       "title": "Xếp hạt",
-      "body": "Xếp hạt cách nhau. Gấp khăn lại, đặt vào hộp để khăn chậm khô.",
-      "alt": "Xếp hạt",
+      "body": "Xếp thành hai hàng, mỗi hàng 5 hạt. Chừa khe giữa các hạt để rễ không quấn vào nhau.",
+      "alt": "Hai hàng hạt trên khăn, mỗi hàng năm hạt",
       "image": "/lessons/t6-10/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Theo dõi",
-      "body": "Để đúng nhiệt độ ghi trên gói. Kiểm tra mỗi ngày, thêm chút nước nếu khăn khô.",
-      "alt": "Theo dõi",
+      "title": "Giữ ấm và ẩm",
+      "body": "Gấp khăn, đặt vào hộp. Giữ ở nhiệt độ ghi trên gói hạt. Mỗi ngày mở ra xem và thêm vài giọt nước nếu khăn khô.",
+      "alt": "Mở nắp hộp để kiểm tra khăn ẩm",
       "image": "/lessons/t6-10/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Đếm nảy mầm",
-      "body": "Chờ đủ số ngày ghi trên gói rồi đếm. Nếu 8 trên 10 hạt nhú rễ thì khoảng 80% hạt thử đã nảy mầm.",
-      "alt": "Đếm nảy mầm",
+      "title": "Đếm hạt nảy mầm",
+      "body": "Chờ đủ số ngày ghi trên gói rồi đếm rễ trắng. Trong ảnh có 8 hạt nhú rễ trên 10 hạt, tức 80%.",
+      "alt": "Tám hạt nhú rễ trắng và hai hạt chưa nhú rễ",
       "image": "/lessons/t6-10/5.webp"
     }
   ],

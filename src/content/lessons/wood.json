@@ -4,61 +4,61 @@
   "key": "t2-1",
   "status": "published",
   "keywords": ["gỗ", "mưa", "ẩm", "phơi", "chất đốt"],
-  "needs": ["Củi chẻ", "Giá kê", "Mái che"],
-  "alternative": "Tận dụng giá gỗ chắc còn lành nếu có. Kiểm tra độ vững trước khi xếp.",
-  "limit": "Cần chỗ thoáng, xa nhà và nguồn lửa. Người lớn xếp đống thấp, chắc, không để trẻ leo lên.",
-  "why": "Giá kê cách đất ẩm. Mái chặn mưa, còn các mặt bên để hở cho hơi ẩm thoát ra. Củi khô mặt ngoài vẫn có thể ẩm bên trong.",
+  "needs": ["Củi đã chẻ", "Giá kê chắc", "Mái che"],
+  "alternative": "Có thể dùng giá gỗ chắc, còn tốt. Người lớn kiểm tra giá trước khi xếp.",
+  "limit": "Người lớn xếp củi thấp, chắc, xa nhà và xa lửa. Không để trẻ trèo lên đống củi.",
+  "why": "Kê củi khỏi đất và che phía trên giúp tránh ẩm do đất và mưa. Chừa hai bên thoáng để gió đi qua.",
   "source": "https://www.epa.gov/sites/default/files/documents/wetwoodwastebrochure.pdf#page=2",
   "publisher": "US EPA · Wet Wood is a Waste · trang 2",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Nhìn ba khoảng hở",
-      "body": "Để hở dưới đáy, hai bên và giữa củi với mái che.",
-      "alt": "Củi trên giá có chân, hai bên thoáng và mái cao hơn chồng củi.",
+      "title": "Nhìn chỗ thoáng",
+      "body": "Củi cần cách mặt đất, có mái phía trên và để hở hai bên. Người lớn chọn chỗ đặt an toàn.",
+      "alt": "Chồng củi có khe thoáng, kê khỏi đất và có mái che.",
       "image": "/lessons/xep-cui/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Chọn chỗ khô thoáng",
-      "body": "Tìm nền phẳng ngoài trời, có nắng, xa nhà và không đọng nước.",
-      "alt": "Khoảng đất trống, khô và thoáng.",
+      "title": "Chọn chỗ đặt",
+      "body": "Chọn nền phẳng, không đọng nước và xa nhà.",
+      "alt": "Khoảng đất trống, phẳng và thoáng.",
       "image": "/lessons/xep-cui/2.webp"
     },
     {
       "id": "step-3",
       "title": "Kê cao khỏi đất",
-      "body": "Dùng giá vững có hai thanh đỡ song song. Thử độ chắc trước khi đặt củi.",
-      "alt": "Hai thanh đỡ trên chân kê nhấc khỏi đất.",
+      "body": "Người lớn đặt giá chắc trên nền. Thử độ vững trước khi xếp củi.",
+      "alt": "Người lớn kiểm tra giá kê củi chắc chắn trên nền.",
       "image": "/lessons/xep-cui/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Đặt lớp đầu tiên",
-      "body": "Đặt ngang từng thanh củi qua cả hai thanh đỡ, mặt chẻ phẳng úp xuống.",
-      "alt": "Mặt phẳng của các thanh củi nằm ngang trên hai thanh đỡ.",
+      "title": "Đặt hàng củi đầu",
+      "body": "Đặt từng khúc củi ngang qua cả hai thanh đỡ. Xoay mặt phẳng xuống dưới để củi không lăn.",
+      "alt": "Các thanh củi nằm ngang trên hai thanh đỡ.",
       "image": "/lessons/xep-cui/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Giữ một hàng thoáng",
-      "body": "Xếp thấp, chừa khe nhỏ cho gió lùa. Dừng nếu chồng củi bắt đầu nghiêng.",
-      "alt": "Củi xếp một hàng trên giá, có khe giữa các thanh.",
+      "title": "Xếp củi thấp",
+      "body": "Xếp thành một hàng thấp, chừa khe cho gió. Dừng nếu củi nghiêng.",
+      "alt": "Củi xếp thành một hàng thấp, có khe giữa các thanh.",
       "image": "/lessons/xep-cui/5.webp"
     },
     {
       "id": "step-6",
-      "title": "Chỉ che phía trên",
-      "body": "Để mái chắn mưa cao hơn lớp củi trên cùng. Giữ các mặt bên thoáng.",
-      "alt": "Mưa rơi xuống mái, khoảng trống tách mái và củi.",
+      "title": "Che phía trên",
+      "body": "Người lớn che mưa phía trên. Chừa khoảng trống giữa mái và củi. Để hai bên mở.",
+      "alt": "Mái chắn mưa phía trên. Hai bên chồng củi vẫn mở.",
       "image": "/lessons/xep-cui/6.webp"
     },
     {
       "id": "step-7",
       "title": "Kiểm tra sau mưa",
-      "body": "Nhìn lại đáy và hai bên. Nếu nước đọng hoặc bạt trùm kín, hãy chỉnh lại.",
-      "alt": "Sau mưa, người ngồi kiểm tra khoảng hở dưới giá củi.",
+      "body": "Người lớn xem củi còn cách đất không, mái có che phía trên không, hai bên có thoáng không.",
+      "alt": "Người lớn kiểm tra khe thoáng quanh chồng củi sau mưa.",
       "image": "/lessons/xep-cui/7.webp"
     }
   ],

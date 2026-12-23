@@ -41,7 +41,7 @@ test("guide search opens the matching lesson", async ({ page }) => {
 
 test("one page includes every detail without interaction", async ({ page }) => {
   await page.goto("/bai-hoc/t9-16/");
-  await expect(page.locator("[data-step]:visible")).toHaveCount(5);
+  await expect(page.locator("[data-step]:visible")).toHaveCount(7);
   await expect(page.locator(".facts h2")).toHaveText([
     "Chuẩn bị",
     "Điểm hay",
@@ -83,4 +83,36 @@ test("download all is ready and lesson images remain available offline", async (
       ),
     )
     .toBe(true);
+});
+
+test("each full-width photo keeps its aspect ratio with instructions below", async ({
+  page,
+}) => {
+  for (const width of [360, 768, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    for (const slug of ["xep-cui", "t9-16", "mesh"]) {
+      await page.goto("/bai-hoc/" + slug + "/");
+      const geometry = await page.locator("#deck li").evaluateAll((cards) =>
+        Promise.all(
+          cards.map(async (card) => {
+            const photo = card.querySelector("img")!;
+            photo.loading = "eager";
+            await photo.decode();
+            const image = photo.getBoundingClientRect(),
+              text = card.querySelector("div")!.getBoundingClientRect();
+            return (
+              Math.abs(image.width - card.clientWidth) < 1 &&
+              text.top >= image.bottom - 1 &&
+              Math.abs(
+                image.height -
+                  (image.width * photo.naturalHeight) / photo.naturalWidth,
+              ) < 1
+            );
+          }),
+        ),
+      );
+      expect(geometry.length).toBeGreaterThanOrEqual(5);
+      expect(geometry.every(Boolean)).toBe(true);
+    }
+  }
 });

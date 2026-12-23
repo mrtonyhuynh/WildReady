@@ -1,4 +1,5 @@
 ---
+import sharp from "sharp";
 import { getCollection } from "astro:content";
 import type { GetStaticPaths } from "astro";
 import {
@@ -77,6 +78,9 @@ const chapters = stages
   .filter((stage) => stage.first);
 const route = Astro.params.route;
 const lesson = lessons.find((l) => route === "bai-hoc/" + l.slug);
+const dimensions = await Promise.all(
+  (lesson?.steps ?? []).map((s) => sharp("public" + s.image).metadata()),
+);
 const first = lessons.find((l) => l.key === "t2-1")!;
 const nav = [
   ["", "Trang chủ", House],
@@ -448,7 +452,6 @@ const isGuide = route === "cam-nang",
               <h1>{lesson.title}</h1>
               <p class="uses">{lesson.use}</p>
             </div>
-            <img src={"/covers/" + lesson.slug + ".webp"} alt="" />
           </div>
           <section class="facts">
             <div>
@@ -470,6 +473,8 @@ const isGuide = route === "cam-nang",
               <li id={s.id} data-step={i + 1}>
                 <img
                   src={s.image}
+                  width={dimensions[i].width}
+                  height={dimensions[i].height}
                   alt={s.alt}
                   loading={i < 2 ? "eager" : "lazy"}
                 />

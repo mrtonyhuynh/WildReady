@@ -3,48 +3,48 @@
   "key": "t10-6",
   "status": "published",
   "keywords": ["Đoạn đường đã biết", "Sổ"],
-  "needs": ["Đoạn đường đã biết", "Sổ"],
+  "needs": ["Đoạn đường biết trước độ dài", "Giấy và bút", "Máy tính nếu cần"],
   "without": ["điện", "Internet"],
-  "alternative": "Dùng đoạn sân ngắn đã đo và đi nhiều vòng để tạo mẫu.",
-  "limit": "Bước chân thay đổi khi lên dốc hoặc mang đồ. Không dùng riêng cách này để tìm đường trong rừng.",
-  "why": "Số bước gấp ba đoạn mẫu nên chiều dài ước tính gấp ba.",
+  "alternative": "Đi thử vài lượt trên cùng một đoạn để kiểm tra xem các lần đếm có gần nhau không.",
+  "limit": "Số bước đổi khi lên dốc, xuống dốc hoặc mang đồ nặng. Cách này chỉ ước lượng, không dùng một mình để tìm đường trong rừng.",
+  "why": "Mỗi người có độ dài bước khác nhau. Đừng lấy số bước của bạn khác làm mẫu.",
   "source": "https://content.ces.ncsu.edu/using-a-compass-and-pacing",
   "publisher": "content.ces.ncsu.edu",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Đoạn mẫu",
-      "body": "Chọn đoạn đường phẳng, an toàn đã biết dài 100 mét.",
-      "alt": "Đoạn mẫu",
+      "title": "Đo đoạn mẫu",
+      "body": "Chọn đường phẳng, an toàn đã đo sẵn. Ví dụ từ vạch đầu đến vạch cuối dài 15 m.",
+      "alt": "Vạch bắt đầu trên đường đi",
       "image": "/lessons/t10-6/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Đi bộ",
-      "body": "Đi như thường. Mỗi lần một chân chạm đất tính một bước.",
-      "alt": "Đi bộ",
+      "title": "Đi như bình thường",
+      "body": "Đi như thường, đếm mỗi lần một bàn chân chạm đất là một bước.",
+      "alt": "Đi bình thường trên đường phẳng",
       "image": "/lessons/t10-6/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Đếm bước",
-      "body": "Đi vài lần rồi lấy số bước trung bình. Ví dụ 140 bước đi được 100 mét.",
-      "alt": "Đếm bước",
+      "title": "Tính độ dài một bước",
+      "body": "Ví dụ đi 15 m hết 20 bước. Lấy 15 chia 20 được 0,75 m mỗi bước, tức 75 cm.",
+      "alt": "Một bàn chân bước tới",
       "image": "/lessons/t10-6/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Tính mét",
-      "body": "Đo đoạn mới được 420 bước. Vì 420 gấp ba lần 140 nên đoạn này dài khoảng 300 mét.",
-      "alt": "Tính mét",
+      "title": "Ước lượng đoạn mới",
+      "body": "Đoạn mới đi được 620 bước. Tính 620 × 0,75 m = 465 m. Đây là số gần đúng.",
+      "alt": "Sổ ghi 620 bước nhân 0,75 mét bằng 465 mét",
       "image": "/lessons/t10-6/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Đường dốc",
-      "body": "Nếu đổi sang đường dốc hoặc mang ba lô nặng, đo lại số bước mẫu.",
-      "alt": "Đường dốc",
+      "title": "Đo lại khi đổi điều kiện",
+      "body": "Khi lên dốc hay đeo ba lô nặng, bước có thể ngắn hơn. Hãy đo lại bước mẫu nếu điều kiện thay đổi.",
+      "alt": "Đường dốc có thể làm bước chân ngắn lại",
       "image": "/lessons/t10-6/5.webp"
     }
   ],

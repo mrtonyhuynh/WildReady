@@ -3,66 +3,66 @@
   "key": "t9-1",
   "status": "published",
   "keywords": ["lưới chống muỗi", "vá lưới", "kim chỉ", "lỗ rách"],
-  "needs": ["Miếng lưới vá sạch, cùng loại mắt lưới", "Kim đầu tù và chỉ mảnh"],
+  "needs": ["Miếng lưới vá cùng loại", "Kim đầu tù, chỉ mảnh"],
   "without": ["keo không rõ thành phần", "lửa"],
-  "alternative": "Soi lưới trước nền sáng để tìm khe hở.",
-  "limit": "Không phù hợp với lưới mục. Với màn tẩm hóa chất, làm theo nhãn. Nhờ người lớn giúp dùng kim.",
-  "why": "Nếu kéo chỉ quá chặt, lưới sẽ nhăn và tạo khe bên cạnh miếng vá.",
+  "alternative": "Soi lưới trước nền sáng để tìm lỗ.",
+  "limit": "Chỉ vá lỗ nhỏ khi lưới quanh đó còn chắc. Với màn có hóa chất chống muỗi, làm theo nhãn. Người lớn dùng kim.",
+  "why": "Khâu lỏng quá dễ bung; khâu chặt quá làm lưới nhăn và hở.",
   "source": "https://epidemics.ifrc.org/volunteer/action/37-mosquito-nets-bed-nets",
   "publisher": "IFRC · Epidemic Control Toolkit · Action 37: Mosquito nets / bed nets",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Tháo lưới khỏi chỗ treo",
-      "body": "Đặt phần lưới rách lên mặt bàn sạch, đủ sáng. Không may khi lưới đang treo.",
+      "title": "Đặt lưới xuống",
+      "body": "Người lớn tháo phần lưới rách xuống mặt bàn sạch, đủ sáng.",
       "alt": "Tháo tấm lưới rách xuống bàn.",
       "image": "/lessons/mesh/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Xem kích thước chỗ rách",
-      "body": "Nhìn cả hai mặt và tìm sợi lưới còn nguyên quanh lỗ. Nếu rách lan rộng hoặc sợi mục, mang đi sửa.",
+      "title": "Xem quanh lỗ",
+      "body": "Kiểm tra hai mặt. Nếu lưới quanh lỗ đã mục hoặc rách rộng, đem sửa.",
       "alt": "Cận cảnh một lỗ nhỏ giữa vùng lưới còn nguyên xung quanh.",
       "image": "/lessons/mesh/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Đặt miếng vá phủ qua lỗ",
-      "body": "Cắt miếng lưới cùng loại, bo góc và đặt phủ ra ngoài mép rách trên mọi phía.",
+      "title": "Cắt miếng vá",
+      "body": "Cắt miếng lưới cùng loại, bo góc. Miếng vá phải phủ qua lỗ ở mọi phía.",
       "alt": "Miếng vá lưới bo góc phủ lỗ, phần phủ chạm vùng lưới nguyên.",
       "image": "/lessons/mesh/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Xỏ chỉ, chừa đuôi",
-      "body": "Xỏ chỉ mảnh qua kim. Chừa đuôi ngắn; không buộc nút lớn làm nặng hoặc xé mắt lưới.",
+      "title": "Xỏ chỉ",
+      "body": "Luồn chỉ mảnh qua kim. Chừa một đuôi ngắn.",
       "alt": "Luồn chỉ qua mắt kim.",
       "image": "/lessons/mesh/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Khâu quanh mép vá",
-      "body": "Luồn kim qua miếng vá và lưới nền xen kẽ từng mắt nhỏ. Giữ mũi khâu sát mép, không siết chun.",
+      "title": "Khâu quanh mép",
+      "body": "Luồn kim qua miếng vá rồi qua lưới bên dưới, từng mũi nhỏ. Đừng kéo chỉ quá chặt.",
       "alt": "Kim xuyên qua mép vá và lưới bên dưới.",
       "image": "/lessons/mesh/5.webp"
     },
     {
       "id": "step-6",
-      "title": "Khóa chỉ và cắt gọn",
-      "body": "Kết thúc bằng vài mũi lặp trên phần lưới lành. Buộc gọn chỉ, cắt phần thừa mà không cắt lưới.",
+      "title": "Cố định chỉ",
+      "body": "Khâu lặp vài mũi trên chỗ lưới còn nguyên. Buộc gọn chỉ rồi cắt phần thừa.",
       "alt": "Cắt chỉ thừa sau khi khâu kín quanh miếng vá.",
       "image": "/lessons/mesh/6.webp"
     },
     {
       "id": "step-7",
-      "title": "Soi lại cả hai mặt",
-      "body": "Nhấc lưới trước nền sáng, xem còn khe hở hoặc sợi bung không. Nếu còn, vá lại trước khi dùng.",
-      "alt": "Tấm lưới được nâng trước nền sáng; vùng vá liền, không còn lỗ hở.",
+      "title": "Kiểm tra lại",
+      "body": "Giơ lưới trước nền sáng. Nếu còn khe hở hoặc sợi bung, sửa tiếp trước khi dùng.",
+      "alt": "Tấm lưới được nâng trước nền sáng. Vùng vá liền, không còn lỗ hở.",
       "image": "/lessons/mesh/7.webp"
     }
   ],
   "title": "Vá lưới bằng miếng chồng mép",
   "use": "Vá lỗ nhỏ trên màn thường, lưới cửa hoặc lưới che rau.",
-  "benefit": "Miếng vá rộng hơn lỗ giúp mép rách không chịu hết lực kéo."
+  "benefit": "Miếng vá phủ qua mép lỗ giúp giữ phần lưới rách."
 }

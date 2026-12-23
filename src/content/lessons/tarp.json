@@ -6,65 +6,65 @@
   "needs": ["Tấm bạt còn nguyên khoen", "Đoạn dây mềm, đủ dài"],
   "without": ["thang", "dụng cụ điện"],
   "alternative": "Tập bằng dây giày và quai túi trước khi buộc vào bạt.",
-  "limit": "Nút dễ xê dịch khi kéo lệch. Chỉ dùng với vật nhẹ, không neo mái hoặc treo người.",
+  "limit": "Nút này chỉ giữ vật nhẹ. Không dùng làm mái che, neo chịu gió hoặc treo người. Người lớn kiểm tra khoen trước khi buộc.",
   "why": "Cả hai đầu cùng đi qua vòng nên dây ôm vào khoen.",
   "source": "https://www.aciar.gov.au/sites/default/files/mn208_shell-basedjewelleryandmacrame-web_0.pdf#page=53",
-  "publisher": "ACIAR · Shell-based jewellery and macramé",
+  "publisher": "ACIAR · Lark’s head knot",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Trải bạt thấp",
-      "body": "Trải bạt xuống đất. Tìm vòng kim loại tròn ở góc bạt. Đó là khoen.",
+      "title": "Tìm khoen",
+      "body": "Trải bạt phẳng trên đất. Tìm khoen còn nguyên ở góc.",
       "alt": "Khoen kim loại nguyên vẹn ở góc bạt.",
       "image": "/lessons/tarp/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Gập giữa dây",
-      "body": "Gập đôi dây để có một vòng cong và hai đầu rời.",
+      "title": "Gập đôi dây",
+      "body": "Gập dây làm đôi để tạo một vòng cong và hai đầu dây.",
       "alt": "Dây mềm gập đôi tạo vòng chữ U.",
       "image": "/lessons/tarp/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Luồn từ dưới lên",
-      "body": "Đẩy đầu cong qua khoen từ dưới lên.",
+      "title": "Luồn vòng qua khoen",
+      "body": "Đẩy vòng cong qua khoen từ dưới lên.",
       "alt": "Phần dây gập đôi đi vào khoen.",
       "image": "/lessons/tarp/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Kéo vòng rộng ra",
-      "body": "Kéo rộng vòng để hai đầu dây đi qua được.",
+      "title": "Mở vòng",
+      "body": "Kéo vòng cong lên để có chỗ luồn hai đầu dây.",
       "alt": "Vòng nhô lên qua khoen.",
       "image": "/lessons/tarp/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Luồn hai đầu qua vòng",
-      "body": "Cầm cả hai đầu rời, đưa qua vòng vừa kéo.",
+      "title": "Luồn hai đầu",
+      "body": "Đưa cả hai đầu rời qua vòng cong.",
       "alt": "Hai đầu dây cùng xuyên qua vòng.",
       "image": "/lessons/tarp/5.webp"
     },
     {
       "id": "step-6",
-      "title": "Rút gọn nút vòng",
-      "body": "Kéo đều hai đầu. Vòng dây sẽ ôm sát mép khoen.",
+      "title": "Siết nút",
+      "body": "Kéo đều hai đầu để nút ôm sát khoen.",
       "alt": "Vòng dây ôm sát mép khoen.",
       "image": "/lessons/tarp/6.webp"
     },
     {
       "id": "step-7",
-      "title": "Thử bằng tay",
-      "body": "Kéo nhẹ để xem hai nhánh có nằm cạnh nhau, không xoắn.",
-      "alt": "Một tay giữ bạt, tay kia thử kéo nhẹ; nút vẫn nằm sát khoen.",
+      "title": "Thử nhẹ",
+      "body": "Giữ bạt và kéo nhẹ hai đầu. Dừng nếu khoen cong hoặc nút trượt.",
+      "alt": "Một tay giữ bạt, tay kia thử kéo nhẹ. Nút vẫn nằm sát khoen.",
       "image": "/lessons/tarp/7.webp"
     },
     {
       "id": "step-8",
-      "title": "Tháo sau khi tập",
-      "body": "Muốn tháo, đẩy dây về phía khoen cho chùng rồi rút hai đầu ra.",
+      "title": "Tháo dây",
+      "body": "Đẩy nút về phía khoen cho lỏng rồi rút dây ra.",
       "alt": "Dây được rút ra khỏi khoen, bạt nằm phẳng và dây cuộn riêng.",
       "image": "/lessons/tarp/8.webp"
     }

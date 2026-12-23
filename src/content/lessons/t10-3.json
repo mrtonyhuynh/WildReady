@@ -3,48 +3,48 @@
   "key": "t10-3",
   "status": "published",
   "keywords": ["Bản đồ giấy", "Thước"],
-  "needs": ["Bản đồ giấy", "Thước"],
+  "needs": ["Bản đồ giấy đúng cỡ in", "Thước có vạch cm", "Bút chì"],
   "without": ["điện", "Internet"],
-  "alternative": "Đặt mép giấy dọc đường đi, đánh dấu từng đoạn rồi so với thanh đo trên bản đồ.",
-  "limit": "Bản đồ in lại có thể đổi cỡ. Khi đó hãy dùng thanh đo in trên bản đồ, không dùng con số tỉ lệ cũ.",
-  "why": "Ví dụ trên chỉ đúng với bản đồ có tỉ lệ 1 : 25 000.",
+  "alternative": "Muốn đo đường cong, đánh dấu từng đoạn ngắn trên mép giấy rồi so với thanh đo.",
+  "limit": "Chỉ dùng số tỉ lệ khi bản đồ còn đúng cỡ in. Nếu đã phóng to hay thu nhỏ, hãy dùng thanh đo in trên bản đồ.",
+  "why": "1 cm trên giấy ứng với 50 000 cm ngoài đời. Chia 50 000 cho 100 được 500 m.",
   "source": "https://www.library.illinois.edu/max/collections/maps-new/maps-topographic-maps-new/topographic-maps-interpretation/",
   "publisher": "library.illinois.edu",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Bản đồ",
-      "body": "Tìm dòng ghi tỉ lệ. Ví dụ 1 : 25 000 trên bản đồ gốc.",
-      "alt": "Bản đồ",
+      "title": "Tìm tỉ lệ bản đồ",
+      "body": "Tìm dòng tỉ lệ trên bản đồ gốc. Ví dụ này dùng 1 : 50 000.",
+      "alt": "Bạn nhỏ xem bản đồ giấy",
       "image": "/lessons/t10-3/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Tỉ lệ",
-      "body": "Một xăng-ti-mét trên giấy bằng 25 000 xăng-ti-mét ngoài đời, tức 250 mét.",
-      "alt": "Tỉ lệ",
+      "title": "Đổi đơn vị",
+      "body": "Cứ 1 cm trên bản đồ này thì ngoài đời là 500 m.",
+      "alt": "Dòng tỉ lệ 1 trên 50 000 dưới bản đồ",
       "image": "/lessons/t10-3/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Thước đo",
-      "body": "Đo đoạn cần đi. Nếu đường cong, chia thành đoạn ngắn rồi cộng lại.",
-      "alt": "Thước đo",
+      "title": "Đo đường đi",
+      "body": "Đặt vạch 0 vào điểm đầu. Đo lần lượt từng đoạn thẳng rồi cộng lại. Đừng đo trên màn hình đã phóng to.",
+      "alt": "Thước kẻ đo một đoạn đường đỏ trên bản đồ",
       "image": "/lessons/t10-3/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Phép nhân",
-      "body": "Ví dụ đo được 4 cm. Lấy 4 nhân 250 được 1 000 mét.",
-      "alt": "Phép nhân",
+      "title": "Tính độ dài",
+      "body": "Ví dụ các đoạn dài tổng cộng 4 cm. Tính 4 × 500 m = 2 000 m.",
+      "alt": "Sổ ghi kết quả đo 4 cm",
       "image": "/lessons/t10-3/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Tuyến đường",
-      "body": "Ghi lại 1 km. Đường vòng và dốc có thể khiến quãng đi thật dài hơn.",
-      "alt": "Tuyến đường",
+      "title": "Ghi kết quả",
+      "body": "Ghi 2 km bên cạnh tuyến đường. Khi đi thật, đường vòng hoặc dốc có thể làm quãng đi dài hơn.",
+      "alt": "Đường đi được ghi chú dài 2 km",
       "image": "/lessons/t10-3/5.webp"
     }
   ],

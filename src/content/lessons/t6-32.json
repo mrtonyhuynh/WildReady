@@ -3,48 +3,48 @@
   "slug": "t6-32",
   "status": "published",
   "keywords": ["Thu", "rau", "cải"],
-  "needs": ["Luống cải đủ tuổi"],
+  "needs": ["Cây cải đã có nhiều lá", "Kéo sạch"],
   "without": ["điện lưới"],
   "alternative": "Nếu không nhìn rõ ngọn, chỉ ngắt những lá ngoài cùng.",
-  "limit": "Không dùng với rau cần thu cả bắp. Nhờ người lớn dùng kéo và kiểm tra thời gian chờ sau phun thuốc.",
-  "why": "Các lá mới mọc ở giữa cây.",
-  "source": "https://extension.usu.edu/vegetableguide/leafy-greens/harvest-storage",
-  "publisher": "Utah State University Extension",
+  "limit": "Chỉ dùng cho rau hái lá. Người lớn dùng kéo và kiểm tra đã đủ thời gian chờ sau khi phun thuốc.",
+  "why": "Hái lá lớn bên ngoài, để phần lá non giữa cây tiếp tục lớn.",
+  "source": "https://extension.illinois.edu/gardening/mustard",
+  "publisher": "University of Illinois Extension",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Chọn cây",
-      "body": "Chọn cây khỏe đã có nhiều lá lớn. Tìm cụm lá non ở giữa.",
-      "alt": "Chọn cây",
+      "title": "Chọn cây khỏe",
+      "body": "Chọn cây có nhiều lá lớn và còn lá non ở giữa.",
+      "alt": "Cây cải có lá to bên ngoài và lá nhỏ ở giữa",
       "image": "/lessons/t6-32/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Chuẩn bị kéo",
-      "body": "Dùng kéo sạch, tránh chạm vào lá non.",
-      "alt": "Chuẩn bị kéo",
+      "title": "Chuẩn bị kéo sạch",
+      "body": "Người lớn dùng kéo sạch. Tránh làm dập lá non.",
+      "alt": "Kéo sạch có cán đỏ",
       "image": "/lessons/t6-32/2.webp"
     },
     {
       "id": "step-3",
       "title": "Cắt lá ngoài",
-      "body": "Cắt cuống vài lá lớn phía ngoài. Không cắt vào thân chính.",
-      "alt": "Cắt lá ngoài",
+      "body": "Cắt vài cuống lá lớn bên ngoài. Tránh cắt vào giữa cây.",
+      "alt": "Mũi kéo sát cuống lá ngoài, cách xa ngọn",
       "image": "/lessons/t6-32/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Thu vừa đủ",
-      "body": "Để lại phần lớn lá và toàn bộ ngọn non.",
-      "alt": "Thu vừa đủ",
+      "title": "Để lại lá non",
+      "body": "Chỉ hái một ít lá. Giữ lá non ở giữa và phần lớn lá còn lại.",
+      "alt": "Giỏ đựng vài lá cải đã thu",
       "image": "/lessons/t6-32/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Chờ lá mới",
-      "body": "Tưới nếu đất khô. Chờ cây ra lá mới rồi hãy hái tiếp.",
-      "alt": "Chờ lá mới",
+      "title": "Chờ cây mọc tiếp",
+      "body": "Tưới nếu đất khô. Chờ cây mọc thêm lá rồi mới hái tiếp.",
+      "alt": "Tưới nước cho luống sau khi hái",
       "image": "/lessons/t6-32/5.webp"
     }
   ],

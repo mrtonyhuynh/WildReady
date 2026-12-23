@@ -6,46 +6,60 @@
   "needs": ["Hai que gỗ hoặc tre nhẵn", "Dây mềm"],
   "without": ["điện", "Internet"],
   "alternative": "Tập trước bằng hai que và dây giày.",
-  "limit": "Dây có thể trượt trên gỗ nhẵn. Chỉ tập với que nhẹ, tuyệt đối không làm thang hay treo người.",
+  "limit": "Tập với hai que nhẹ. Nhờ người lớn kiểm tra nút. Không dùng mối buộc này làm thang, treo người hay đỡ vật nặng.",
   "why": "Các vòng ôm giữ hai que. Vòng quấn ở giữa kéo bó dây sát lại, giống như thắt đai.",
   "source": "https://www.animatedknots.com/diagonal-lashing-knot",
-  "publisher": "animatedknots.com",
+  "publisher": "Animated Knots",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
       "title": "Xếp chữ X",
-      "body": "Đặt hai que nhẵn thành chữ X. Giữ chặt chỗ chúng chạm nhau.",
-      "alt": "Hai thanh tre đặt chéo nhau",
+      "body": "Đặt hai que thành chữ X trên bàn. Nhờ người lớn giữ chỗ hai que chạm nhau.",
+      "alt": "Hai que gỗ xếp chữ X và cuộn dây cam",
       "image": "/lessons/t9-16/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Giữ đầu dây",
-      "body": "Vòng dây ôm cả hai que. Vắt đầu ngắn qua dây dài, rồi quấn đầu ngắn quanh chính nó ba lần trong vòng. Kéo chặt.",
-      "alt": "Dây ôm quanh chỗ hai thanh gặp nhau",
+      "title": "Buộc đầu dây",
+      "body": "Vòng dây quanh cả hai que. Vắt đầu ngắn qua đoạn dài, rồi quấn đầu ngắn quanh chính nó ở trong vòng ít nhất ba lần. Kéo chặt.",
+      "alt": "Dây cam vòng quanh chỗ giao nhau",
       "image": "/lessons/t9-16/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Quấn hai chiều",
-      "body": "Quấn ba vòng từ góc trên xuống góc dưới của chữ X. Đổi chiều, quấn ba vòng từ trái sang phải.",
-      "alt": "Các vòng dây quấn sát nhau",
+      "title": "Quấn dọc",
+      "body": "Quấn ba vòng ôm cả hai que. Đi qua khe phía trên và khe phía dưới chữ X.",
+      "alt": "Ba vòng dây chạy từ trên xuống dưới",
       "image": "/lessons/t9-16/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Siết ở giữa",
-      "body": "Luồn dây vào khe giữa hai que. Quấn ba vòng quanh bó dây ở giữa, kéo căng từng vòng.",
-      "alt": "Tay kéo dây ở giữa hai thanh",
+      "title": "Quấn ngang",
+      "body": "Đổi sang khe bên trái và bên phải. Quấn ba vòng ngang đè lên các vòng dọc.",
+      "alt": "Ba vòng ngang đè lên ba vòng dọc",
       "image": "/lessons/t9-16/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Khóa đầu dây",
-      "body": "Quấn hai vòng quanh một que, để vòng sau bắt chéo vòng trước. Luồn đầu dây dưới vòng sau và kéo chặt. Lay thử, nếu trượt thì buộc lại.",
-      "alt": "Mối buộc hoàn chỉnh trên hai thanh tre",
+      "title": "Siết bó dây",
+      "body": "Luồn đầu dài qua khe giữa hai que. Quấn ba vòng quanh bó dây vừa làm, kéo căng từng vòng.",
+      "alt": "Bàn tay kéo dây để siết bó vòng",
       "image": "/lessons/t9-16/5.webp"
+    },
+    {
+      "title": "Khóa dây",
+      "id": "step-6",
+      "image": "/lessons/t9-16/6.webp",
+      "body": "Buộc vào một que sát chỗ giao. Quấn hai vòng, vòng sau bắt chéo vòng đầu. Luồn đầu dây dưới đoạn vừa bắt chéo rồi kéo chặt.",
+      "alt": "Hai vòng chéo tạo nút khóa quanh một que"
+    },
+    {
+      "title": "Thử mối buộc",
+      "id": "step-7",
+      "image": "/lessons/t9-16/7.webp",
+      "body": "Nhờ người lớn thử xoay nhẹ hai que. Nếu que trượt hoặc nút lỏng, tháo ra và buộc lại.",
+      "alt": "Hai que gỗ đã buộc xong"
     }
   ],
   "title": "Buộc chéo hai thanh tre hoặc gỗ",

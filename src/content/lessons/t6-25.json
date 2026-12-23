@@ -3,48 +3,48 @@
   "slug": "t6-25",
   "status": "published",
   "keywords": ["Buộc", "thân", "cây"],
-  "needs": ["Cọc và dây mềm"],
+  "needs": ["Cọc", "Dải vải mềm"],
   "without": ["điện lưới"],
   "alternative": "Dùng dải vải mềm sạch thay dây mua sẵn.",
-  "limit": "Dây có thể siết vào thân khi cây lớn. Kiểm tra thường xuyên, không dùng dây thép mảnh.",
-  "why": "Dây buộc lỏng hạn chế cọ xát và chừa chỗ cho thân lớn.",
-  "source": "https://extension.usu.edu/yardandgarden/research/tomatoes-in-the-garden",
-  "publisher": "Utah State University Extension",
+  "limit": "Dây có thể siết thân khi cây lớn. Kiểm tra thường xuyên; không dùng dây thép mảnh. Người lớn đóng cọc.",
+  "why": "Vòng số 8 giữ thân cách cọc và để chừa chỗ cho thân lớn lên.",
+  "source": "https://content.ces.ncsu.edu/extension-gardener-handbook/10-herbaceous-ornamentals",
+  "publisher": "NC State Extension",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Đóng cọc sớm",
-      "body": "Cắm cọc khi cây còn nhỏ. Nhờ người lớn đặt cọc cách gốc để tránh làm đứt rễ.",
-      "alt": "Đóng cọc sớm",
+      "title": "Đóng cọc",
+      "body": "Người lớn cắm cọc khi cây còn nhỏ, cách gốc một đoạn để tránh rễ.",
+      "alt": "Tay đeo găng giữ cọc cạnh cây non",
       "image": "/lessons/t6-25/1.webp"
     },
     {
       "id": "step-2",
       "title": "Chọn dây mềm",
-      "body": "Chọn dây vải mềm, bản rộng để không cứa vào thân.",
-      "alt": "Chọn dây mềm",
+      "body": "Dùng dải vải mềm, đủ rộng để không cứa vào thân.",
+      "alt": "Dải vải mềm màu xanh",
       "image": "/lessons/t6-25/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Tạo vòng số tám",
-      "body": "Vòng dây quanh cọc. Bắt chéo hai đầu giữa cọc và cây, rồi vòng qua thân. Nhìn từ trên giống số 8.",
-      "alt": "Tạo vòng số tám",
+      "title": "Quấn hình số 8",
+      "body": "Quấn dây quanh cọc và thân cây. Bắt chéo dây ở khoảng giữa chúng.",
+      "alt": "Hai vòng dây bắt chéo giữa cọc và thân cây",
       "image": "/lessons/t6-25/3.webp"
     },
     {
       "id": "step-4",
       "title": "Buộc lỏng",
-      "body": "Buộc hai đầu về phía cọc. Chừa chỗ để thân cây vẫn nhúc nhích được.",
-      "alt": "Buộc lỏng",
+      "body": "Buộc dây vào cọc, để thân cây còn lay nhẹ được.",
+      "alt": "Nút buộc nằm bên cọc, vòng ôm thân còn lỏng",
       "image": "/lessons/t6-25/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Kiểm tra lại",
-      "body": "Khi thân to lên, nới dây ngay nếu thấy vết hằn.",
-      "alt": "Kiểm tra lại",
+      "title": "Kiểm tra dây",
+      "body": "Khi cây lớn, nới dây nếu dây hằn vào thân.",
+      "alt": "Ngón tay kiểm tra khe giữa dây và thân",
       "image": "/lessons/t6-25/5.webp"
     }
   ],

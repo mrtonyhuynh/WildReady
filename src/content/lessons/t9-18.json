@@ -6,45 +6,45 @@
   "needs": ["Vải vụn", "Kéo"],
   "without": ["điện", "Internet"],
   "alternative": "Thử mẫu nhỏ bằng các dải giấy cũ.",
-  "limit": "Vải hút nước và dễ xô nếu mép lỏng. Không dùng để nhấc nồi nóng. Nhờ người lớn cắt vải.",
+  "limit": "Dải vải lỏng có thể tuột. Người lớn cắt vải. Tấm đan này không dùng để nhấc nồi nóng.",
   "why": "Đảo thứ tự giúp hai hàng khóa nhau.",
-  "source": "https://hirshhorn.si.edu/explore/make-a-cardboard-loom/",
-  "publisher": "hirshhorn.si.edu",
+  "source": "https://maam.massart.edu/weaving-with-paper",
+  "publisher": "MassArt Art Museum",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Vải cũ",
-      "body": "Trải phẳng vải sạch, bỏ phần đã mục.",
-      "alt": "Vải cũ",
+      "title": "Chọn vải",
+      "body": "Chọn vải sạch, khô, chưa mục. Trải phẳng vải.",
+      "alt": "Các mảnh vải cũ nhiều màu",
       "image": "/lessons/t9-18/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Dải vải",
-      "body": "Cắt các dải rộng bằng nhau, dài hơn tấm lót một gang tay.",
-      "alt": "Dải vải",
+      "title": "Cắt dải vải",
+      "body": "Người lớn cắt các dải rộng gần bằng nhau, dài hơn tấm lót.",
+      "alt": "Dải vải đã cắt đều nhau",
       "image": "/lessons/t9-18/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Sợi dọc",
-      "body": "Xếp các dải dọc sát nhau. Chặn một đầu bằng quyển sách.",
-      "alt": "Sợi dọc",
+      "title": "Xếp sợi dọc",
+      "body": "Xếp các dải dọc sát nhau. Giữ đầu trên để các dải không xê dịch.",
+      "alt": "Các dải dọc nằm cạnh nhau",
       "image": "/lessons/t9-18/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Luồn ngang",
-      "body": "Luồn dải ngang qua trên một dải, dưới một dải. Hàng kế bắt đầu từ dưới rồi lên trên.",
-      "alt": "Luồn ngang",
+      "title": "Đan hàng ngang",
+      "body": "Luồn dải ngang qua trên một dải, rồi dưới dải kế. Hàng sau bắt đầu ngược lại.",
+      "alt": "Dải ngang đi xen qua các dải dọc",
       "image": "/lessons/t9-18/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Tấm lót",
-      "body": "Dồn các hàng cho khít. Buộc từng đôi đầu vải cạnh nhau, giấu đuôi vào mép.",
-      "alt": "Tấm lót",
+      "title": "Hoàn thành tấm lót",
+      "body": "Đẩy các hàng sát nhau. Buộc đôi các đầu dải cạnh nhau và giấu đầu thừa vào mép.",
+      "alt": "Tấm lót có các ô màu xen kẽ",
       "image": "/lessons/t9-18/5.webp"
     }
   ],

@@ -3,48 +3,48 @@
   "key": "t9-32",
   "status": "published",
   "keywords": ["Săm cao su", "Bộ vá có keo"],
-  "needs": ["Săm cao su", "Bộ vá có keo"],
+  "needs": ["Săm cao su và bộ vá phù hợp", "Khăn khô", "Bơm", "Chậu nước"],
   "without": ["điện", "Internet"],
   "alternative": "Thay săm đúng cỡ nếu bộ vá không phù hợp hoặc miếng vá không kín.",
-  "limit": "Không vá vết rách lớn hoặc sát chân van. Keo dễ cháy, để người lớn làm ở nơi thoáng, xa lửa.",
-  "why": "Nước, bụi và thời gian chờ sai có thể làm miếng vá bong.",
+  "limit": "Không vá vết rách lớn hoặc lỗ sát chân van. Keo dễ cháy: người lớn làm ở nơi thoáng, xa lửa. Làm theo hướng dẫn của bộ vá.",
+  "why": "Bề mặt phải sạch, khô và được chuẩn bị đúng cách để miếng vá bám chắc.",
   "source": "https://www.rei.com/learn/expert-advice/how-to-patch-a-bike-tube.html",
   "publisher": "rei.com",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Vị trí thủng",
-      "body": "Tìm lỗ rồi khoanh rộng hơn miếng vá để khi bôi keo vẫn thấy dấu.",
-      "alt": "Vị trí thủng",
+      "title": "Tìm lỗ",
+      "body": "Tìm lỗ trên săm. Đánh dấu quanh đó để còn nhìn thấy sau khi bôi keo.",
+      "alt": "Lỗ nhỏ nằm trong vòng phấn trắng",
       "image": "/lessons/t9-32/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Chà nhẹ",
+      "title": "Làm sạch và chà",
       "body": "Lau khô. Dùng giấy nhám trong bộ vá chà nhẹ quanh lỗ rồi phủi bụi.",
-      "alt": "Chà nhẹ",
+      "alt": "Giấy nhám chà quanh lỗ",
       "image": "/lessons/t9-32/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Lớp keo",
-      "body": "Trải lớp keo mỏng rộng hơn miếng vá. Chờ đúng thời gian ghi trên tuýp.",
-      "alt": "Lớp keo",
+      "title": "Bôi keo",
+      "body": "Người lớn bôi lớp keo mỏng, rộng hơn miếng vá. Chờ theo thời gian ghi trên tuýp.",
+      "alt": "Chổi nhỏ quét keo trên săm",
       "image": "/lessons/t9-32/3.webp"
     },
     {
       "id": "step-4",
       "title": "Ép miếng vá",
-      "body": "Đặt giữa miếng vá lên lỗ, ép từ giữa ra mép theo hướng dẫn của bộ vá.",
-      "alt": "Ép miếng vá",
+      "body": "Bóc lớp lót nếu có. Đặt miếng vá che kín lỗ rồi ép từ giữa ra mép.",
+      "alt": "Hai ngón tay ép miếng vá viền cam",
       "image": "/lessons/t9-32/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Thử kín",
-      "body": "Chờ đủ thời gian rồi bơm nhẹ để thử kín. Kiểm tra vật nhọn trong lốp trước khi lắp lại.",
-      "alt": "Thử kín",
+      "title": "Thử lại",
+      "body": "Chờ đủ thời gian ghi trên bộ vá. Bơm nhẹ, nhúng chỗ vá vào nước. Nếu bọt vẫn nổi liên tục, chỗ vá chưa kín. Nhờ người lớn kiểm tra lốp trước khi lắp lại.",
+      "alt": "Săm đã vá nằm dưới nước, không có bọt nổi",
       "image": "/lessons/t9-32/5.webp"
     }
   ],

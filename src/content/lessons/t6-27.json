@@ -3,48 +3,48 @@
   "slug": "t6-27",
   "status": "published",
   "keywords": ["Giâm", "cành", "rau"],
-  "needs": ["Cành rau thơm khỏe", "Đất tơi ẩm", "Kéo sạch"],
+  "needs": ["Cành rau thơm khỏe", "Đất trồng ẩm", "Kéo sạch (người lớn dùng)"],
   "without": ["điện lưới"],
   "alternative": "Giữ mắt lá dưới đất nhưng để phần lá xanh ở trên.",
-  "limit": "Cành dễ héo khi nắng gắt và dễ thối khi ngập nước. Nhờ người lớn cắt cành.",
-  "why": "Lá vùi trong đất ẩm dễ bị thối.",
-  "source": "https://extension.umn.edu/planting-and-growing-guides/propagating-plants",
-  "publisher": "University of Minnesota Extension",
+  "limit": "Cành dễ héo dưới nắng gắt hoặc thối khi đất sũng nước. Người lớn cắt cành.",
+  "why": "Mắt lá là chỗ lá mọc ra từ thân. Cành cần có mắt lá để mọc tiếp.",
+  "source": "https://blogs.ifas.ufl.edu/leonco/2026/10/15/borrowed-herbs-grow-a-garden-from-a-friends-clippings/",
+  "publisher": "University of Florida IFAS",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
       "title": "Chọn cành",
-      "body": "Chọn ngọn khỏe chưa ra hoa. Tìm chỗ hai lá mọc ra từ thân, gọi là mắt lá.",
-      "alt": "Chọn cành",
+      "body": "Chọn ngọn bạc hà khỏe, chưa ra hoa. Chỗ lá mọc ra từ thân gọi là mắt lá.",
+      "alt": "Tay chỉ vào mắt lá trên cành bạc hà",
       "image": "/lessons/t6-27/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Cắt sạch",
-      "body": "Dùng kéo sạch cắt ngay dưới một mắt lá. Giữ vài cặp lá ở trên.",
-      "alt": "Cắt sạch",
+      "title": "Cắt cành",
+      "body": "Người lớn dùng kéo sạch cắt dưới một mắt lá. Chừa vài cặp lá ở đầu cành.",
+      "alt": "Kéo đặt ngay dưới mắt lá",
       "image": "/lessons/t6-27/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Bỏ lá gốc",
-      "body": "Bỏ các lá ở đoạn gốc sẽ cắm xuống đất.",
-      "alt": "Bỏ lá gốc",
+      "title": "Bỏ lá phía gốc",
+      "body": "Ngắt lá ở phần cành sẽ cắm vào đất.",
+      "alt": "Ngón tay ngắt lá phía dưới cành",
       "image": "/lessons/t6-27/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Cắm ẩm",
-      "body": "Cắm phần có mắt lá vào đất tơi ẩm. Giữ lá còn lại bên trên đất.",
-      "alt": "Cắm ẩm",
+      "title": "Cắm vào đất",
+      "body": "Cắm phần gốc có mắt lá vào đất ẩm. Để lá nằm trên mặt đất.",
+      "alt": "Gốc cành cắm trong đất, phần lá ở trên",
       "image": "/lessons/t6-27/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Tránh nắng gắt",
-      "body": "Đặt ở chỗ sáng nhưng tránh nắng gắt. Giữ đất hơi ẩm. Chờ có rễ rồi mới chuyển chậu.",
-      "alt": "Tránh nắng gắt",
+      "title": "Đặt nơi sáng dịu",
+      "body": "Đặt cành nơi sáng, tránh nắng gắt. Giữ đất ẩm vừa phải. Khi cành có rễ, chuyển sang chậu.",
+      "alt": "Khay cành giâm đặt dưới mái hiên sáng",
       "image": "/lessons/t6-27/5.webp"
     }
   ],

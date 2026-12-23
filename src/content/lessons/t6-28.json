@@ -3,48 +3,48 @@
   "slug": "t6-28",
   "status": "published",
   "keywords": ["Tách", "bụi", "sả"],
-  "needs": ["Bụi sả khỏe và đất"],
+  "needs": ["Bụi sả khỏe, còn rễ", "Găng tay", "Đất trồng", "Nước"],
   "without": ["điện lưới"],
   "alternative": "Giữ nguyên bụi nếu chưa có nhánh nào đủ rễ.",
-  "limit": "Tách quá nhỏ dễ làm cây kiệt sức. Lá sả sắc, đeo găng và nhờ người lớn tách bụi.",
-  "why": "Cụm có rễ và gốc khỏe có cơ hội hồi phục tốt hơn lá rời.",
+  "limit": "Lá sả sắc. Người lớn đeo găng và tách bụi. Đừng chia thành phần quá nhỏ.",
+  "why": "Mỗi phần cần có gốc và rễ để mọc tiếp.",
   "source": "https://extension.usu.edu/yardandgarden/research/lemongrass-in-the-garden",
   "publisher": "Utah State University Extension",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Tưới trước",
-      "body": "Tưới quanh bụi để đất mềm và rễ ít bị kéo đứt.",
-      "alt": "Tưới trước",
+      "title": "Làm mềm đất",
+      "body": "Tưới quanh bụi sả để đất mềm.",
+      "alt": "Nước tưới sát gốc bụi sả",
       "image": "/lessons/t6-28/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Chọn nhánh",
-      "body": "Chọn cụm khỏe có thân và rễ riêng.",
-      "alt": "Chọn nhánh",
+      "title": "Chọn phần khỏe",
+      "body": "Tìm một phần có thân và rễ riêng.",
+      "alt": "Tay đeo găng chọn cụm sả còn rễ",
       "image": "/lessons/t6-28/2.webp"
     },
     {
       "id": "step-3",
       "title": "Tách nhẹ",
-      "body": "Dùng tay hoặc dụng cụ sạch tách cụm; tránh xé vụn rễ.",
-      "alt": "Tách nhẹ",
+      "body": "Người lớn dùng tay hoặc dụng cụ sạch tách phần đó. Cố giữ rễ nguyên vẹn.",
+      "alt": "Hai phần sả đã tách, mỗi phần đều còn rễ",
       "image": "/lessons/t6-28/3.webp"
     },
     {
       "id": "step-4",
       "title": "Trồng lại",
-      "body": "Trồng cụm vào đất tơi ở độ sâu gần như cũ.",
-      "alt": "Trồng lại",
+      "body": "Trồng phần sả vào đất, gần bằng độ sâu cũ.",
+      "alt": "Tay giữ phần gốc thẳng đứng trong hố",
       "image": "/lessons/t6-28/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Tưới chăm",
-      "body": "Tưới nhẹ và giữ ẩm khi cây hồi phục.",
-      "alt": "Tưới chăm",
+      "title": "Tưới nhẹ",
+      "body": "Tưới nước vừa đủ. Giữ đất ẩm khi cây bén rễ.",
+      "alt": "Nước tưới quanh gốc sả mới trồng",
       "image": "/lessons/t6-28/5.webp"
     }
   ],

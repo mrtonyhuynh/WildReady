@@ -6,45 +6,45 @@
   "needs": ["Săm rời", "Bơm", "Chậu nước", "Phấn"],
   "without": ["điện", "Internet"],
   "alternative": "Ở nơi yên, nghe tiếng xì rồi kiểm tra đúng đoạn nghi ngờ.",
-  "limit": "Chỉ dùng với vật cho phép nhúng nước. Không thử với điện, gas, bình áp lực hay phao cứu sinh.",
-  "why": "Khí thoát qua lỗ sẽ tiếp tục tạo bọt ngay tại đó.",
+  "limit": "Chỉ thử với săm xe đạp tháo rời hoặc đồ chơi hơi không dùng để cứu sinh. Không nhúng vật có điện, gas hoặc áp lực cao vào nước.",
+  "why": "Khí thoát qua lỗ tạo bọt liên tục tại đúng chỗ đó.",
   "source": "https://www.rei.com/learn/expert-advice/how-to-patch-a-bike-tube.html",
   "publisher": "rei.com",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Săm rời",
-      "body": "Lấy săm đã tháo khỏi bánh. Xem quanh van có rách không.",
-      "alt": "Săm rời",
+      "title": "Tháo săm",
+      "body": "Người lớn tháo săm khỏi bánh xe. Xem quanh chân van có vết rách không.",
+      "alt": "Người lớn kiểm tra chân van trên săm đã tháo",
       "image": "/lessons/t9-31/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Bơm nhẹ",
-      "body": "Bơm một ít cho săm vừa tròn, không kéo căng cao su.",
-      "alt": "Bơm nhẹ",
+      "title": "Bơm ít hơi",
+      "body": "Bơm vừa đủ để săm tròn nhẹ. Đừng bơm căng.",
+      "alt": "Bơm tay nối với van săm",
       "image": "/lessons/t9-31/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Bọt khí",
-      "body": "Nhúng từng đoạn vào nước. Giữ yên và tìm chuỗi bọt nổi mãi ở một điểm.",
-      "alt": "Bọt khí",
+      "title": "Tìm bọt khí",
+      "body": "Nhúng từng đoạn săm vào chậu nước. Giữ yên và tìm bọt nổi liên tục tại một điểm.",
+      "alt": "Chuỗi bọt nổi từ một điểm dưới nước",
       "image": "/lessons/t9-31/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Dấu phấn",
-      "body": "Nhấc ra, lau khô rồi khoanh phấn quanh lỗ. Đừng che mất lỗ.",
-      "alt": "Dấu phấn",
+      "title": "Đánh dấu lỗ",
+      "body": "Lau khô chỗ đó rồi khoanh quanh lỗ bằng phấn. Đừng che lỗ.",
+      "alt": "Phấn trắng khoanh rộng quanh lỗ nhỏ",
       "image": "/lessons/t9-31/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Săm khô",
-      "body": "Kiểm tra nốt phần còn lại. Lau khô trước khi vá.",
-      "alt": "Săm khô",
+      "title": "Kiểm tra hết săm",
+      "body": "Tiếp tục xem phần còn lại. Lau khô săm trước khi vá.",
+      "alt": "Khăn sạch lau khô săm",
       "image": "/lessons/t9-31/5.webp"
     }
   ],

@@ -3,11 +3,11 @@
   "key": "t6-5",
   "status": "published",
   "keywords": ["phủ gốc", "lá khô sạch", "giữ ẩm đất", "thân cây"],
-  "needs": ["Lá khô sạch, không bệnh", "Luống rau hoặc chậu"],
+  "needs": ["Lá khô sạch, không bị bệnh", "Chậu hoặc luống rau"],
   "without": ["màng phủ", "máy móc"],
-  "alternative": "Nếu thấy lá bết lại, xới nhẹ cho tơi hoặc bớt lá đi.",
-  "limit": "Lá dày dễ bết và làm ẩm sát thân. Không dùng lá bệnh hoặc dính hóa chất.",
-  "why": "Lá ướt dính thành mảng sẽ chặn nước.",
+  "alternative": "Nếu lá dính thành mảng, xới cho tơi hoặc bớt lá.",
+  "limit": "Lá phủ quá dày dễ giữ nước sát thân. Không dùng lá mốc, lá bệnh hoặc lá dính hóa chất.",
+  "why": "Lớp lá che đất giúp đất giữ ẩm lâu hơn. Chừa trống quanh thân để thân không bị ẩm liên tục.",
   "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
   "publisher": "University of Minnesota Extension · Mulching for soil and garden health",
   "reviewed": "2026-12-23",
@@ -15,43 +15,43 @@
     {
       "id": "step-1",
       "title": "Chọn lá sạch",
-      "body": "Nhặt lá khô không mốc, không dính rác hay dấu sâu bệnh.",
-      "alt": "Lá khô sạch được chọn cạnh luống rau",
+      "body": "Nhặt lá khô, sạch. Bỏ lá mốc hoặc có dấu bệnh.",
+      "alt": "Chọn lá sạch",
       "image": "/lessons/t6-5/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Dọn cỏ quanh gốc",
-      "body": "Nhổ cỏ nhỏ quanh luống trước khi phủ để cỏ không bị che lấp rồi mọc lại.",
-      "alt": "Tay nhổ cỏ quanh cây rau non",
+      "title": "Nhổ cỏ",
+      "body": "Nhổ cỏ nhỏ quanh cây trước khi phủ lá.",
+      "alt": "Nhổ cỏ",
       "image": "/lessons/t6-5/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Chừa khoảng quanh thân",
-      "body": "Gạt lá ra xa thân cây, để gốc hở và thoáng.",
-      "alt": "Vành đất trống rõ quanh thân rau",
+      "title": "Chừa chỗ quanh thân",
+      "body": "Gạt lá ra, để một vòng đất trống quanh thân cây.",
+      "alt": "Chừa đất quanh thân",
       "image": "/lessons/t6-5/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Rải lớp mỏng đều",
-      "body": "Trải lá lên mặt đất thành lớp thoáng; đừng chất dày thành tấm nén.",
-      "alt": "Lá khô rải mỏng đều trên mặt đất quanh cây",
+      "title": "Rải lá mỏng",
+      "body": "Rải lá thành lớp mỏng và tơi trên mặt đất. Đừng nén chặt.",
+      "alt": "Rải lá mỏng",
       "image": "/lessons/t6-5/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Tưới nhẹ mặt luống",
-      "body": "Tưới vừa đủ làm ẩm đất nếu đất khô, tránh xối lá dồn vào thân.",
-      "alt": "Tưới nhẹ luống đã phủ, thân cây vẫn lộ rõ",
+      "title": "Tưới khi đất khô",
+      "body": "Nếu đất khô, tưới nhẹ vào đất. Đừng dồn lá vào thân.",
+      "alt": "Tưới nhẹ",
       "image": "/lessons/t6-5/5.webp"
     },
     {
       "id": "step-6",
-      "title": "Kiểm tra sau vài ngày",
-      "body": "Xem lá có úng, mốc hay sát thân không; xới thoáng hoặc bỏ lá hỏng.",
-      "alt": "Người kiểm tra lớp phủ tơi quanh gốc rau",
+      "title": "Kiểm tra lớp lá",
+      "body": "Sau vài ngày, xem lá có bị mốc, úng hoặc dính vào thân không. Bỏ lá hỏng hoặc làm tơi lá.",
+      "alt": "Kiểm tra lớp lá",
       "image": "/lessons/t6-5/6.webp"
     }
   ],

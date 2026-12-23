@@ -6,45 +6,45 @@
   "needs": ["Dây rút", "Kim băng"],
   "without": ["điện", "Internet"],
   "alternative": "Dùng dụng cụ luồn dây đầu tù nếu có.",
-  "limit": "Kim có thể bật mở hoặc mắc chỉ. Nhờ người lớn thao tác, không dùng cho cổ áo trẻ nhỏ.",
-  "why": "Đầu tròn giúp kim trượt qua đường luồn.",
+  "limit": "Kim băng có thể bật mở hoặc mắc vào vải. Người lớn nên thao tác. Không dùng cách này cho dây quanh cổ trẻ nhỏ.",
+  "why": "Kim băng giữ đầu dây cứng hơn, giúp đẩy dây qua đường hầm trong vải.",
   "source": "https://www.ifixit.com/Guide/How%2Bto%2BShorten%2Bthe%2BDrawstring%2Bon%2BBJJ%2BGi%2BPants/174740",
   "publisher": "ifixit.com",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Cạp quần",
-      "body": "Xem đường hầm trong cạp quần có thông không. Chọn kim băng nhỏ hơn lỗ luồn dây.",
-      "alt": "Cạp quần",
+      "title": "Kiểm tra đường luồn",
+      "body": "Xem lỗ và đường hầm trong cạp quần có thông không. Chọn kim băng lọt vừa lỗ.",
+      "alt": "Hai lỗ luồn dây trên cạp quần",
       "image": "/lessons/t9-20/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Kim băng",
-      "body": "Ghim vào đầu dây rồi đóng kín chốt. Giữ đầu dây còn lại bên ngoài.",
-      "alt": "Kim băng",
+      "title": "Gắn kim băng",
+      "body": "Gắn kim vào đầu dây và đóng chốt kín. Giữ đầu dây kia bên ngoài.",
+      "alt": "Kim băng đóng kín gắn vào dây vàng",
       "image": "/lessons/t9-20/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Lỗ luồn",
-      "body": "Đưa đầu tròn của kim vào lỗ. Dồn một đoạn vải lên thân kim.",
-      "alt": "Lỗ luồn",
+      "title": "Luồn kim vào",
+      "body": "Đưa đầu tròn của kim vào lỗ. Dồn một đoạn vải lên kim.",
+      "alt": "Đưa đầu tròn vào lỗ ở cạp",
       "image": "/lessons/t9-20/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Dồn vải",
-      "body": "Giữ đầu kim qua lớp vải rồi vuốt phần vải nhăn ra sau. Lặp lại đến lỗ bên kia.",
-      "alt": "Dồn vải",
+      "title": "Đẩy qua cạp",
+      "body": "Giữ kim rồi vuốt phần vải nhăn ra sau. Lặp lại đến lỗ bên kia.",
+      "alt": "Vải dồn thành nếp quanh kim giấu bên trong",
       "image": "/lessons/t9-20/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Hai đầu dây",
-      "body": "Kéo kim ra, tháo và cất kim. Chỉnh hai đầu dây bằng nhau rồi thắt nút chặn.",
-      "alt": "Hai đầu dây",
+      "title": "Cất kim",
+      "body": "Kéo kim ra, tháo và cất kim. Kéo hai đầu dây bằng nhau rồi thắt nút chặn.",
+      "alt": "Dây vàng đã xuyên qua đường hầm trong cạp",
       "image": "/lessons/t9-20/5.webp"
     }
   ],

@@ -6,45 +6,45 @@
   "needs": ["Kim", "Chỉ", "Kéo"],
   "without": ["điện", "Internet"],
   "alternative": "Vải đã rách cần thêm miếng vá phủ tới phần còn chắc.",
-  "limit": "May chậm hơn mũi thưa. Mép vải mục cần vá thêm. Dùng kim dưới sự hướng dẫn của người lớn.",
+  "limit": "Đường may này chắc nhưng khâu hơi lâu. Nhờ người lớn dùng kim, kéo. Vải bị mục thì phải vá.",
   "why": "May chồng lên đoạn lành giúp hai đầu ít bung tiếp.",
   "source": "https://www.ifixit.com/Guide/How%2Bto%2BSew%2Ba%2BSeam%2BThat%2BHas%2BRipped%2Bwith%2Ba%2BBackstitch/171304",
-  "publisher": "ifixit.com",
+  "publisher": "iFixit",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Đường bung",
-      "body": "Tìm hai đầu đường chỉ bung. Xem vải còn lành không.",
-      "alt": "Đường bung",
+      "title": "Tìm chỗ bung",
+      "body": "Tìm chỗ chỉ bị đứt. Nếu vải hai bên còn nguyên, có thể khâu nối lại.",
+      "alt": "Đường may có một đoạn đứt chỉ ở giữa",
       "image": "/lessons/t9-19/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Mặt trái",
-      "body": "Lộn trái áo, so hai mép theo dấu may cũ.",
-      "alt": "Mặt trái",
+      "title": "Chập mép vải",
+      "body": "Lộn trái áo. Chập hai mép lại theo đường may cũ.",
+      "alt": "Hai mép vải đặt sát nhau",
       "image": "/lessons/t9-19/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Mép vải",
-      "body": "Chập mép, thắt nút chỉ. Bắt đầu trên đường may còn chắc.",
-      "alt": "Mép vải",
+      "title": "Bắt đầu mũi đầu tiên",
+      "body": "Người lớn xỏ chỉ, thắt nút rồi đưa kim từ dưới lên cạnh đoạn chỉ còn chắc.",
+      "alt": "Kim đi lên cạnh đường chỉ đỏ còn lành",
       "image": "/lessons/t9-19/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Mũi đột",
-      "body": "Đưa kim ngược về lỗ của mũi trước. Luồn kim dưới vải rồi đẩy lên phía trước một mũi. Lặp lại cho kín khe.",
-      "alt": "Mũi đột",
+      "title": "Khâu mũi đột lùi",
+      "body": "Đâm kim lùi về lỗ cuối của mũi trước. Luồn kim dưới vải, đưa lên phía trước một mũi. Cứ thế khâu kín khe.",
+      "alt": "Kim quay về đầu mũi chỉ đỏ vừa khâu",
       "image": "/lessons/t9-19/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Đường may kín",
-      "body": "May thêm vài mũi lên phần vải lành. Luồn kim qua vòng chỉ cuối và kéo chặt. Cất kim rồi lộn áo ra.",
-      "alt": "Đường may kín",
+      "title": "Khóa đường chỉ",
+      "body": "Khâu chồng vài mũi lên phần chỉ còn chắc. Thắt nút ở mặt trái, cắt chỉ thừa rồi cất kim.",
+      "alt": "Các mũi đỏ nối kín đường may",
       "image": "/lessons/t9-19/5.webp"
     }
   ],
