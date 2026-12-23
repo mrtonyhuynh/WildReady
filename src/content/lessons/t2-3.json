@@ -1,0 +1,75 @@
+{
+  "slug": "t2-3",
+  "key": "t2-3",
+  "status": "published",
+  "keywords": ["nắp nồi", "nấu ăn", "tiết kiệm nhiên liệu"],
+  "needs": ["Nồi đang dùng", "Các nắp sạch có sẵn", "Bếp ổn định"],
+  "without": ["điện"],
+  "alternative": "Nếu chưa có nắp vừa khít, dùng nắp phù hợp nhất theo hướng dẫn của nồi và theo dõi để tránh tràn.",
+  "limit": "Chỉ thử nắp khi bếp tắt hoặc nồi nguội. Khi đang nấu, tránh chạm nắp nóng; không để nắp chặn lỗ thoát hơi của nồi áp suất.",
+  "why": "Nắp phù hợp giúp giữ hơi và nhiệt trong nồi, hỗ trợ nấu ổn định hơn.",
+  "source": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/cost-of-living/Money-saving-tips/Energy-saving-tips.aspx",
+  "publisher": "Tower Hamlets Council",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Nồi nguội đặt trên bếp đã tắt.",
+      "title": "Chờ bếp và nồi nguội",
+      "id": "step-1",
+      "body": "Tắt bếp theo cách an toàn và để nồi nguội trước khi thử các nắp.",
+      "image": "/lessons/t2-3/1.webp"
+    },
+    {
+      "alt": "Khăn lau vành nồi nguội.",
+      "title": "Lau sạch miệng nồi",
+      "id": "step-2",
+      "body": "Lau khô và loại bỏ thức ăn bám trên vành để nắp đặt phẳng.",
+      "image": "/lessons/t2-3/2.webp"
+    },
+    {
+      "alt": "Hai nắp sạch được so với miệng nồi nguội.",
+      "title": "So khớp kích thước nắp",
+      "id": "step-3",
+      "body": "Thử từng nắp sạch; chọn nắp gần bằng đường kính miệng nồi.",
+      "image": "/lessons/t2-3/3.webp"
+    },
+    {
+      "alt": "Nắp đặt phẳng, phủ đều miệng nồi.",
+      "title": "Kiểm tra độ khít",
+      "id": "step-4",
+      "body": "Đặt nắp nhẹ nhàng, xem mép có phủ đều quanh vành mà không kẹt hay nghiêng.",
+      "image": "/lessons/t2-3/4.webp"
+    },
+    {
+      "alt": "Người lớn kiểm tra tay cầm nắp nồi nguội.",
+      "title": "Nhấc nắp bằng tay cầm",
+      "id": "step-5",
+      "body": "Khi nồi nguội, kiểm tra tay cầm chắc và nhấc nắp dễ dàng; không dùng nắp nứt.",
+      "image": "/lessons/t2-3/5.webp"
+    },
+    {
+      "alt": "Nồi đậy nắp trên bếp ổn định, người đứng cách hơi nóng.",
+      "title": "Dùng nắp phù hợp khi nấu",
+      "id": "step-6",
+      "body": "Đậy nồi trong lúc nấu nếu món ăn và hướng dẫn thiết bị cho phép; mở cẩn thận tránh hơi nóng.",
+      "image": "/lessons/t2-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nắp nào phù hợp hơn với nồi?",
+    "options": [
+      {
+        "alt": "Nắp sạch phủ đều miệng nồi và có tay cầm chắc",
+        "image": "/lessons/t2-3/a.webp",
+        "id": "a"
+      },
+      {
+        "alt": "Nắp quá nhỏ, nghiêng và để hở phần lớn miệng nồi",
+        "image": "/lessons/t2-3/b.webp",
+        "id": "b"
+      }
+    ],
+    "answer": "a",
+    "reason": "Nắp phủ đều miệng nồi giúp giữ hơi và nhiệt tốt hơn; khi nấu cần tránh hơi nóng."
+  }
+}

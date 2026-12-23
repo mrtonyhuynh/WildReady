@@ -1,0 +1,77 @@
+{
+  "key": "t9-6",
+  "slug": "t9-6",
+  "status": "published",
+  "keywords": ["Tua vít", "Miếng kê"],
+  "needs": ["Tua vít", "Miếng kê"],
+  "without": ["máy khoan"],
+  "alternative": "Mượn tua vít tay vừa khít đầu vít.",
+  "limit": "Chỉ áp dụng cho cánh tủ nhỏ, nhẹ. Không tự xử lý cửa nặng, cửa kính hoặc gỗ nứt.",
+  "why": "Vít quay mãi không chặt có thể do lỗ bắt vít hỏng. Siết thêm dễ làm hỏng gỗ.",
+  "source": "https://www.ifixit.com/Guide/Cabinet%2BDoor%2BHinge%2BReplacement/138811",
+  "publisher": "iFixit",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cửa nhẹ",
+      "body": "Mở hé cửa tủ nhỏ, lấy đồ dễ vỡ ra ngoài.",
+      "alt": "Cánh cửa tủ gỗ mở",
+      "warning": "Dừng nếu cửa sắp rơi hoặc bản lề nứt.",
+      "image": "/lessons/t9-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đỡ cánh tủ",
+      "body": "Kê chắc dưới cánh, nhờ người giữ để cửa không xê dịch.",
+      "alt": "Kê dưới cửa tủ",
+      "image": "/lessons/t9-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm vít lỏng",
+      "body": "Nhìn vít cố định lá bản lề vào gỗ. Không vặn vít điều chỉnh.",
+      "alt": "Vít chữ thập trên bản lề",
+      "image": "/lessons/t9-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chọn đúng đầu",
+      "body": "Với rãnh chữ thập, thử đầu chữ thập vừa khít.",
+      "alt": "Tua vít chữ thập",
+      "image": "/lessons/t9-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Siết nhẹ",
+      "body": "Giữ tua vít thẳng trục. Xoay theo chiều kim đồng hồ từng chút đến vừa chặt.",
+      "alt": "Tua vít đặt vào vít",
+      "warning": "Dừng nếu vít trượt hoặc quay trơn.",
+      "image": "/lessons/t9-6/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Thử lại",
+      "body": "Đỡ cánh, bỏ kê rồi đóng mở chậm. Kiểm tra lá bản lề còn nhúc nhích không.",
+      "alt": "Bản lề áp sát gỗ",
+      "image": "/lessons/t9-6/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chọn đầu nào cho vít chữ thập này?",
+    "answer": "a",
+    "reason": "Đầu khớp rãnh ít trượt và ít làm hỏng vít.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đầu chữ thập",
+        "image": "/lessons/t9-6/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đầu dẹt",
+        "image": "/lessons/t9-6/b.webp"
+      }
+    ]
+  }
+}

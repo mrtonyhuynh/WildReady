@@ -1,0 +1,75 @@
+{
+  "slug": "t6-8",
+  "key": "t6-8",
+  "status": "published",
+  "keywords": ["làm", "giàn", "leo", "từ", "tre"],
+  "needs": ["Tre chắc", "dây bền", "cưa", "giá kê"],
+  "without": ["Internet"],
+  "alternative": "Dùng cọc tre có sẵn đúng chiều dài để khỏi phải cưa.",
+  "limit": "Chỉ làm giàn thấp cho cây nhẹ, tránh dây điện. Dùng tre cắt sẵn nếu chưa quen cưa.",
+  "why": "Cọc chắc và dây căng tạo chỗ bám cho cây.",
+  "source": "https://www.canr.msu.edu/hrt/uploads/534/79846/Bamboo-trellises-for-web.pdf#page=27",
+  "publisher": "Michigan State University",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn tre chắc",
+      "body": "Bỏ đoạn nứt, mục; cọc đủ dài để chôn vững.",
+      "alt": "Hai đoạn tre thẳng cạnh luống.",
+      "image": "/lessons/t6-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kê tre khi cưa",
+      "body": "Kê phẳng, giữ chắc; cưa xa bàn tay.",
+      "alt": "Tre kê chắc trên giá, tay xa cưa.",
+      "image": "/lessons/t6-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Dựng các cặp cọc",
+      "body": "Đặt hai cọc nghiêng vào nhau thành chữ A, nén chặt chân. Lặp lại ở đầu kia của luống.",
+      "alt": "Dựng cọc tre trên đất",
+      "image": "/lessons/t6-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Buộc thanh ngang",
+      "body": "Nhờ người giữ khung. Buộc đỉnh mỗi cặp rồi nối hai đỉnh bằng thanh ngang.",
+      "alt": "Thanh ngang buộc vào cọc.",
+      "image": "/lessons/t6-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Căng dây bám",
+      "body": "Căng dây dọc hoặc chéo thành mắt cho tua cuốn.",
+      "alt": "Dây thành ô đều trên khung.",
+      "image": "/lessons/t6-8/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Thử rồi dẫn ngọn",
+      "body": "Lắc nhẹ giàn; khi vững đưa ngọn cây qua mắt.",
+      "alt": "Ngọn đậu non được dẫn lên giàn.",
+      "image": "/lessons/t6-8/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cần kiểm tra chỗ nào để thanh ngang không tuột?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ nhìn luống từ xa",
+        "image": "/lessons/t6-8/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Kiểm tra nút buộc ở từng đầu thanh",
+        "image": "/lessons/t6-8/b.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Kiểm tra từng mối buộc và thử nhẹ trước khi dẫn cây lên giàn."
+  }
+}

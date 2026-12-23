@@ -1,0 +1,75 @@
+{
+  "slug": "t8-2",
+  "key": "t8-2",
+  "status": "published",
+  "keywords": ["sắp", "thực", "phẩm", "theo", "hạn", "dùng"],
+  "needs": ["Bao bì ghi hạn", "kệ sạch", "bút"],
+  "without": ["Internet"],
+  "alternative": "Dùng hộp cũ sạch để gom những món cùng loại còn nguyên bao bì.",
+  "limit": "Theo nhãn bảo quản. Không nếm thử; bỏ món hư, bao phồng hoặc rò.",
+  "why": "Đưa món gần hạn ra trước giúp dễ dùng.",
+  "source": "https://hgic.clemson.edu/factsheet/food-storage-pantry/",
+  "publisher": "Clemson Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Dọn kệ khô",
+      "body": "Tạo chỗ trống; thịt sống cất lạnh riêng.",
+      "alt": "Kệ sạch, khay thịt riêng.",
+      "image": "/lessons/t8-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đọc nhãn",
+      "body": "Tìm hạn và hướng dẫn cất.",
+      "alt": "Tay xem ngày trên gói.",
+      "image": "/lessons/t8-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xếp cùng nhóm",
+      "body": "Đặt món cùng loại gần nhau.",
+      "alt": "Các gói cùng loại cạnh nhau.",
+      "image": "/lessons/t8-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đưa món cũ ra",
+      "body": "Món cần dùng sớm đặt trước.",
+      "alt": "Gói gần hạn trước, mới sau.",
+      "image": "/lessons/t8-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ đúng chỗ",
+      "body": "Đồ lạnh vào tủ; hàng khô theo nhãn.",
+      "alt": "Đồ khô kệ, đồ lạnh tủ.",
+      "image": "/lessons/t8-2/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Kiểm trước nấu",
+      "body": "Xem hạn và bao bì; bỏ món hư.",
+      "alt": "Người kiểm bao bì.",
+      "image": "/lessons/t8-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi xếp hàng, nên làm gì?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Xếp món gần hạn ra phía trước",
+        "image": "/lessons/t8-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Để nhiều gói che khuất nhau",
+        "image": "/lessons/t8-2/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Ưu tiên hạn gần trong cùng nhóm và luôn giữ đúng điều kiện bảo quản."
+  }
+}

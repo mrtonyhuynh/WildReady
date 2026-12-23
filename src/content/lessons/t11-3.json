@@ -1,0 +1,76 @@
+{
+  "key": "t11-3",
+  "slug": "t11-3",
+  "status": "published",
+  "keywords": ["Ba lô", "Nước uống", "Đèn pin"],
+  "needs": ["Ba lô", "Nước uống", "Đèn pin"],
+  "without": ["điện lưới"],
+  "alternative": "Chia đồ vào các túi nhỏ vừa sức từng người.",
+  "limit": "Đây là cách xếp túi. Lượng nước, thức ăn và vật dụng đặc thù cần theo kế hoạch sơ tán địa phương.",
+  "why": "Đồ thiết yếu xếp theo nhóm sẽ dễ tìm trong tối và dễ kiểm tra hạn dùng.",
+  "source": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/survival-kit-supplies.html",
+  "publisher": "American Red Cross",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn túi",
+      "body": "Chọn ba lô nhẹ, quai chắc. Soạn danh sách theo nhu cầu từng người.",
+      "alt": "Ba lô đỏ đang mở",
+      "image": "/lessons/t11-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xếp nước và đồ ăn",
+      "body": "Đặt chai nước kín sát lưng. Thêm đồ ăn dùng ngay còn hạn.",
+      "alt": "Nước đóng chai và đồ ăn gói",
+      "image": "/lessons/t11-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gom đồ cá nhân",
+      "body": "Cho túi sơ cứu, thuốc cá nhân còn nhãn và vật dụng vệ sinh vào ngăn riêng.",
+      "alt": "Túi sơ cứu và đồ cá nhân",
+      "image": "/lessons/t11-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thử đồ liên lạc",
+      "body": "Kiểm tra đèn pin, radio và pin dự phòng rồi để nơi dễ lấy.",
+      "alt": "Đèn pin và radio",
+      "image": "/lessons/t11-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ giấy khô",
+      "body": "Cho bản sao giấy tờ và số liên hệ vào túi kín chống nước.",
+      "alt": "Giấy tờ trong túi khóa",
+      "image": "/lessons/t11-3/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Đeo thử",
+      "body": "Thử đi vài bước. Chia lại nếu quá nặng, cất túi gần lối ra.",
+      "alt": "Ba lô đã đóng cạnh cửa",
+      "warning": "Khi phải sơ tán ngay, đừng quay lại lấy túi.",
+      "image": "/lessons/t11-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cách nào giúp rời nhà nhanh khi có lệnh?",
+    "answer": "a",
+    "reason": "Túi soạn sẵn giúp tránh mất thời gian gom đồ lúc gấp.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ba lô đã đóng ở nơi dễ lấy",
+        "image": "/lessons/t11-3/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đồ rời bên túi rỗng",
+        "image": "/lessons/t11-3/b.webp"
+      }
+    ]
+  }
+}

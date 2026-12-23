@@ -1,0 +1,76 @@
+{
+  "slug": "t4-3",
+  "key": "t4-3",
+  "status": "published",
+  "keywords": ["túi sơ cứu", "hạn dùng", "bao bì", "vật tư"],
+  "needs": ["Túi sơ cứu", "Vật tư còn bao bì", "Giấy ghi chú và bút nếu có"],
+  "without": ["điện", "Internet"],
+  "alternative": "Nếu không rõ hạn dùng hoặc bao bì hỏng, để riêng món đó và hỏi dược sĩ hoặc cơ sở y tế cách thay thế.",
+  "limit": "Không dùng vật tư đã hết hạn, rách bao bì vô khuẩn, ẩm hoặc bẩn. Không tự dùng thuốc cho người khác; làm theo nhãn và hướng dẫn chuyên môn.",
+  "why": "MedlinePlus khuyên kiểm tra bộ sơ cứu thường xuyên và thay vật tư đã dùng hoặc hết hạn.",
+  "source": "https://medlineplus.gov/ency/article/001958.htm",
+  "publisher": "MedlinePlus · First aid kit",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Trải túi nơi sạch",
+      "body": "Rửa tay, đặt túi sơ cứu lên mặt bàn khô và lấy từng món ra.",
+      "alt": "Bộ sơ cứu được mở trên bàn sạch",
+      "image": "/lessons/t4-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm ngày trên bao bì",
+      "body": "Xoay từng gói còn nguyên để tìm ngày hết hạn in trên nhãn.",
+      "alt": "Tay xem mặt sau gói gạc có vùng ngày hạn, chữ không đọc được",
+      "image": "/lessons/t4-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tách món đã hết hạn",
+      "body": "Đặt riêng món quá hạn, không rõ hạn hoặc bao bì rách; đừng cho lại vào túi.",
+      "alt": "Một món quá hạn được để riêng khỏi vật tư tốt",
+      "image": "/lessons/t4-3/3.webp",
+      "warning": "Không dùng vật tư vô khuẩn nếu gói đã rách, ướt hoặc bẩn."
+    },
+    {
+      "id": "step-4",
+      "title": "Kiểm tra số lượng còn",
+      "body": "Nhìn các món còn ít hoặc đã dùng để ghi danh sách cần bổ sung.",
+      "alt": "Gạc và băng cá nhân được xếp cạnh danh sách trống",
+      "image": "/lessons/t4-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Bổ sung món phù hợp",
+      "body": "Mua vật tư thay thế đúng loại, còn hạn và có bao bì nguyên vẹn.",
+      "alt": "Các gói gạc mới còn nguyên được đặt cạnh túi sơ cứu",
+      "image": "/lessons/t4-3/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Cất túi khô, dễ tìm",
+      "body": "Xếp món còn dùng được vào túi, đóng lại và để nơi khô mà người lớn trong nhà biết.",
+      "alt": "Túi sơ cứu đóng kín trên kệ khô, dễ lấy",
+      "image": "/lessons/t4-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Gói nào nên được giữ trong túi sơ cứu?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Gói gạc còn hạn, khô và kín",
+        "image": "/lessons/t4-3/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Gói gạc quá hạn, đã rách",
+        "image": "/lessons/t4-3/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Giữ vật tư còn hạn với bao bì nguyên vẹn; tách món quá hạn hoặc hỏng."
+  }
+}

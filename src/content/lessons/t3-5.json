@@ -1,0 +1,80 @@
+{
+  "slug": "t3-5",
+  "key": "t3-5",
+  "status": "published",
+  "keywords": ["góc ngủ", "ẩm mốc", "thông gió", "nền khô"],
+  "needs": [
+    "Phòng ngủ hoặc chỗ nghỉ",
+    "Chiếu hoặc tấm lót",
+    "Quan sát sau mưa nếu có"
+  ],
+  "without": ["điện", "máy đo ẩm"],
+  "alternative": "Nếu chưa thể chuyển chỗ ngủ, kê tấm lót khỏi nền ẩm và thông thoáng khi thời tiết khô; xử lý nguồn dột trước.",
+  "limit": "Không ngủ sát chỗ tường mốc, dột hoặc nền ướt. Không cạo mốc khô trong phòng kín; nếu vùng mốc lớn hoặc tái diễn, nhờ người có chuyên môn xử lý nguồn ẩm.",
+  "why": "Chọn chỗ khô, tránh dấu nước và cho không khí lưu thông giúp giảm tiếp xúc với ẩm kéo dài; EPA khuyến nghị xử lý vết ướt và nguồn rò.",
+  "source": "https://www.epa.gov/mold/interactive-mold-house-tour",
+  "publisher": "U.S. EPA · Interactive Mold House Tour",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Quan sát phòng sau mưa",
+      "body": "Nhìn trần, tường và nền để tìm giọt dột, vệt nước hoặc chỗ ướt.",
+      "alt": "Người quan sát vệt ẩm trên tường trong phòng quê",
+      "image": "/lessons/t3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tránh góc có mùi ẩm",
+      "body": "Không chọn góc bí có mùi mốc, tường bong sơn hoặc đồ vải luôn ẩm.",
+      "alt": "Góc phòng ẩm với vệt tường bong, không có người nằm",
+      "image": "/lessons/t3-5/2.webp",
+      "warning": "Nếu thấy mốc lan rộng hoặc có triệu chứng sức khỏe, tránh tự cạo mốc và tìm hỗ trợ phù hợp."
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn chỗ nền khô",
+      "body": "Ưu tiên phần nền khô, cao hơn chỗ đọng nước và xa tường ẩm.",
+      "alt": "Chiếu đặt trên nền khô cách tường một khoảng",
+      "image": "/lessons/t3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kiểm tra mái phía trên",
+      "body": "Tránh nằm ngay dưới vết dột hoặc chỗ trần có dấu nước mới.",
+      "alt": "Mái trong nhà quê có vệt dột được nhìn thấy từ mặt đất",
+      "image": "/lessons/t3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kê chỗ nằm thoáng",
+      "body": "Kê chiếu hoặc giường khỏi nền ẩm nếu có vật kê chắc; chừa khe thoáng cạnh tường.",
+      "alt": "Giường thấp kê chắc, cách tường và nền quanh đó khô",
+      "image": "/lessons/t3-5/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Kiểm tra lại vào sáng mai",
+      "body": "Sờ mặt chiếu và nhìn quanh chỗ ngủ. Nếu vẫn ẩm, chuyển sang vùng khô hơn.",
+      "alt": "Người kiểm tra chiếu khô vào buổi sáng",
+      "image": "/lessons/t3-5/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chỗ nào phù hợp hơn để nghỉ tối nay?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chiếu ở góc nền khô, thoáng và cách tường",
+        "image": "/lessons/t3-5/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nệm sát tường có vệt ẩm và nước nhỏ",
+        "image": "/lessons/t3-5/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Góc nền khô, thoáng và tránh tường ẩm giảm tiếp xúc với ẩm kéo dài."
+  }
+}

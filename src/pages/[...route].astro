@@ -142,7 +142,14 @@ const isGuide = route === "cam-nang",
       <p id="notice" role="status" hidden></p>
       {!route && (
         <>
-          <a hidden class="resume" id="resume">
+          <a
+            data-library={JSON.stringify(
+              Object.fromEntries(lessons.map((l) => [l.slug, l.title])),
+            )}
+            hidden
+            class="resume"
+            id="resume"
+          >
             <BookOpen size={21} />
             <span></span>
             <ChevronRight size={19} />
@@ -187,6 +194,12 @@ const isGuide = route === "cam-nang",
                 aria-label="Tìm bài"
               />
             </label>
+            <select id="topic" aria-label="Chủ đề">
+              <option value="">Mọi chủ đề</option>
+              {topics.map((name, i) => (
+                <option value={i}>{name}</option>
+              ))}
+            </select>
             <select id="context" aria-label="Hoàn cảnh">
               <option value="">Mọi hoàn cảnh</option>
               {contexts.map((c, i) => (
@@ -257,7 +270,9 @@ const isGuide = route === "cam-nang",
               {path &&
                 stages.map(
                   (stage, index) =>
-                    stage.ids[0] === l.key && (
+                    stage.ids.find((id) =>
+                      lessons.some((item) => item.key === id),
+                    ) === l.key && (
                       <h2 class="stage">
                         <span>{index + 1}</span>
                         {stage.title}
@@ -338,21 +353,11 @@ const isGuide = route === "cam-nang",
               return (
                 <Tag
                   class="topic"
-                  data-lesson={
-                    count === 1
-                      ? lessons.find((l) => l.topic === i)?.slug
-                      : undefined
-                  }
-                  data-name={
-                    count === 1
-                      ? lessons.find((l) => l.topic === i)?.title
-                      : undefined
-                  }
                   href={
                     count === 1
                       ? lessons.find((l) => l.topic === i)?.url
                       : count
-                        ? "/cam-nang/?topic=" + i + "#results"
+                        ? "/cam-nang/?topic=" + i
                         : undefined
                   }
                 >
@@ -438,8 +443,10 @@ const isGuide = route === "cam-nang",
                   data-answer={o.id}
                   data-correct={String(o.id === lesson.quiz.answer)}
                 >
-                  <img src={o.image} alt={o.alt} />
-                  {o.id.toUpperCase()}
+                  <img src={o.image} alt="" />
+                  <span>
+                    {o.id.toUpperCase()}. {o.alt}
+                  </span>
                 </button>
               ))}
             </div>

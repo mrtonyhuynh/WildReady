@@ -1,0 +1,75 @@
+{
+  "slug": "t6-7",
+  "key": "t6-7",
+  "status": "published",
+  "keywords": ["gieo gối vụ", "rau ăn lá", "gieo từng đợt", "thu hoạch rải"],
+  "needs": ["Hạt rau phù hợp mùa", "Luống hoặc khay", "Lịch ghi ngày gieo"],
+  "without": ["điện", "thiết bị chuyên dụng"],
+  "alternative": "Nếu diện tích nhỏ, chia luống thành các đoạn và gieo từng đoạn cách nhau theo lịch của giống rau địa phương.",
+  "limit": "Khoảng cách gieo phụ thuộc giống, nhiệt độ và mùa. Làm theo gói hạt hoặc khuyến cáo địa phương; không gieo nối tiếp khi thời tiết không phù hợp.",
+  "why": "Gieo lượng nhỏ theo các khoảng thời gian đều nhau giúp thu hoạch rải hơn thay vì dồn một lúc; điều chỉnh giống và lịch theo mùa.",
+  "source": "https://ucanr.edu/site/uc-master-gardeners-placer-county/article/succession-planting",
+  "publisher": "University of California Agriculture and Natural Resources",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn rau hợp mùa",
+      "body": "Xem gói hạt và hỏi lịch gieo phù hợp khí hậu địa phương trước khi bắt đầu.",
+      "alt": "Người xem gói hạt rau trong vườn, chữ không rõ",
+      "image": "/lessons/t6-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chia luống thành phần",
+      "body": "Chia diện tích thành hai hoặc vài đoạn nhỏ để không gieo hết hạt cùng ngày.",
+      "alt": "Luống rau được chia thành các đoạn nhỏ bằng que trơn",
+      "image": "/lessons/t6-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gieo đợt đầu vừa đủ",
+      "body": "Gieo một lượng nhỏ theo khoảng cách và độ sâu ghi trên gói hạt.",
+      "alt": "Người gieo thưa hạt rau ở đoạn luống đầu",
+      "image": "/lessons/t6-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi ngày gieo",
+      "body": "Đánh dấu đoạn đã gieo và ghi ngày vào sổ hoặc thẻ không để quên.",
+      "alt": "Que đánh dấu trơn bên cạnh sổ ghi ngày, chữ không đọc rõ",
+      "image": "/lessons/t6-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chờ khoảng phù hợp",
+      "body": "Đợi số ngày theo lịch giống và mùa tại địa phương trước khi gieo đợt kế.",
+      "alt": "Người xem luống đầu đang nảy mầm trước khi gieo tiếp",
+      "image": "/lessons/t6-7/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Gieo đợt kế bên cạnh",
+      "body": "Gieo lượng nhỏ ở đoạn kế tiếp để các đợt rau không cùng ngày thu hoạch.",
+      "alt": "Hai đoạn luống rau gieo ở các thời điểm khác nhau",
+      "image": "/lessons/t6-7/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cách nào giúp rau ăn lá sẵn sàng thu hoạch rải hơn?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chia luống và gieo từng lượng nhỏ cách nhau theo lịch",
+        "image": "/lessons/t6-7/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Dồn toàn bộ hạt vào một ngày duy nhất",
+        "image": "/lessons/t6-7/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Gieo lượng nhỏ theo khoảng thời gian giúp các đợt phát triển lệch nhau; điều chỉnh theo mùa và giống."
+  }
+}

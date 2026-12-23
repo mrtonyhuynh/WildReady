@@ -1,0 +1,79 @@
+{
+  "slug": "t2-4",
+  "key": "t2-4",
+  "status": "published",
+  "keywords": ["củi", "gỗ xử lý", "khói độc"],
+  "needs": [
+    "Thông tin nguồn gốc gỗ",
+    "Găng tay khi cần di chuyển",
+    "Khu vực phân loại thông thoáng"
+  ],
+  "without": ["điện"],
+  "alternative": "Nếu không chắc nguồn gốc hoặc lớp phủ, đừng dùng làm củi; hỏi nơi cung cấp hoặc người có chuyên môn.",
+  "limit": "Không đốt gỗ sơn, phủ, tẩm áp lực, ván ép, gỗ dán keo hay gỗ không rõ nguồn gốc. Không đốt thử để xác định loại gỗ.",
+  "why": "Gỗ đã sơn hoặc xử lý có thể tạo khói và tro chứa chất độc hại khi đốt.",
+  "source": "https://www.epa.gov/burnwise/best-wood-burning-practices",
+  "publisher": "U.S. EPA Burn Wise · Best Wood-Burning Practices",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Trao đổi về nguồn củi",
+      "title": "Hỏi nguồn gốc trước",
+      "id": "step-1",
+      "body": "Hỏi người cung cấp gỗ lấy từ đâu và gỗ có được sơn, tẩm hoặc xử lý hay không.",
+      "image": "/lessons/t2-4/1.webp"
+    },
+    {
+      "alt": "Kiểm tra khúc gỗ",
+      "title": "Quan sát dấu hiệu phủ bề mặt",
+      "id": "step-2",
+      "body": "Tìm màu sơn, lớp bóng, dấu tẩm hoặc phần keo; không cạo hay chà vật liệu để thử.",
+      "image": "/lessons/t2-4/2.webp"
+    },
+    {
+      "alt": "Gỗ có lớp phủ",
+      "title": "Nhận diện gỗ ghép",
+      "id": "step-3",
+      "body": "Tránh ván ép, ván dăm và gỗ có đường keo hoặc lớp phủ.",
+      "image": "/lessons/t2-4/3.webp"
+    },
+    {
+      "alt": "Để riêng gỗ đã xử lý",
+      "title": "Tách gỗ chưa rõ loại",
+      "id": "step-4",
+      "body": "Đặt riêng gỗ nghi đã xử lý, gắn ghi chú để không ai lấy nhầm làm củi.",
+      "image": "/lessons/t2-4/4.webp"
+    },
+    {
+      "alt": "Chọn củi sạch",
+      "title": "Chọn củi sạch, khô",
+      "id": "step-5",
+      "body": "Chỉ dùng củi tự nhiên, sạch và khô phù hợp với bếp; cất ngoài trời đúng cách.",
+      "image": "/lessons/t2-4/5.webp"
+    },
+    {
+      "alt": "Bếp chỉ dùng củi phù hợp",
+      "title": "Hỏi khi còn nghi ngờ",
+      "id": "step-6",
+      "body": "Không đốt thử hoặc ngửi khói; hỏi người bán hay cơ quan môi trường địa phương.",
+      "image": "/lessons/t2-4/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Loại nào cần loại khỏi nhóm củi đun?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Gỗ tự nhiên khô, nguồn rõ",
+        "image": "/lessons/t2-4/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Gỗ sơn hoặc có lớp phủ",
+        "image": "/lessons/t2-4/b.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Không đốt gỗ đã xử lý hoặc không rõ nguồn gốc."
+  }
+}

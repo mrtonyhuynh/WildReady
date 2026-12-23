@@ -1,0 +1,75 @@
+{
+  "key": "t9-5",
+  "slug": "t9-5",
+  "status": "published",
+  "keywords": ["Vít mẫu", "Thước"],
+  "needs": ["Vít mẫu", "Thước"],
+  "without": ["điện"],
+  "alternative": "Mang vít mẫu đến cửa hàng nếu thiếu thước cặp.",
+  "limit": "Chỉ nhận dạng vít rời thông dụng. Kích thước chưa đủ để chọn vít chịu tải. Vạch trên ảnh chỉ minh họa, hãy đọc trực tiếp trên thước thật.",
+  "why": "Điểm bắt đầu đo phụ thuộc phần đầu vít nằm chìm hay nổi khi lắp.",
+  "source": "https://www.royturnbullfasteners.com/guides/measuring-fasteners/",
+  "publisher": "Roy Turnbull Fasteners",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn đầu vít",
+      "body": "Tách vít đầu chìm phẳng và vít đầu nổi có mặt dưới phẳng.",
+      "alt": "Hai kiểu đầu vít",
+      "image": "/lessons/t9-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm vạch 0",
+      "body": "Đặt vít song song với thước. Dùng vạch 0, không lấy mép thước.",
+      "alt": "Thước có chia vạch",
+      "image": "/lessons/t9-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đo vít đầu chìm",
+      "body": "Tính từ mặt trên đầu phẳng đến mũi vít.",
+      "alt": "Vít đầu chìm bên thước",
+      "image": "/lessons/t9-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tìm đúng điểm bắt đầu",
+      "body": "Hình là vít đầu chìm. Nếu đổi sang vít đầu nổi, đo từ mặt dưới đầu vít đến mũi.",
+      "alt": "Vít đầu chìm nằm dọc thước.",
+      "image": "/lessons/t9-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đo ngang ren",
+      "body": "Nếu có thước cặp, đo qua hai đỉnh ren đối diện. Thước thường chỉ cho số gần đúng.",
+      "alt": "Thước cặp đo ngang ren",
+      "image": "/lessons/t9-5/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Ghi theo mm",
+      "body": "Ghi đường kính × chiều dài, kiểu đầu và mang mẫu để đối chiếu ren.",
+      "alt": "Sổ ghi và vít mẫu",
+      "image": "/lessons/t9-5/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Đặt vít thế nào để đọc chiều dài?",
+    "answer": "a",
+    "reason": "Đặt chéo làm đoạn đo trên thước ngắn hơn chiều dài thật.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Vít song song với thước",
+        "image": "/lessons/t9-5/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Vít nằm chéo thước",
+        "image": "/lessons/t9-5/b.webp"
+      }
+    ]
+  }
+}

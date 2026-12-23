@@ -1,0 +1,75 @@
+{
+  "slug": "t1-2",
+  "key": "t1-2",
+  "status": "published",
+  "keywords": ["nước dự trữ", "ngày xử lý", "nhãn"],
+  "needs": ["Nhãn chống nước", "Bút", "Bình nước sạch"],
+  "without": ["điện"],
+  "alternative": "Nếu không có nhãn, ghi ngày lên giấy rồi buộc chắc vào quai bình; giữ giấy khô.",
+  "limit": "Chỉ ghi ngày thay hoặc xử lý theo hướng dẫn nguồn nước địa phương. Ghi nhãn không làm nước chưa an toàn trở thành nước uống được.",
+  "why": "Ghi ngày giúp gia đình theo dõi bình nào cần dùng trước hoặc thay theo hướng dẫn xử lý nước.",
+  "source": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html",
+  "publisher": "CDC · Safe Water Storage",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Nhãn và bình nước",
+      "title": "Chuẩn bị nhãn và bút",
+      "id": "step-1",
+      "body": "Đặt nhãn, bút và các bình nước đã làm sạch trên mặt phẳng khô.",
+      "image": "/lessons/t1-2/1.webp"
+    },
+    {
+      "alt": "Kiểm tra trước khi dán nhãn",
+      "title": "Xem lại hướng dẫn nguồn nước",
+      "id": "step-2",
+      "body": "Kiểm tra hướng dẫn địa phương về xử lý và thời gian thay nước; không tự đoán hạn dùng.",
+      "image": "/lessons/t1-2/2.webp"
+    },
+    {
+      "alt": "Ghi ngày lên nhãn",
+      "title": "Ghi nội dung dễ hiểu",
+      "id": "step-3",
+      "body": "Ghi ngày thay hoặc ngày xử lý lên nhãn. Dùng định dạng ngày/tháng/năm.",
+      "image": "/lessons/t1-2/3.webp"
+    },
+    {
+      "alt": "Nhãn ở mặt trước bình",
+      "title": "Dán nhãn lên thân bình",
+      "id": "step-4",
+      "body": "Dán nhãn ở mặt dễ nhìn, không che nắp, vòi hay chỗ cầm.",
+      "image": "/lessons/t1-2/4.webp"
+    },
+    {
+      "alt": "Kiểm tra bình đã ghi ngày",
+      "title": "Xếp bình theo ngày",
+      "id": "step-5",
+      "body": "Đặt bình có ngày cũ hơn phía trước để dễ nhận ra khi lấy nước.",
+      "image": "/lessons/t1-2/5.webp"
+    },
+    {
+      "alt": "Các bình có nhãn đặt cạnh nhau",
+      "title": "Kiểm tra nhãn định kỳ",
+      "id": "step-6",
+      "body": "Khi thay nước, cập nhật nhãn theo hướng dẫn và kiểm tra nhãn còn đọc được.",
+      "image": "/lessons/t1-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Bình nào được ghi ngày rõ để theo dõi?",
+    "options": [
+      {
+        "alt": "Nhãn ghi ngày thay nước, dán nơi dễ nhìn",
+        "image": "/lessons/t1-2/a.webp",
+        "id": "a"
+      },
+      {
+        "alt": "Bình không có nhãn ngày",
+        "image": "/lessons/t1-2/b.webp",
+        "id": "b"
+      }
+    ],
+    "answer": "a",
+    "reason": "Ngày rõ và dễ nhìn giúp theo dõi việc thay nước; vẫn cần làm theo hướng dẫn an toàn của địa phương."
+  }
+}

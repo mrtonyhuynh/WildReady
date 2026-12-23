@@ -1,0 +1,75 @@
+{
+  "slug": "t8-3",
+  "key": "t8-3",
+  "status": "draft",
+  "keywords": ["lập", "thực", "đơn", "từ", "đồ", "còn", "trong", "bếp"],
+  "needs": ["Danh sách đồ còn tốt", "hạn", "nơi cất"],
+  "without": ["Internet"],
+  "alternative": "Thiếu một món, chọn món đơn giản hơn từ đồ còn dùng được.",
+  "limit": "Chỉ lập món từ đồ còn an toàn, cất đúng nhãn; bỏ món mốc, rò, phồng, mùi lạ.",
+  "why": "Kiểm hàng còn giúp chọn món và giảm mua trùng.",
+  "source": "https://extension.umn.edu/community/family-and-wellness/managing-your-money/what-to-eat-when-money-tight",
+  "publisher": "UMN Extension · What to eat when money is tight",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm nơi cất",
+      "body": "Nhìn kệ và tủ; tách thịt sống khỏi món sẵn.",
+      "alt": "Người kiểm kệ, tủ.",
+      "image": "/lessons/t8-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi món còn tốt",
+      "body": "Liệt kê món nguyên, hạn phù hợp.",
+      "alt": "Sổ ghi đồ còn dùng.",
+      "image": "/lessons/t8-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đánh dấu món sớm",
+      "body": "Đưa rau dễ hỏng ra trước; đồ lạnh để tủ.",
+      "alt": "Rau sớm đặt trước tủ.",
+      "image": "/lessons/t8-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghép món đơn giản",
+      "body": "Chọn món từ đồ sẵn; xem đủ nguyên liệu.",
+      "alt": "Đồ sẵn ghép thành món.",
+      "image": "/lessons/t8-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Sắp lịch nấu",
+      "body": "Dùng đồ dễ hỏng sớm, đồ khô sau.",
+      "alt": "Lịch bữa cạnh đồ.",
+      "image": "/lessons/t8-3/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Ghi món thiếu",
+      "body": "Chỉ ghi thứ thật sự cần mua.",
+      "alt": "Danh sách mua cạnh thực đơn.",
+      "image": "/lessons/t8-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cần làm gì trước khi nấu?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Kiểm tra nguyên liệu, hạn và cách cất",
+        "image": "/lessons/t8-3/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Dùng mọi thứ tìm thấy",
+        "image": "/lessons/t8-3/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Chỉ lập món từ thực phẩm còn an toàn và được bảo quản đúng."
+  }
+}

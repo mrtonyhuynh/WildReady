@@ -1,0 +1,75 @@
+{
+  "slug": "t8-8",
+  "key": "t8-8",
+  "status": "published",
+  "keywords": ["lập", "danh", "sách", "món", "không", "cần", "tủ", "lạnh"],
+  "needs": ["Đồ khô", "đồ hộp kín", "danh sách món"],
+  "without": ["Internet", "tủ lạnh"],
+  "alternative": "Mua gói nhỏ vừa một bữa nếu không thể giữ lạnh phần còn lại.",
+  "limit": "Chọn món ghi bảo quản nhiệt độ phòng khi chưa mở; bỏ hộp phồng, rò, gỉ nặng.",
+  "why": "Đồ khô dễ dự trữ; món dễ hỏng vẫn cần lạnh.",
+  "source": "https://extension.umn.edu/natural-resources/weather-and-climate/prepare-risks/preparing-2-week-emergency-food-supply",
+  "publisher": "UMN Extension · Preparing a 2-week emergency food supply",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn món đơn giản",
+      "body": "Dùng gạo, đậu khô, đồ hộp nguyên vẹn.",
+      "alt": "Gạo, đậu, hộp kín.",
+      "image": "/lessons/t8-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đọc nhãn",
+      "body": "Chọn món để nhiệt độ phòng khi chưa mở.",
+      "alt": "Tay xem nhãn bao bì.",
+      "image": "/lessons/t8-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xem bao bì",
+      "body": "Bỏ hộp phồng, rò, gỉ; không nếm thử.",
+      "alt": "Hộp tốt và hộp phồng tách.",
+      "image": "/lessons/t8-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tính lượng bữa",
+      "body": "Ghi số người, chỉ mở vừa đủ.",
+      "alt": "Bát đong cạnh sổ.",
+      "image": "/lessons/t8-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nấu sạch",
+      "body": "Dùng nồi, nước và dụng cụ sạch.",
+      "alt": "Đậu rau trong nồi sạch.",
+      "image": "/lessons/t8-8/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Xử lý đồ thừa",
+      "body": "Cất món mở hoặc chín theo hướng dẫn.",
+      "alt": "Món nấu chia vào hộp.",
+      "image": "/lessons/t8-8/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chưa có tủ lạnh, nên chọn nhóm nào để dự trữ?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Gạo, đậu khô và đồ hộp còn kín theo nhãn",
+        "image": "/lessons/t8-8/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Thịt gà tươi để ngoài",
+        "image": "/lessons/t8-8/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Gà tươi cần giữ lạnh. Chọn hàng được phép bảo quản ở nhiệt độ phòng."
+  }
+}

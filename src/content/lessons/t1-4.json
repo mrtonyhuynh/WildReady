@@ -1,0 +1,75 @@
+{
+  "slug": "t1-4",
+  "key": "t1-4",
+  "status": "published",
+  "keywords": ["rò rỉ", "vòi nước", "tiết kiệm nước"],
+  "needs": ["Vòi nước", "Khăn khô", "Sổ ghi chú"],
+  "without": ["dụng cụ sửa ống", "điện"],
+  "alternative": "Nếu không có khăn, quan sát giọt nước và vùng ẩm bằng mắt; báo người có thể sửa vòi.",
+  "limit": "Chỉ kiểm tra phần vòi nhìn thấy và dễ tiếp cận. Không tháo vòi hoặc chạm vào đường ống hỏng; nhờ thợ sửa khi cần.",
+  "why": "Giọt nước và vùng ẩm quanh vòi có thể báo rò rỉ cần xử lý để tránh lãng phí hoặc hư hỏng.",
+  "source": "https://www.epa.gov/watersense/home-maintenance",
+  "publisher": "U.S. EPA WaterSense · Home Maintenance",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Lau vòi bằng khăn sạch",
+      "title": "Lau khô khu vực",
+      "id": "step-1",
+      "body": "Dùng khăn lau khô vòi và mặt kê dưới vòi để dễ nhận ra nước mới rỉ.",
+      "image": "/lessons/t1-4/1.webp"
+    },
+    {
+      "alt": "Vòi ở vị trí đóng",
+      "title": "Đóng vòi nhẹ nhàng",
+      "id": "step-2",
+      "body": "Vặn tay gạt về vị trí đóng như thường lệ; không dùng lực quá mạnh.",
+      "image": "/lessons/t1-4/2.webp"
+    },
+    {
+      "alt": "Giọt nước mới trên đầu vòi",
+      "title": "Quan sát đầu vòi",
+      "id": "step-3",
+      "body": "Nhìn xem có giọt nước hình thành hoặc rơi xuống sau khi đã đóng vòi.",
+      "image": "/lessons/t1-4/3.webp"
+    },
+    {
+      "alt": "Khăn dùng để tìm chỗ ẩm",
+      "title": "Kiểm tra quanh chân vòi",
+      "id": "step-4",
+      "body": "Dùng khăn khô chạm nhẹ quanh chân vòi và vùng nối dễ thấy để tìm chỗ ẩm.",
+      "image": "/lessons/t1-4/4.webp"
+    },
+    {
+      "alt": "Ghi lại vị trí rò",
+      "title": "Ghi lại vị trí rò",
+      "id": "step-5",
+      "body": "Ghi vị trí và thời điểm thấy nước rỉ để báo người sửa chữa.",
+      "image": "/lessons/t1-4/5.webp"
+    },
+    {
+      "alt": "Gọi thợ sửa vòi",
+      "title": "Báo người sửa phù hợp",
+      "id": "step-6",
+      "body": "Nếu vòi vẫn rỉ hoặc có nước quanh đường nối, báo chủ nhà hoặc thợ sửa; tránh tự tháo.",
+      "image": "/lessons/t1-4/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Dấu hiệu nào cần báo người sửa vòi?",
+    "options": [
+      {
+        "alt": "Vòi đã đóng nhưng giọt mới vẫn hình thành",
+        "image": "/lessons/t1-4/a.webp",
+        "id": "a"
+      },
+      {
+        "alt": "Khăn khô không đổi màu và vòi không nhỏ giọt",
+        "image": "/lessons/t1-4/b.webp",
+        "id": "b"
+      }
+    ],
+    "answer": "a",
+    "reason": "Giọt nước xuất hiện lại sau khi đóng vòi là dấu hiệu cần được kiểm tra."
+  }
+}

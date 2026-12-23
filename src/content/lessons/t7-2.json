@@ -1,0 +1,75 @@
+{
+  "slug": "t7-2",
+  "key": "t7-2",
+  "status": "published",
+  "keywords": ["giữ", "thức", "ăn", "chăn", "nuôi", "khô"],
+  "needs": ["Thùng sạch có nắp", "kệ chắc", "thức ăn khô"],
+  "without": ["Internet"],
+  "alternative": "Dùng tấm kê chắc và khô nếu chưa có kệ.",
+  "limit": "Không cho ăn thức ăn mốc, ẩm, vón hoặc có mùi lạ; hỏi thú y nếu nghi nhiễm.",
+  "why": "Thùng kín trên kệ hạn chế ẩm và nước.",
+  "source": "https://www.extension.umd.edu/resource/feeding-right-ration",
+  "publisher": "University of Maryland Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn góc khô",
+      "body": "Chọn chỗ có mái, không đọng nước.",
+      "alt": "Kho khô có kệ cao.",
+      "image": "/lessons/t7-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm thùng",
+      "body": "Dùng thùng sạch, khô, không nứt.",
+      "alt": "Thùng sạch mở nắp.",
+      "image": "/lessons/t7-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xem thức ăn",
+      "body": "Không dùng lô thức ăn mốc, ẩm hoặc có mùi lạ. Không trộn vào thức ăn tốt.",
+      "alt": "Thức ăn khô được xem.",
+      "image": "/lessons/t7-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đổ vào thùng",
+      "body": "Cất thức ăn khô trong thùng sạch. Giữ lại nhãn lô và hạn dùng.",
+      "alt": "Hạt khô vào thùng sạch.",
+      "image": "/lessons/t7-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đậy nắp kín",
+      "body": "Đóng nắp khít quanh mép.",
+      "alt": "Nắp thùng ép kín.",
+      "image": "/lessons/t7-2/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Kê khỏi nền",
+      "body": "Đặt trên kệ chắc, đậy sau khi lấy.",
+      "alt": "Thùng kín trên kệ.",
+      "image": "/lessons/t7-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chọn cách cất thức ăn nào?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Kiểm tra hạt, loại lô ẩm mốc",
+        "image": "/lessons/t7-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Cứ đóng nắp dù hạt đã ẩm mốc",
+        "image": "/lessons/t7-2/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Thùng kín không làm thức ăn mốc trở nên an toàn. Kiểm tra trước khi cất."
+  }
+}

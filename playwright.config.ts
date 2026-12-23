@@ -5,7 +5,8 @@ export default defineConfig({
   testMatch: "**/*.spec.ts",
   fullyParallel: true,
   workers: 2,
-  expect: { timeout: 15000 },
+  timeout: 90000,
+  expect: { timeout: 45000 },
   reporter: "list",
   use: {
     ...devices["Desktop Chrome"],

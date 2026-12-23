@@ -1,0 +1,75 @@
+{
+  "key": "t12-2",
+  "slug": "t12-2",
+  "status": "published",
+  "keywords": ["Danh sách việc"],
+  "needs": ["Danh sách việc"],
+  "without": ["điện", "Internet"],
+  "alternative": "Họp ngắn vào đầu ngày thay cho bảng phân công.",
+  "limit": "Mỗi người tự xác nhận việc vừa sức. Dừng khi đau, mệt hoặc thấy không an toàn.",
+  "why": "Tính cả quãng đường mang đồ và tư thế làm việc giúp tránh giao quá sức.",
+  "source": "https://www.ready.gov/sites/default/files/2020-03/preparing-makes-sense-for-people-with-disabilities_0.pdf#page=1",
+  "publisher": "FEMA · Ready.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Liệt kê việc",
+      "body": "Ghi việc cần xong hôm nay. Đánh dấu việc có thể để mai.",
+      "alt": "Gia đình bàn quanh bàn",
+      "image": "/lessons/t12-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Hỏi từng người",
+      "body": "Hỏi việc họ làm được, thời gian rảnh và hỗ trợ cần thiết.",
+      "alt": "Hai người trao đổi",
+      "image": "/lessons/t12-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thử phần nhỏ",
+      "body": "Bắt đầu bằng giỏ nhẹ, đi quãng ngắn rồi hỏi lại cảm giác.",
+      "alt": "Người mang giỏ rau nhỏ",
+      "image": "/lessons/t12-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đổi tư thế",
+      "body": "Nếu khó đứng lâu, chuyển việc nhặt rau sang bàn có ghế.",
+      "alt": "Người ngồi nhặt rau",
+      "image": "/lessons/t12-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chia tải",
+      "body": "Chia đồ thành nhiều giỏ nhẹ, chia lượt và chọn người thay khi cần.",
+      "alt": "Hai người chia nhau mang giỏ",
+      "image": "/lessons/t12-2/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Kiểm tra lại",
+      "body": "Nghỉ giữa buổi. Điều chỉnh việc nếu ai đó thấy quá sức.",
+      "alt": "Cả nhà nghỉ uống nước",
+      "image": "/lessons/t12-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Người khó đứng lâu muốn giúp bếp, chọn việc nào?",
+    "answer": "a",
+    "reason": "Việc ngồi tại bàn giảm thời gian đứng và tránh mang tải nặng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ngồi nhặt rau",
+        "image": "/lessons/t12-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Mang giỏ gạch nặng",
+        "image": "/lessons/t12-2/b.webp"
+      }
+    ]
+  }
+}

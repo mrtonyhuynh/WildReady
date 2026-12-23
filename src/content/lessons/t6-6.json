@@ -1,0 +1,75 @@
+{
+  "slug": "t6-6",
+  "key": "t6-6",
+  "status": "published",
+  "keywords": ["độ ẩm đất", "vùng rễ", "sờ đất", "tưới vừa"],
+  "needs": ["Đất trồng", "Tay sạch"],
+  "without": ["máy đo ẩm", "điện"],
+  "alternative": "Thử ở vài vị trí quanh cây; nếu đất mới tưới hoặc mưa, chờ và kiểm tra lại trước khi tưới thêm.",
+  "limit": "Cảm nhận bằng tay chỉ là ước lượng và khác theo loại đất, cây, thời tiết. Không đào sát rễ; rửa tay sau khi tiếp xúc đất.",
+  "why": "UMN Extension mô tả đánh giá ẩm đất bằng cảm giác và vẻ ngoài, lấy mẫu ở vùng rễ và nhiều vị trí; mặt đất khô không luôn có nghĩa rễ cần tưới.",
+  "source": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/estimating-soil-moisture-by-feel-and-appearance-method",
+  "publisher": "University of Minnesota Extension · Estimating soil moisture by feel and appearance method",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chỗ gần rễ",
+      "body": "Chọn đất cách thân một chút, tránh chọc sát gốc hoặc làm đứt rễ.",
+      "alt": "Tay chọn điểm đất gần cây rau nhưng cách thân",
+      "image": "/lessons/t6-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gạt lớp phủ sang bên",
+      "body": "Gạt nhẹ lá phủ nếu có để chạm được đất bên dưới.",
+      "alt": "Tay nhẹ nhàng gạt lá phủ khỏi mặt đất",
+      "image": "/lessons/t6-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Sờ đất dưới mặt",
+      "body": "Ấn ngón tay vài centimét xuống đất, tùy độ sâu rễ và loại cây.",
+      "alt": "Ngón tay thử đất dưới bề mặt gần cây rau",
+      "image": "/lessons/t6-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cảm nhận độ ẩm",
+      "body": "Lấy ít đất ra: đất mát, hơi kết lại thường còn ẩm; đất khô tơi có thể cần nước.",
+      "alt": "Tay so cảm giác đất ẩm tơi ở vùng rễ",
+      "image": "/lessons/t6-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tưới nếu vùng rễ khô",
+      "body": "Nếu đất khô ở độ sâu rễ, tưới chậm quanh gốc; nếu còn ẩm, chưa cần tưới thêm.",
+      "alt": "Tưới chậm vào đất quanh gốc cây rau",
+      "image": "/lessons/t6-6/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Kiểm tra lại sau tưới",
+      "body": "Chờ nước ngấm rồi thử lại nhẹ nhàng; dừng nếu đất đã ẩm và không đọng nước.",
+      "alt": "Đất ẩm đều quanh cây, không ngập úng",
+      "image": "/lessons/t6-6/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi nào nên cân nhắc tưới thêm?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đất ở vùng rễ khô, tơi",
+        "image": "/lessons/t6-6/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đất ở vùng rễ còn ẩm",
+        "image": "/lessons/t6-6/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Kiểm tra vùng rễ; tưới khi đất khô, tránh thêm nước khi đất còn ẩm hoặc đọng."
+  }
+}

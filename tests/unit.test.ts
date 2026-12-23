@@ -1,3 +1,4 @@
+import stages from "../src/data/stages.json";
 import { readFileSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
@@ -37,12 +38,13 @@ describe("catalog data", () => {
   });
 });
 
-it("covers every starter topic with distinct WebP steps and quiz choices", () => {
+it("covers the entire launch set with distinct WebP steps and quiz choices", () => {
   const dir = "src/content/lessons/";
   const starter = catalog
-    .filter((c) => c.phase === 1)
+    .filter((c) => c.phase <= 2)
     .map((c) => c.id)
     .sort();
+  expect(stages.flatMap((s) => s.ids).sort()).toEqual(starter);
   const lessons = readdirSync(dir)
     .filter((f) => f.endsWith(".json"))
     .map((f) => JSON.parse(readFileSync(dir + f, "utf8")) as typeof woodLesson);

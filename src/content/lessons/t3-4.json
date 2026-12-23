@@ -1,0 +1,76 @@
+{
+  "slug": "t3-4",
+  "key": "t3-4",
+  "status": "published",
+  "keywords": ["thấm tường", "vết ẩm", "sau mưa"],
+  "needs": ["Ánh sáng ban ngày", "Sổ ghi chú", "Người lớn hỗ trợ"],
+  "without": ["thang"],
+  "alternative": "Nếu khó nhìn, chụp ảnh từ vị trí an toàn hoặc nhờ người lớn kiểm tra; không trèo lên mái hay đồ đạc.",
+  "limit": "Chỉ quan sát bề mặt từ mặt đất. Không chạm vùng mốc, cạo sơn, mở tường hay chạm ổ điện ẩm; nhờ người lớn hoặc thợ xử lý rò rỉ.",
+  "why": "Vệt ố, sơn bong hoặc vùng ẩm sau mưa có thể là dấu hiệu nước lọt vào tường cần kiểm tra.",
+  "source": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+  "publisher": "U.S. EPA · Moisture Control Guidance for Building Design, Construction and Maintenance",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Người lớn đứng trên nền khô nhìn bức tường sau mưa.",
+      "title": "Chờ mưa ngớt và chọn chỗ an toàn",
+      "id": "step-1",
+      "body": "Quan sát sau mưa từ nền khô, đủ sáng; tránh khu vực có dây điện hoặc trần đang rò.",
+      "image": "/lessons/t3-4/1.webp"
+    },
+    {
+      "alt": "Mặt tường ngoài có một vùng sơn đổi màu.",
+      "title": "Quan sát mặt ngoài tường",
+      "id": "step-2",
+      "body": "Tìm vết ố, nứt, sơn phồng hoặc chỗ nước đọng quanh tường.",
+      "image": "/lessons/t3-4/2.webp"
+    },
+    {
+      "alt": "Người lớn nhìn vết ố phía trong nhà.",
+      "title": "Kiểm tra phía trong cùng vị trí",
+      "id": "step-3",
+      "body": "Nhìn phần tường bên trong đối diện vệt ngoài; không chạm vào vùng ẩm.",
+      "image": "/lessons/t3-4/3.webp"
+    },
+    {
+      "alt": "Vệt ố nhỏ và sơn bong được quan sát từ xa.",
+      "title": "Tìm thêm dấu hiệu ẩm",
+      "id": "step-4",
+      "body": "Ghi nhận mùi ẩm, sơn bong hoặc vệt lan; không cạo hay chà bề mặt.",
+      "image": "/lessons/t3-4/4.webp",
+      "warning": "Đứng xa vùng ẩm gần ổ điện hoặc dây điện. Không chạm vào thiết bị."
+    },
+    {
+      "alt": "Người lớn ghi vị trí vệt ẩm vào sổ.",
+      "title": "Ghi vị trí và thời điểm",
+      "id": "step-5",
+      "body": "Ghi ngày mưa, vị trí và kích thước ước lượng; có thể chụp ảnh từ xa.",
+      "image": "/lessons/t3-4/5.webp"
+    },
+    {
+      "alt": "Người lớn trao đổi với thợ về vùng thấm tường.",
+      "title": "Báo người có thể kiểm tra",
+      "id": "step-6",
+      "body": "Nếu vết ẩm trở lại hoặc lan rộng, báo chủ nhà hay thợ để tìm và sửa nguồn nước.",
+      "image": "/lessons/t3-4/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Dấu hiệu nào nên ghi lại để báo thợ kiểm tra?",
+    "options": [
+      {
+        "alt": "Vệt ố trên tường xuất hiện hoặc lan rộng sau mưa",
+        "image": "/lessons/t3-4/a.webp",
+        "id": "a"
+      },
+      {
+        "alt": "Mảng tường khô, không đổi màu sau mưa",
+        "image": "/lessons/t3-4/b.webp",
+        "id": "b"
+      }
+    ],
+    "answer": "a",
+    "reason": "Vệt ố hoặc ẩm có thể báo nước lọt vào tường; cần tìm nguồn nước và xử lý phù hợp."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "t1-6",
+  "key": "t1-6",
+  "status": "published",
+  "keywords": ["rửa tay", "bình có vòi", "khay hứng"],
+  "needs": ["Bình sạch có vòi", "Xà phòng", "Khay hứng nước"],
+  "without": ["nước máy", "điện"],
+  "alternative": "Có thể dùng bình rót sạch và chậu hứng nếu chưa có bình vòi; nhờ người khác rót để tay không chạm miệng bình.",
+  "limit": "Đặt bình vững chắc, thấp vừa tầm và tránh gần ổ điện. Giữ xà phòng sạch; đổ nước đã dùng ở nơi phù hợp, không để sàn trơn.",
+  "why": "Vòi giúp lấy dòng nước nhỏ, còn khay hứng giữ khu vực rửa tay gọn và giảm nước đọng.",
+  "source": "https://iris.who.int/bitstream/handle/10665/44159/9789241547796_eng.pdf?sequence=1",
+  "publisher": "WHO · Water, Sanitation and Hygiene Standards for Schools",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Bình sạch có vòi đặt trên nền phẳng.",
+      "title": "Chọn bình sạch có vòi",
+      "id": "step-1",
+      "body": "Dùng bình sạch có nắp và vòi đóng mở được; không dùng vật chứa từng đựng hóa chất.",
+      "image": "/lessons/t1-6/1.webp"
+    },
+    {
+      "alt": "Bình được đặt chắc trên kệ thấp cạnh tường.",
+      "title": "Đặt bình thật vững",
+      "id": "step-2",
+      "body": "Đặt bình ở độ cao dễ với tới, trên kệ chắc chắn và xa ổ điện.",
+      "image": "/lessons/t1-6/2.webp",
+      "warning": "Không treo bình nặng lên dây tạm. Kiểm tra kệ chịu được bình đầy."
+    },
+    {
+      "alt": "Khay hứng nằm ngay dưới vòi bình.",
+      "title": "Đặt khay hứng bên dưới",
+      "id": "step-3",
+      "body": "Đặt chậu hoặc khay dưới vòi để hứng nước; kiểm tra khay không nghiêng.",
+      "image": "/lessons/t1-6/3.webp"
+    },
+    {
+      "alt": "Bánh xà phòng đặt trên đĩa khô cạnh bình.",
+      "title": "Để xà phòng trong tầm tay",
+      "id": "step-4",
+      "body": "Đặt xà phòng cạnh vòi nhưng tránh để rơi vào khay nước bẩn.",
+      "image": "/lessons/t1-6/4.webp"
+    },
+    {
+      "alt": "Người rửa tay dùng dòng nước nhỏ từ vòi bình.",
+      "title": "Mở vòi vừa đủ dùng",
+      "id": "step-5",
+      "body": "Làm ướt tay, đóng vòi khi xoa xà phòng rồi mở lại để tráng sạch.",
+      "image": "/lessons/t1-6/5.webp"
+    },
+    {
+      "alt": "Người lớn đổ khay hứng và lau khô nền.",
+      "title": "Thu dọn sau khi dùng",
+      "id": "step-6",
+      "body": "Đổ nước trong khay ở nơi phù hợp, giữ nền khô và châm thêm nước khi cần.",
+      "image": "/lessons/t1-6/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chỗ nào sẵn sàng để rửa tay?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chậu còn chỗ hứng nước",
+        "image": "/lessons/t1-6/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chậu đầy tràn ra nền",
+        "image": "/lessons/t1-6/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Chậu hứng phải được làm trống để nền không trơn."
+  }
+}

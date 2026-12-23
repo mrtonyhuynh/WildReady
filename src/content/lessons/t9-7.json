@@ -1,0 +1,75 @@
+{
+  "key": "t9-7",
+  "slug": "t9-7",
+  "status": "published",
+  "keywords": ["Áo thun cũ", "Kéo"],
+  "needs": ["Áo thun cũ", "Kéo"],
+  "without": ["máy may", "kim chỉ"],
+  "alternative": "Chọn áo nhỏ để làm túi đựng tất.",
+  "limit": "Chỉ đựng đồ nhẹ, lớn hơn khe đáy. Không dùng cho vật sắc hoặc dễ vỡ.",
+  "why": "Buộc cả các dải kề nhau giúp thu nhỏ khe giữa những nút ở đáy túi.",
+  "source": "https://familyresources.oregonstate.edu/sites/familyresources.oregonstate.edu/files/7.28_quarantine_hacks_for_teens.pdf#page=1",
+  "publisher": "Oregon State University",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Trải áo",
+      "body": "Chọn áo thun sạch, vải còn chắc. Vuốt phẳng hai lớp.",
+      "alt": "Áo thun cam",
+      "image": "/lessons/t9-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cắt tay áo",
+      "body": "Cắt sát bên trong đường may hai nách, chừa vai rộng làm quai.",
+      "alt": "Áo đã bỏ tay",
+      "image": "/lessons/t9-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Mở miệng túi",
+      "body": "Cắt rộng phần cổ thành chữ U, giữ nguyên hai vai.",
+      "alt": "Cổ áo cắt rộng",
+      "image": "/lessons/t9-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tạo tua",
+      "body": "Chồng hai lớp áo. Cắt từ gấu lên khoảng 10 cm thành dải rộng chừng 2 cm.",
+      "alt": "Tua vải dọc gấu áo",
+      "image": "/lessons/t9-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thắt đáy",
+      "body": "Buộc đôi từng cặp trước và sau. Buộc thêm các đầu dây kề nhau để khép khe.",
+      "alt": "Buộc tua thành nút",
+      "image": "/lessons/t9-7/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Kiểm tra",
+      "body": "Nhìn xuyên đáy, thắt lại chỗ hở rồi thử đựng khăn nhẹ.",
+      "alt": "Túi áo đã buộc đáy",
+      "image": "/lessons/t9-7/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Đáy nào giữ đồ tốt hơn?",
+    "answer": "b",
+    "reason": "Tua bỏ sót tạo lỗ lớn khiến đồ lọt ra ngoài.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tua chưa buộc, đáy hở",
+        "image": "/lessons/t9-7/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Tua buộc đều, khe nhỏ",
+        "image": "/lessons/t9-7/b.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "t4-4",
+  "key": "t4-4",
+  "status": "published",
+  "keywords": ["màn ngủ", "lỗ rách", "mép màn", "muỗi"],
+  "needs": ["Màn ngủ", "Đèn pin hoặc ánh sáng ban ngày"],
+  "without": ["điện", "thuốc xịt"],
+  "alternative": "Nếu phát hiện rách, dùng màn nguyên vẹn khác hoặc sửa theo hướng dẫn của nhà sản xuất trước khi ngủ.",
+  "limit": "Không treo màn gần nến, thuốc lá hay bếp lửa. Không để trẻ nhỏ bị vướng dây hoặc màn trùm sát mặt; theo hướng dẫn an toàn của màn.",
+  "why": "CDC khuyên kiểm tra lỗ rách, căng màn và nhét mép dưới nệm để giảm đường muỗi lọt vào.",
+  "source": "https://www.cdc.gov/mosquitoes/prevention/about-mosquito-nets.html",
+  "publisher": "CDC · About Mosquito Nets",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Mở màn khi còn sáng",
+      "body": "Dùng ánh sáng ban ngày hoặc đèn pin để nhìn rõ toàn bộ màn.",
+      "alt": "Người đứng cạnh màn ngủ dưới ánh sáng tự nhiên",
+      "image": "/lessons/t4-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Soi kỹ mặt lưới",
+      "body": "Nhìn chậm từng mặt, tìm lỗ thủng, đường chỉ bung hoặc chỗ rách.",
+      "alt": "Cận cảnh ngón tay chỉ một lỗ nhỏ trên màn",
+      "image": "/lessons/t4-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kiểm tra góc treo",
+      "body": "Xem các góc có chắc và màn có chùng vào chỗ nằm không.",
+      "alt": "Các góc màn được buộc chắc phía trên giường",
+      "image": "/lessons/t4-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Sửa hoặc thay màn hỏng",
+      "body": "Đừng dùng màn rách như thể còn kín. Vá chắc theo hướng dẫn hoặc đổi màn lành.",
+      "alt": "Màn lành thay cho màn rách, kim và miếng vá nằm bên cạnh",
+      "image": "/lessons/t4-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kéo màn kín quanh giường",
+      "body": "Kéo màn xuống đều và giữ lưới không chạm sát người nằm.",
+      "alt": "Màn căng đều quanh giường, không võng vào người",
+      "image": "/lessons/t4-4/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Nhét mép dưới nệm",
+      "body": "Nhét toàn bộ mép màn dưới nệm, rồi nhìn quanh để chắc không còn khe hở.",
+      "alt": "Tay nhét mép màn dưới nệm tạo vòng kín quanh giường",
+      "image": "/lessons/t4-4/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Màn nào đã được chuẩn bị tốt hơn trước khi ngủ?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Màn có khe hở ở mép nệm",
+        "image": "/lessons/t4-4/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Màn lành, mép được nhét dưới nệm",
+        "image": "/lessons/t4-4/b.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Màn không rách và mép được nhét dưới nệm giúp hạn chế muỗi vào bên trong."
+  }
+}

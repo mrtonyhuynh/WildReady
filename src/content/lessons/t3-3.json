@@ -1,0 +1,79 @@
+{
+  "slug": "t3-3",
+  "key": "t3-3",
+  "status": "published",
+  "keywords": ["bóng mát", "cửa sổ", "tấm chắn nắng"],
+  "needs": [
+    "Tấm chắn phù hợp",
+    "Dây buộc hoặc giá lắp chắc",
+    "Người lớn hỗ trợ"
+  ],
+  "without": ["máy khoan"],
+  "alternative": "Dùng rèm, mái hiên hoặc cây bóng mát sẵn có; chọn cách không che kín cửa thông gió.",
+  "limit": "Không leo mái, bậu cửa hay thang không chắc. Không che lối thoát, cửa thông gió hoặc thiết bị điện; việc lắp cao cần người lớn hoặc thợ.",
+  "why": "Che nắng ở phía ngoài cửa sổ giúp giảm nắng chiếu trực tiếp và giữ phòng dễ chịu hơn.",
+  "source": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/no_regrets_remodeling_ornl.pdf#page=122",
+  "publisher": "US Department of Energy",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Người lớn quan sát nắng rọi qua cửa sổ.",
+      "title": "Xem cửa nhận nắng",
+      "id": "step-1",
+      "body": "Quan sát lúc nắng chiếu trực tiếp vào cửa; chọn cửa cần che trước.",
+      "image": "/lessons/t3-3/1.webp"
+    },
+    {
+      "alt": "Tấm lưới che nắng sạch đặt cạnh cửa.",
+      "title": "Chọn tấm chắn phù hợp",
+      "id": "step-2",
+      "body": "Dùng mái hiên, lưới che hoặc rèm ngoài trời chịu được thời tiết; không dùng vật dễ bén lửa.",
+      "image": "/lessons/t3-3/2.webp"
+    },
+    {
+      "alt": "Tấm chắn bên ngoài có khoảng hở quanh cửa.",
+      "title": "Đảm bảo không che gió",
+      "id": "step-3",
+      "body": "Chừa khoảng mở cho cửa và luồng không khí; không bịt kín cửa sổ.",
+      "image": "/lessons/t3-3/3.webp"
+    },
+    {
+      "alt": "Người lớn gắn tấm chắn từ mặt đất.",
+      "title": "Lắp từ vị trí an toàn",
+      "id": "step-4",
+      "body": "Chỉ lắp ở tầm với từ mặt đất hoặc nền vững; nhờ người lớn hay thợ nếu cần làm cao.",
+      "image": "/lessons/t3-3/4.webp"
+    },
+    {
+      "alt": "Tay người lớn kiểm tra dây buộc của tấm chắn.",
+      "title": "Kiểm tra độ chắc",
+      "id": "step-5",
+      "body": "Kiểm tra dây hoặc giá giữ chắc, không có cạnh nhọn hay phần sắp rơi.",
+      "image": "/lessons/t3-3/5.webp"
+    },
+    {
+      "alt": "Cửa sổ có bóng râm ngoài trời và vẫn thông thoáng.",
+      "title": "Quan sát hiệu quả",
+      "id": "step-6",
+      "body": "Xem bóng râm có giảm nắng chiếu trực tiếp mà cửa vẫn mở được không; chỉnh khi cần.",
+      "image": "/lessons/t3-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Tấm chắn nào vừa tạo bóng mát vừa giữ thông gió?",
+    "options": [
+      {
+        "alt": "Tấm chắn ngoài cửa, lắp chắc và chừa khoảng mở cho cửa",
+        "image": "/lessons/t3-3/a.webp",
+        "id": "a"
+      },
+      {
+        "alt": "Tấm bạt bịt kín cửa và che cả lối thoát",
+        "image": "/lessons/t3-3/b.webp",
+        "id": "b"
+      }
+    ],
+    "answer": "a",
+    "reason": "Tấm chắn cần giảm nắng mà không cản cửa, gió hay lối thoát."
+  }
+}

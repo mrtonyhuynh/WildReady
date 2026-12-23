@@ -1,0 +1,75 @@
+{
+  "slug": "t8-5",
+  "key": "t8-5",
+  "status": "published",
+  "keywords": ["so", "sánh", "giá", "thực", "phẩm", "theo", "kg"],
+  "needs": ["Giá", "khối lượng tịnh", "máy tính"],
+  "without": ["Internet"],
+  "alternative": "Có thể tính tay trên giấy hoặc hỏi giá cho cùng một lượng.",
+  "limit": "So cùng loại, chất lượng; chỉ mua gói lớn nếu dùng hết kịp.",
+  "why": "Đơn giá/kg so được gói khác cỡ.",
+  "source": "https://extension.illinois.edu/blogs/finding-financial-balance/2025-06-25-how-comparison-shop-best-deal",
+  "publisher": "Illinois Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cùng loại",
+      "body": "So món gần nhau về loại và chất lượng.",
+      "alt": "Hai gói cùng loại.",
+      "image": "/lessons/t8-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi giá, lượng",
+      "body": "Dùng giá bán và khối lượng tịnh.",
+      "alt": "Nhãn lượng tịnh.",
+      "image": "/lessons/t8-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đổi gram sang kg",
+      "body": "Chia số gam cho 1.000. Ví dụ gói 500 g là 0,5 kg.",
+      "alt": "Giấy ghi phép đổi.",
+      "image": "/lessons/t8-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tính giá/kg",
+      "body": "Gói 500 g giá 15.000 đồng thì 15.000 ÷ 0,5 = 30.000 đồng/kg.",
+      "alt": "Máy tính chia giá cho kg.",
+      "image": "/lessons/t8-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So kết quả",
+      "body": "Nếu gói 1 kg giá 28.000 đồng thì rẻ hơn 2.000 đồng/kg.",
+      "alt": "Hai giá/kg trên giấy.",
+      "image": "/lessons/t8-5/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Chọn lượng cần",
+      "body": "Cân nhắc độ tươi, chỗ cất, nhu cầu.",
+      "alt": "Người chọn gói vừa đủ.",
+      "image": "/lessons/t8-5/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "So gói khác cỡ thế nào?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ xem giá cả gói",
+        "image": "/lessons/t8-5/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "So giá cho cùng 1 kg",
+        "image": "/lessons/t8-5/b.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Quy về cùng khối lượng giúp so chi phí thực."
+  }
+}

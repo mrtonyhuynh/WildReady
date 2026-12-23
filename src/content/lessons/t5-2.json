@@ -1,0 +1,79 @@
+{
+  "slug": "t5-2",
+  "key": "t5-2",
+  "status": "draft",
+  "keywords": ["quạt", "công suất watt", "giờ sử dụng", "kWh"],
+  "needs": [
+    "Công suất quạt trên nhãn",
+    "Số giờ chạy",
+    "Máy tính hoặc giấy bút"
+  ],
+  "without": ["Internet", "đồng hồ điện riêng"],
+  "alternative": "Nếu nhãn ghi kilowatt thay vì watt, nhân kW với số giờ chạy để ra kWh; nếu không có nhãn, hỏi nhà sản xuất thay vì đoán.",
+  "limit": "Đây là ước tính theo công suất ghi nhãn. Quạt có thể tiêu thụ khác công suất danh định; bài không thay thế số đo công tơ hay hóa đơn thực tế.",
+  "why": "Điện năng ước tính (kWh) = công suất (W) × giờ dùng ÷ 1.000. DOE định nghĩa kWh là lượng điện dùng theo thời gian.",
+  "source": "https://www1.eere.energy.gov/education/pdfs/lesson301.pdf#page=14",
+  "publisher": "US Department of Energy",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm nhãn công suất",
+      "body": "Tắt quạt rồi xem nhãn thông số trên thân hoặc hướng dẫn; tìm số W.",
+      "alt": "Nhãn quạt",
+      "image": "/lessons/t5-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi số watt",
+      "body": "Chép công suất W đúng như nhãn. Không lấy số tốc độ gió làm công suất.",
+      "alt": "Các mức trên thân quạt",
+      "image": "/lessons/t5-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ước lượng giờ chạy",
+      "body": "Ghi số giờ quạt thực sự chạy trong ngày, không tính lúc đã tắt.",
+      "alt": "Đồng hồ và lịch theo dõi",
+      "image": "/lessons/t5-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhân watt với giờ",
+      "body": "Lấy W nhân số giờ để ra watt-giờ. Ví dụ 40 W × 5 giờ = 200 Wh.",
+      "alt": "Công suất nhân số giờ",
+      "image": "/lessons/t5-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chia cho một nghìn",
+      "body": "Đổi Wh sang kWh bằng cách chia 1.000; ví dụ 200 Wh = 0,2 kWh.",
+      "alt": "Đổi Wh sang kWh",
+      "image": "/lessons/t5-2/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "So với thời gian khác",
+      "body": "Tính lại khi giảm giờ chạy để thấy mức ước tính thay đổi; số thực tế có thể khác.",
+      "alt": "Thao tác nút trên quạt",
+      "image": "/lessons/t5-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Quạt 50 W chạy 4 giờ thay vì 8 giờ. Điện tiêu thụ ước tính trong 4 giờ là bao nhiêu?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chạy 4 giờ · 0,2 kWh",
+        "image": "/lessons/t5-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chạy 4 giờ · 0,4 kWh",
+        "image": "/lessons/t5-2/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "50 × 4 = 200 Wh. Chia 1.000 được 0,2 kWh. Mức 0,4 kWh là cho 8 giờ."
+  }
+}

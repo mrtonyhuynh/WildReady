@@ -1,0 +1,79 @@
+{
+  "slug": "t1-7",
+  "key": "t1-7",
+  "status": "published",
+  "keywords": ["bình đựng nước", "vật liệu", "nước uống an toàn"],
+  "needs": [
+    "Thông tin vật liệu",
+    "Bình có nắp kín",
+    "Thông tin lịch sử sử dụng"
+  ],
+  "without": ["điện"],
+  "alternative": "Nếu không xác định được bình từng chứa gì, chọn bình khác có nguồn gốc rõ cho thực phẩm hoặc nước uống.",
+  "limit": "Không dùng lại bình từng đựng xăng, thuốc trừ sâu, thuốc tẩy hay hóa chất khác. Chỉ chứa nước đã được xử lý an toàn.",
+  "why": "Bình sạch, bền, có nắp kín và lịch sử sử dụng rõ giúp bảo vệ nước khỏi nhiễm bẩn khi cất giữ.",
+  "source": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html",
+  "publisher": "CDC · Safe Water Storage",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Các loại bình cần phân biệt",
+      "title": "Hỏi rõ bình từng đựng gì",
+      "id": "step-1",
+      "body": "Chỉ cân nhắc bình mới hoặc bình có lịch sử dùng cho thực phẩm, nước uống rõ ràng.",
+      "image": "/lessons/t1-7/1.webp"
+    },
+    {
+      "alt": "Can cũ không rõ nguồn",
+      "title": "Loại bình từng đựng hóa chất",
+      "id": "step-2",
+      "body": "Không chọn bình từng chứa xăng dầu, thuốc trừ sâu, thuốc tẩy hay chất độc khác.",
+      "image": "/lessons/t1-7/2.webp"
+    },
+    {
+      "alt": "Xem thông tin dưới đáy bình",
+      "title": "Kiểm tra vật liệu và tình trạng",
+      "id": "step-3",
+      "body": "Đọc dấu vật liệu nếu có; bỏ qua bình nứt, giòn, bong tróc hoặc có mùi lạ.",
+      "image": "/lessons/t1-7/3.webp"
+    },
+    {
+      "alt": "Kiểm tra can và nắp",
+      "title": "Xem nắp và miệng bình",
+      "id": "step-4",
+      "body": "Chọn bình có nắp kín và miệng đủ hẹp để hạn chế tay, cốc hoặc vật lạ chạm nước.",
+      "image": "/lessons/t1-7/4.webp"
+    },
+    {
+      "alt": "Kiểm tra vỏ bình trước khi rửa",
+      "title": "Làm sạch theo hướng dẫn",
+      "id": "step-5",
+      "body": "Rửa bình bằng xà phòng, tráng kỹ; làm vệ sinh trước khi dùng theo hướng dẫn y tế đáng tin cậy.",
+      "image": "/lessons/t1-7/5.webp"
+    },
+    {
+      "alt": "Bình nước uống có nắp",
+      "title": "Ghi nhãn và cất đúng chỗ",
+      "id": "step-6",
+      "body": "Đánh dấu nước uống, đậy kín; đặt nơi mát, tránh nắng và xa hóa chất.",
+      "image": "/lessons/t1-7/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Bình nào phù hợp để đựng nước uống?",
+    "options": [
+      {
+        "alt": "Bình sạch, còn nguyên, có nắp kín và biết rõ từng dùng làm gì",
+        "image": "/lessons/t1-7/a.webp",
+        "id": "a"
+      },
+      {
+        "alt": "Can không rõ lịch sử, trước đây có thể đựng thuốc trừ sâu",
+        "image": "/lessons/t1-7/b.webp",
+        "id": "b"
+      }
+    ],
+    "answer": "a",
+    "reason": "Chỉ chọn bình sạch có nguồn gốc sử dụng rõ; không tái dùng vật chứa hóa chất."
+  }
+}

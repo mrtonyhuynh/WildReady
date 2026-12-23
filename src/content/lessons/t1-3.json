@@ -1,0 +1,75 @@
+{
+  "slug": "t1-3",
+  "key": "t1-3",
+  "status": "published",
+  "keywords": ["nước dự trữ", "nhu cầu gia đình", "ca đong"],
+  "needs": ["Số người trong nhà", "Sổ và bút", "Ca đong sạch"],
+  "without": ["máy tính", "điện"],
+  "alternative": "Nếu thiếu ca đong, dùng chai có dung tích ghi sẵn để ước lượng và ghi rõ đây là mức ước tính.",
+  "limit": "Lượng dự trữ cần theo hướng dẫn y tế và tình hình địa phương; tính toán này không thay thế hướng dẫn khi có thiên tai hay bệnh tật.",
+  "why": "Ghi số người và mức dùng thực tế giúp gia đình lập kế hoạch dự trữ phù hợp, thay vì đoán theo một con số chung.",
+  "source": "https://www.ready.gov/sites/default/files/documents/files/checklist3.pdf",
+  "publisher": "FEMA Ready.gov · Basic Emergency Supply Kit",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Gia đình ngồi cùng nhau, người lớn ghi số người vào sổ.",
+      "title": "Đếm người trong nhà",
+      "id": "step-1",
+      "body": "Ghi số người cần nước mỗi ngày, tính cả trẻ em và người cần hỗ trợ.",
+      "image": "/lessons/t1-3/1.webp"
+    },
+    {
+      "alt": "Trang sổ chia thành các mục nhu cầu nước.",
+      "title": "Liệt kê việc dùng nước",
+      "id": "step-2",
+      "body": "Ghi riêng nước uống, nấu ăn và nhu cầu vệ sinh thiết yếu.",
+      "image": "/lessons/t1-3/2.webp"
+    },
+    {
+      "alt": "Người lớn đánh dấu một ngày trên lịch cạnh sổ.",
+      "title": "Chọn khoảng thời gian",
+      "id": "step-3",
+      "body": "Tính cho một ngày trước; nếu chuẩn bị khẩn cấp, xem thêm hướng dẫn chính thức về số ngày dự trữ.",
+      "image": "/lessons/t1-3/3.webp"
+    },
+    {
+      "alt": "Ca đong sạch được rót vào bình trên bàn.",
+      "title": "Đong lượng dùng quen thuộc",
+      "id": "step-4",
+      "body": "Dùng ca sạch đo các phần nước trong sinh hoạt thường ngày và ghi lại.",
+      "image": "/lessons/t1-3/4.webp"
+    },
+    {
+      "alt": "Người lớn cộng số trong sổ, ca đong đặt cạnh.",
+      "title": "Cộng và ghi tổng",
+      "id": "step-5",
+      "body": "Đổi về lít rồi cộng. Ví dụ 3 ca 500 ml bằng 1,5 lít. Cộng tất cả các lần dùng trong ngày.",
+      "image": "/lessons/t1-3/5.webp"
+    },
+    {
+      "alt": "Gia đình xem lại bảng dự trữ nước trên sổ.",
+      "title": "Rà soát và cập nhật",
+      "id": "step-6",
+      "body": "Điều chỉnh theo số người, thời tiết, nhu cầu riêng và thông báo địa phương.",
+      "image": "/lessons/t1-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Dụng cụ nào giúp ghi thể tích theo lít?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Cốc nhỏ không rõ dung tích",
+        "image": "/lessons/t1-3/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ca có vạch đo",
+        "image": "/lessons/t1-3/b.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Đong từng lần, quy về cùng đơn vị rồi cộng."
+  }
+}

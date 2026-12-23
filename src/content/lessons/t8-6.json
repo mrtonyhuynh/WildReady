@@ -1,0 +1,75 @@
+{
+  "slug": "t8-6",
+  "key": "t8-6",
+  "status": "published",
+  "keywords": ["kiểm", "kê", "thực", "phẩm", "cho", "một", "tuần"],
+  "needs": ["Danh sách bữa", "sổ", "hàng tồn"],
+  "without": ["Internet"],
+  "alternative": "Chụp ảnh kệ và ghi số lượng vào điện thoại thay sổ.",
+  "limit": "Kiểm hạn và tình trạng; món dễ hỏng cất lạnh đúng cách.",
+  "why": "So nhu cầu với hàng còn giúp mua phần thiếu.",
+  "source": "https://extension.umn.edu/community/family-and-wellness/managing-your-money/what-to-eat-when-money-tight",
+  "publisher": "UMN Extension · What to eat when money is tight",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ghi bữa ở nhà",
+      "body": "Ước người và số bữa trong tuần.",
+      "alt": "Lịch tuần có số bữa.",
+      "image": "/lessons/t8-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm kệ và tủ",
+      "body": "Đếm hàng khô và món lạnh.",
+      "alt": "Người kiểm kệ và tủ.",
+      "image": "/lessons/t8-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi món còn tốt",
+      "body": "Ghi tên, lượng, hạn; món gần hạn trước.",
+      "alt": "Sổ ghi lượng thực phẩm.",
+      "image": "/lessons/t8-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Liệt kê món nấu",
+      "body": "Ghi thực đơn và nguyên liệu.",
+      "alt": "Thực đơn cạnh nguyên liệu.",
+      "image": "/lessons/t8-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Trừ hàng tồn",
+      "body": "Ví dụ cần 3 kg gạo, còn 1 kg dùng được thì chỉ mua 2 kg.",
+      "alt": "Danh sách món đủ được đánh dấu.",
+      "image": "/lessons/t8-6/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Viết danh sách mua",
+      "body": "Ghi lượng thiếu, ưu tiên đồ sẵn.",
+      "alt": "Danh sách mua có số lượng.",
+      "image": "/lessons/t8-6/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Trước khi mua đồ cho tuần mới nên làm gì?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Kiểm kê rồi tính lượng còn thiếu",
+        "image": "/lessons/t8-6/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Mua y như tuần trước",
+        "image": "/lessons/t8-6/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Trừ phần còn dùng được để tránh mua trùng."
+  }
+}

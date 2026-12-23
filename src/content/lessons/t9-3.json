@@ -1,0 +1,76 @@
+{
+  "key": "t9-3",
+  "slug": "t9-3",
+  "status": "published",
+  "keywords": ["Vải vụn", "Kim", "Chỉ", "Kéo"],
+  "needs": ["Vải vụn", "Kim", "Chỉ", "Kéo"],
+  "without": ["máy may"],
+  "alternative": "Cắt vải từ phần lành của quần cũ.",
+  "limit": "Nếu vải mục cả mảng, cần miếng vá rộng tới vùng vải chắc.",
+  "why": "Khâu vào vải lành giúp đường vá chịu lực khi gập gối.",
+  "source": "https://www.ifixit.com/Guide/Sew-on%2BPatch/16783",
+  "publisher": "iFixit",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm mép lành",
+      "body": "Trải phẳng ống quần. Xem phần nào quanh lỗ còn chắc.",
+      "alt": "Đầu gối quần bò rách",
+      "image": "/lessons/t9-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đo cả vùng sờn",
+      "body": "Đo chiều dài và rộng, tính cả phần vải mỏng quanh lỗ.",
+      "alt": "Thước cạnh lỗ rách",
+      "image": "/lessons/t9-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cắt miếng vá",
+      "body": "Chừa thêm khoảng 2 cm mỗi bên. Bo tròn các góc.",
+      "alt": "Miếng vải bò lớn hơn lỗ",
+      "image": "/lessons/t9-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt phủ kín",
+      "body": "Luồn bìa cứng vào ống quần rồi đặt miếng vá lên giữa lỗ.",
+      "alt": "Miếng vá nằm trên đầu gối",
+      "image": "/lessons/t9-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khâu quanh mép",
+      "body": "Gấp mép vải vào trong, khâu mũi ngắn qua miếng vá và một lớp quần.",
+      "alt": "Khâu viền miếng vá",
+      "warning": "Tránh khâu xuyên sang mặt sau ống quần.",
+      "image": "/lessons/t9-3/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Thử gập gối",
+      "body": "Khóa chỉ, cất kim và rút bìa. Mặc thử rồi gập gối nhẹ.",
+      "alt": "Miếng vá khâu xong",
+      "image": "/lessons/t9-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Miếng vá nào đủ rộng?",
+    "answer": "b",
+    "reason": "Cần phủ cả vùng sờn để mũi khâu bám vào vải chắc.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Vải vá hẹp còn lộ lỗ",
+        "image": "/lessons/t9-3/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Vải vá rộng phủ kín",
+        "image": "/lessons/t9-3/b.webp"
+      }
+    ]
+  }
+}

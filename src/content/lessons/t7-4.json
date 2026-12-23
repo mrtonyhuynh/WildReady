@@ -1,0 +1,75 @@
+{
+  "slug": "t7-4",
+  "key": "t7-4",
+  "status": "published",
+  "keywords": ["tính", "chi", "phí", "nuôi", "một", "đàn", "nhỏ"],
+  "needs": ["Giá con giống", "thức ăn", "vật tư", "sổ"],
+  "without": ["Internet"],
+  "alternative": "Nếu mất hóa đơn, ghi rõ khoản ước tính để kiểm lại.",
+  "limit": "Ghi khoản chi cùng một kỳ; tách tiền bán khỏi chi phí.",
+  "why": "Tính đủ khoản giúp thấy chi phí thực tế.",
+  "source": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/backyard-layer-flock-economics/",
+  "publisher": "University of Delaware",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn kỳ",
+      "body": "Ghi tên đàn và khoảng thời gian.",
+      "alt": "Sổ ghi tên đàn, kỳ.",
+      "image": "/lessons/t7-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi con giống",
+      "body": "Ghi số con, giá mỗi con và tổng.",
+      "alt": "Hóa đơn con giống.",
+      "image": "/lessons/t7-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi thức ăn",
+      "body": "Ghi bao mua, giá và lượng dùng.",
+      "alt": "Bao thức ăn cạnh sổ.",
+      "image": "/lessons/t7-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thêm vật tư",
+      "body": "Ghi chất độn, máng, chăm sóc.",
+      "alt": "Vật tư và hóa đơn.",
+      "image": "/lessons/t7-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cộng nhóm chi",
+      "body": "Ví dụ 200.000 đồng tiền giống + 300.000 thức ăn + 50.000 vật tư = 550.000 đồng.",
+      "alt": "Máy tính cạnh sổ.",
+      "image": "/lessons/t7-4/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Đối chiếu trứng",
+      "body": "Ghi sản phẩm riêng; tiền bán tách biệt.",
+      "alt": "Khay trứng cạnh cột ghi.",
+      "image": "/lessons/t7-4/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Tính chi phí đàn kỳ này thế nào?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Cộng các khoản đã chi trong kỳ",
+        "image": "/lessons/t7-4/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ước chừng tiền thức ăn",
+        "image": "/lessons/t7-4/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Ngoài thức ăn còn có giống, vật tư và chăm sóc."
+  }
+}

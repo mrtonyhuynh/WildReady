@@ -1,0 +1,75 @@
+{
+  "key": "t12-3",
+  "slug": "t12-3",
+  "status": "published",
+  "keywords": ["Sổ", "Bút", "Hóa đơn"],
+  "needs": ["Sổ", "Bút", "Hóa đơn"],
+  "without": ["Internet", "máy tính"],
+  "alternative": "Dùng mặt sau tờ lịch cũ để ghi chi tiêu.",
+  "limit": "Số tiền dưới đây chỉ là ví dụ. Dùng chi phí và thu nhập chắc chắn của nhà bạn.",
+  "why": "Tính trên cùng một tháng giúp thấy khoản thiếu trước khi đến hạn trả.",
+  "source": "https://consumer.gov/your-money/making-budget",
+  "publisher": "Consumer.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ghi thu nhập",
+      "body": "Chọn một tháng. Ghi số tiền chắc chắn có thể dùng, ví dụ 5 triệu đồng.",
+      "alt": "Sổ, bút và máy tính",
+      "image": "/lessons/t12-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tính tiền ăn",
+      "body": "Cộng tiền thực phẩm và nước uống tối thiểu trong tháng, ví dụ 2 triệu.",
+      "alt": "Gạo và rau",
+      "image": "/lessons/t12-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cộng tiền nhà",
+      "body": "Ghi nhà ở, điện, nước sinh hoạt và khoản bắt buộc, ví dụ 1,5 triệu.",
+      "alt": "Hóa đơn và chìa khóa",
+      "image": "/lessons/t12-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thêm đi lại và thuốc",
+      "body": "Ghi các khoản cần cho đi làm, học và sức khỏe, ví dụ 1 triệu.",
+      "alt": "Mũ bảo hiểm và túi thuốc",
+      "image": "/lessons/t12-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tìm số dư",
+      "body": "Lấy 5 triệu trừ tổng chi 4,5 triệu. Còn 500.000 đồng.",
+      "alt": "Tính tổng các hóa đơn",
+      "image": "/lessons/t12-3/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Giữ phần dự phòng",
+      "body": "Để riêng phần dư. Nếu thiếu, hoãn khoản tùy chọn và tính lại.",
+      "alt": "Phong bì tiền dự phòng",
+      "image": "/lessons/t12-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khoản nào cần ưu tiên trong ngân sách tối thiểu?",
+    "answer": "b",
+    "reason": "Chi phí thiết yếu cần được tính trước các món có thể hoãn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Bình trang trí và đồ chơi",
+        "image": "/lessons/t12-3/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Gạo, rau và nước uống",
+        "image": "/lessons/t12-3/b.webp"
+      }
+    ]
+  }
+}

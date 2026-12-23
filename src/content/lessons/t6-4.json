@@ -1,0 +1,75 @@
+{
+  "slug": "t6-4",
+  "key": "t6-4",
+  "status": "published",
+  "keywords": ["chậu trồng", "lỗ thoát nước", "úng rễ", "đĩa hứng"],
+  "needs": ["Chậu rỗng", "Nước sạch", "Khay hứng nếu dùng"],
+  "without": ["máy bơm", "điện"],
+  "alternative": "Nếu chậu không có lỗ, dùng chậu trồng khác có lỗ phù hợp; không khoan chậu đang có cây hoặc khi không có dụng cụ an toàn.",
+  "limit": "Không để chậu ngâm lâu trong nước đọng. Nếu cần tạo lỗ, làm khi chậu rỗng, cố định chắc và dùng bảo hộ phù hợp; nhờ người lớn có kỹ năng.",
+  "why": "Nước thừa cần thoát khỏi đáy chậu. Nước nên chảy ra lỗ thoát và cần đổ nước đọng khỏi khay.",
+  "source": "https://extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables",
+  "publisher": "University of Maryland Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Dùng chậu rỗng",
+      "body": "Đặt chậu rỗng ở sân, nơi nước tràn không làm trơn lối đi.",
+      "alt": "Chậu trồng cây rỗng đặt trên nền sân",
+      "image": "/lessons/t6-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Nhìn đáy chậu",
+      "body": "Lật nhẹ chậu và kiểm tra xem lỗ thoát có sẵn hay bị bít.",
+      "alt": "Tay kiểm tra lỗ ở đáy chậu rỗng",
+      "image": "/lessons/t6-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt chậu trên khay",
+      "body": "Đặt khay hứng bên dưới nếu cần, nhưng đừng để chậu đứng trong nước sâu.",
+      "alt": "Chậu đặt trên khay hứng khô",
+      "image": "/lessons/t6-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rót ít nước thử",
+      "body": "Rót một lượng nước vừa phải vào chậu rỗng và quan sát đáy.",
+      "alt": "Nước được rót từ ca vào chậu rỗng",
+      "image": "/lessons/t6-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xem nước chảy ra",
+      "body": "Nước nên thoát qua lỗ. Nếu không chảy, dừng và kiểm tra vật cản khi chậu còn rỗng.",
+      "alt": "Nước nhỏ ra từ lỗ thoát dưới chậu",
+      "image": "/lessons/t6-4/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Không để ngập đáy",
+      "body": "Đổ nước trong khay hứng sau khi thử để chậu không ngâm trong nước.",
+      "alt": "Hai chậu đặt trên đĩa hứng.",
+      "image": "/lessons/t6-4/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Đáy chậu nào thoát nước tốt hơn?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đáy chậu có lỗ thông",
+        "image": "/lessons/t6-4/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đáy kín, nước đọng",
+        "image": "/lessons/t6-4/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Lỗ thoát giúp nước dư rời khỏi chậu; cần đổ nước đọng trong khay."
+  }
+}

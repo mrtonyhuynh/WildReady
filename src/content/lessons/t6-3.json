@@ -1,0 +1,76 @@
+{
+  "slug": "t6-3",
+  "key": "t6-3",
+  "status": "published",
+  "keywords": ["thùng trồng rau", "vật liệu an toàn", "nguồn gốc", "lỗ thoát"],
+  "needs": ["Thùng có nguồn gốc rõ", "Thông tin vật liệu", "Nước rửa"],
+  "without": ["thùng chuyên dụng", "máy móc"],
+  "alternative": "Nếu không xác minh được thùng từng đựng gì hoặc vật liệu có an toàn cho thực phẩm không, chọn chậu trồng cây có nguồn gốc rõ.",
+  "limit": "Không trồng rau ăn được trong thùng từng chứa thuốc trừ sâu, nhiên liệu, sơn hay hóa chất, hoặc thùng không rõ lịch sử. Không dùng vật liệu có thể thôi nhiễm vào đất.",
+  "why": "Dùng vật liệu sạch và an toàn cho thực phẩm, không thôi nhiễm hóa chất; chỉ chọn thùng biết rõ nguồn gốc.",
+  "source": "https://extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables",
+  "publisher": "University of Maryland Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Hỏi rõ lịch sử thùng",
+      "body": "Xác nhận thùng từng đựng gì trước khi định trồng rau ăn được.",
+      "alt": "Người xem thông tin nguồn gốc một thùng sạch",
+      "image": "/lessons/t6-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Loại thùng hóa chất",
+      "body": "Bỏ qua thùng từng đựng thuốc trừ sâu, sơn, dầu hoặc hóa chất không rõ.",
+      "alt": "Thùng hóa chất cũ được để xa khu trồng rau",
+      "image": "/lessons/t6-3/2.webp",
+      "warning": "Không rửa thùng hóa chất cũ rồi dùng cho rau ăn; cặn có thể còn lại."
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn vật liệu phù hợp",
+      "body": "Dùng thùng sạch, bền, biết rõ vật liệu và phù hợp tiếp xúc với thực phẩm.",
+      "alt": "Chọn thùng thực phẩm thay cho can bẩn không rõ nguồn.",
+      "image": "/lessons/t6-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rửa sạch thùng",
+      "body": "Rửa thùng phù hợp bằng nước sạch và để ráo trước khi cho đất.",
+      "alt": "Thùng sạch đang được rửa ở sân",
+      "image": "/lessons/t6-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra thoát nước",
+      "body": "Bảo đảm đáy có lỗ thoát phù hợp để nước thừa không đọng quanh rễ.",
+      "alt": "Đáy thùng trồng có lỗ thoát nước thông",
+      "image": "/lessons/t6-3/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Đặt nơi vững, sạch",
+      "body": "Đặt thùng trên nền bằng, tránh nơi nước bẩn tràn vào và dễ tưới chăm.",
+      "alt": "Thùng rau sạch đặt vững trên sân quê",
+      "image": "/lessons/t6-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Thùng nào phù hợp hơn để trồng rau ăn?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Can từng đựng hóa chất",
+        "image": "/lessons/t6-3/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Thùng đựng gạo sạch, đạt chuẩn thực phẩm",
+        "image": "/lessons/t6-3/b.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Chỉ dùng thùng sạch, nguồn gốc rõ và vật liệu phù hợp với thực phẩm."
+  }
+}

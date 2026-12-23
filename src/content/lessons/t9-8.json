@@ -1,0 +1,76 @@
+{
+  "key": "t9-8",
+  "slug": "t9-8",
+  "status": "published",
+  "keywords": ["Găng tay", "Kính bảo hộ", "Gỗ thừa"],
+  "needs": ["Găng tay", "Kính bảo hộ", "Gỗ thừa"],
+  "without": ["máy cưa"],
+  "alternative": "Xin mẩu gỗ sạch có nguồn gốc rõ từ xưởng mộc.",
+  "limit": "Không xác định gỗ an toàn chỉ bằng màu. Không đốt, cắt hay chà nhám gỗ nghi xử lý.",
+  "why": "Lớp sơn hoặc chất bảo quản có thể khó nhận ra. Tách riêng gỗ không rõ lịch sử ngay từ đầu.",
+  "source": "https://iwaste.epa.gov/guidance/natural-disaster/fact-sheets/types-of-waste?id=cca-treated-wood",
+  "publisher": "US EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Hỏi nguồn gỗ",
+      "body": "Chỉ chọn gỗ biết chắc chưa xử lý, chưa ngâm hóa chất.",
+      "alt": "Nhiều loại gỗ vụn",
+      "image": "/lessons/t9-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Bảo vệ tay mắt",
+      "body": "Đeo găng chống đâm và kính trước khi di chuyển gỗ.",
+      "alt": "Găng tay và kính",
+      "warning": "Tránh để trẻ đến gần đống gỗ.",
+      "image": "/lessons/t9-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tách gỗ phủ sơn",
+      "body": "Để riêng gỗ sơn, tẩm hoặc không rõ nguồn. Hỏi nơi thu gom địa phương.",
+      "alt": "Tấm gỗ bong sơn",
+      "image": "/lessons/t9-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tìm đinh",
+      "body": "Nhìn kỹ các mặt và cạnh. Đánh dấu chỗ có đinh, không quét tay lên mặt gỗ.",
+      "alt": "Đầu đinh nhô khỏi gỗ",
+      "image": "/lessons/t9-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Loại gỗ yếu",
+      "body": "Bỏ khỏi nhóm dùng lại các thanh mục, mốc hoặc nứt sâu.",
+      "alt": "Ván mục nứt",
+      "image": "/lessons/t9-8/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Cất riêng",
+      "body": "Kê gỗ lành lên giá khô, phân theo chiều dài để dễ lấy.",
+      "alt": "Gỗ lành trên giá",
+      "image": "/lessons/t9-8/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cùng là gỗ sạch chưa xử lý, thanh nào có thể xếp ngay?",
+    "answer": "b",
+    "reason": "Đinh nhô có thể làm bị thương người nhấc gỗ sau bạn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Gỗ có đinh lộ ra",
+        "image": "/lessons/t9-8/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Gỗ lành không có đinh",
+        "image": "/lessons/t9-8/b.webp"
+      }
+    ]
+  }
+}

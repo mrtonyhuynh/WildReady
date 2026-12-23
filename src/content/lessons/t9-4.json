@@ -1,0 +1,75 @@
+{
+  "key": "t9-4",
+  "slug": "t9-4",
+  "status": "published",
+  "keywords": ["Áo thun cũ", "Kéo"],
+  "needs": ["Áo thun cũ", "Kéo"],
+  "without": ["máy may"],
+  "alternative": "Tận dụng vải cotton mềm còn lành.",
+  "limit": "Chỉ dùng buộc nhẹ trong vườn. Không treo vật nặng.",
+  "why": "Dây mềm bản rộng phân tán lực lên thân cây.",
+  "source": "https://www.extension.purdue.edu/extmedia/4H/4-H-1041-W.pdf#page=51",
+  "publisher": "Purdue Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn áo sạch",
+      "body": "Chọn áo thun mềm đã giặt sạch, không dính dầu hay hóa chất.",
+      "alt": "Áo thun xanh trải phẳng",
+      "image": "/lessons/t9-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Thử độ bền",
+      "body": "Kéo nhẹ một góc. Bỏ phần mục, dễ rách.",
+      "alt": "Tay kiểm tra vải",
+      "image": "/lessons/t9-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bỏ đường may cứng",
+      "body": "Cắt bỏ gấu dày để dải vải mềm đều.",
+      "alt": "Kéo cắt gấu áo",
+      "image": "/lessons/t9-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cắt thành dải",
+      "body": "Cắt dải rộng khoảng hai ngón tay, đủ dài để vòng quanh cọc và cây.",
+      "alt": "Dải vải đang cắt",
+      "image": "/lessons/t9-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử dây",
+      "body": "Kéo nhẹ hai đầu. Thay dải khác nếu vải nứt.",
+      "alt": "Hai tay kéo dải vải",
+      "image": "/lessons/t9-4/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Buộc lỏng",
+      "body": "Buộc vào cọc trước rồi vòng lỏng quanh thân. Kiểm tra lại khi cây lớn.",
+      "alt": "Dây vải giữ cây bên cọc",
+      "image": "/lessons/t9-4/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Dây nào chừa chỗ cho thân cây lớn?",
+    "answer": "b",
+    "reason": "Vòng vải lỏng giúp giữ cây mà ít làm xước hoặc thắt thân.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Dây kim loại siết thân",
+        "image": "/lessons/t9-4/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Vải bản rộng buộc lỏng",
+        "image": "/lessons/t9-4/b.webp"
+      }
+    ]
+  }
+}

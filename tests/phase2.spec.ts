@@ -21,8 +21,8 @@ test("all published lessons and quizzes work after downloading the library offli
   page,
   context,
 }) => {
-  test.setTimeout(90000);
-  expect(published).toHaveLength(11);
+  test.setTimeout(180000);
+  expect(published).toHaveLength(57);
   expect(lessons.find((lesson) => lesson.slug === "lamp")?.status).toBe(
     "draft",
   );
@@ -45,8 +45,11 @@ test("all published lessons and quizzes work after downloading the library offli
     );
     await expect(page.locator(`[data-step="1"]`)).toBeVisible();
 
-    for (let step = 0; step < lesson.steps.length; step++)
-      await page.locator("#next").click();
+    await page.locator("#mode").click();
+    await expect(page.locator("[data-step]:visible")).toHaveCount(
+      lesson.steps.length,
+    );
+    await page.locator("#next").click();
     await expect(page.locator("#quiz")).toBeVisible();
 
     const expectedImages = [
@@ -82,7 +85,10 @@ test("all published lessons and quizzes work after downloading the library offli
   }
 
   await page.goto("/cam-nang/");
-  await expect(page.locator('[data-entry="lamp"]')).toHaveCount(0);
+  for (const draft of lessons.filter((l) => l.status === "draft"))
+    await expect(page.locator("[data-entry=" + draft.slug + "]")).toHaveCount(
+      0,
+    );
   await page.goto("/lo-trinh/");
-  await expect(page.locator("#score")).toHaveText("11/11 bài đã hoàn thành");
+  await expect(page.locator("#score")).toHaveText("57/57 bài đã hoàn thành");
 });

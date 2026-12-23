@@ -1,0 +1,79 @@
+{
+  "slug": "t3-2",
+  "key": "t3-2",
+  "status": "published",
+  "keywords": ["thông gió", "cửa sổ", "luồng gió"],
+  "needs": [
+    "Cửa sổ hoặc cửa ra vào mở được",
+    "Dải giấy nhẹ",
+    "Người lớn hỗ trợ"
+  ],
+  "without": ["quạt điện"],
+  "alternative": "Nếu không có dải giấy, quan sát rèm nhẹ hoặc cảm nhận luồng gió ở khoảng cách an toàn.",
+  "limit": "Không mở cửa ra khu vực nguy hiểm; tránh cửa gần bếp lửa, khói, bụi hoặc nguồn ô nhiễm ngoài trời. Trẻ cần người lớn hỗ trợ.",
+  "why": "Nhận biết hướng gió qua cửa đang mở giúp chọn cách thông thoáng phù hợp cho căn phòng.",
+  "source": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-ventilation-and-air-conditioning",
+  "publisher": "WHO · Ventilation and air conditioning",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Người lớn nhìn ra sân sạch trước khi mở cửa.",
+      "title": "Chọn lúc ngoài trời phù hợp",
+      "id": "step-1",
+      "body": "Quan sát thời tiết và khói bụi; chỉ thử khi không có khói, mưa tạt hoặc nguồn ô nhiễm gần cửa.",
+      "image": "/lessons/t3-2/1.webp"
+    },
+    {
+      "alt": "Cửa sổ tầng trệt mở hé, không có vật cản.",
+      "title": "Mở một cửa an toàn",
+      "id": "step-2",
+      "body": "Mở hé cửa sổ hoặc cửa ra vào dễ với tới, giữ lối đi thông thoáng.",
+      "image": "/lessons/t3-2/2.webp"
+    },
+    {
+      "alt": "Tay cầm dải giấy ở cạnh cửa mở.",
+      "title": "Giữ dải giấy nhẹ",
+      "id": "step-3",
+      "body": "Cầm dải giấy ở mép cửa, cách khung và vật nóng; không đưa ra ngoài.",
+      "image": "/lessons/t3-2/3.webp"
+    },
+    {
+      "alt": "Dải giấy nghiêng vào trong theo luồng gió.",
+      "title": "Quan sát hướng giấy nghiêng",
+      "id": "step-4",
+      "body": "Nhìn xem giấy nghiêng vào trong hay ra ngoài để biết chiều gió tại cửa đó.",
+      "image": "/lessons/t3-2/4.webp"
+    },
+    {
+      "alt": "Hai cửa đối diện mở hé trong căn phòng sáng.",
+      "title": "Thử cửa đối diện nếu an toàn",
+      "id": "step-5",
+      "body": "Mở hé cửa ở phía đối diện và quan sát lại để xem có luồng gió xuyên phòng.",
+      "image": "/lessons/t3-2/5.webp"
+    },
+    {
+      "alt": "Người lớn đánh dấu cửa trên sơ đồ đơn giản.",
+      "title": "Ghi vị trí thông thoáng",
+      "id": "step-6",
+      "body": "Ghi cửa nào đưa gió vào hoặc ra; đóng cửa nếu ngoài trời có khói, bụi hay thời tiết xấu.",
+      "image": "/lessons/t3-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nên thử chiều gió ở đâu?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Cạnh cửa mở an toàn",
+        "image": "/lessons/t3-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Trước cửa đã đóng kín",
+        "image": "/lessons/t3-2/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Dải giấy nhẹ cạnh cửa mở cho thấy hướng không khí đi qua."
+  }
+}

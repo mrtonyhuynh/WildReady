@@ -1,0 +1,75 @@
+{
+  "key": "t11-2",
+  "slug": "t11-2",
+  "status": "published",
+  "keywords": ["Bản đồ giấy", "Bút"],
+  "needs": ["Bản đồ giấy", "Bút"],
+  "without": ["điện thoại"],
+  "alternative": "Dùng mốc quen thuộc rồi đi thử cùng nhau.",
+  "limit": "Ưu tiên lệnh sơ tán. Không đến điểm hẹn nếu đường đi hoặc nơi đó nguy hiểm.",
+  "why": "Hai điểm hẹn ở hai khu vực giúp gia đình có phương án khi không thể về gần nhà.",
+  "source": "https://www.redcross.org/content/dam/redcross/local/1_-_Region_About_the_Region/441201-10-Prepare-SoCal-Booklet_Digital-FINAL.pdf#page=10",
+  "publisher": "American Red Cross",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Bàn cùng cả nhà",
+      "body": "Hỏi từng người có thể tự đi đến đâu và ai cần hỗ trợ.",
+      "alt": "Gia đình cùng bàn bạc",
+      "image": "/lessons/t11-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn nơi gần",
+      "body": "Chọn điểm dễ thấy ngoài nhà, tránh đường xe chạy và vật có thể rơi.",
+      "alt": "Sân rộng cạnh nhà sinh hoạt",
+      "image": "/lessons/t11-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn nơi dự phòng",
+      "body": "Thống nhất một nơi ngoài khu ở nếu cả khu phải sơ tán.",
+      "alt": "Quảng trường có đồng hồ",
+      "image": "/lessons/t11-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi hai điểm",
+      "body": "Đánh dấu trên giấy. Ghi rõ đứng ở cổng nào và khi nào dùng điểm dự phòng.",
+      "alt": "Hai điểm trên bản đồ",
+      "image": "/lessons/t11-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đi thử",
+      "body": "Cùng người đi chậm nhất kiểm tra lối đi, bậc thềm và chỗ qua đường.",
+      "alt": "Gia đình đi trên lối bộ hành",
+      "image": "/lessons/t11-2/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Tập nhắc lại",
+      "body": "Để mỗi người tự kể tên hai điểm và cách liên lạc nếu lạc nhau.",
+      "alt": "Gia đình gặp nhau trên sân",
+      "image": "/lessons/t11-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi cả hai nơi đều ngoài vùng nguy hiểm, nên chờ ở đâu?",
+    "answer": "b",
+    "reason": "Sân dễ nhận biết và tách khỏi luồng xe giúp cả nhà chờ nhau an toàn hơn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Lề đường đông xe",
+        "image": "/lessons/t11-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Sân dành cho người đi bộ",
+        "image": "/lessons/t11-2/b.webp"
+      }
+    ]
+  }
+}

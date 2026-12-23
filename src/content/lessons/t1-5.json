@@ -1,0 +1,75 @@
+{
+  "slug": "t1-5",
+  "key": "t1-5",
+  "status": "published",
+  "keywords": ["nước uống", "nước tưới", "nhãn bình"],
+  "needs": ["Bình đựng có nắp", "Nhãn phân biệt", "Khu vực đặt riêng"],
+  "without": ["điện"],
+  "alternative": "Dùng hình vẽ đơn giản trên nhãn nếu người trong nhà khó đọc chữ; thống nhất ý nghĩa trước khi sử dụng.",
+  "limit": "Chỉ dùng cho nước uống đã được xử lý an toàn. Không uống nước tưới hoặc nước không rõ nguồn; không dùng chung ca, vòi hay dụng cụ giữa hai nhóm.",
+  "why": "Đặt riêng và ghi nhãn giúp tránh nhầm nước tưới với nước dùng để uống hoặc nấu ăn.",
+  "source": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html",
+  "publisher": "CDC · Safe Water Storage",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Bình nước trong nhà và thùng ngoài vườn",
+      "title": "Chọn hai nhóm bình",
+      "id": "step-1",
+      "body": "Chọn bình sạch có nắp, đủ khác nhau để phân biệt; không lấy bình từng chứa hóa chất.",
+      "image": "/lessons/t1-5/1.webp"
+    },
+    {
+      "alt": "Nắp bình nước uống",
+      "title": "Quy ước nhãn rõ ràng",
+      "id": "step-2",
+      "body": "Dùng chữ “NƯỚC UỐNG” và “NƯỚC TƯỚI”, hoặc thêm biểu tượng đã thống nhất.",
+      "image": "/lessons/t1-5/2.webp"
+    },
+    {
+      "alt": "Bình inox ở vị trí dễ nhìn",
+      "title": "Dán nhãn chắc chắn",
+      "id": "step-3",
+      "body": "Dán nhãn ở mặt trước dễ thấy, không che nắp hay vòi của bình.",
+      "image": "/lessons/t1-5/3.webp"
+    },
+    {
+      "alt": "Bình tưới ở ngoài vườn",
+      "title": "Đặt hai nhóm tách nhau",
+      "id": "step-4",
+      "body": "Đặt bình uống ở nơi sạch; để bình tưới tại khu vực làm vườn riêng.",
+      "image": "/lessons/t1-5/4.webp"
+    },
+    {
+      "alt": "Dụng cụ tưới cây tách riêng",
+      "title": "Dùng dụng cụ đúng nhóm",
+      "id": "step-5",
+      "body": "Giữ ca rót và dụng cụ tưới riêng; không chuyển qua lại giữa hai nhóm.",
+      "image": "/lessons/t1-5/5.webp"
+    },
+    {
+      "alt": "Kiểm tra bình trước khi dùng",
+      "title": "Kiểm tra trước khi lấy",
+      "id": "step-6",
+      "body": "Đọc nhãn trước khi rót. Nếu nhãn mất hoặc không rõ, hỏi người trong nhà và không uống khi chưa xác định.",
+      "image": "/lessons/t1-5/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Bố trí nào giúp tránh lấy nhầm nước?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Hai bình giống nhau không nhãn",
+        "image": "/lessons/t1-5/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Bình uống trong nhà, bình tưới ngoài vườn",
+        "image": "/lessons/t1-5/b.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Để riêng và ghi rõ mục đích. Chỉ uống nước đã xác nhận an toàn."
+  }
+}

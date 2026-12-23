@@ -1,0 +1,80 @@
+{
+  "slug": "t4-2",
+  "key": "t4-2",
+  "status": "published",
+  "keywords": [
+    "thông tin y tế",
+    "dị ứng",
+    "thuốc đang dùng",
+    "liên hệ khẩn cấp"
+  ],
+  "needs": ["Giấy và bút", "Thông tin do từng thành viên xác nhận"],
+  "without": ["điện", "Internet"],
+  "alternative": "Mỗi người có thể tự ghi thông tin của mình; cất bản giấy ở nơi gia đình đã thống nhất và chỉ chia sẻ với người cần hỗ trợ.",
+  "limit": "Không đoán bệnh, dị ứng, liều thuốc hay nhóm máu. Hỏi từng người và xác minh với cơ sở y tế nếu chưa chắc; bảo vệ giấy khỏi người không liên quan.",
+  "why": "Health.gov gợi ý lưu liên hệ khẩn cấp, thuốc đang dùng và tình trạng sức khỏe như dị ứng trong hồ sơ cá nhân; thông tin chưa chắc cần được xác minh.",
+  "source": "https://odphp.health.gov/myhealthfinder/doctor-visits/talking-doctor/take-charge-your-health-care",
+  "publisher": "HHS Office of Disease Prevention and Health Promotion · Take Charge of Your Health Care",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Hỏi từng người trước",
+      "body": "Nói rõ gia đình muốn lập thẻ y tế và xin phép mỗi người cung cấp thông tin.",
+      "alt": "Người lớn trao đổi thân thiện với thành viên gia đình tại bàn",
+      "image": "/lessons/t4-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi tên và liên hệ",
+      "body": "Ghi tên, số liên hệ khẩn cấp đã được xác nhận và người cần gọi.",
+      "alt": "Bàn tay ghi thông tin lên giấy trống không thấy chữ rõ",
+      "image": "/lessons/t4-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi thuốc đang dùng",
+      "body": "Chép đúng tên và cách dùng theo nhãn hoặc danh sách của người đó; không tự suy đoán.",
+      "alt": "Danh sách thuốc cạnh vỏ thuốc gốc, chữ không đọc được",
+      "image": "/lessons/t4-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hỏi về dị ứng đã biết",
+      "body": "Ghi dị ứng hoặc tình trạng sức khỏe mà người đó xác nhận; để trống điều chưa rõ.",
+      "alt": "Người viết ghi thông tin do thành viên xác nhận",
+      "image": "/lessons/t4-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đọc lại để xác nhận",
+      "body": "Cho người cung cấp thông tin xem lại tên, số điện thoại và nội dung trước khi cất.",
+      "alt": "Thành viên gia đình cùng kiểm tra tờ thông tin",
+      "image": "/lessons/t4-2/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Cất giấy có kiểm soát",
+      "body": "Đặt thẻ trong bìa kín ở vị trí gia đình thống nhất; cập nhật khi thông tin đổi.",
+      "alt": "Thẻ giấy được cất trong bìa kín ở ngăn riêng",
+      "image": "/lessons/t4-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cất bản ghi sức khỏe ở đâu để giữ riêng tư?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Túi kín trong ngăn kéo có khóa",
+        "image": "/lessons/t4-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Giấy để lộ trên bàn chung",
+        "image": "/lessons/t4-2/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Ghi theo thông tin được xác nhận, không đoán và cất giấy riêng tư."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "t6-2",
+  "key": "t6-2",
+  "status": "published",
+  "keywords": ["giờ nắng", "bóng râm", "sân vườn", "rau ăn lá"],
+  "needs": ["Sân hoặc vị trí trồng", "Đồng hồ", "Giấy ghi quan sát nếu có"],
+  "without": ["điện", "dụng cụ đo sáng"],
+  "alternative": "Quan sát các mốc trong ngày trong vài ngày đại diện; mùa, mây và bóng cây làm thời lượng thay đổi.",
+  "limit": "Số giờ nắng phù hợp tùy loại rau và mùa. Không lấy một ngày nhiều mây làm kết luận; đối chiếu hướng dẫn giống và người trồng tại địa phương.",
+  "why": "Đo khoảng thời gian có nắng trực tiếp giúp so sánh vị trí. Hướng dẫn trồng rau của USU nêu cần nhiều giờ sáng và khuyến nghị đối chiếu nhu cầu từng cây.",
+  "source": "https://www.aces.edu/wp-content/uploads/2024/07/ANR-3082_HowMuchSunDoIGet_061724L-G.pdf#page=1",
+  "publisher": "Alabama Cooperative Extension System",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chỗ định trồng",
+      "body": "Đứng ở vị trí dự kiến đặt luống hoặc chậu, tránh chỗ nguy hiểm hay lối đi.",
+      "alt": "Người chọn một khoảng sân quê cho luống rau",
+      "image": "/lessons/t6-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi mốc buổi sáng",
+      "body": "Khi nắng chiếu trực tiếp xuống chỗ đó, ghi giờ bắt đầu quan sát.",
+      "alt": "Ánh nắng buổi sáng chiếu trực tiếp vào mảnh sân",
+      "image": "/lessons/t6-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xem lại giữa ngày",
+      "body": "Kiểm tra xem nắng còn chiếu trực tiếp hay bị mái, cây hoặc tường che.",
+      "alt": "Bóng cây phủ một phần sân giữa ngày",
+      "image": "/lessons/t6-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kiểm tra buổi chiều",
+      "body": "Ghi thời điểm nắng rời khỏi vị trí; phân biệt nắng trực tiếp với chỗ chỉ sáng.",
+      "alt": "Ranh giới giữa vùng nắng và bóng râm trên sân",
+      "image": "/lessons/t6-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cộng thời gian có nắng",
+      "body": "Cộng các khoảng nắng trực tiếp trong ngày, trừ lúc bị mây che kéo dài.",
+      "alt": "Người cộng thời gian quan sát trên giấy trống cạnh sân",
+      "image": "/lessons/t6-2/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "So vị trí khác",
+      "body": "Lặp lại ở điểm khác vài ngày rồi chọn chỗ phù hợp với giống rau địa phương.",
+      "alt": "Hai vị trí trồng rau có mức nắng khác nhau",
+      "image": "/lessons/t6-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chỗ nào có nhiều nắng trực tiếp hơn để cân nhắc trồng rau?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Luống thoáng nắng trong phần lớn thời gian quan sát",
+        "image": "/lessons/t6-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Góc sân luôn bị mái và tán cây che",
+        "image": "/lessons/t6-2/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Vị trí có nắng trực tiếp lâu hơn thường hợp hơn với rau cần sáng; hãy đối chiếu nhu cầu giống."
+  }
+}

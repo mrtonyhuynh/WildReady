@@ -32,10 +32,10 @@ function save() {
 }
 const slug = document.body.dataset.slug;
 if ($("#learn")) {
+  const resume = $<HTMLAnchorElement>("#resume");
+  const titles: Record<string, string> = JSON.parse(resume.dataset.library!);
   const latest = Object.entries(data)
-    .filter(([id]) =>
-      all("[data-lesson]").some((el) => el.dataset.lesson === id),
-    )
+    .filter(([id]) => Object.hasOwn(titles, id))
     .sort((a, b) => b[1].updated - a[1].updated)[0];
   const featured = $("#learn").dataset.feature!;
   if (data[featured])
@@ -43,14 +43,10 @@ if ($("#learn")) {
       ? "Ôn lại"
       : "Học tiếp";
   if (latest && latest[0] !== featured) {
-    const source = all("[data-lesson]").find(
-      (el) => el.dataset.lesson === latest[0],
-    )!;
-    const resume = $<HTMLAnchorElement>("#resume");
     resume.hidden = false;
-    resume.href = source.getAttribute("href")!;
+    resume.href = "/bai-hoc/" + latest[0] + "/";
     $("#resume span").textContent =
-      (latest[1].completed ? "Ôn lại · " : "Học tiếp · ") + source.dataset.name;
+      (latest[1].completed ? "Ôn lại · " : "Học tiếp · ") + titles[latest[0]];
   }
 }
 for (const node of all("[data-progress]")) {
@@ -89,14 +85,15 @@ if ($("#search")) {
       .replace(/[\u0300-\u036f]/g, "")
       .replaceAll("đ", "d")
       .trim();
-  let topic = new URLSearchParams(location.search).get("topic");
+  const topic = $<HTMLSelectElement>("#topic");
+  topic.value = new URLSearchParams(location.search).get("topic") || "";
   function filter() {
     const val = (id: string) => $<HTMLInputElement>("#" + id).value;
     let hits = 0;
     for (const el of all("[data-entry]")) {
       const d = el.dataset;
       el.hidden = !!(
-        (topic !== null && topic !== d.topic) ||
+        (topic.value && topic.value !== d.topic) ||
         !norm(d.terms!).includes(norm(val("search"))) ||
         (val("context") && !d.contexts!.split(",").includes(val("context"))) ||
         (val("missing") && !d.without!.split("|").includes(val("missing"))) ||
@@ -107,11 +104,14 @@ if ($("#search")) {
     $("#none").hidden = hits > 0;
     $("#hits").textContent = hits + " bài học";
     $("#reset").hidden =
-      !topic &&
+      !topic.value &&
       !["context", "search", "material", "missing"].some((id) => val(id));
   }
   $(".filters").addEventListener("input", () => {
-    topic = null;
+    const url = new URL(location.href);
+    if (topic.value) url.searchParams.set("topic", topic.value);
+    else url.searchParams.delete("topic");
+    history.replaceState(null, "", url);
     filter();
   });
   filter();

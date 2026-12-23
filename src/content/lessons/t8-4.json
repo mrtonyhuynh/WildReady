@@ -1,0 +1,75 @@
+{
+  "slug": "t8-4",
+  "key": "t8-4",
+  "status": "published",
+  "keywords": ["tính", "khẩu", "phần", "gạo", "theo", "bữa"],
+  "needs": ["Gạo", "cốc đong", "số người"],
+  "without": ["Internet"],
+  "alternative": "Dùng cùng một cốc và đánh dấu mức gạo vừa đủ sau mỗi bữa.",
+  "limit": "Khẩu phần tùy người và món; làm lạnh cơm thừa sớm, không để lâu ngoài.",
+  "why": "Dùng lượng gạo khô quen thuộc làm mốc. Cơm đã nấu nở khác nhau tùy loại gạo.",
+  "source": "https://foodbuyingguide.fns.usda.gov/AltText/AppendixB_Example9_Cereal_Rice",
+  "publisher": "USDA Food Buying Guide · Example 9: Rice",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đếm người",
+      "body": "Ghi số người, xem gạo là món chính hay kèm.",
+      "alt": "Cốc đong bên gạo",
+      "image": "/lessons/t8-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn lượng",
+      "body": "Dựa vào bữa vừa đủ lần trước. Ví dụ 60 g gạo khô mỗi người, không phải định mức bắt buộc.",
+      "alt": "Đếm người trong nhà",
+      "image": "/lessons/t8-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tính tổng",
+      "body": "Ví dụ 3 người × 60 g = 180 g gạo khô.",
+      "alt": "Chuẩn bị gạo cho bữa ăn",
+      "image": "/lessons/t8-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đong gạo khô",
+      "body": "Dùng cốc theo hướng dẫn loại gạo.",
+      "alt": "Đong gạo theo cốc",
+      "image": "/lessons/t8-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nấu theo nhãn",
+      "body": "Thêm nước theo loại gạo và hướng dẫn.",
+      "alt": "Nồi cơm đang nấu",
+      "image": "/lessons/t8-4/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Chia, cất thừa",
+      "body": "Chia cơm theo nhu cầu. Nếu không thể bảo quản lạnh an toàn, chỉ nấu vừa bữa.",
+      "alt": "Chia cơm ra bát",
+      "image": "/lessons/t8-4/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nếu nhà bạn thường dùng 60 g gạo khô mỗi người, 4 người cần bao nhiêu?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đong 240 g gạo khô",
+        "image": "/lessons/t8-4/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nấu 60 g gạo khô cho cả nhà",
+        "image": "/lessons/t8-4/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Ví dụ này dùng 60 × 4 = 240 g gạo khô. Điều chỉnh theo bữa ăn của nhà bạn."
+  }
+}

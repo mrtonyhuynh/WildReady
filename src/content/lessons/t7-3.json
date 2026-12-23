@@ -1,0 +1,75 @@
+{
+  "slug": "t7-3",
+  "key": "t7-3",
+  "status": "published",
+  "keywords": ["ghi", "lượng", "trứng", "hằng", "ngày"],
+  "needs": ["Sổ", "bút", "khay sạch", "giờ ghi"],
+  "without": ["Internet"],
+  "alternative": "Dùng lịch giấy và đánh một gạch cho mỗi quả.",
+  "limit": "Nhặt nhẹ, tách trứng nứt; nếu sản lượng đổi rõ, kiểm tra đàn và hỏi thú y khi cần.",
+  "why": "Ghi cùng giờ giúp so lượng trứng từng ngày.",
+  "source": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/backyard-layer-flock-economics/",
+  "publisher": "University of Delaware",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn giờ ghi",
+      "body": "Kiểm tra ổ và ghi cùng giờ mỗi ngày.",
+      "alt": "Kiểm tra ổ gà",
+      "image": "/lessons/t7-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chuẩn bị khay",
+      "body": "Đặt khay sạch cạnh ổ, tránh nền ướt.",
+      "alt": "Đặt trứng vào khay",
+      "image": "/lessons/t7-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nhặt và đếm",
+      "body": "Nhấc nhẹ từng quả, tách quả nứt.",
+      "alt": "Kiểm tra vỏ từng quả",
+      "image": "/lessons/t7-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi ngày, số",
+      "body": "Ghi ngày và số vừa nhặt.",
+      "alt": "Ghi số trứng vào sổ",
+      "image": "/lessons/t7-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đánh dấu dòng",
+      "body": "Đánh dấu để tránh sót hoặc ghi đôi.",
+      "alt": "Kiểm lại cả khay",
+      "image": "/lessons/t7-3/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "So vài ngày",
+      "body": "Nếu đổi rõ, kiểm tra nước, thức ăn, đàn.",
+      "alt": "Đối chiếu số lượng theo ngày",
+      "image": "/lessons/t7-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cuối ngày nên ghi thế nào?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ đặt trứng cạnh lịch",
+        "image": "/lessons/t7-3/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ghi ngày và số trứng vào sổ",
+        "image": "/lessons/t7-3/b.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Ghi ngày và số lượng giúp so sánh giữa các ngày."
+  }
+}

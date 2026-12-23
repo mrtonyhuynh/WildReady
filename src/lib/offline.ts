@@ -29,23 +29,33 @@ async function store(
 ) {
   const files: Record<string, Blob> = {};
   let bytes = 0;
-  for (const [i, url] of urls.entries()) {
+  for (let i = 0; i < urls.length; i += 6) {
+    const batch = urls.slice(i, i + 6);
     say(
       target,
       "Đang tải " +
         (id === "@shell" ? "giao diện" : id) +
         " · " +
-        (i + 1) +
+        (i + batch.length) +
         "/" +
         urls.length,
     );
-    const r = await fetch(url + "?__wildready_download=1", { cache: "reload" });
-    if (!r.ok) throw Error(url);
-    const blob = await r.blob();
-    if (!blob.size || (!url.endsWith("/") && blob.type.includes("text/html")))
-      throw Error(url);
-    files[url] = blob;
-    bytes += blob.size;
+    await Promise.all(
+      batch.map(async (url) => {
+        const r = await fetch(url + "?__wildready_download=1", {
+          cache: "reload",
+        });
+        if (!r.ok) throw Error(url);
+        const blob = await r.blob();
+        if (
+          !blob.size ||
+          (!url.endsWith("/") && blob.type.includes("text/html"))
+        )
+          throw Error(url);
+        files[url] = blob;
+        bytes += blob.size;
+      }),
+    );
   }
   await libraryEntry(id, { version, files, bytes });
 }
@@ -61,7 +71,9 @@ async function refresh(m: Manifest) {
   const shell = await state("@shell", m.core, m.version);
   let total = 0,
     ready = 0;
-  const entries = Object.entries(m.lessons);
+  const entries = Object.entries(m.lessons).filter(([id]) =>
+    statuses.some((s) => s.dataset.status === "all" || s.dataset.status === id),
+  );
   for (const [slug, urls] of entries) {
     const status = await state(slug, urls, m.version);
     total += m.sizes[slug];

@@ -1,0 +1,75 @@
+{
+  "slug": "t5-3",
+  "key": "t5-3",
+  "status": "published",
+  "keywords": ["đèn pin", "pin phù hợp", "cực pin", "đèn dự phòng"],
+  "needs": ["Đèn pin", "Loại pin đúng theo đèn"],
+  "without": ["điện lưới", "dụng cụ"],
+  "alternative": "Nếu pin bị rỉ, phồng hoặc không đúng loại, không lắp; hỏi nơi thu gom pin hoặc thay pin tương thích.",
+  "limit": "Không trộn pin cũ với mới hoặc pin khác loại. Không sạc pin dùng một lần; làm theo ký hiệu và hướng dẫn của đèn, tránh để pin rò trong đèn.",
+  "why": "Kiểm tra đèn và dùng đúng loại pin, đúng chiều theo ký hiệu của thiết bị giúp đèn dự phòng hoạt động như thiết kế.",
+  "source": "https://oem.energizer.com/english/dos-donts/",
+  "publisher": "Energizer",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tắt đèn pin",
+      "body": "Gạt công tắc về tắt trước khi mở nắp khoang pin.",
+      "alt": "Đèn pin tắt đặt trên bàn sạch",
+      "image": "/lessons/t5-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xem khoang pin",
+      "body": "Mở nắp và nhìn ký hiệu, cỡ pin cần dùng; tìm dấu rỉ hoặc pin hỏng.",
+      "alt": "Khoang pin mở, ký hiệu cực và pin không bị rỉ",
+      "image": "/lessons/t5-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn pin cùng loại",
+      "body": "Lấy pin đúng cỡ và loại theo hướng dẫn đèn; không trộn pin cũ với mới.",
+      "alt": "Các pin cùng cỡ, cùng loại được đặt cạnh đèn",
+      "image": "/lessons/t5-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lắp đúng chiều",
+      "body": "Canh dấu cộng trừ trong khoang rồi đặt pin theo chiều tương ứng.",
+      "alt": "Tay lắp pin đúng chiều theo dấu trong khoang",
+      "image": "/lessons/t5-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đóng nắp chắc",
+      "body": "Đóng nắp vừa khít, không ép nếu pin bị kẹt hoặc nắp lệch.",
+      "alt": "Nắp khoang pin được vặn thẳng và kín",
+      "image": "/lessons/t5-3/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Thử sáng xuống đất",
+      "body": "Bật thử ở nơi an toàn, hướng chùm sáng xuống nền rồi tắt và cất khô.",
+      "alt": "Đèn pin chiếu xuống nền sân khô, không rọi vào mắt",
+      "image": "/lessons/t5-3/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Bộ pin nào nên lắp cho đèn?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Hai pin mới cùng loại theo hướng dẫn",
+        "image": "/lessons/t5-3/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Hai pin khác cỡ",
+        "image": "/lessons/t5-3/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Dùng đúng loại, đúng cỡ và đúng chiều theo hướng dẫn của đèn."
+  }
+}

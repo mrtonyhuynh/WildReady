@@ -1,0 +1,76 @@
+{
+  "key": "t9-2",
+  "slug": "t9-2",
+  "status": "published",
+  "keywords": ["Kim", "Chỉ", "Cúc áo"],
+  "needs": ["Kim", "Chỉ", "Cúc áo"],
+  "without": ["máy may"],
+  "alternative": "Dùng cúc dự phòng ở gấu áo.",
+  "limit": "Vải rách cần vá trước khi đính cúc.",
+  "why": "Chừa chút độ rơ để cúc lọt qua khuy mà không kéo nhăn áo.",
+  "source": "https://www.ifixit.com/Guide/How%2Bdo%2BI%2Bsew%2Ba%2Bbutton%2Bonto%2Bmy%2BVaude%2Bshirt-/69208",
+  "publisher": "iFixit",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cúc",
+      "body": "Lấy cúc bốn lỗ vừa khuy áo.",
+      "alt": "Cúc đỏ cạnh áo xanh",
+      "image": "/lessons/t9-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Căn vị trí",
+      "body": "Đặt tâm cúc lên dấu chỉ cũ, ngang khuy đối diện.",
+      "alt": "Cúc trên dấu khâu cũ",
+      "image": "/lessons/t9-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xỏ kim",
+      "body": "Luồn chỉ qua kim, chập hai đầu và thắt nút.",
+      "alt": "Kim và sợi chỉ",
+      "warning": "Cất kim vào hộp ngay sau khi khâu.",
+      "image": "/lessons/t9-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Khâu cặp lỗ đầu",
+      "body": "Đâm từ mặt trái lên một lỗ, xuống lỗ bên cạnh. Lặp vài lượt.",
+      "alt": "Kim đi qua lỗ cúc",
+      "image": "/lessons/t9-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khâu cặp còn lại",
+      "body": "Lặp lại ở hai lỗ kia. Để cúc hơi nhấc được khỏi vải.",
+      "alt": "Hai đường chỉ trên cúc",
+      "image": "/lessons/t9-2/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Khóa chỉ",
+      "body": "Ở mặt trái, luồn kim dưới mũi cuối, qua vòng chỉ rồi kéo gọn. Lặp lại và cắt chỉ.",
+      "alt": "Chỉ thắt ở mặt trái",
+      "image": "/lessons/t9-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cúc nào đã được giữ ở cả hai cặp lỗ?",
+    "answer": "a",
+    "reason": "Hai cặp lỗ được khâu đều giúp cúc ít nghiêng khi cài.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Cúc có hai hàng chỉ gọn",
+        "image": "/lessons/t9-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Cúc treo lỏng trên sợi dài",
+        "image": "/lessons/t9-2/b.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "t8-7",
+  "key": "t8-7",
+  "status": "published",
+  "keywords": ["tách", "dụng", "cụ", "sống", "và", "chín"],
+  "needs": ["Hai thớt", "dao", "đĩa sạch", "xà phòng"],
+  "without": ["Internet"],
+  "alternative": "Nếu chỉ có một thớt, làm món ăn ngay trước rồi cất riêng. Rửa kỹ thớt và dao bằng nước nóng với xà phòng sau mỗi loại thực phẩm.",
+  "limit": "Không rửa thịt gia cầm dưới vòi; rửa tay, thớt, dao, bàn sau khi chạm đồ sống.",
+  "why": "Dụng cụ riêng giảm lây nhiễm chéo.",
+  "source": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+  "publisher": "FoodSafety.gov · 4 Steps to Food Safety",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt hai thớt",
+      "body": "Một thớt thịt sống, một thớt món sẵn.",
+      "alt": "Hai thớt dành cho hai nhóm thực phẩm",
+      "image": "/lessons/t8-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cắt món sẵn trước",
+      "body": "Cắt rau trên thớt sạch, chuyển đĩa sạch.",
+      "alt": "Sơ chế rau bằng thớt xanh",
+      "image": "/lessons/t8-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xử lý thịt sau",
+      "body": "Dùng dao, thớt riêng; không rửa thịt.",
+      "alt": "Thịt sống trên thớt đỏ",
+      "image": "/lessons/t8-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rửa tay",
+      "body": "Rửa tay với xà phòng và nước sạch ít nhất 20 giây sau khi chạm thịt sống.",
+      "alt": "Rửa tay ở bồn",
+      "image": "/lessons/t8-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Rửa dụng cụ",
+      "body": "Rửa dao, thớt và mặt bàn bằng nước nóng với xà phòng sau mỗi loại thực phẩm.",
+      "alt": "Cọ rửa thớt",
+      "image": "/lessons/t8-7/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Cất thớt riêng",
+      "body": "Để khô rồi cất tách.",
+      "alt": "Dụng cụ cất tách riêng",
+      "image": "/lessons/t8-7/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cách nào giúp tránh lây nhiễm chéo?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đặt thịt sống và thức ăn chín trên cùng thớt",
+        "image": "/lessons/t8-7/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Dùng hai thớt riêng",
+        "image": "/lessons/t8-7/b.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Nước thịt sống có thể nhiễm sang thức ăn sẽ dùng ngay."
+  }
+}

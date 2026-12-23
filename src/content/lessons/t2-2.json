@@ -1,0 +1,75 @@
+{
+  "slug": "t2-2",
+  "key": "t2-2",
+  "status": "published",
+  "keywords": ["củi khô", "ghi chép", "nhiên liệu"],
+  "needs": ["Củi dự trữ", "Sổ và bút", "Đơn vị đếm thống nhất"],
+  "without": ["cân điện tử", "điện"],
+  "alternative": "Nếu không cân được, đếm bó hoặc rổ cùng cỡ và dùng đúng một đơn vị trong cả tuần.",
+  "limit": "Ghi chép chỉ giúp theo dõi lượng dùng. Khi đốt củi, dùng củi khô phù hợp với bếp và tránh khói trong nhà; không đốt gỗ sơn, ép hoặc xử lý hóa chất.",
+  "why": "Theo dõi lượng củi dùng mỗi tuần giúp nhận ra thay đổi và sắp xếp dự trữ phù hợp.",
+  "source": "https://www.epa.gov/burnwise/best-wood-burning-practices",
+  "publisher": "U.S. EPA Burn Wise · Best Wood-Burning Practices",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "alt": "Gia đình thống nhất đơn vị đếm",
+      "title": "Chọn đơn vị dễ lặp lại",
+      "id": "step-1",
+      "body": "Chọn bó, rổ hoặc cân nặng làm đơn vị; dùng một cách đếm nhất quán.",
+      "image": "/lessons/t2-2/1.webp"
+    },
+    {
+      "alt": "Cân lượng củi",
+      "title": "Ghi lượng củi ban đầu",
+      "id": "step-2",
+      "body": "Đếm phần củi dự trữ đầu tuần và ghi ngày, đơn vị vào sổ.",
+      "image": "/lessons/t2-2/2.webp"
+    },
+    {
+      "alt": "Theo dõi số cân",
+      "title": "Đọc số cân",
+      "id": "step-3",
+      "body": "Đọc khi kim đứng yên. Nếu dùng rổ, trừ khối lượng rổ rỗng.",
+      "image": "/lessons/t2-2/3.webp"
+    },
+    {
+      "alt": "Ghi mức sử dụng",
+      "title": "Ghi mỗi lần lấy củi",
+      "id": "step-4",
+      "body": "Sau mỗi lần lấy, ghi số bó hoặc rổ đã dùng; không cần chạm vào bếp đang nóng.",
+      "image": "/lessons/t2-2/4.webp"
+    },
+    {
+      "alt": "Cân bó củi",
+      "title": "Cân và cộng cuối tuần",
+      "id": "step-5",
+      "body": "Ví dụ dùng 2 kg mỗi ngày trong 7 ngày thì cả tuần hết 14 kg.",
+      "image": "/lessons/t2-2/5.webp"
+    },
+    {
+      "alt": "Ghi tổng cuối tuần",
+      "title": "So sánh và điều chỉnh",
+      "id": "step-6",
+      "body": "So với tuần trước để dự trữ phù hợp; không đốt củi ướt hoặc gỗ sơn, xử lý.",
+      "image": "/lessons/t2-2/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Muốn biết đã dùng bao nhiêu kg củi, cách nào đáng tin hơn?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Cân và ghi từng lần lấy từ kho",
+        "image": "/lessons/t2-2/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ước chừng bằng mắt",
+        "image": "/lessons/t2-2/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Cộng các lần cân trong cùng một tuần, cùng đơn vị kg."
+  }
+}
