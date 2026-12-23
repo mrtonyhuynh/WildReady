@@ -1,0 +1,3304 @@
+[
+  {
+    "id": "t1-1",
+    "title": "Lấy nước từ can tránh nhiễm bẩn",
+    "topic": 0,
+    "phase": 1,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Can có vòi hoặc quai rót, cốc sạch",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-2",
+    "title": "Ghi ngày thay nước dự trữ",
+    "topic": 0,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Nhãn, bút và các bình nước",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-3",
+    "title": "Tính nước dùng trong một ngày",
+    "topic": 0,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Số người, sổ và ca đong",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-4",
+    "title": "Tìm điểm rò ở vòi nước",
+    "topic": 0,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Vòi nước và khăn khô",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-5",
+    "title": "Tách nước uống và nước tưới",
+    "topic": 0,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Hai nhóm bình có nhãn phân biệt",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-6",
+    "title": "Làm chỗ rửa tay tiết kiệm nước",
+    "topic": 0,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bình có vòi, xà phòng, khay hứng",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-7",
+    "title": "Chọn bình đựng nước uống",
+    "topic": 0,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Thông tin vật liệu và lịch sử sử dụng bình",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-8",
+    "title": "Kiểm tra nắp bồn nước",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Bồn có nắp tiếp cận được từ mặt đất",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-9",
+    "title": "Vệ sinh máng thu nước mưa",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Máng thấp, bàn chải, găng tay",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-10",
+    "title": "Ngăn muỗi ở lu chứa nước",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lu chứa nước, nắp hoặc lưới phù hợp",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-11",
+    "title": "Kiểm tra nước sau lũ",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Thông báo chất lượng nước địa phương",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-12",
+    "title": "Tìm nơi xét nghiệm nước giếng",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thông tin trạm y tế và vị trí giếng",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-13",
+    "title": "Đọc chỉ số công tơ nước",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Đồng hồ nước dễ tiếp cận",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-14",
+    "title": "Đo lưu lượng vòi bằng xô",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Xô có vạch và đồng hồ bấm giờ",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-15",
+    "title": "Tìm điểm thất thoát trong đường ống tưới",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Đường tưới đang hoạt động",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-16",
+    "title": "Lập lịch cấp nước mùa khô",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sổ theo dõi nguồn nước và lịch mùa",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-17",
+    "title": "Chọn chỗ đặt thùng thu nước mưa",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sân có chỗ đặt thùng vững",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-18",
+    "title": "Dẫn nước tưới theo độ dốc",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nguồn tưới ở cao, ống dẫn",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-19",
+    "title": "Che đường ống tránh nắng",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Ống lộ thiên, vật liệu che",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-20",
+    "title": "Tách rác ướt và khô",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thùng riêng và nắp đậy",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-21",
+    "title": "Làm giá phơi khăn thoáng",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thanh tre hoặc dây phơi",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-22",
+    "title": "Kiểm tra thoát nước sân",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Sơ đồ sân và rãnh thoát",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-23",
+    "title": "Lập lịch vệ sinh nhà tiêu",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nhà tiêu và lịch phân công",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t1-24",
+    "title": "Chuẩn bị nước khi có thông báo cắt nước",
+    "topic": 0,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lịch cắt nước, bình sạch có nắp",
+    "need": "Gia đình cần dự trữ và sử dụng nước an toàn."
+  },
+  {
+    "id": "t2-1",
+    "title": "Xếp củi để giữ khô",
+    "topic": 1,
+    "phase": 1,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Củi chẻ, giá kê chắc và mái che",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-2",
+    "title": "Ghi mức tiêu hao củi mỗi tuần",
+    "topic": 1,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Củi dự trữ và sổ ghi",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-3",
+    "title": "Chọn nắp nồi vừa khít",
+    "topic": 1,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nồi và các nắp sẵn có",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-4",
+    "title": "Phân biệt gỗ tự nhiên và gỗ đã xử lý",
+    "topic": 1,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thông tin nguồn gốc gỗ",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-5",
+    "title": "Đo độ ẩm củi",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Máy đo độ ẩm gỗ và hướng dẫn hãng",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-6",
+    "title": "Ước lượng lượng củi cho mùa mưa",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lịch mùa mưa và mức dùng củi",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-7",
+    "title": "Sắp xếp khu chứa nhiên liệu",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khu vực chứa riêng, thông thoáng",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-8",
+    "title": "Nhận biết cảnh báo khí CO",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Máy báo CO và hướng dẫn hãng",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-9",
+    "title": "Chọn vị trí bếp ngoài trời",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Sơ đồ sân và quy định phòng cháy",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-10",
+    "title": "Lập lịch bảo dưỡng bếp gas",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Sổ bảo dưỡng và thông tin thợ gas",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-11",
+    "title": "Chọn nồi theo kích thước bếp",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Kích thước bếp và đáy nồi",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-12",
+    "title": "Lên thứ tự nấu để giảm số lần nhóm bếp",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Thực đơn một ngày, thời gian nấu",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-13",
+    "title": "Nhận biết bếp cần ngừng sử dụng",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Hướng dẫn sử dụng của bếp",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t2-14",
+    "title": "Kiểm tra báo khói theo hướng dẫn hãng",
+    "topic": 1,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thiết bị báo khói còn hạn",
+    "need": "Gia đình cần dùng nhiên liệu hiệu quả và giảm nguy cơ cháy, ngộ độc."
+  },
+  {
+    "id": "t3-1",
+    "title": "Buộc dây vào góc tấm bạt",
+    "topic": 2,
+    "phase": 1,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cạnh bạt có khoen và dây",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-2",
+    "title": "Xác định đường gió trong nhà",
+    "topic": 2,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cửa sổ, dải giấy mỏng",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-3",
+    "title": "Tạo bóng mát cho cửa sổ",
+    "topic": 2,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Cửa sổ và tấm chắn nắng",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-4",
+    "title": "Tìm dấu vết thấm tường",
+    "topic": 2,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tường dễ quan sát sau mưa",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-5",
+    "title": "Chọn góc ngủ tránh ẩm",
+    "topic": 2,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sơ đồ phòng, dấu hiệu ẩm",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-6",
+    "title": "Chèn khe cửa tránh gió lùa",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khe cửa và vật chèn phù hợp",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-7",
+    "title": "Làm rèm từ vải cũ",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải sạch và thanh treo",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-8",
+    "title": "Đặt kệ cách tường ẩm",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kệ chắc, thước đo",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-9",
+    "title": "Kiểm tra mái từ mặt đất",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Tầm nhìn rõ mái từ sân",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-10",
+    "title": "Chọn chỗ phơi quần áo mùa mưa",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây phơi và khu vực có mái",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-11",
+    "title": "Ngăn nước hắt ở ngưỡng cửa",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cửa và mái hiên hiện có",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-12",
+    "title": "Lập sơ đồ lối thoát",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sơ đồ nhà và các cửa ra",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-13",
+    "title": "Tìm khe chuột xâm nhập",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đèn pin và vị trí nghi ngờ",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-14",
+    "title": "Chọn nền đặt lều",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khu đất được phép cắm trại",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-15",
+    "title": "Kiểm tra độ căng bạt sau mưa",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bạt đã dựng, trời đã tạnh",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-16",
+    "title": "Làm nơi cất giày dép khô ráo",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kệ thoáng và khay hứng",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-17",
+    "title": "Bố trí khu thay đồ sau làm vườn",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Góc thay đồ, móc treo",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t3-18",
+    "title": "Dọn lối đi tránh vấp ngã",
+    "topic": 2,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lối đi và nơi cất đồ",
+    "need": "Gia đình cần nơi ở khô ráo, thông thoáng và an toàn."
+  },
+  {
+    "id": "t4-1",
+    "title": "Chuẩn bị túi sơ cứu cơ bản",
+    "topic": 3,
+    "phase": 1,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi sạch, danh sách vật tư sơ cứu",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-2",
+    "title": "Ghi thông tin y tế của gia đình",
+    "topic": 3,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy, bút và thông tin do từng người cung cấp",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-3",
+    "title": "Kiểm tra hạn dùng vật tư sơ cứu",
+    "topic": 3,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vật tư còn bao bì có hạn dùng",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-4",
+    "title": "Kiểm tra màn trước khi ngủ",
+    "topic": 3,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Màn và nguồn sáng",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-5",
+    "title": "Lập danh bạ cấp cứu",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Số liên lạc đã xác minh tại địa phương",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-6",
+    "title": "Nhận biết dấu hiệu kiệt sức vì nóng",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Hướng dẫn cơ quan y tế về nắng nóng",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-7",
+    "title": "Chọn nơi lưu thuốc theo nhãn",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nhãn thuốc và chỗ cất an toàn",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-8",
+    "title": "Rửa tay với xà phòng",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nước sạch, xà phòng",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-9",
+    "title": "Lập lịch nghỉ khi làm ngoài nắng",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dự báo thời tiết và lịch lao động",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-10",
+    "title": "Kiểm tra ve sau khi đi rừng",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Gương, nguồn sáng",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-11",
+    "title": "Nhận biết khi cần cấp cứu do dị ứng",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Hướng dẫn ứng phó dị ứng từ cơ sở y tế",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-12",
+    "title": "Sơ cứu khi bị bỏng nhẹ",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Tài liệu sơ cứu được chuyên gia duyệt",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-13",
+    "title": "Nhận biết dấu hiệu mất nước",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Tài liệu y tế phù hợp lứa tuổi",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-14",
+    "title": "Sơ cứu khi bị rắn cắn",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Hướng dẫn cấp cứu đã kiểm duyệt",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-15",
+    "title": "Học ép tim tại lớp thực hành",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Giảng viên sơ cứu và mô hình tập",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t4-16",
+    "title": "Cập nhật lịch tiêm với trạm y tế",
+    "topic": 3,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sổ tiêm chủng và thông tin trạm y tế",
+    "need": "Gia đình cần phòng bệnh và chuẩn bị ứng phó tình huống sức khỏe."
+  },
+  {
+    "id": "t5-1",
+    "title": "Chọn bóng đèn tiết kiệm điện",
+    "topic": 4,
+    "phase": 1,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Nhãn lumen và watt của hai bóng đèn",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-2",
+    "title": "Tính điện tiêu thụ của quạt",
+    "topic": 4,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Công suất quạt và thời gian chạy",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-3",
+    "title": "Kiểm tra đèn pin dự phòng",
+    "topic": 4,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Đèn pin và pin phù hợp",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-4",
+    "title": "Đọc nhãn dung lượng pin dự phòng",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Nhãn thông số pin",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-5",
+    "title": "Tận dụng ánh sáng ban ngày",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Cửa lấy sáng và khu làm việc",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-6",
+    "title": "Ưu tiên thiết bị khi mất điện",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Danh sách thiết bị thiết yếu",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-7",
+    "title": "Theo dõi điện chờ",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Thiết bị đo điện cắm ngoài phù hợp",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-8",
+    "title": "Lập lịch sạc đèn năng lượng mặt trời",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đèn mặt trời và vị trí có nắng",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-9",
+    "title": "Nhận biết pin bị phồng",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Quan sát bên ngoài thiết bị",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-10",
+    "title": "Đọc nhãn công suất tấm quang điện",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Nhãn tấm quang điện",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-11",
+    "title": "So sánh tiền điện giữa hai tháng",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Hai hóa đơn liên tiếp",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-12",
+    "title": "Sắp xếp tủ lạnh để thông gió",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Sách hướng dẫn tủ lạnh",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-13",
+    "title": "Chọn chỗ đặt radio chạy pin",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Radio có pin, vị trí khô",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t5-14",
+    "title": "Xác định lúc cần gọi thợ điện",
+    "topic": 4,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Dấu hiệu bất thường và liên hệ thợ có chuyên môn",
+    "need": "Gia đình cần duy trì nguồn điện và dùng thiết bị an toàn."
+  },
+  {
+    "id": "t6-1",
+    "title": "Ươm rau cải từ hạt",
+    "topic": 5,
+    "phase": 1,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hạt cải, khay, giá thể, nước tưới",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-2",
+    "title": "Đo thời gian nắng ở sân",
+    "topic": 5,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Sân và đồng hồ",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-3",
+    "title": "Chọn thùng cũ phù hợp trồng rau",
+    "topic": 5,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thùng biết rõ nguồn gốc và vật liệu",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-4",
+    "title": "Kiểm tra lỗ thoát nước ở chậu",
+    "topic": 5,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Chậu rỗng và nước",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-5",
+    "title": "Phủ gốc bằng lá khô",
+    "topic": 5,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lá sạch không nhiễm bệnh",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-6",
+    "title": "Kiểm tra độ ẩm đất bằng tay",
+    "topic": 5,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đất trồng trong chậu hoặc luống",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-7",
+    "title": "Gieo gối vụ rau ăn lá",
+    "topic": 5,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lịch gieo và hạt rau",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-8",
+    "title": "Làm giàn leo từ tre",
+    "topic": 5,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tre chắc và dây buộc",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-9",
+    "title": "Tính chi phí một vụ rau",
+    "topic": 5,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sổ chi phí và cân thu hoạch",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-10",
+    "title": "Thử độ nảy mầm",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hạt giống, khăn ẩm",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-11",
+    "title": "Đọc lịch gieo trên bao hạt",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Bao giống còn nhãn",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-12",
+    "title": "Tỉa cây con mọc dày",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Khay cây con mọc dày",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-13",
+    "title": "Chuyển cây con sang chậu",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Cây con, đất và chậu",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-14",
+    "title": "Làm nhãn cây từ que tre",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Que tre nhẵn và bút",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-15",
+    "title": "Đo khoảng cách trồng bằng dây",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây và thước",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-16",
+    "title": "Tạo luống cao cho đất trũng",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Đất trũng, cuốc và đất bổ sung",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-17",
+    "title": "Nhận diện đất giữ nước kém",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mẫu đất và nước",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-18",
+    "title": "Chọn giống theo mùa",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Lịch mùa tại địa phương",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-19",
+    "title": "Gom vật liệu ủ hữu cơ",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lá khô và phụ phẩm thực vật phù hợp",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-20",
+    "title": "Kiểm tra độ ẩm đống ủ",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Đống ủ và găng tay",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-21",
+    "title": "Nhận biết phân ủ đã hoai",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mẫu phân ủ và thời gian ủ",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-22",
+    "title": "Luân canh trên vườn nhỏ",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ghi chép vụ trước",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-23",
+    "title": "Ghi nhật ký sâu hại",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sổ và mẫu quan sát",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-24",
+    "title": "Dùng lưới che rau",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lưới và khung đỡ",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-25",
+    "title": "Buộc thân cây vào cọc",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cọc và dây mềm",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-26",
+    "title": "Kiểm tra rệp ở mặt dưới lá",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cây trồng và kính lúp nếu có",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-27",
+    "title": "Giâm cành rau thơm",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cành rau thơm khỏe, giá thể",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-28",
+    "title": "Tách bụi sả",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bụi sả khỏe và đất",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-29",
+    "title": "Chọn quả đậu giữ giống",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Cây đậu giống phù hợp",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-30",
+    "title": "Ghi nhãn hạt giống theo vụ",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Túi hạt và bút",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-31",
+    "title": "Bảo quản hạt giống khô",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Hạt đã khô, hộp kín",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-32",
+    "title": "Thu rau cải nhiều đợt",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Luống cải đủ tuổi",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-33",
+    "title": "Lập bản đồ vùng tưới",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sơ đồ vườn và vị trí nguồn tưới",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-34",
+    "title": "Chia nước tưới khi khô hạn",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mức nước còn lại và nhu cầu từng cây",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-35",
+    "title": "Tạo bóng râm cho khay ươm",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khung thấp và lưới che",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t6-36",
+    "title": "Tính diện tích rau theo bữa",
+    "topic": 5,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nhu cầu rau và năng suất đã ghi",
+    "need": "Gia đình cần trồng rau phù hợp điều kiện sân vườn."
+  },
+  {
+    "id": "t7-1",
+    "title": "Bố trí máng uống cho gà",
+    "topic": 6,
+    "phase": 1,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Máng uống, nền khô, nguồn nước",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-2",
+    "title": "Giữ thức ăn chăn nuôi khô",
+    "topic": 6,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Thùng có nắp và kệ kê",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-3",
+    "title": "Ghi lượng trứng hằng ngày",
+    "topic": 6,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Sổ theo dõi đàn",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-4",
+    "title": "Tính chi phí nuôi một đàn nhỏ",
+    "topic": 6,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giá con giống, thức ăn, vật tư",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-5",
+    "title": "Kiểm tra hàng rào chuồng",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Hàng rào và cổng chuồng",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-6",
+    "title": "Chọn chỗ làm ổ đẻ",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ổ đẻ và sơ đồ chuồng",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-7",
+    "title": "Kiểm tra nền chuồng sau mưa",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Chuồng đã qua mưa",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-8",
+    "title": "Tạo bóng râm cho chuồng",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Khu chuồng và mái che",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-9",
+    "title": "Bố trí chỗ rửa tay ngoài chuồng",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Nước sạch, xà phòng, nơi thoát nước",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-10",
+    "title": "Kiểm tra lưới chắn thú săn mồi",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lưới chắn và đèn pin",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-11",
+    "title": "Theo dõi lượng nước đàn gà uống",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Máng có vạch hoặc ca đong",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-12",
+    "title": "Ghi lịch thú y",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lịch được thú y địa phương tư vấn",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-13",
+    "title": "Nhận biết lúc cần báo thú y",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Danh bạ thú y, sổ quan sát",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-14",
+    "title": "Tách dụng cụ giữa các chuồng",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Dụng cụ riêng, nhãn màu",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-15",
+    "title": "Lập danh sách vật tư trước khi nuôi vịt",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Diện tích nuôi, nguồn nước và dự toán",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-16",
+    "title": "Đánh giá nguồn nước trước khi nuôi cá",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kết quả kiểm tra nước ao",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-17",
+    "title": "Ghi lượng thức ăn thừa ở ao",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ao nuôi và nhật ký cho ăn",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t7-18",
+    "title": "Lên lịch chăm vật nuôi khi vắng nhà",
+    "topic": 6,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Người chăm thay và lịch công việc",
+    "need": "Gia đình cần chăm vật nuôi khỏe mạnh và an toàn."
+  },
+  {
+    "id": "t8-1",
+    "title": "Bảo quản gạo tránh ẩm và mọt",
+    "topic": 7,
+    "phase": 1,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Gạo khô và thùng thực phẩm có nắp",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-2",
+    "title": "Sắp thực phẩm theo hạn dùng",
+    "topic": 7,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bao bì ghi hạn và kệ",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-3",
+    "title": "Lập thực đơn từ đồ còn trong bếp",
+    "topic": 7,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Danh sách thực phẩm còn dùng được",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-4",
+    "title": "Tính khẩu phần gạo theo bữa",
+    "topic": 7,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cốc đong và số người ăn",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-5",
+    "title": "So sánh giá thực phẩm theo kg",
+    "topic": 7,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giá và khối lượng tịnh",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-6",
+    "title": "Kiểm kê thực phẩm cho một tuần",
+    "topic": 7,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Danh sách nhu cầu và hàng tồn",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-7",
+    "title": "Tách dụng cụ sống và chín",
+    "topic": 7,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Hai bộ thớt và dụng cụ riêng",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-8",
+    "title": "Lập danh sách món không cần tủ lạnh",
+    "topic": 7,
+    "phase": 2,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Danh sách thực phẩm bảo quản ở nhiệt độ phòng",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-9",
+    "title": "Nhận biết hộp thực phẩm hỏng",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Quan sát bên ngoài bao bì",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-10",
+    "title": "Chia thực phẩm theo bữa",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hộp phù hợp và số khẩu phần",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-11",
+    "title": "Đọc nhãn bảo quản sau mở gói",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bao bì có hướng dẫn",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-12",
+    "title": "Theo dõi hao hụt trong bếp",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Sổ ghi lượng bỏ đi",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-13",
+    "title": "Chọn rau theo mùa",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lịch mùa vụ địa phương",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-14",
+    "title": "Ghi chi phí đạm mỗi bữa",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giá thực phẩm và số phần ăn",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-15",
+    "title": "Tính số ngày còn đủ lương thực",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Lượng dự trữ và mức dùng một ngày",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-16",
+    "title": "Ước lượng đậu khô theo bữa",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đậu khô và cân",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-17",
+    "title": "Chọn hộp đựng thực phẩm khô",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thông tin chất liệu hộp",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-18",
+    "title": "Vệ sinh kệ bếp",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Kệ trống và vật tư vệ sinh",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-19",
+    "title": "Chắn côn trùng cho mâm cơm",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lồng bàn hoặc lưới sạch",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-20",
+    "title": "Theo dõi nhiệt độ tủ lạnh",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Nhiệt kế tủ lạnh",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-21",
+    "title": "Xử lý thực phẩm khi mất điện",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Nhiệt kế và thời điểm mất điện",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-22",
+    "title": "Rã đông an toàn",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Hướng dẫn bảo quản theo thực phẩm",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-23",
+    "title": "Kiểm tra dấu hiệu mốc ở hạt",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Hạt có nguồn gốc rõ và ánh sáng",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-24",
+    "title": "Bố trí nơi cất hành khô",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Chỗ thoáng, giỏ khô",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-25",
+    "title": "Sắp củ quả tránh dập",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khay đựng và rau củ nguyên vẹn",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-26",
+    "title": "Lập lịch sử dụng rau sau thu hoạch",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lịch thu hoạch và thực đơn",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-27",
+    "title": "Làm giá phơi dụng cụ ăn uống",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Khay thoát nước và giá",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-28",
+    "title": "Làm sạch bình nước cá nhân",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bình, bàn chải, nước sạch",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-29",
+    "title": "Đọc bảng dinh dưỡng",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nhãn thực phẩm đóng gói",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-30",
+    "title": "Chọn thực phẩm dự phòng khi sơ tán",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Số người và nhu cầu ăn riêng",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-31",
+    "title": "Lên danh sách mua chung",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nhóm hộ và danh sách mua",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t8-32",
+    "title": "Đổi nông sản dư theo nhu cầu",
+    "topic": 7,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nông sản dư và người trao đổi",
+    "need": "Gia đình cần bảo quản, dự trữ và sử dụng thực phẩm an toàn."
+  },
+  {
+    "id": "t9-1",
+    "title": "Vá lưới chống muỗi",
+    "topic": 8,
+    "phase": 1,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Lưới vá và chỉ",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-2",
+    "title": "Khâu lại cúc áo",
+    "topic": 8,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cúc, kim và chỉ",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-3",
+    "title": "Vá quần ở đầu gối",
+    "topic": 8,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Miếng vải, kim chỉ",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-4",
+    "title": "Làm dây buộc từ vải cũ",
+    "topic": 8,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Áo cũ và kéo",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-5",
+    "title": "Đo kích thước ốc vít",
+    "topic": 8,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ốc mẫu và thước",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-6",
+    "title": "Siết lại bản lề cửa",
+    "topic": 8,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tua vít phù hợp",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-7",
+    "title": "Làm túi đựng đồ từ áo cũ",
+    "topic": 8,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải áo và bộ may",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-8",
+    "title": "Phân loại gỗ thừa để tái sử dụng",
+    "topic": 8,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Gỗ biết rõ lịch sử sử dụng",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-9",
+    "title": "Kiểm tra cán cuốc bị lỏng",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cuốc chưa sử dụng, ánh sáng",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-10",
+    "title": "Cất dụng cụ tránh gỉ",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giẻ lau và nơi khô",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-11",
+    "title": "Làm hộp chia ngăn bằng bìa",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bìa cứng và thước",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-12",
+    "title": "Đánh dấu đường cắt thẳng",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bút chì và thước thẳng",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-13",
+    "title": "Kiểm tra góc vuông",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thước vuông",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-14",
+    "title": "Chọn giấy nhám",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bề mặt cần làm nhẵn",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-15",
+    "title": "Làm nhẵn cạnh gỗ",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Gỗ sạch, giấy nhám và bảo hộ",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-16",
+    "title": "Buộc hai thanh tre chéo",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai thanh tre và dây",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-17",
+    "title": "Làm móc treo nhẹ",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Móc chịu tải phù hợp",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-18",
+    "title": "Đan tấm lót bằng vải",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải sạch cắt dải",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-19",
+    "title": "Khâu đường may bị bung",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kim, chỉ và đường may bị bung",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-20",
+    "title": "Luồn lại dây rút",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây rút và kim băng",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-21",
+    "title": "Thay dây giày bị đứt",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây mới vừa lỗ giày",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-22",
+    "title": "Bọc tay cầm bằng vải",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải sạch và tay cầm",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-23",
+    "title": "Vá túi vải bị thủng",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Miếng vá, túi và chỉ",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-24",
+    "title": "Làm chổi từ cành khô",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cành khô và dây",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-25",
+    "title": "Lắp đầu tưới vào bình",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bình tưới và đầu tương thích",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-26",
+    "title": "Thay vòng đệm vòi nước",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Vòi đã khóa nước, vòng đệm phù hợp",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-27",
+    "title": "Kiểm tra vòi xịt rò nước",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Vòi xịt có thể khóa nước",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-28",
+    "title": "Dán nhãn hộp phụ tùng",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hộp và bút đánh dấu",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-29",
+    "title": "Chọn cờ lê vừa đai ốc",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đai ốc và bộ cờ lê",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-30",
+    "title": "Kiểm tra áp suất lốp xe đạp",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đồng hồ áp suất và nhãn lốp",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-31",
+    "title": "Tìm lỗ thủng săm xe đạp",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Săm đã tháo và chậu nước",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-32",
+    "title": "Vá săm xe đạp",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bộ vá xe phù hợp",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-33",
+    "title": "Tra dầu xích xe đạp",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dầu xích xe đạp và giẻ",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-34",
+    "title": "So chi phí sửa và mua mới",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Báo giá sửa, giá mua và tuổi thọ",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-35",
+    "title": "Lập sổ mượn dụng cụ",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Danh sách dụng cụ dùng chung",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t9-36",
+    "title": "Tái dùng gạch nguyên làm viền luống",
+    "topic": 8,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Gạch nguyên và luống đất",
+    "need": "Gia đình cần tự sửa chữa vật dụng đơn giản và dùng lại vật liệu."
+  },
+  {
+    "id": "t10-1",
+    "title": "Lưu bản đồ để dùng khi mất sóng",
+    "topic": 9,
+    "phase": 1,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Điện thoại có mạng và dung lượng trống",
+    "need": "Gia đình cần tìm đường và liên lạc khi đi lại."
+  },
+  {
+    "id": "t10-2",
+    "title": "Đánh dấu đường tới trạm y tế",
+    "topic": 9,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản đồ và địa chỉ đã xác minh",
+    "need": "Gia đình cần tìm đường và liên lạc khi đi lại."
+  },
+  {
+    "id": "t10-3",
+    "title": "Đọc tỉ lệ bản đồ",
+    "topic": 9,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản đồ có thước tỉ lệ",
+    "need": "Gia đình cần tìm đường và liên lạc khi đi lại."
+  },
+  {
+    "id": "t10-4",
+    "title": "Định hướng bản đồ bằng la bàn",
+    "topic": 9,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản đồ giấy và la bàn",
+    "need": "Gia đình cần tìm đường và liên lạc khi đi lại."
+  },
+  {
+    "id": "t10-5",
+    "title": "Ghi tọa độ điểm hẹn",
+    "topic": 9,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Điện thoại có định vị",
+    "need": "Gia đình cần tìm đường và liên lạc khi đi lại."
+  },
+  {
+    "id": "t10-6",
+    "title": "Ước lượng quãng đường đi bộ",
+    "topic": 9,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản đồ và tốc độ đi bộ cá nhân",
+    "need": "Gia đình cần tìm đường và liên lạc khi đi lại."
+  },
+  {
+    "id": "t10-7",
+    "title": "Lập lịch báo tin khi đi xa",
+    "topic": 9,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Người nhận tin và lịch trình",
+    "need": "Gia đình cần tìm đường và liên lạc khi đi lại."
+  },
+  {
+    "id": "t10-8",
+    "title": "Nhận diện mốc quay về",
+    "topic": 9,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lộ trình quen thuộc, mốc cố định",
+    "need": "Gia đình cần tìm đường và liên lạc khi đi lại."
+  },
+  {
+    "id": "t11-1",
+    "title": "Bảo vệ giấy tờ khi sơ tán",
+    "topic": 10,
+    "phase": 1,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi chống nước và bản sao giấy tờ",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-2",
+    "title": "Chọn điểm hẹn gia đình",
+    "topic": 10,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản đồ khu vực và phương án địa phương",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-3",
+    "title": "Đóng gói túi đồ khẩn cấp",
+    "topic": 10,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi gọn và danh sách đồ cần thiết",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-4",
+    "title": "Đọc bản tin mưa lớn",
+    "topic": 10,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản tin khí tượng chính thức",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-5",
+    "title": "Theo dõi cảnh báo sạt lở",
+    "topic": 10,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Thông tin phòng chống thiên tai địa phương",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-6",
+    "title": "Lập đường tránh vùng ngập",
+    "topic": 10,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "review",
+    "requires": "Đường sơ tán được địa phương xác nhận",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-7",
+    "title": "Chuẩn bị đồ cho người già khi sơ tán",
+    "topic": 10,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Danh sách nhu cầu cá nhân",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-8",
+    "title": "Giữ liên lạc khi điện thoại hết pin",
+    "topic": 10,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "review",
+    "requires": "Số liên hệ giấy và điểm hẹn",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-9",
+    "title": "Kiểm tra sân trước mùa bão",
+    "topic": 10,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Sân nhà trước thời điểm có gió mạnh",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-10",
+    "title": "Sắp đồ đạc tránh nước dâng",
+    "topic": 10,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kệ chắc, thời gian chuẩn bị an toàn",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-11",
+    "title": "Ghi lại thiệt hại sau thiên tai",
+    "topic": 10,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khu vực đã được xác nhận an toàn",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t11-12",
+    "title": "Lập lịch kiểm tra đồ dự phòng",
+    "topic": 10,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Danh mục vật tư và lịch nhắc",
+    "need": "Gia đình cần chuẩn bị sơ tán và ứng phó thiên tai."
+  },
+  {
+    "id": "t12-1",
+    "title": "Xếp balô để mang đỡ mỏi",
+    "topic": 11,
+    "phase": 1,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ba lô và đồ mang theo",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-2",
+    "title": "Phân công việc theo sức",
+    "topic": 11,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Danh sách việc và khả năng từng người",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-3",
+    "title": "Lập ngân sách sinh hoạt tối thiểu",
+    "topic": 11,
+    "phase": 2,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sổ thu chi và khoản bắt buộc",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-4",
+    "title": "Ghi thời gian làm việc nhà",
+    "topic": 11,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đồng hồ và danh sách việc",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-5",
+    "title": "Luân phiên việc nặng và nhẹ",
+    "topic": 11,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lịch sinh hoạt gia đình",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-6",
+    "title": "Chia nhỏ đồ cần vận chuyển",
+    "topic": 11,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi nhỏ và vật cần chuyển",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-7",
+    "title": "Tổ chức góc đồ dùng chung",
+    "topic": 11,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kệ hoặc hộp phân loại",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-8",
+    "title": "Lên lịch chăm người phụ thuộc",
+    "topic": 11,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lịch chăm sóc và người hỗ trợ",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-9",
+    "title": "Lập danh sách hàng xóm có thể hỗ trợ",
+    "topic": 11,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Người liên hệ đồng ý hỗ trợ",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-10",
+    "title": "Đổi công theo mùa",
+    "topic": 11,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lịch mùa và thỏa thuận đổi công",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-11",
+    "title": "Theo dõi chi phí phát sinh",
+    "topic": 11,
+    "phase": 3,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hóa đơn, sổ chi",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "t12-12",
+    "title": "Họp gia đình sau một tuần thử sống tiết kiệm",
+    "topic": 11,
+    "phase": 3,
+    "contexts": [
+      0,
+      1
+    ],
+    "risk": "screen",
+    "requires": "Nhật ký một tuần và thời gian họp",
+    "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  }
+]

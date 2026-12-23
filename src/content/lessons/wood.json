@@ -1,0 +1,83 @@
+{
+  "slug": "xep-cui",
+  "without": ["điện", "nước máy", "dụng cụ chạy điện"],
+  "key": "t2-1",
+  "status": "published",
+  "keywords": ["gỗ", "mưa", "ẩm", "phơi", "chất đốt"],
+  "needs": ["Củi chẻ", "Giá kê", "Mái che"],
+  "alternative": "Tận dụng giá gỗ chắc còn lành nếu có. Kiểm tra độ vững trước khi xếp.",
+  "limit": "Không dựa củi vào tường nhà. Không dùng khúc tròn dễ lăn làm chân kê.",
+  "why": "Giá kê cách đất ẩm. Mái chặn mưa, còn các mặt bên để hở cho hơi ẩm thoát ra. Củi khô mặt ngoài vẫn có thể ẩm bên trong.",
+  "source": "https://www.epa.gov/sites/default/files/documents/wetwoodwastebrochure.pdf#page=2",
+  "publisher": "US EPA · Wet Wood is a Waste · trang 2",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn ba khoảng hở",
+      "body": "Để hở dưới đáy, hai bên và giữa củi với mái che.",
+      "alt": "Củi trên giá có chân, hai bên thoáng và mái cao hơn chồng củi.",
+      "image": "/wood/1.svg"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn chỗ khô thoáng",
+      "body": "Tìm nền phẳng ngoài trời, có nắng, xa nhà và không đọng nước.",
+      "alt": "Vùng đất trống được khoanh trên nền khô.",
+      "image": "/wood/2.svg"
+    },
+    {
+      "id": "step-3",
+      "title": "Kê cao khỏi đất",
+      "body": "Dùng giá vững có hai thanh đỡ song song. Thử độ chắc trước khi đặt củi.",
+      "alt": "Hai thanh đỡ trên chân kê nhấc khỏi đất.",
+      "warning": "Không dùng khúc tròn dễ lăn làm chân kê.",
+      "image": "/wood/3.svg"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt lớp đầu tiên",
+      "body": "Đặt ngang từng thanh củi qua cả hai thanh đỡ, mặt chẻ phẳng úp xuống.",
+      "alt": "Mặt phẳng của các thanh củi nằm ngang trên hai thanh đỡ.",
+      "image": "/wood/4.svg"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ một hàng thoáng",
+      "body": "Xếp thấp, chừa khe nhỏ cho gió lùa. Dừng nếu chồng củi bắt đầu nghiêng.",
+      "alt": "Những luồng gió đi qua một hàng củi có khe hở.",
+      "image": "/wood/5.svg"
+    },
+    {
+      "id": "step-6",
+      "title": "Chỉ che phía trên",
+      "body": "Để mái chắn mưa cao hơn lớp củi trên cùng. Giữ các mặt bên thoáng.",
+      "alt": "Mưa rơi xuống mái, khoảng trống tách mái và củi.",
+      "image": "/wood/6.svg"
+    },
+    {
+      "id": "step-7",
+      "title": "Kiểm tra sau mưa",
+      "body": "Nhìn lại đáy và hai bên. Nếu nước đọng hoặc bạt trùm kín, hãy chỉnh lại.",
+      "alt": "So sánh chồng củi bị trùm kín với chồng củi kê cao thoáng bên.",
+      "image": "/wood/7.svg"
+    }
+  ],
+  "quiz": {
+    "question": "Cách che nào giúp hơi ẩm thoát ra?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Mái cao, hai bên thoáng",
+        "image": "/wood/open.svg"
+      },
+      {
+        "id": "b",
+        "alt": "Bạt phủ kín cả hai bên",
+        "image": "/wood/closed.svg"
+      }
+    ],
+    "answer": "a",
+    "reason": "Mái cao ngăn mưa từ trên, còn hai bên để hở giúp không khí lưu thông."
+  }
+}
