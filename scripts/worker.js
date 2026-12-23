@@ -37,7 +37,8 @@ self.addEventListener("fetch", (event) => {
       const lookup = async (id) => {
         if (!id) return;
         const bundle = await libraryEntry(id).catch(() => null);
-        const blob = bundle?.files?.[key];
+        if (bundle?.version !== VERSION) return;
+        const blob = bundle.files?.[key];
         if (blob)
           return new Response(blob, { headers: { "Content-Type": blob.type } });
       };

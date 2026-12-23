@@ -6,7 +6,7 @@
   "needs": ["Vải vụn", "Kéo"],
   "without": ["điện", "Internet"],
   "alternative": "Thử mẫu nhỏ bằng các dải giấy cũ.",
-  "limit": "Tấm vải tái dùng chỉ lót vật nguội và khô.",
+  "limit": "Vải hút nước và dễ xô nếu mép lỏng. Không dùng để nhấc nồi nóng. Nhờ người lớn cắt vải.",
   "why": "Đảo thứ tự giúp hai hàng khóa nhau.",
   "source": "https://hirshhorn.si.edu/explore/make-a-cardboard-loom/",
   "publisher": "hirshhorn.si.edu",
@@ -15,10 +15,9 @@
     {
       "id": "step-1",
       "title": "Vải cũ",
-      "body": "Chọn vải sạch không mục. Trải phẳng lên bàn.",
+      "body": "Trải phẳng vải sạch, bỏ phần đã mục.",
       "alt": "Vải cũ",
-      "image": "/lessons/t9-18/1.webp",
-      "warning": "Tấm vải tái dùng chỉ lót vật nguội và khô."
+      "image": "/lessons/t9-18/1.webp"
     },
     {
       "id": "step-2",
@@ -30,40 +29,26 @@
     {
       "id": "step-3",
       "title": "Sợi dọc",
-      "body": "Đặt các dải dọc sát nhau, giữ một đầu dưới quyển sách.",
+      "body": "Xếp các dải dọc sát nhau. Chặn một đầu bằng quyển sách.",
       "alt": "Sợi dọc",
       "image": "/lessons/t9-18/3.webp"
     },
     {
       "id": "step-4",
       "title": "Luồn ngang",
-      "body": "Luồn dải ngang trên một dải, dưới một dải. Hàng sau đảo thứ tự.",
+      "body": "Luồn dải ngang qua trên một dải, dưới một dải. Hàng kế bắt đầu từ dưới rồi lên trên.",
       "alt": "Luồn ngang",
       "image": "/lessons/t9-18/4.webp"
     },
     {
       "id": "step-5",
       "title": "Tấm lót",
-      "body": "Dồn các hàng sát nhau, buộc đôi các đuôi liền kề rồi giấu vào mép.",
+      "body": "Dồn các hàng cho khít. Buộc từng đôi đầu vải cạnh nhau, giấu đuôi vào mép.",
       "alt": "Tấm lót",
       "image": "/lessons/t9-18/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Sau hàng đầu, bạn đan hàng kế thế nào?",
-    "answer": "b",
-    "reason": "Đảo thứ tự giúp hai hàng khóa nhau.",
-    "options": [
-      {
-        "id": "a",
-        "image": "/lessons/t9-18/3.webp",
-        "alt": "Giữ nguyên các điểm nổi"
-      },
-      {
-        "id": "b",
-        "image": "/lessons/t9-18/4.webp",
-        "alt": "Đảo vị trí trên và dưới"
-      }
-    ]
-  }
+  "title": "Đan nong mốt bằng vải cũ",
+  "use": "Làm tấm lót giỏ, lót bàn hoặc miếng lót chậu cây.",
+  "benefit": "Đan xen giúp các dải giữ nhau mà không cần máy may."
 }

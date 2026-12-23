@@ -5,9 +5,9 @@
   "keywords": ["Bản đồ giấy", "Thước"],
   "needs": ["Bản đồ giấy", "Thước"],
   "without": ["điện", "Internet"],
-  "alternative": "Đặt mép giấy dọc tuyến, đánh dấu từng đoạn rồi so thanh tỉ lệ.",
-  "limit": "Bản in phóng to hoặc thu nhỏ cần dùng thanh tỉ lệ đã in cùng bản đồ.",
-  "why": "Mỗi centimet bằng 250 m. Bốn lần là 1 km.",
+  "alternative": "Đặt mép giấy dọc đường đi, đánh dấu từng đoạn rồi so với thanh đo trên bản đồ.",
+  "limit": "Bản đồ in lại có thể đổi cỡ. Khi đó hãy dùng thanh đo in trên bản đồ, không dùng con số tỉ lệ cũ.",
+  "why": "Ví dụ trên chỉ đúng với bản đồ có tỉ lệ 1 : 25 000.",
   "source": "https://www.library.illinois.edu/max/collections/maps-new/maps-topographic-maps-new/topographic-maps-interpretation/",
   "publisher": "library.illinois.edu",
   "reviewed": "2026-12-23",
@@ -15,55 +15,40 @@
     {
       "id": "step-1",
       "title": "Bản đồ",
-      "body": "Tìm tỉ lệ trên bản đồ gốc, ví dụ 1:25.000.",
+      "body": "Tìm dòng ghi tỉ lệ. Ví dụ 1 : 25 000 trên bản đồ gốc.",
       "alt": "Bản đồ",
-      "image": "/lessons/t10-3/1.webp",
-      "warning": "Bản in phóng to hoặc thu nhỏ cần dùng thanh tỉ lệ đã in cùng bản đồ."
+      "image": "/lessons/t10-3/1.webp"
     },
     {
       "id": "step-2",
       "title": "Tỉ lệ",
-      "body": "Đọc 1 cm trên giấy bằng 25.000 cm ngoài thực địa, tức 250 m.",
+      "body": "Một xăng-ti-mét trên giấy bằng 25 000 xăng-ti-mét ngoài đời, tức 250 mét.",
       "alt": "Tỉ lệ",
       "image": "/lessons/t10-3/2.webp"
     },
     {
       "id": "step-3",
       "title": "Thước đo",
-      "body": "Đo đoạn định đi. Đường cong thì chia đoạn ngắn rồi cộng.",
+      "body": "Đo đoạn cần đi. Nếu đường cong, chia thành đoạn ngắn rồi cộng lại.",
       "alt": "Thước đo",
       "image": "/lessons/t10-3/3.webp"
     },
     {
       "id": "step-4",
       "title": "Phép nhân",
-      "body": "Ví dụ đo được 4 cm. Nhân 4 với 250 m được 1.000 m.",
+      "body": "Ví dụ đo được 4 cm. Lấy 4 nhân 250 được 1 000 mét.",
       "alt": "Phép nhân",
       "image": "/lessons/t10-3/4.webp"
     },
     {
       "id": "step-5",
       "title": "Tuyến đường",
-      "body": "Ghi 1 km cạnh tuyến. Tính thêm đường vòng nếu có.",
+      "body": "Ghi lại 1 km. Đường vòng và dốc có thể khiến quãng đi thật dài hơn.",
       "alt": "Tuyến đường",
       "image": "/lessons/t10-3/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Với bản đồ gốc 1:25.000, đoạn 4 cm dài khoảng bao nhiêu?",
-    "answer": "a",
-    "reason": "Mỗi centimet bằng 250 m. Bốn lần là 1 km.",
-    "options": [
-      {
-        "id": "a",
-        "image": "/lessons/t10-3/4.webp",
-        "alt": "Một kilômét"
-      },
-      {
-        "id": "b",
-        "image": "/lessons/t10-3/2.webp",
-        "alt": "Chỉ 250 mét"
-      }
-    ]
-  }
+  "title": "Đổi độ dài trên bản đồ ra mét",
+  "use": "Ước lượng đường đi bộ, đo chiều dài con đường hoặc tính chiều rộng khu đất trên bản đồ.",
+  "benefit": "Có thể tính ngay bằng thước và phép nhân."
 }

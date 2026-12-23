@@ -5,9 +5,9 @@
   "keywords": ["Thu", "rau", "cải"],
   "needs": ["Luống cải đủ tuổi"],
   "without": ["điện lưới"],
-  "alternative": "Chỉ hái lá ngoài ở giống phù hợp thu nhiều lần.",
-  "limit": "Chỉ áp dụng với giống cải có thể hái lá nhiều đợt. Tuân thủ thời gian cách ly sau dùng thuốc.",
-  "why": "Chừa tâm sinh trưởng cho phép một số loại cải lá tiếp tục ra lá.",
+  "alternative": "Nếu không nhìn rõ ngọn, chỉ ngắt những lá ngoài cùng.",
+  "limit": "Không dùng với rau cần thu cả bắp. Nhờ người lớn dùng kéo và kiểm tra thời gian chờ sau phun thuốc.",
+  "why": "Các lá mới mọc ở giữa cây.",
   "source": "https://extension.usu.edu/vegetableguide/leafy-greens/harvest-storage",
   "publisher": "Utah State University Extension",
   "reviewed": "2026-12-23",
@@ -15,54 +15,40 @@
     {
       "id": "step-1",
       "title": "Chọn cây",
-      "body": "Chọn lá ngoài đủ lớn, cây khỏe và sạch.",
+      "body": "Chọn cây khỏe đã có nhiều lá lớn. Tìm cụm lá non ở giữa.",
       "alt": "Chọn cây",
       "image": "/lessons/t6-32/1.webp"
     },
     {
       "id": "step-2",
       "title": "Chuẩn bị kéo",
-      "body": "Dùng kéo sạch, sắc và rổ sạch.",
+      "body": "Dùng kéo sạch, tránh chạm vào lá non.",
       "alt": "Chuẩn bị kéo",
       "image": "/lessons/t6-32/2.webp"
     },
     {
       "id": "step-3",
       "title": "Cắt lá ngoài",
-      "body": "Cắt từng lá ngoài, giữ tâm cây và lá non.",
+      "body": "Cắt cuống vài lá lớn phía ngoài. Không cắt vào thân chính.",
       "alt": "Cắt lá ngoài",
       "image": "/lessons/t6-32/3.webp"
     },
     {
       "id": "step-4",
       "title": "Thu vừa đủ",
-      "body": "Chỉ hái lượng dùng; không làm dập phần còn lại.",
+      "body": "Để lại phần lớn lá và toàn bộ ngọn non.",
       "alt": "Thu vừa đủ",
       "image": "/lessons/t6-32/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Tưới và ghi",
-      "body": "Tưới nếu đất khô, ghi ngày để theo dõi đợt sau.",
-      "alt": "Tưới và ghi",
+      "title": "Chờ lá mới",
+      "body": "Tưới nếu đất khô. Chờ cây ra lá mới rồi hãy hái tiếp.",
+      "alt": "Chờ lá mới",
       "image": "/lessons/t6-32/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Muốn thu nhiều đợt, nên giữ phần nào?",
-    "answer": "b",
-    "reason": "Chừa tâm sinh trưởng cho phép một số loại cải lá tiếp tục ra lá.",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Toàn bộ gốc và tâm",
-        "image": "/lessons/t6-32/4.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Tâm cây và lá non",
-        "image": "/lessons/t6-32/2.webp"
-      }
-    ]
-  }
+  "title": "Hái lá ngoài để rau mọc tiếp",
+  "use": "Thu nhiều đợt từ cải xanh, cải xoăn hoặc xà lách lá rời.",
+  "benefit": "Giữ ngọn ở giữa giúp cây tiếp tục ra lá."
 }

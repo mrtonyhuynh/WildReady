@@ -5,9 +5,9 @@
   "keywords": ["phủ gốc", "lá khô sạch", "giữ ẩm đất", "thân cây"],
   "needs": ["Lá khô sạch, không bệnh", "Luống rau hoặc chậu"],
   "without": ["màng phủ", "máy móc"],
-  "alternative": "Có thể dùng rơm sạch hoặc vật liệu phủ phù hợp tại địa phương; luôn chừa khoảng trống quanh thân.",
-  "limit": "Không dùng lá có dấu bệnh, lẫn rác, phân tươi hoặc hóa chất. Không vun lớp phủ sát thân cây hay làm lớp quá dày khiến gốc bí.",
-  "why": "UMN Extension khuyến nghị loại cỏ dại trước, phủ lớp thích hợp và để khoảng trống quanh thân để hạn chế sâu bệnh; lớp phủ giúp giữ ẩm đất.",
+  "alternative": "Nếu thấy lá bết lại, xới nhẹ cho tơi hoặc bớt lá đi.",
+  "limit": "Lá dày dễ bết và làm ẩm sát thân. Không dùng lá bệnh hoặc dính hóa chất.",
+  "why": "Lá ướt dính thành mảng sẽ chặn nước.",
   "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
   "publisher": "University of Minnesota Extension · Mulching for soil and garden health",
   "reviewed": "2026-12-23",
@@ -55,21 +55,7 @@
       "image": "/lessons/t6-5/6.webp"
     }
   ],
-  "quiz": {
-    "question": "Lớp phủ nào đặt đúng quanh cây?",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Lá khô phủ mặt đất nhưng chừa vòng trống quanh thân",
-        "image": "/lessons/t6-5/a.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Lá phủ dày ép sát thân cây",
-        "image": "/lessons/t6-5/b.webp"
-      }
-    ],
-    "answer": "a",
-    "reason": "Chừa khoảng thoáng quanh thân để giảm nguy cơ ẩm bí và sâu bệnh."
-  }
+  "title": "Phủ gốc giữ ẩm bằng lá khô",
+  "use": "Giữ ẩm cho chậu cây, luống rau và đất quanh cây ăn quả.",
+  "benefit": "Lá che mặt đất, giúp nước bay hơi chậm và cỏ khó mọc."
 }

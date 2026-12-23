@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { readdir, readFile, writeFile } from "node:fs/promises";
+import { readdir, readFile, writeFile, unlink } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -19,6 +19,17 @@ async function filesUnder(dir, relative = "") {
   return result;
 }
 
+// Only ship images that appear in the current guide, including its covers.
+const keep = new Set();
+const pages = await filesUnder(dist);
+for (const page of pages.filter((p) => p.endsWith(".html"))) {
+  const html = await readFile(path.join(dist, page.slice(1)), "utf8");
+  for (const [, url] of html.matchAll(/src="(\/(?:lessons|covers)\/[^"]+)"/g))
+    keep.add(url);
+}
+for (const url of pages)
+  if (/^\/(lessons|covers)\//.test(url) && !keep.has(url))
+    await unlink(path.join(dist, url.slice(1)));
 const files = await filesUnder(dist);
 const available = new Set(files);
 const pagePath = (route) =>
@@ -76,16 +87,7 @@ try {
     const builtPage = pagePath(route);
     if (!available.has(builtPage)) continue;
     const assets = new Set([route]);
-    const visit = (value) => {
-      if (typeof value === "string") {
-        const local = resolveLocal(value);
-        if (local && available.has(local) && !core.has(local))
-          assets.add(canonicalPath(local));
-      } else if (Array.isArray(value)) value.forEach(visit);
-      else if (value && typeof value === "object")
-        Object.values(value).forEach(visit);
-    };
-    visit(lesson);
+
     const markup = await readFile(path.join(dist, builtPage.slice(1)), "utf8");
     for (const match of markup.matchAll(/(?:src|href)=["']([^"']+)["']/g)) {
       const local = resolveLocal(match[1]);

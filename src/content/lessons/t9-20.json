@@ -6,7 +6,7 @@
   "needs": ["Dây rút", "Kim băng"],
   "without": ["điện", "Internet"],
   "alternative": "Dùng dụng cụ luồn dây đầu tù nếu có.",
-  "limit": "Chỉ áp dụng cho cạp quần người lớn. Dừng nếu chốt kim bật mở.",
+  "limit": "Kim có thể bật mở hoặc mắc chỉ. Nhờ người lớn thao tác, không dùng cho cổ áo trẻ nhỏ.",
   "why": "Đầu tròn giúp kim trượt qua đường luồn.",
   "source": "https://www.ifixit.com/Guide/How%2Bto%2BShorten%2Bthe%2BDrawstring%2Bon%2BBJJ%2BGi%2BPants/174740",
   "publisher": "ifixit.com",
@@ -15,55 +15,40 @@
     {
       "id": "step-1",
       "title": "Cạp quần",
-      "body": "Kiểm tra đường luồn ở cạp quần có bị may chặn không.",
+      "body": "Xem đường hầm trong cạp quần có thông không. Chọn kim băng nhỏ hơn lỗ luồn dây.",
       "alt": "Cạp quần",
-      "image": "/lessons/t9-20/1.webp",
-      "warning": "Chỉ áp dụng cho cạp quần người lớn. Dừng nếu chốt kim bật mở."
+      "image": "/lessons/t9-20/1.webp"
     },
     {
       "id": "step-2",
       "title": "Kim băng",
-      "body": "Ghim một đầu dây bằng kim băng nhỏ, đóng kín chốt.",
+      "body": "Ghim vào đầu dây rồi đóng kín chốt. Giữ đầu dây còn lại bên ngoài.",
       "alt": "Kim băng",
       "image": "/lessons/t9-20/2.webp"
     },
     {
       "id": "step-3",
       "title": "Lỗ luồn",
-      "body": "Đưa đầu tròn vào lỗ. Giữ đuôi dây ngoài cạp.",
+      "body": "Đưa đầu tròn của kim vào lỗ. Dồn một đoạn vải lên thân kim.",
       "alt": "Lỗ luồn",
       "image": "/lessons/t9-20/3.webp"
     },
     {
       "id": "step-4",
       "title": "Dồn vải",
-      "body": "Dồn vải lên kim, giữ đầu kim rồi vuốt vải ngược lại. Lặp từng đoạn.",
+      "body": "Giữ đầu kim qua lớp vải rồi vuốt phần vải nhăn ra sau. Lặp lại đến lỗ bên kia.",
       "alt": "Dồn vải",
       "image": "/lessons/t9-20/4.webp"
     },
     {
       "id": "step-5",
       "title": "Hai đầu dây",
-      "body": "Kéo kim ra lỗ kia, tháo kim, cân hai đầu rồi thắt nút chặn.",
+      "body": "Kéo kim ra, tháo và cất kim. Chỉnh hai đầu dây bằng nhau rồi thắt nút chặn.",
       "alt": "Hai đầu dây",
       "image": "/lessons/t9-20/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Làm sao để đầu dây không mắc vào vải?",
-    "answer": "a",
-    "reason": "Đầu tròn giúp kim trượt qua đường luồn.",
-    "options": [
-      {
-        "id": "a",
-        "image": "/lessons/t9-20/2.webp",
-        "alt": "Đóng kín kim băng"
-      },
-      {
-        "id": "b",
-        "image": "/lessons/t9-20/3.webp",
-        "alt": "Đẩy đầu nhọn đang mở vào cạp"
-      }
-    ]
-  }
+  "title": "Luồn dây qua đường may bằng kim băng",
+  "use": "Thay dây rút cho quần, túi hoặc bao vải.",
+  "benefit": "Đầu kim cứng giúp đẩy dây mềm qua đường hầm trong vải."
 }

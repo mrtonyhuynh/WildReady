@@ -5,9 +5,9 @@
   "keywords": ["Thử", "độ", "nảy"],
   "needs": ["Hạt giống", "khăn ẩm"],
   "without": ["điện lưới"],
-  "alternative": "Thử 10 hạt, nếu 8 hạt nảy thì mẫu đạt 80%.",
-  "limit": "Mẫu nhỏ chỉ để ước lượng. Không ăn hạt thử hoặc hạt đã xử lý.",
-  "why": "Đếm mẫu giúp ước lượng khả năng nảy của cả gói.",
+  "alternative": "Nếu có nhiều hạt, thử thêm một nhóm để so sánh.",
+  "limit": "Mười hạt chỉ cho kết quả gần đúng. Không ăn hạt thử. Nhờ người lớn xử lý hạt có phủ thuốc.",
+  "why": "Mỗi hạt trong mẫu 10 hạt tương ứng với 10%.",
   "source": "https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden",
   "publisher": "Utah State University Extension",
   "reviewed": "2026-12-23",
@@ -15,54 +15,40 @@
     {
       "id": "step-1",
       "title": "Lấy mẫu",
-      "body": "Đếm 10 hạt từ cùng một gói để thử đơn giản.",
+      "body": "Lấy ngẫu nhiên 10 hạt cùng loại từ một gói.",
       "alt": "Lấy mẫu",
       "image": "/lessons/t6-10/1.webp"
     },
     {
       "id": "step-2",
       "title": "Làm ẩm khăn",
-      "body": "Làm ẩm khăn giấy rồi vắt để khăn ẩm, không nhỏ nước.",
+      "body": "Làm ướt khăn giấy sạch rồi vắt để khăn không nhỏ nước.",
       "alt": "Làm ẩm khăn",
       "image": "/lessons/t6-10/2.webp"
     },
     {
       "id": "step-3",
       "title": "Xếp hạt",
-      "body": "Đặt hạt cách nhau, gấp khăn và để trong túi thoáng.",
+      "body": "Xếp hạt cách nhau. Gấp khăn lại, đặt vào hộp để khăn chậm khô.",
       "alt": "Xếp hạt",
       "image": "/lessons/t6-10/3.webp"
     },
     {
       "id": "step-4",
       "title": "Theo dõi",
-      "body": "Đặt nơi ấm phù hợp; kiểm tra hằng ngày và giữ ẩm vừa.",
+      "body": "Để đúng nhiệt độ ghi trên gói. Kiểm tra mỗi ngày, thêm chút nước nếu khăn khô.",
       "alt": "Theo dõi",
       "image": "/lessons/t6-10/4.webp"
     },
     {
       "id": "step-5",
       "title": "Đếm nảy mầm",
-      "body": "Đếm hạt nảy sau thời gian trên gói; ghi số để quyết định gieo.",
+      "body": "Chờ đủ số ngày ghi trên gói rồi đếm. Nếu 8 trên 10 hạt nhú rễ thì khoảng 80% hạt thử đã nảy mầm.",
       "alt": "Đếm nảy mầm",
       "image": "/lessons/t6-10/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Vật liệu nào giữ hạt ẩm khi thử?",
-    "answer": "a",
-    "reason": "Đếm mẫu giúp ước lượng khả năng nảy của cả gói.",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Khăn giấy ẩm vừa",
-        "image": "/lessons/t6-10/2.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Khăn giấy khô cong",
-        "image": "/lessons/t6-10/4.webp"
-      }
-    ]
-  }
+  "title": "Thử sức nảy mầm bằng khăn ẩm",
+  "use": "Kiểm tra hạt rau, đậu hoặc hoa còn dư từ vụ trước.",
+  "benefit": "Chỉ cần vài hạt để biết có nên gieo cả gói."
 }

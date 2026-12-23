@@ -5,9 +5,9 @@
   "keywords": ["Bản đồ", "La bàn có chỉnh độ lệch"],
   "needs": ["Bản đồ", "La bàn có chỉnh độ lệch"],
   "without": ["điện", "Internet"],
-  "alternative": "Nếu chưa biết chỉnh độ lệch, tập cùng người có kinh nghiệm ở nơi quen thuộc.",
-  "limit": "Chỉ dùng với la bàn đã chỉnh độ lệch và bản đồ có hướng bắc thật rõ. Không nhầm bắc lưới với bắc thật.",
-  "why": "Giữ hai vật cùng hướng giúp bản đồ xoay theo hướng tham chiếu.",
+  "alternative": "Đưa chúng ra xa rồi kiểm tra lại hướng kim.",
+  "limit": "Cần người biết dùng la bàn chỉnh sẵn độ lệch giữa hướng kim và hướng bắc trên bản đồ. Tập ở nơi quen cùng người lớn.",
+  "why": "Chìa khóa và điện thoại gần la bàn có thể làm kim chỉ sai.",
   "source": "https://www.rei.com/learn/expert-advice/navigation-basics.html",
   "publisher": "rei.com",
   "reviewed": "2026-12-23",
@@ -15,55 +15,40 @@
     {
       "id": "step-1",
       "title": "Mặt phẳng",
-      "body": "Trải bản đồ phẳng, xa xe, điện thoại và vật kim loại lớn.",
+      "body": "Trải bản đồ phẳng, xa ô tô, điện thoại và đồ sắt lớn.",
       "alt": "Mặt phẳng",
-      "image": "/lessons/t10-4/1.webp",
-      "warning": "Chỉ dùng với la bàn đã chỉnh độ lệch và bản đồ có hướng bắc thật rõ. Không nhầm bắc lưới với bắc thật."
+      "image": "/lessons/t10-4/1.webp"
     },
     {
       "id": "step-2",
       "title": "Hướng bắc",
-      "body": "Xác định hướng bắc thật của bản đồ. Tra độ lệch từ hiện tại tại nơi đi.",
+      "body": "Tìm mũi tên chỉ hướng bắc thật trên bản đồ. Đừng tự đoán phía trên giấy là bắc.",
       "alt": "Hướng bắc",
       "image": "/lessons/t10-4/2.webp"
     },
     {
       "id": "step-3",
       "title": "Đặt đế",
-      "body": "Chỉnh độ lệch theo hướng dẫn la bàn, đặt góc phương vị 0° và cạnh đế song song đường bắc thật.",
+      "body": "Dùng la bàn đã chỉnh cho nơi này. Đặt số 0 ở vạch đọc. Cho cạnh dài nằm dọc hướng bắc, đầu mũi tên đi đường chỉ về bắc bản đồ.",
       "alt": "Đặt đế",
       "image": "/lessons/t10-4/3.webp"
     },
     {
       "id": "step-4",
       "title": "Xoay bản đồ",
-      "body": "Giữ la bàn sát bản đồ, xoay cả hai đến khi đầu kim bắc trùng mũi tên định hướng.",
+      "body": "Giữ la bàn trên giấy. Xoay cả hai đến khi đầu kim bắc trùng mũi tên bắc trong vòng tròn.",
       "alt": "Xoay bản đồ",
       "image": "/lessons/t10-4/4.webp"
     },
     {
       "id": "step-5",
       "title": "Mốc thực địa",
-      "body": "Đối chiếu hai mốc dễ thấy. Nếu không khớp, dừng và kiểm tra lại.",
+      "body": "So hai mốc như cầu và ngã rẽ với cảnh thật. Nếu không khớp, dừng và nhờ kiểm tra lại.",
       "alt": "Mốc thực địa",
       "image": "/lessons/t10-4/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Sau khi đặt đúng la bàn, cần xoay gì?",
-    "answer": "b",
-    "reason": "Giữ hai vật cùng hướng giúp bản đồ xoay theo hướng tham chiếu.",
-    "options": [
-      {
-        "id": "a",
-        "image": "/lessons/t10-4/3.webp",
-        "alt": "Chỉ xoay đế la bàn"
-      },
-      {
-        "id": "b",
-        "image": "/lessons/t10-4/4.webp",
-        "alt": "Xoay cả bản đồ và la bàn"
-      }
-    ]
-  }
+  "title": "Xoay bản đồ theo la bàn",
+  "use": "Ghép hướng trên bản đồ với đường đi, ngã ba và dòng suối trước mặt.",
+  "benefit": "Biết lối nào trên giấy nằm bên trái hoặc bên phải ngoài đời."
 }

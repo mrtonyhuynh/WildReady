@@ -6,7 +6,7 @@
   "keywords": ["gỗ", "mưa", "ẩm", "phơi", "chất đốt"],
   "needs": ["Củi chẻ", "Giá kê", "Mái che"],
   "alternative": "Tận dụng giá gỗ chắc còn lành nếu có. Kiểm tra độ vững trước khi xếp.",
-  "limit": "Không dựa củi vào tường nhà. Không dùng khúc tròn dễ lăn làm chân kê.",
+  "limit": "Cần chỗ thoáng, xa nhà và nguồn lửa. Người lớn xếp đống thấp, chắc, không để trẻ leo lên.",
   "why": "Giá kê cách đất ẩm. Mái chặn mưa, còn các mặt bên để hở cho hơi ẩm thoát ra. Củi khô mặt ngoài vẫn có thể ẩm bên trong.",
   "source": "https://www.epa.gov/sites/default/files/documents/wetwoodwastebrochure.pdf#page=2",
   "publisher": "US EPA · Wet Wood is a Waste · trang 2",
@@ -31,7 +31,6 @@
       "title": "Kê cao khỏi đất",
       "body": "Dùng giá vững có hai thanh đỡ song song. Thử độ chắc trước khi đặt củi.",
       "alt": "Hai thanh đỡ trên chân kê nhấc khỏi đất.",
-      "warning": "Không dùng khúc tròn dễ lăn làm chân kê.",
       "image": "/lessons/xep-cui/3.webp"
     },
     {
@@ -63,21 +62,7 @@
       "image": "/lessons/xep-cui/7.webp"
     }
   ],
-  "quiz": {
-    "question": "Cách che nào giúp hơi ẩm thoát ra?",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Mái cao, hai bên thoáng",
-        "image": "/lessons/xep-cui/a.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Bạt phủ kín cả hai bên",
-        "image": "/lessons/xep-cui/b.webp"
-      }
-    ],
-    "answer": "a",
-    "reason": "Mái cao ngăn mưa từ trên, còn hai bên để hở giúp không khí lưu thông."
-  }
+  "title": "Xếp củi khô bằng cách tạo khe thoáng",
+  "use": "Hong củi đã chẻ, cành khô và tre ngắn dưới mái che.",
+  "benefit": "Gió đi dưới đáy và qua hai bên giúp củi bớt ẩm mà không cần sấy."
 }

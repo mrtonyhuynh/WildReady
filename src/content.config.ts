@@ -38,6 +38,9 @@ export const collections = {
           .min(5)
           .max(15)
           .refine(unique),
+        title: str.optional(),
+        use: str.optional(),
+        benefit: str.optional(),
         quiz: z
           .object({
             question: str,
@@ -48,11 +51,12 @@ export const collections = {
             answer: str,
             reason: str,
           })
-          .refine((q) => q.options.some((x) => x.id === q.answer)),
+          .refine((q) => q.options.some((x) => x.id === q.answer))
+          .optional(),
       })
       .refine(
         (l) =>
-          [...l.steps, ...l.quiz.options].every(
+          [...l.steps, ...(l.quiz?.options ?? [])].every(
             (t) =>
               existsSync("public" + t.image) ||
               (l.status === "draft" && existsSync("src/review" + t.image)),

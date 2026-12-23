@@ -6,7 +6,7 @@
   "needs": ["Săm cao su", "Bộ vá có keo"],
   "without": ["điện", "Internet"],
   "alternative": "Thay săm đúng cỡ nếu bộ vá không phù hợp hoặc miếng vá không kín.",
-  "limit": "Dùng nơi thoáng, xa nguồn lửa. Không vá chân van, vết rách lớn hoặc săm không tương thích.",
+  "limit": "Không vá vết rách lớn hoặc sát chân van. Keo dễ cháy, để người lớn làm ở nơi thoáng, xa lửa.",
   "why": "Nước, bụi và thời gian chờ sai có thể làm miếng vá bong.",
   "source": "https://www.rei.com/learn/expert-advice/how-to-patch-a-bike-tube.html",
   "publisher": "rei.com",
@@ -15,55 +15,40 @@
     {
       "id": "step-1",
       "title": "Vị trí thủng",
-      "body": "Xác định lỗ nhỏ trên thân săm cao su thường. Xả hơi và lau khô.",
+      "body": "Tìm lỗ rồi khoanh rộng hơn miếng vá để khi bôi keo vẫn thấy dấu.",
       "alt": "Vị trí thủng",
-      "image": "/lessons/t9-32/1.webp",
-      "warning": "Dùng nơi thoáng, xa nguồn lửa. Không vá chân van, vết rách lớn hoặc săm không tương thích."
+      "image": "/lessons/t9-32/1.webp"
     },
     {
       "id": "step-2",
       "title": "Chà nhẹ",
-      "body": "Dùng giấy nhám trong bộ vá chà nhẹ quanh lỗ, phủi bụi.",
+      "body": "Lau khô. Dùng giấy nhám trong bộ vá chà nhẹ quanh lỗ rồi phủi bụi.",
       "alt": "Chà nhẹ",
       "image": "/lessons/t9-32/2.webp"
     },
     {
       "id": "step-3",
       "title": "Lớp keo",
-      "body": "Trải keo mỏng rộng hơn miếng vá, chờ đúng chỉ dẫn của bộ vá.",
+      "body": "Trải lớp keo mỏng rộng hơn miếng vá. Chờ đúng thời gian ghi trên tuýp.",
       "alt": "Lớp keo",
       "image": "/lessons/t9-32/3.webp"
     },
     {
       "id": "step-4",
       "title": "Ép miếng vá",
-      "body": "Bóc lớp lót, đặt tâm miếng vá lên lỗ. Ép đều từ giữa ra mép.",
+      "body": "Đặt giữa miếng vá lên lỗ, ép từ giữa ra mép theo hướng dẫn của bộ vá.",
       "alt": "Ép miếng vá",
       "image": "/lessons/t9-32/4.webp"
     },
     {
       "id": "step-5",
       "title": "Thử kín",
-      "body": "Chờ đủ thời gian theo nhãn rồi bơm nhẹ thử kín. Tìm vật gây thủng ở lốp.",
+      "body": "Chờ đủ thời gian rồi bơm nhẹ để thử kín. Kiểm tra vật nhọn trong lốp trước khi lắp lại.",
       "alt": "Thử kín",
       "image": "/lessons/t9-32/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Khi nào mới ép miếng vá?",
-    "answer": "b",
-    "reason": "Nước, bụi và thời gian chờ sai có thể làm miếng vá bong.",
-    "options": [
-      {
-        "id": "a",
-        "image": "/lessons/t9-32/1.webp",
-        "alt": "Khi săm còn ướt"
-      },
-      {
-        "id": "b",
-        "image": "/lessons/t9-32/3.webp",
-        "alt": "Khi keo đạt trạng thái ghi trên nhãn"
-      }
-    ]
-  }
+  "title": "Vá săm xe đạp bằng miếng vá có keo",
+  "use": "Vá lỗ kim trên săm cao su của xe đạp hoặc xe đẩy dùng cùng loại săm.",
+  "benefit": "Miếng vá kín giúp dùng lại săm còn tốt."
 }

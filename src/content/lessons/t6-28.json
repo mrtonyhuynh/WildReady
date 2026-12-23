@@ -6,7 +6,7 @@
   "needs": ["Bụi sả khỏe và đất"],
   "without": ["điện lưới"],
   "alternative": "Giữ nguyên bụi nếu chưa có nhánh nào đủ rễ.",
-  "limit": "Lá sả có cạnh sắc. Đeo găng và không để lưỡi dụng cụ hướng vào tay.",
+  "limit": "Tách quá nhỏ dễ làm cây kiệt sức. Lá sả sắc, đeo găng và nhờ người lớn tách bụi.",
   "why": "Cụm có rễ và gốc khỏe có cơ hội hồi phục tốt hơn lá rời.",
   "source": "https://extension.usu.edu/yardandgarden/research/lemongrass-in-the-garden",
   "publisher": "Utah State University Extension",
@@ -48,21 +48,7 @@
       "image": "/lessons/t6-28/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Nên chọn cụm nào để trồng lại?",
-    "answer": "b",
-    "reason": "Cụm có rễ và gốc khỏe có cơ hội hồi phục tốt hơn lá rời.",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Lá rời không có rễ",
-        "image": "/lessons/t6-28/4.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Cụm khỏe có rễ riêng",
-        "image": "/lessons/t6-28/2.webp"
-      }
-    ]
-  }
+  "title": "Tách bụi sả để nhân cây",
+  "use": "Chia bụi sả, hẹ hoặc hành lá mọc thành cụm để trồng sang chậu khác.",
+  "benefit": "Mỗi phần đã có rễ nên có thể trồng ngay."
 }

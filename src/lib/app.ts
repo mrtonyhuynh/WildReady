@@ -6,9 +6,6 @@ const listen = (s: string, fn: () => void) =>
   $(s)?.addEventListener("click", fn);
 const key = "wildready-v1";
 type State = {
-  step: number;
-  seen: string[];
-  completed: boolean;
   favorite: boolean;
   updated: number;
 };
@@ -37,28 +34,16 @@ if ($("#learn")) {
   const latest = Object.entries(data)
     .filter(([id]) => Object.hasOwn(titles, id))
     .sort((a, b) => b[1].updated - a[1].updated)[0];
-  const featured = $("#learn").dataset.feature!;
-  if (data[featured])
-    $("#learn span").textContent = data[featured].completed
-      ? "Ôn lại"
-      : "Học tiếp";
-  if (latest && latest[0] !== featured) {
+
+  if (latest) {
     resume.hidden = false;
     resume.href = "/bai-hoc/" + latest[0] + "/";
-    $("#resume span").textContent =
-      (latest[1].completed ? "Ôn lại · " : "Học tiếp · ") + titles[latest[0]];
+    $("#resume span").textContent = "Xem lại · " + titles[latest[0]];
   }
 }
 for (const node of all("[data-progress]")) {
   const row = data[node.dataset.progress!];
-  node.textContent = row?.completed
-    ? "Đã hoàn thành"
-    : row?.seen?.length ===
-        Number(node.closest<HTMLElement>("[data-entry]")?.dataset.length)
-      ? "Đã xem"
-      : row
-        ? "Đang học"
-        : "";
+  node.textContent = row?.updated ? "Đã xem" : "";
 }
 if ($("#score")) {
   const chapter = $<HTMLSelectElement>("#chapter");
@@ -70,10 +55,10 @@ if ($("#score")) {
     chapter.value = "";
   });
   const count = all("[data-entry]").filter(
-    (el) => data[el.dataset.entry!]?.completed,
+    (el) => data[el.dataset.entry!]?.updated,
   ).length;
   $("#score").textContent =
-    count + "/" + document.body.dataset.count + " bài đã hoàn thành";
+    count + "/" + document.body.dataset.count + " bài đã xem";
   $<HTMLProgressElement>("progress").value = count;
 }
 if ($("#favorites")) {
@@ -126,124 +111,17 @@ if ($("#search")) {
   if (location.hash === "#search") $("#search").focus();
 }
 if (slug) {
-  const cards = all("[data-step]"),
-    n = cards.length;
-  const row = (data[slug] ??= {
-    step: 1,
-    seen: [],
-    completed: false,
-    favorite: false,
-    updated: 0,
-  });
-  let index = cards.findIndex((c) => "#" + c.id === location.hash);
-  if (index < 0) index = Math.min(n - 1, Math.max(0, row.step - 1));
-  let list = false;
-  function record() {
-    if (index >= n) return;
-    row.step = index + 1;
-    row.updated = Date.now();
-    if (!row.seen.includes(cards[index].id)) row.seen.push(cards[index].id);
-    save();
-  }
-  function label() {
-    $("#position").textContent =
-      index === n
-        ? "Câu hỏi cuối bài"
-        : "Bước " + (index + 1) + " / " + n + " · 1 phút";
-    $<HTMLProgressElement>("#bar").value = index + 1;
-  }
-  function show(scroll = false) {
-    const quiz = index === n;
-    cards.forEach((c, i) => (c.hidden = quiz || (!list && i !== index)));
-    $("#quiz").hidden = !quiz;
-    $("#next").hidden = quiz;
-    $("#mode").hidden = quiz;
-    $("#mode span").textContent = list ? "Từng bước" : "Tất cả";
-    $("#next span").textContent = list || index === n - 1 ? "Kiểm tra" : "Tiếp";
-    $("#prev").hidden = list;
-    $<HTMLButtonElement>("#prev").disabled = !index;
-    $("#prev").lastChild!.textContent = quiz ? " Xem lại" : " Trước";
+  const row = (data[slug] ??= { favorite: false, updated: 0 });
+  row.updated = Date.now();
+  save();
+  const label = () =>
     $("#favorite").setAttribute("aria-pressed", String(row.favorite));
-    label();
-    record();
-    if (scroll) $(".reader").scrollIntoView({ block: "start" });
-  }
-  function move(delta: number) {
-    if (list && delta < 0) return;
-    index = list ? n : Math.max(0, Math.min(index + delta, n));
-    list = false;
-    show(true);
-  }
-  listen("#next", () => move(1));
-  listen("#prev", () => move(-1));
+  label();
   listen("#favorite", () => {
     row.favorite = !row.favorite;
     save();
-    $("#favorite").setAttribute("aria-pressed", String(row.favorite));
+    label();
   });
-  listen("#mode", () => {
-    list = !list;
-    show(!list);
-    if (list) cards[index].scrollIntoView({ block: "center" });
-  });
-  window.addEventListener(
-    "scroll",
-    () => {
-      if (!list) return;
-      const distance = (c: HTMLElement) =>
-        Math.abs(
-          c.getBoundingClientRect().top + c.offsetHeight / 2 - innerHeight / 2,
-        );
-      const near = cards.reduce((a, b) => (distance(a) < distance(b) ? a : b));
-      if (cards[index] !== near) {
-        index = cards.indexOf(near);
-        label();
-        record();
-      }
-    },
-    { passive: true },
-  );
-  document.addEventListener("keydown", (e) => {
-    if (
-      !list &&
-      !e.altKey &&
-      !e.metaKey &&
-      ["ArrowRight", "ArrowLeft"].includes(e.key)
-    )
-      move(e.key === "ArrowRight" ? 1 : -1);
-  });
-  let start: Touch | undefined;
-  $("#deck").addEventListener("touchstart", (e) => (start = e.touches[0]), {
-    passive: true,
-  });
-  $("#deck").addEventListener("touchend", (e) => {
-    if (!start || list) return;
-    const end = e.changedTouches[0],
-      dx = start.clientX - end.clientX;
-    if (
-      Math.abs(dx) > 55 &&
-      Math.abs(dx) > Math.abs(end.clientY - start.clientY) * 1.6
-    )
-      move(dx > 0 ? 1 : -1);
-    start = undefined;
-  });
-  for (const btn of all("[data-answer]"))
-    btn.onclick = () => {
-      const ok = btn.dataset.correct === "true";
-      all("[data-answer]").forEach((b) => b.removeAttribute("aria-pressed"));
-      btn.setAttribute("aria-pressed", "true");
-      $("#feedback").textContent = ok
-        ? "Chính xác! Bạn đã hoàn thành bài."
-        : "Chưa đúng. Hãy thử lại.";
-      $("#reason").hidden = false;
-      if (ok) {
-        row.completed = true;
-        save();
-      }
-      if ($("#nextLesson")) $("#nextLesson").hidden = !row.completed;
-      if (row.completed) $("#finish").textContent = "Xem lộ trình →";
-    };
-  show();
 }
 window.addEventListener("pageshow", (e) => {
   if (e.persisted) location.reload();

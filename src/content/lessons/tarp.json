@@ -5,9 +5,9 @@
   "keywords": ["bạt", "khoen", "dây", "nút buộc", "che mưa"],
   "needs": ["Tấm bạt còn nguyên khoen", "Đoạn dây mềm, đủ dài"],
   "without": ["thang", "dụng cụ điện"],
-  "alternative": "Nếu dây quá cứng hoặc khoen rách, không cố buộc; dùng bạt nguyên khoen và nhờ người có kinh nghiệm chọn cách neo phù hợp.",
-  "limit": "Chỉ tập buộc dây lỏng tay qua khoen để giữ một góc bạt nhẹ trong điều kiện yên gió. Không dùng làm neo chịu lực, mái trú ẩn, dây treo người/đồ nặng hay trong gió mạnh; làm theo hướng dẫn của nhà sản xuất và phương án trú ẩn địa phương.",
-  "why": "Luồn dây qua khoen rồi cho hai đầu dây đi qua vòng tạo bởi dây giúp vòng ôm khoen. Nút này chỉ là cách nối nhẹ để tập thao tác; nó không được kiểm định làm neo chịu tải. Khoen rách hoặc dây trượt cần dừng và thay vật liệu.",
+  "alternative": "Tập bằng dây giày và quai túi trước khi buộc vào bạt.",
+  "limit": "Nút dễ xê dịch khi kéo lệch. Chỉ dùng với vật nhẹ, không neo mái hoặc treo người.",
+  "why": "Cả hai đầu cùng đi qua vòng nên dây ôm vào khoen.",
   "source": "https://www.aciar.gov.au/sites/default/files/mn208_shell-basedjewelleryandmacrame-web_0.pdf#page=53",
   "publisher": "ACIAR · Shell-based jewellery and macramé",
   "reviewed": "2026-12-23",
@@ -15,76 +15,61 @@
     {
       "id": "step-1",
       "title": "Trải bạt thấp",
-      "body": "Đặt bạt trên nền phẳng, khô và thoáng. Chọn một khoen còn nguyên, không rách hoặc cong.",
+      "body": "Trải bạt xuống đất. Tìm vòng kim loại tròn ở góc bạt. Đó là khoen.",
       "alt": "Khoen kim loại nguyên vẹn ở góc bạt.",
-      "image": "/lessons/tarp/1.webp",
-      "warning": "Chỉ thao tác trên bạt trải thấp, không đứng dưới bạt căng. Tránh xa dây điện, đường xe và gió mạnh. Đây không phải nút neo an toàn."
+      "image": "/lessons/tarp/1.webp"
     },
     {
       "id": "step-2",
       "title": "Gập giữa dây",
-      "body": "Chọn dây mềm, không sờn. Gập giữa dây thành chữ U, để hai đầu tự do song song.",
+      "body": "Gập đôi dây để có một vòng cong và hai đầu rời.",
       "alt": "Dây mềm gập đôi tạo vòng chữ U.",
       "image": "/lessons/tarp/2.webp"
     },
     {
       "id": "step-3",
       "title": "Luồn từ dưới lên",
-      "body": "Đưa phần cong của chữ U vào khoen từ mặt dưới bạt.",
+      "body": "Đẩy đầu cong qua khoen từ dưới lên.",
       "alt": "Phần dây gập đôi đi vào khoen.",
       "image": "/lessons/tarp/3.webp"
     },
     {
       "id": "step-4",
       "title": "Kéo vòng rộng ra",
-      "body": "Kéo vòng lên đủ rộng để luồn hai đầu dây. Giữ hai đầu ở dưới.",
+      "body": "Kéo rộng vòng để hai đầu dây đi qua được.",
       "alt": "Vòng nhô lên qua khoen.",
       "image": "/lessons/tarp/4.webp"
     },
     {
       "id": "step-5",
       "title": "Luồn hai đầu qua vòng",
-      "body": "Đưa cả hai đầu tự do cùng lúc xuyên qua vòng chữ U vừa nhô qua khoen. Không chỉ luồn một đầu.",
+      "body": "Cầm cả hai đầu rời, đưa qua vòng vừa kéo.",
       "alt": "Hai đầu dây cùng xuyên qua vòng.",
       "image": "/lessons/tarp/5.webp"
     },
     {
       "id": "step-6",
       "title": "Rút gọn nút vòng",
-      "body": "Kéo hai đầu dây đều tay để vòng ôm sát khoen. Dàn các nhánh nằm phẳng; chỉ siết nhẹ bằng tay.",
+      "body": "Kéo đều hai đầu. Vòng dây sẽ ôm sát mép khoen.",
       "alt": "Vòng dây ôm sát mép khoen.",
       "image": "/lessons/tarp/6.webp"
     },
     {
       "id": "step-7",
       "title": "Thử bằng tay",
-      "body": "Giữ bạt thấp, kéo nhẹ từng đầu dây bằng tay. Nếu nút trượt hay khoen biến dạng, tháo ra và dừng.",
+      "body": "Kéo nhẹ để xem hai nhánh có nằm cạnh nhau, không xoắn.",
       "alt": "Một tay giữ bạt, tay kia thử kéo nhẹ; nút vẫn nằm sát khoen.",
       "image": "/lessons/tarp/7.webp"
     },
     {
       "id": "step-8",
       "title": "Tháo sau khi tập",
-      "body": "Nới nút bằng tay rồi rút dây khỏi khoen. Cất dây khô; không để lại mối buộc như điểm neo.",
+      "body": "Muốn tháo, đẩy dây về phía khoen cho chùng rồi rút hai đầu ra.",
       "alt": "Dây được rút ra khỏi khoen, bạt nằm phẳng và dây cuộn riêng.",
       "image": "/lessons/tarp/8.webp"
     }
   ],
-  "quiz": {
-    "question": "Bạn đưa phần nào của dây qua khoen trước?",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Một đầu dây đơn",
-        "image": "/lessons/tarp/b.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Đoạn giữa gập thành vòng chữ U",
-        "image": "/lessons/tarp/a.webp"
-      }
-    ],
-    "answer": "b",
-    "reason": "Luồn đoạn gập đôi trước, rồi đưa cả hai đầu qua vòng vừa tạo. Chỉ tập buộc nhẹ."
-  }
+  "title": "Buộc dây vào khoen bằng nút đầu chim",
+  "use": "Gắn dây vào khoen bạt, quai túi hoặc vòng treo nhãn.",
+  "benefit": "Không cần cắt dây hay tháo khoen. Khi dây chùng có thể gỡ ra."
 }

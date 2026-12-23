@@ -2,68 +2,53 @@
   "slug": "t9-16",
   "key": "t9-16",
   "status": "published",
-  "keywords": ["Tre lành", "Dây mềm"],
-  "needs": ["Tre lành", "Dây mềm"],
+  "keywords": ["Tre lành", "Dây mềm", "nối gỗ", "buộc chéo", "ghép gỗ"],
+  "needs": ["Hai que gỗ hoặc tre nhẵn", "Dây mềm"],
   "without": ["điện", "Internet"],
   "alternative": "Tập trước bằng hai que và dây giày.",
-  "limit": "Chỉ dùng cho giàn cây nhẹ, không làm thang hay kết cấu chịu lực.",
-  "why": "Vòng siết ép các vòng chéo sát vào tre.",
+  "limit": "Dây có thể trượt trên gỗ nhẵn. Chỉ tập với que nhẹ, tuyệt đối không làm thang hay treo người.",
+  "why": "Các vòng ôm giữ hai que. Vòng quấn ở giữa kéo bó dây sát lại, giống như thắt đai.",
   "source": "https://www.animatedknots.com/diagonal-lashing-knot",
   "publisher": "animatedknots.com",
   "reviewed": "2026-12-23",
   "steps": [
     {
       "id": "step-1",
-      "title": "Thanh tre",
-      "body": "Chọn hai thanh tre không nứt rồi đặt chéo chữ X.",
-      "alt": "Thanh tre",
-      "image": "/lessons/t9-16/1.webp",
-      "warning": "Chỉ dùng cho giàn cây nhẹ, không làm thang hay kết cấu chịu lực."
+      "title": "Xếp chữ X",
+      "body": "Đặt hai que nhẵn thành chữ X. Giữ chặt chỗ chúng chạm nhau.",
+      "alt": "Hai thanh tre đặt chéo nhau",
+      "image": "/lessons/t9-16/1.webp"
     },
     {
       "id": "step-2",
-      "title": "Đầu dây",
-      "body": "Cố định dây sát giao điểm trên một thanh, chừa đuôi để buộc.",
-      "alt": "Đầu dây",
+      "title": "Giữ đầu dây",
+      "body": "Vòng dây ôm cả hai que. Vắt đầu ngắn qua dây dài, rồi quấn đầu ngắn quanh chính nó ba lần trong vòng. Kéo chặt.",
+      "alt": "Dây ôm quanh chỗ hai thanh gặp nhau",
       "image": "/lessons/t9-16/2.webp"
     },
     {
       "id": "step-3",
-      "title": "Vòng chéo",
-      "body": "Quấn ba vòng ôm cả hai thanh theo một đường chéo, rồi đổi sang đường chéo kia.",
-      "alt": "Vòng chéo",
+      "title": "Quấn hai chiều",
+      "body": "Quấn ba vòng từ góc trên xuống góc dưới của chữ X. Đổi chiều, quấn ba vòng từ trái sang phải.",
+      "alt": "Các vòng dây quấn sát nhau",
       "image": "/lessons/t9-16/3.webp"
     },
     {
       "id": "step-4",
-      "title": "Vòng siết",
-      "body": "Luồn dây giữa hai thanh, quấn quanh bó dây vừa tạo và kéo gọn.",
-      "alt": "Vòng siết",
+      "title": "Siết ở giữa",
+      "body": "Luồn dây vào khe giữa hai que. Quấn ba vòng quanh bó dây ở giữa, kéo căng từng vòng.",
+      "alt": "Tay kéo dây ở giữa hai thanh",
       "image": "/lessons/t9-16/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Mối buộc",
-      "body": "Buộc chặt hai đầu dây. Thử xoay nhẹ, làm lại nếu thanh còn trượt.",
-      "alt": "Mối buộc",
+      "title": "Khóa đầu dây",
+      "body": "Quấn hai vòng quanh một que, để vòng sau bắt chéo vòng trước. Luồn đầu dây dưới vòng sau và kéo chặt. Lay thử, nếu trượt thì buộc lại.",
+      "alt": "Mối buộc hoàn chỉnh trên hai thanh tre",
       "image": "/lessons/t9-16/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Vòng nào giúp gom chặt bó dây?",
-    "answer": "a",
-    "reason": "Vòng siết ép các vòng chéo sát vào tre.",
-    "options": [
-      {
-        "id": "a",
-        "image": "/lessons/t9-16/4.webp",
-        "alt": "Vòng siết giữa hai thanh"
-      },
-      {
-        "id": "b",
-        "image": "/lessons/t9-16/2.webp",
-        "alt": "Đuôi dây để rời"
-      }
-    ]
-  }
+  "title": "Buộc chéo hai thanh tre hoặc gỗ",
+  "use": "Làm giàn đậu, khung trang trí hoặc giá đỡ cây nhỏ.",
+  "benefit": "Dây giữ cả hai chiều nên thanh ít xoay. Tháo được mà không cần khoan."
 }

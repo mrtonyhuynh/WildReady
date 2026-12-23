@@ -1,4 +1,4 @@
-import stages from "../src/data/stages.json";
+import stages from "../src/data/guide.json";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
@@ -38,45 +38,35 @@ describe("catalog data", () => {
   });
 });
 
-it("covers all catalog entries with distinct WebP steps and two different quiz images", () => {
+it("builds a curated guide with complete illustrated instructions and no quiz", () => {
+  const ids = stages.flatMap((s) => s.ids);
+  expect(ids).toHaveLength(24);
+  expect(new Set(ids).size).toBe(ids.length);
+  expect(ids).not.toContain("t1-4");
+  expect(ids).not.toContain("t1-15");
   const dir = "src/content/lessons/";
-  const starter = catalog.map((c) => c.id).sort();
-  expect(stages.flatMap((s) => s.ids).sort()).toEqual(starter);
-  const lessons = readdirSync(dir)
+  const source = readdirSync(dir)
     .filter((f) => f.endsWith(".json"))
     .map((f) => JSON.parse(readFileSync(dir + f, "utf8")) as typeof woodLesson);
-  expect(lessons.map((l) => l.key).sort()).toEqual(starter);
+  expect(source.map((d) => d.key).sort()).toEqual(
+    catalog.map((c) => c.id).sort(),
+  );
   const hashes = new Set<string>();
-  for (const lesson of lessons) {
-    const published = lesson.status === "published";
+  for (const id of ids) {
+    const d = source.find((d) => d.key === id)!;
+    expect(d.status).toBe("published");
+    expect(d).not.toHaveProperty("quiz");
     expect(
-      existsSync("public/covers/" + lesson.slug + ".webp"),
-      lesson.slug,
-    ).toBe(published);
-    expect(existsSync("public/lessons/" + lesson.slug), lesson.slug).toBe(
-      published,
-    );
-    expect(new Set(lesson.quiz.options.map((o) => o.alt)).size).toBe(2);
-    const seen = new Set<string>();
-    expect(new Set(lesson.quiz.options.map((o) => o.image)).size).toBe(2);
-    expect(lesson.steps.length).toBe(
-      new Set(lesson.steps.map((t) => t.image)).size,
-    );
-    expect(lesson.status).toBe(
-      catalog.find((c) => c.id === lesson.key)?.risk === "review"
-        ? "draft"
-        : "published",
-    );
-    for (const card of [...lesson.steps, ...lesson.quiz.options]) {
-      if (seen.has(card.image)) continue;
-      seen.add(card.image);
-      expect(card.image.startsWith("/lessons/" + lesson.slug + "/")).toBe(true);
-      const bytes = readFileSync(
-        (lesson.status === "published" ? "public" : "src/review") + card.image,
-      );
+      [d.title, d.use, d.benefit, d.limit, d.why, d.source].every(Boolean),
+    ).toBe(true);
+    expect(existsSync("public/covers/" + d.slug + ".webp")).toBe(true);
+    expect(d.steps.length).toBeGreaterThanOrEqual(5);
+    for (const step of d.steps) {
+      expect(step.image.startsWith("/lessons/" + d.slug + "/")).toBe(true);
+      const bytes = readFileSync("public" + step.image);
       expect(bytes.toString("ascii", 8, 12)).toBe("WEBP");
       const hash = createHash("sha256").update(bytes).digest("hex");
-      expect(hashes.has(hash), card.image).toBe(false);
+      expect(hashes.has(hash)).toBe(false);
       hashes.add(hash);
     }
   }

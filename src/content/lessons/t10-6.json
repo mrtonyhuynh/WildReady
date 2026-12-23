@@ -6,7 +6,7 @@
   "needs": ["Đoạn đường đã biết", "Sổ"],
   "without": ["điện", "Internet"],
   "alternative": "Dùng đoạn sân ngắn đã đo và đi nhiều vòng để tạo mẫu.",
-  "limit": "Không dùng số bước làm căn cứ duy nhất tìm đường trong rừng.",
+  "limit": "Bước chân thay đổi khi lên dốc hoặc mang đồ. Không dùng riêng cách này để tìm đường trong rừng.",
   "why": "Số bước gấp ba đoạn mẫu nên chiều dài ước tính gấp ba.",
   "source": "https://content.ces.ncsu.edu/using-a-compass-and-pacing",
   "publisher": "content.ces.ncsu.edu",
@@ -15,55 +15,40 @@
     {
       "id": "step-1",
       "title": "Đoạn mẫu",
-      "body": "Chọn đoạn bằng phẳng dài 100 m đã đo chắc chắn.",
+      "body": "Chọn đoạn đường phẳng, an toàn đã biết dài 100 mét.",
       "alt": "Đoạn mẫu",
-      "image": "/lessons/t10-6/1.webp",
-      "warning": "Không dùng số bước làm căn cứ duy nhất tìm đường trong rừng."
+      "image": "/lessons/t10-6/1.webp"
     },
     {
       "id": "step-2",
       "title": "Đi bộ",
-      "body": "Đi như bình thường và đếm mỗi lần một chân chạm đất là một bước.",
+      "body": "Đi như thường. Mỗi lần một chân chạm đất tính một bước.",
       "alt": "Đi bộ",
       "image": "/lessons/t10-6/2.webp"
     },
     {
       "id": "step-3",
       "title": "Đếm bước",
-      "body": "Đi lại vài lượt. Giả sử trung bình cần 140 bước cho 100 m.",
+      "body": "Đi vài lần rồi lấy số bước trung bình. Ví dụ 140 bước đi được 100 mét.",
       "alt": "Đếm bước",
       "image": "/lessons/t10-6/3.webp"
     },
     {
       "id": "step-4",
       "title": "Tính mét",
-      "body": "Đếm tuyến mới được 420 bước thì lấy 420 ÷ 140 × 100 = 300 m.",
+      "body": "Đo đoạn mới được 420 bước. Vì 420 gấp ba lần 140 nên đoạn này dài khoảng 300 mét.",
       "alt": "Tính mét",
       "image": "/lessons/t10-6/4.webp"
     },
     {
       "id": "step-5",
       "title": "Đường dốc",
-      "body": "Ghi là ước lượng. Đo mẫu riêng nếu đường dốc hoặc mang đồ.",
+      "body": "Nếu đổi sang đường dốc hoặc mang ba lô nặng, đo lại số bước mẫu.",
       "alt": "Đường dốc",
       "image": "/lessons/t10-6/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Đường mới có 420 bước, mẫu 140 bước trên 100 m. Kết quả nào đúng?",
-    "answer": "b",
-    "reason": "Số bước gấp ba đoạn mẫu nên chiều dài ước tính gấp ba.",
-    "options": [
-      {
-        "id": "a",
-        "image": "/lessons/t10-6/3.webp",
-        "alt": "Khoảng 140 m"
-      },
-      {
-        "id": "b",
-        "image": "/lessons/t10-6/4.webp",
-        "alt": "Khoảng 300 m"
-      }
-    ]
-  }
+  "title": "Đo quãng đường bằng bước chân",
+  "use": "Ước lượng chiều dài luống, sân hoặc đoạn đường đi bộ.",
+  "benefit": "Không cần mang thước dài sau khi đã biết bước chân của mình."
 }

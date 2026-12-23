@@ -6,7 +6,7 @@
   "needs": ["Săm rời", "Bơm", "Chậu nước", "Phấn"],
   "without": ["điện", "Internet"],
   "alternative": "Ở nơi yên, nghe tiếng xì rồi kiểm tra đúng đoạn nghi ngờ.",
-  "limit": "Thay săm nếu rách lớn hoặc hỏng chân van. Không đi xe khi bánh mất hơi.",
+  "limit": "Chỉ dùng với vật cho phép nhúng nước. Không thử với điện, gas, bình áp lực hay phao cứu sinh.",
   "why": "Khí thoát qua lỗ sẽ tiếp tục tạo bọt ngay tại đó.",
   "source": "https://www.rei.com/learn/expert-advice/how-to-patch-a-bike-tube.html",
   "publisher": "rei.com",
@@ -15,55 +15,40 @@
     {
       "id": "step-1",
       "title": "Săm rời",
-      "body": "Lấy săm đã tháo khỏi bánh. Tìm gai ở lốp bằng mắt trước khi lắp lại.",
+      "body": "Lấy săm đã tháo khỏi bánh. Xem quanh van có rách không.",
       "alt": "Săm rời",
-      "image": "/lessons/t9-31/1.webp",
-      "warning": "Thay săm nếu rách lớn hoặc hỏng chân van. Không đi xe khi bánh mất hơi."
+      "image": "/lessons/t9-31/1.webp"
     },
     {
       "id": "step-2",
       "title": "Bơm nhẹ",
-      "body": "Bơm nhẹ vừa đủ để săm tròn, không kéo căng.",
+      "body": "Bơm một ít cho săm vừa tròn, không kéo căng cao su.",
       "alt": "Bơm nhẹ",
       "image": "/lessons/t9-31/2.webp"
     },
     {
       "id": "step-3",
       "title": "Bọt khí",
-      "body": "Nhúng từng đoạn vào nước, xoay chậm. Tìm chuỗi bọt liên tiếp ở một điểm.",
+      "body": "Nhúng từng đoạn vào nước. Giữ yên và tìm chuỗi bọt nổi mãi ở một điểm.",
       "alt": "Bọt khí",
       "image": "/lessons/t9-31/3.webp"
     },
     {
       "id": "step-4",
       "title": "Dấu phấn",
-      "body": "Nhấc lên, đánh dấu quanh chỗ rò rồi kiểm tra tiếp cả vòng.",
+      "body": "Nhấc ra, lau khô rồi khoanh phấn quanh lỗ. Đừng che mất lỗ.",
       "alt": "Dấu phấn",
       "image": "/lessons/t9-31/4.webp"
     },
     {
       "id": "step-5",
       "title": "Săm khô",
-      "body": "Lau và để khô hoàn toàn, kiểm tra thêm chân van.",
+      "body": "Kiểm tra nốt phần còn lại. Lau khô trước khi vá.",
       "alt": "Săm khô",
       "image": "/lessons/t9-31/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Dấu hiệu nào xác định chỗ thủng?",
-    "answer": "a",
-    "reason": "Khí thoát qua lỗ sẽ tiếp tục tạo bọt ngay tại đó.",
-    "options": [
-      {
-        "id": "a",
-        "image": "/lessons/t9-31/3.webp",
-        "alt": "Bọt mới nổi liên tục tại một điểm"
-      },
-      {
-        "id": "b",
-        "image": "/lessons/t9-31/2.webp",
-        "alt": "Săm vừa có hình tròn"
-      }
-    ]
-  }
+  "title": "Tìm lỗ kim bằng bọt khí",
+  "use": "Tìm lỗ nhỏ trên săm xe đạp, bóng hơi hoặc phao đồ chơi tháo rời.",
+  "benefit": "Bọt nổi liên tục giúp thấy lỗ nhỏ đến mức mắt thường khó tìm."
 }

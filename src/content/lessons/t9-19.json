@@ -6,7 +6,7 @@
   "needs": ["Kim", "Chỉ", "Kéo"],
   "without": ["điện", "Internet"],
   "alternative": "Vải đã rách cần thêm miếng vá phủ tới phần còn chắc.",
-  "limit": "Không khâu khi đang mặc. Cất kim ngay sau khi dùng.",
+  "limit": "May chậm hơn mũi thưa. Mép vải mục cần vá thêm. Dùng kim dưới sự hướng dẫn của người lớn.",
   "why": "May chồng lên đoạn lành giúp hai đầu ít bung tiếp.",
   "source": "https://www.ifixit.com/Guide/How%2Bto%2BSew%2Ba%2BSeam%2BThat%2BHas%2BRipped%2Bwith%2Ba%2BBackstitch/171304",
   "publisher": "ifixit.com",
@@ -17,8 +17,7 @@
       "title": "Đường bung",
       "body": "Tìm hai đầu đường chỉ bung. Xem vải còn lành không.",
       "alt": "Đường bung",
-      "image": "/lessons/t9-19/1.webp",
-      "warning": "Không khâu khi đang mặc. Cất kim ngay sau khi dùng."
+      "image": "/lessons/t9-19/1.webp"
     },
     {
       "id": "step-2",
@@ -37,33 +36,19 @@
     {
       "id": "step-4",
       "title": "Mũi đột",
-      "body": "Đưa kim lùi về mũi trước, rồi lên phía trước một mũi. Lặp dọc khe.",
+      "body": "Đưa kim ngược về lỗ của mũi trước. Luồn kim dưới vải rồi đẩy lên phía trước một mũi. Lặp lại cho kín khe.",
       "alt": "Mũi đột",
       "image": "/lessons/t9-19/4.webp"
     },
     {
       "id": "step-5",
       "title": "Đường may kín",
-      "body": "May chồng vài mũi lên phần lành ở cuối, khóa chỉ và lộn phải.",
+      "body": "May thêm vài mũi lên phần vải lành. Luồn kim qua vòng chỉ cuối và kéo chặt. Cất kim rồi lộn áo ra.",
       "alt": "Đường may kín",
       "image": "/lessons/t9-19/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Bắt đầu khâu ở đâu để đầu đường may chắc?",
-    "answer": "a",
-    "reason": "May chồng lên đoạn lành giúp hai đầu ít bung tiếp.",
-    "options": [
-      {
-        "id": "a",
-        "image": "/lessons/t9-19/3.webp",
-        "alt": "Trên đoạn chỉ còn lành"
-      },
-      {
-        "id": "b",
-        "image": "/lessons/t9-19/1.webp",
-        "alt": "Đúng giữa khe bị bung"
-      }
-    ]
-  }
+  "title": "Khâu mũi đột lùi để nối hai mép vải",
+  "use": "Sửa đường may ở áo, túi vải hoặc vỏ gối.",
+  "benefit": "Mỗi mũi quay về lấp khoảng trống nên đường nối kín và chắc."
 }

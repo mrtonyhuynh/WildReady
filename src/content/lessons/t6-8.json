@@ -3,11 +3,11 @@
   "key": "t6-8",
   "status": "published",
   "keywords": ["làm", "giàn", "leo", "từ", "tre"],
-  "needs": ["Tre chắc", "dây bền", "cưa", "giá kê"],
+  "needs": ["Tre cắt sẵn", "Dây bền"],
   "without": ["Internet"],
-  "alternative": "Dùng cọc tre có sẵn đúng chiều dài để khỏi phải cưa.",
-  "limit": "Chỉ làm giàn thấp cho cây nhẹ, tránh dây điện. Dùng tre cắt sẵn nếu chưa quen cưa.",
-  "why": "Cọc chắc và dây căng tạo chỗ bám cho cây.",
+  "alternative": "Chọn tre cắt sẵn để tránh phải cưa.",
+  "limit": "Giàn có thể đổ khi gió mạnh. Chỉ làm giàn thấp, xa dây điện. Nhờ người lớn cắt và dựng tre.",
+  "why": "Khi hai chân giàn xòe sang hai bên, khung khó nghiêng hơn.",
   "source": "https://www.canr.msu.edu/hrt/uploads/534/79846/Bamboo-trellises-for-web.pdf#page=27",
   "publisher": "Michigan State University",
   "reviewed": "2026-12-23",
@@ -15,61 +15,47 @@
     {
       "id": "step-1",
       "title": "Chọn tre chắc",
-      "body": "Bỏ đoạn nứt, mục; cọc đủ dài để chôn vững.",
+      "body": "Chọn các thanh thẳng, không nứt. Ghép từng cặp dài bằng nhau.",
       "alt": "Hai đoạn tre thẳng cạnh luống.",
       "image": "/lessons/t6-8/1.webp"
     },
     {
       "id": "step-2",
       "title": "Kê tre khi cưa",
-      "body": "Kê phẳng, giữ chắc; cưa xa bàn tay.",
+      "body": "Dùng tre cắt sẵn. Nếu cần cắt, người lớn phải kê và kẹp chắc tre trước khi cưa.",
       "alt": "Tre kê chắc trên giá, tay xa cưa.",
       "image": "/lessons/t6-8/2.webp"
     },
     {
       "id": "step-3",
       "title": "Dựng các cặp cọc",
-      "body": "Đặt hai cọc nghiêng vào nhau thành chữ A, nén chặt chân. Lặp lại ở đầu kia của luống.",
+      "body": "Cắm hai chân cách nhau, chụm đầu thành chữ A. Làm thêm một cặp ở đầu kia luống.",
       "alt": "Dựng cọc tre trên đất",
       "image": "/lessons/t6-8/3.webp"
     },
     {
       "id": "step-4",
       "title": "Buộc thanh ngang",
-      "body": "Nhờ người giữ khung. Buộc đỉnh mỗi cặp rồi nối hai đỉnh bằng thanh ngang.",
+      "body": "Đặt một thanh ngang nối hai đỉnh. Buộc chặt từng chỗ giao nhau.",
       "alt": "Thanh ngang buộc vào cọc.",
       "image": "/lessons/t6-8/4.webp"
     },
     {
       "id": "step-5",
       "title": "Căng dây bám",
-      "body": "Căng dây dọc hoặc chéo thành mắt cho tua cuốn.",
+      "body": "Căng dây từ gần đất lên thanh ngang để cây có chỗ bám.",
       "alt": "Dây thành ô đều trên khung.",
       "image": "/lessons/t6-8/5.webp"
     },
     {
       "id": "step-6",
       "title": "Thử rồi dẫn ngọn",
-      "body": "Lắc nhẹ giàn; khi vững đưa ngọn cây qua mắt.",
+      "body": "Lay nhẹ từng chân. Khi giàn đã vững, đặt ngọn cây sát dây, không kéo căng ngọn.",
       "alt": "Ngọn đậu non được dẫn lên giàn.",
       "image": "/lessons/t6-8/6.webp"
     }
   ],
-  "quiz": {
-    "question": "Cần kiểm tra chỗ nào để thanh ngang không tuột?",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Chỉ nhìn luống từ xa",
-        "image": "/lessons/t6-8/a.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Kiểm tra nút buộc ở từng đầu thanh",
-        "image": "/lessons/t6-8/b.webp"
-      }
-    ],
-    "answer": "b",
-    "reason": "Kiểm tra từng mối buộc và thử nhẹ trước khi dẫn cây lên giàn."
-  }
+  "title": "Dựng giàn chữ A bằng tre",
+  "use": "Làm chỗ bám cho đậu leo, đậu Hà Lan hoặc dây hoa nhẹ.",
+  "benefit": "Hai chân xòe ra giúp giàn đứng vững mà không cần dựa tường."
 }

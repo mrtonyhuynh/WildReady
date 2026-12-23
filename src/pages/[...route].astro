@@ -27,7 +27,7 @@ import {
   Users,
   ChevronRight,
 } from "@lucide/astro";
-import stages from "../data/stages.json";
+import stages from "../data/guide.json";
 import catalog from "../data/catalog.json";
 import topics from "../data/topics.json";
 import "../styles.css";
@@ -42,7 +42,7 @@ import "@fontsource/be-vietnam-pro/vietnamese-800.css";
 export const getStaticPaths = (async () => {
   const order = stages.flatMap((s) => s.ids);
   const lessons = (await getCollection("lessons"))
-    .filter((e) => e.data.status === "published")
+    .filter((e) => e.data.status === "published" && order.includes(e.data.key))
     .map(({ data: d }) => {
       const row = catalog.find((x) => x.id === d.key);
       if (
@@ -51,14 +51,11 @@ export const getStaticPaths = (async () => {
         !row.contexts.length
       )
         throw Error("Check catalog and review " + d.key);
-      return { ...row, ...d, url: "/bai-hoc/" + d.slug + "/" };
+      if (!d.title || !d.use || !d.benefit) throw Error(d.key);
+      return { ...row, ...d, title: d.title, url: "/bai-hoc/" + d.slug + "/" };
     })
-    .sort(
-      (a, b) =>
-        a.phase - b.phase ||
-        order.indexOf(a.key) - order.indexOf(b.key) ||
-        a.topic - b.topic,
-    );
+    .sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key));
+  if (lessons.length !== order.length) throw Error("Incomplete guide");
   for (const k of ["slug", "key"] as const)
     if (new Set(lessons.map((x) => x[k])).size !== lessons.length)
       throw Error("Duplicate " + k);
@@ -80,7 +77,6 @@ const chapters = stages
   .filter((stage) => stage.first);
 const route = Astro.params.route;
 const lesson = lessons.find((l) => route === "bai-hoc/" + l.slug);
-const nextLesson = lesson ? lessons[lessons.indexOf(lesson) + 1] : undefined;
 const first = lessons.find((l) => l.key === "t2-1")!;
 const nav = [
   ["", "Trang chủ", House],
@@ -166,9 +162,9 @@ const isGuide = route === "cam-nang",
                 <Flame size={17} /> Lửa & nhiên liệu
               </div>
               <h1>
-                Xếp củi để
+                Xếp củi
                 <br />
-                giữ khô
+                cho thoáng
               </h1>
               <p class="meta">
                 <Clock3 />1 phút <i /> <Layers />
@@ -176,11 +172,11 @@ const isGuide = route === "cam-nang",
               </p>
               <a
                 id="learn"
-                data-feature={first.slug}
+
                 class="primary"
                 href={first.url}
               >
-                <span>Bắt đầu học</span>
+                <span>Xem cách làm</span>
                 <ArrowRight size={21} />
               </a>
             </div>
@@ -202,9 +198,12 @@ const isGuide = route === "cam-nang",
             </label>
             <select id="topic" aria-label="Chủ đề">
               <option value="">Mọi chủ đề</option>
-              {topics.map((name, i) => (
-                <option value={i}>{name}</option>
-              ))}
+              {topics.map(
+                (name, i) =>
+                  lessons.some((l) => l.topic === i) && (
+                    <option value={i}>{name}</option>
+                  ),
+              )}
             </select>
             <select id="context" aria-label="Hoàn cảnh">
               <option value="">Mọi hoàn cảnh</option>
@@ -237,7 +236,10 @@ const isGuide = route === "cam-nang",
           <section class="panel">
             <h2 id="score">Tiến độ học</h2>
             <progress max={lessons.length} value="0" />
-            <p>Đọc từng bước rồi trả lời đúng câu hỏi để hoàn thành bài.</p>
+            <p>
+              Chọn một kỹ năng để xem toàn bộ hướng dẫn. Bài đã mở sẽ được đánh
+              dấu tại đây.
+            </p>
             <select id="chapter" aria-label="Chuyển đến chặng">
               <option value="">Chuyển đến chặng…</option>
               {chapters.map((stage, i) => (
@@ -255,7 +257,7 @@ const isGuide = route === "cam-nang",
           <section class="panel">
             <h2>Đọc khi mất mạng</h2>
             <p>
-              Tải trước hình và câu hỏi khi có Wi-Fi. Nếu mất mạng giữa chừng,
+              Tải trước ảnh và hướng dẫn khi có Wi-Fi. Nếu mất mạng giữa chừng,
               chọn “Tải tiếp” khi kết nối lại. Dữ liệu chỉ lưu trong trình duyệt
               này.
             </p>
@@ -303,9 +305,10 @@ const isGuide = route === "cam-nang",
               <article
                 class="item"
                 data-entry={l.slug}
-                data-length={l.steps.length}
+
                 data-terms={[
                   l.title,
+                  l.use,
                   topics[l.topic],
                   ...l.keywords,
                   ...l.needs,
@@ -360,18 +363,31 @@ const isGuide = route === "cam-nang",
       {!route && (
         <section>
           <div class="between">
-            <h2>Khám phá chủ đề</h2>
+            <h2>Chọn kỹ năng</h2>
             {!route && (
               <a href="/cam-nang/">
                 Xem tất cả <ArrowRight size={18} />
               </a>
             )}
           </div>
+          <div class="picks">
+            {["t9-16", "t9-19", "t6-27"].map((k) => {
+              const item = lessons.find((l) => l.key === k)!;
+              return (
+                <a href={item.url}>
+                  <img src={"/covers/" + item.slug + ".webp"} alt="" />
+                  <strong>{item.title}</strong>
+                </a>
+              );
+            })}
+          </div>
+          <h2>Chủ đề</h2>
           <div class="grid">
             {topics.map((name, i) => {
               const Icon = icons[i],
                 count = lessons.filter((l) => l.topic === i).length;
-              const Tag = count ? "a" : "div";
+              if (!count) return null;
+              const Tag = "a";
               return (
                 <Tag
                   class="topic"
@@ -423,106 +439,60 @@ const isGuide = route === "cam-nang",
               <Bookmark size={21} />
             </button>
           </div>
-          <h1>{lesson.title}</h1>
-          <div class="between toolbar">
-            <span id="position"></span>
-            <button id="mode">
-              <Layers size={17} />
-              <span>Tất cả</span>
-            </button>
+
+          <div class="overview">
+            <div>
+              <small class="eyebrow">
+                {topics[lesson.topic]} · {lesson.steps.length} hình
+              </small>
+              <h1>{lesson.title}</h1>
+              <p class="uses">{lesson.use}</p>
+            </div>
+            <img src={"/covers/" + lesson.slug + ".webp"} alt="" />
           </div>
-          <progress id="bar" max={lesson.steps.length} value="1" />
-          <section id="deck">
+          <section class="facts">
+            <div>
+              <h2>Chuẩn bị</h2>
+              <p>{lesson.needs.join(" · ")}</p>
+            </div>
+            <div>
+              <h2>Điểm hay</h2>
+              <p>{lesson.benefit}</p>
+            </div>
+            <div>
+              <h2>Hạn chế và lưu ý</h2>
+              <p>{lesson.limit}</p>
+            </div>
+          </section>
+          <h2 class="how">Cách làm</h2>
+          <ol id="deck">
             {lesson.steps.map((s, i) => (
-              <article
-                class="card"
-                id={s.id}
-                data-step={i + 1}
-                hidden={i !== 0}
-              >
+              <li id={s.id} data-step={i + 1}>
                 <img
                   src={s.image}
                   alt={s.alt}
-                  width="720"
-                  height="420"
-                  loading="eager"
+                  loading={i < 2 ? "eager" : "lazy"}
                 />
                 <div>
-                  <small>Bước {i + 1}</small>
-                  <h2>{s.title}</h2>
+                  <h3>
+                    <span>{i + 1}</span>
+                    {s.title}
+                  </h3>
                   <p>{s.body}</p>
                   {s.warning && <p class="warning">{s.warning}</p>}
                 </div>
-              </article>
+              </li>
             ))}
-          </section>
-          <section id="quiz" class="panel" hidden>
-            <small>Kiểm tra nhanh</small>
-            <h2>{lesson.quiz.question}</h2>
-            {lesson.phase === 3 && (
-              <div class="choices recap" aria-hidden="true">
-                {lesson.quiz.options.map((o) => (
-                  <img src={o.image} alt="" />
-                ))}
-              </div>
-            )}
-            <div class:list={["choices", { responses: lesson.phase === 3 }]}>
-              {lesson.quiz.options.map((o) => (
-                <button
-                  data-answer={o.id}
-                  data-correct={String(o.id === lesson.quiz.answer)}
-                >
-                  {lesson.phase !== 3 && <img src={o.image} alt="" />}
-                  <span>
-                    {o.id.toUpperCase()}. {o.alt}
-                  </span>
-                </button>
-              ))}
-            </div>
-            <p role="status" id="feedback"></p>
-            <p id="reason" hidden>
-              {lesson.quiz.reason}
-            </p>
-            {nextLesson && (
-              <a
-                hidden
-                class="primary nextLesson"
-                id="nextLesson"
-                href={nextLesson.url}
-              >
-                Bài tiếp theo · {nextLesson.title} <ArrowRight size={19} />
-              </a>
-            )}
-            <a id="finish" href="/lo-trinh/">
-              Bỏ qua và xem lộ trình →
-            </a>
-          </section>
-          <div class="between controls">
-            <button id="prev">
-              <ArrowLeft size={19} /> Trước
-            </button>
-            <button id="next" class="primary">
-              <span>Tiếp</span>
-              <ArrowRight size={19} />
-            </button>
-          </div>
-          <details>
-            <summary>Tìm hiểu thêm</summary>
-            <p>{lesson.contexts.map((i) => contexts[i]).join(" · ")}</p>
-            <h3>Vì sao?</h3>
-            <p>{lesson.why}</p>
-            <h3>Chuẩn bị</h3>
+          </ol>
+          <section class="notes">
+            <h2>Mẹo nhỏ</h2>
             <p>
-              {lesson.needs.join(" · ")}. {lesson.alternative}
+              {lesson.why} {lesson.alternative}
             </p>
-            <p>{lesson.limit}</p>
             <a href={lesson.source} target="_blank" rel="noopener">
-              {lesson.publisher} ↗
+              Nguồn · {lesson.publisher} ↗
             </a>
-            <small>
-              Đối chiếu ngày {lesson.reviewed.split("-").reverse().join("/")}
-            </small>
-          </details>
+          </section>
           <div class="actions">
             <button disabled data-download={lesson.slug}>
               <Download size={18} />

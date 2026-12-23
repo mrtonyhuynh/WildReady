@@ -6,7 +6,7 @@
   "needs": ["Cọc và dây mềm"],
   "without": ["điện lưới"],
   "alternative": "Dùng dải vải mềm sạch thay dây mua sẵn.",
-  "limit": "Không dùng dây thép mảnh siết trực tiếp lên thân cây.",
+  "limit": "Dây có thể siết vào thân khi cây lớn. Kiểm tra thường xuyên, không dùng dây thép mảnh.",
   "why": "Dây buộc lỏng hạn chế cọ xát và chừa chỗ cho thân lớn.",
   "source": "https://extension.usu.edu/yardandgarden/research/tomatoes-in-the-garden",
   "publisher": "Utah State University Extension",
@@ -15,54 +15,40 @@
     {
       "id": "step-1",
       "title": "Đóng cọc sớm",
-      "body": "Đặt cọc cạnh cây non, tránh vùng rễ chính.",
+      "body": "Cắm cọc khi cây còn nhỏ. Nhờ người lớn đặt cọc cách gốc để tránh làm đứt rễ.",
       "alt": "Đóng cọc sớm",
       "image": "/lessons/t6-25/1.webp"
     },
     {
       "id": "step-2",
       "title": "Chọn dây mềm",
-      "body": "Dùng dây vải hoặc dây làm vườn không cắt thân.",
+      "body": "Chọn dây vải mềm, bản rộng để không cứa vào thân.",
       "alt": "Chọn dây mềm",
       "image": "/lessons/t6-25/2.webp"
     },
     {
       "id": "step-3",
       "title": "Tạo vòng số tám",
-      "body": "Cho dây vòng qua cọc và thân, tạo khoảng đệm.",
+      "body": "Vòng dây quanh cọc. Bắt chéo hai đầu giữa cọc và cây, rồi vòng qua thân. Nhìn từ trên giống số 8.",
       "alt": "Tạo vòng số tám",
       "image": "/lessons/t6-25/3.webp"
     },
     {
       "id": "step-4",
       "title": "Buộc lỏng",
-      "body": "Buộc đủ giữ cây đứng nhưng còn chỗ thân lớn lên.",
+      "body": "Buộc hai đầu về phía cọc. Chừa chỗ để thân cây vẫn nhúc nhích được.",
       "alt": "Buộc lỏng",
       "image": "/lessons/t6-25/4.webp"
     },
     {
       "id": "step-5",
       "title": "Kiểm tra lại",
-      "body": "Nới hoặc đổi vị trí dây khi thân dày thêm.",
+      "body": "Khi thân to lên, nới dây ngay nếu thấy vết hằn.",
       "alt": "Kiểm tra lại",
       "image": "/lessons/t6-25/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Kiểu buộc nào giữ cây mà chừa thân lớn?",
-    "answer": "a",
-    "reason": "Dây buộc lỏng hạn chế cọ xát và chừa chỗ cho thân lớn.",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Vòng số tám lỏng giữa cọc và thân",
-        "image": "/lessons/t6-25/2.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Dây siết chặt quanh thân",
-        "image": "/lessons/t6-25/4.webp"
-      }
-    ]
-  }
+  "title": "Buộc cây vào cọc bằng vòng số 8",
+  "use": "Đỡ thân cà chua, ớt hoặc cây hoa cao.",
+  "benefit": "Đoạn dây bắt chéo nằm giữa cọc và thân, giúp cây bớt cọ xát."
 }

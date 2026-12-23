@@ -6,7 +6,7 @@
   "needs": ["Gỗ sạch, giấy nhám và bảo hộ"],
   "without": ["Internet"],
   "alternative": "Dùng mẩu gỗ phẳng làm đế bọc giấy nhám.",
-  "limit": "Chỉ chà tay trên gỗ sạch biết rõ nguồn, có bảo vệ mắt và hô hấp phù hợp.",
+  "limit": "Có bụi và dằm. Nhờ người lớn làm, chỉ dùng gỗ sạch chưa sơn hoặc xử lý hóa chất.",
   "why": "Đi theo thớ giúp vết chà ít lộ trên gỗ.",
   "source": "https://www.osha.gov/etools/woodworking/production/machines-tools/handheld-sander",
   "publisher": "OSHA",
@@ -15,55 +15,40 @@
     {
       "id": "step-1",
       "title": "Cố định miếng gỗ",
-      "body": "Kẹp gỗ chắc trên bàn; không cầm sát cạnh đang chà.",
+      "body": "Kẹp chặt gỗ vào bàn. Để cạnh cần chà nhô ra một chút.",
       "alt": "Cố định miếng gỗ",
-      "image": "/lessons/t9-15/1.webp",
-      "warning": "Chỉ chà tay trên gỗ sạch biết rõ nguồn, có bảo vệ mắt và hô hấp phù hợp."
+      "image": "/lessons/t9-15/1.webp"
     },
     {
       "id": "step-2",
       "title": "Đeo kính và khẩu trang",
-      "body": "Đeo kính bảo hộ và khẩu trang chống bụi phù hợp.",
+      "body": "Đeo kính và khẩu trang chống bụi phù hợp. Làm ở nơi thoáng.",
       "alt": "Đeo kính và khẩu trang",
       "image": "/lessons/t9-15/2.webp"
     },
     {
       "id": "step-3",
       "title": "Gấp nhám quanh miếng kê",
-      "body": "Quấn giấy nhám quanh miếng kê phẳng để lực đều.",
+      "body": "Bọc giấy nhám quanh một miếng gỗ phẳng. Để mặt ráp ra ngoài.",
       "alt": "Gấp nhám quanh miếng kê",
       "image": "/lessons/t9-15/3.webp"
     },
     {
       "id": "step-4",
       "title": "Chà dọc thớ nhẹ",
-      "body": "Chà dọc thớ bằng nhịp ngắn, giữ ngón tay ngoài cạnh sắc.",
+      "body": "Nhìn các đường vân dài trên gỗ. Chà nhẹ theo chiều các đường ấy.",
       "alt": "Chà dọc thớ nhẹ",
       "image": "/lessons/t9-15/4.webp"
     },
     {
       "id": "step-5",
-      "title": "Lau và sờ kiểm tra",
-      "body": "Thu bụi bằng khăn ẩm phù hợp. Dùng khăn thử xem còn mắc dằm, không miết tay trần.",
-      "alt": "Lau và sờ kiểm tra",
+      "title": "Thử bằng khăn",
+      "body": "Lau bụi bằng khăn ẩm. Kéo khăn qua cạnh, nếu còn mắc sợi thì chà thêm. Không thử bằng tay trần.",
+      "alt": "Thử bằng khăn",
       "image": "/lessons/t9-15/5.webp"
     }
   ],
-  "quiz": {
-    "question": "Để giảm vết xước ngang thớ, chà hướng nào?",
-    "answer": "b",
-    "reason": "Đi theo thớ giúp vết chà ít lộ trên gỗ.",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Ngang thớ, ép mạnh",
-        "image": "/lessons/t9-15/3.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Dọc thớ, lực nhẹ",
-        "image": "/lessons/t9-15/4.webp"
-      }
-    ]
-  }
+  "title": "Chà nhẵn cạnh gỗ theo thớ",
+  "use": "Làm mịn mép hộp, thanh gỗ và cán dụng cụ.",
+  "benefit": "Miếng kê giúp tay ép đều, tránh chà lõm một chỗ."
 }

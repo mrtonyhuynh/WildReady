@@ -6,7 +6,7 @@
   "needs": ["Vải vụn", "Kim", "Chỉ", "Kéo"],
   "without": ["máy may"],
   "alternative": "Cắt vải từ phần lành của quần cũ.",
-  "limit": "Nếu vải mục cả mảng, cần miếng vá rộng tới vùng vải chắc.",
+  "limit": "Vải vá quá dày làm chỗ gập bị cứng. Dùng kim và kéo cùng người lớn.",
   "why": "Khâu vào vải lành giúp đường vá chịu lực khi gập gối.",
   "source": "https://www.ifixit.com/Guide/Sew-on%2BPatch/16783",
   "publisher": "iFixit",
@@ -45,7 +45,6 @@
       "title": "Khâu quanh mép",
       "body": "Gấp mép vải vào trong, khâu mũi ngắn qua miếng vá và một lớp quần.",
       "alt": "Khâu viền miếng vá",
-      "warning": "Tránh khâu xuyên sang mặt sau ống quần.",
       "image": "/lessons/t9-3/5.webp"
     },
     {
@@ -56,21 +55,7 @@
       "image": "/lessons/t9-3/6.webp"
     }
   ],
-  "quiz": {
-    "question": "Miếng vá nào đủ rộng?",
-    "answer": "b",
-    "reason": "Cần phủ cả vùng sờn để mũi khâu bám vào vải chắc.",
-    "options": [
-      {
-        "id": "a",
-        "alt": "Vải vá hẹp còn lộ lỗ",
-        "image": "/lessons/t9-3/a.webp"
-      },
-      {
-        "id": "b",
-        "alt": "Vải vá rộng phủ kín",
-        "image": "/lessons/t9-3/b.webp"
-      }
-    ]
-  }
+  "title": "Vá lỗ rách bằng miếng vải chồng",
+  "use": "Vá đầu gối quần, khuỷu áo hoặc đáy túi.",
+  "benefit": "Đường chỉ bám vào phần vải còn chắc nên lỗ ít rách rộng thêm."
 }
