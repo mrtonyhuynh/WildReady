@@ -1,0 +1,54 @@
+{
+  "key": "p2-1",
+  "slug": "p2-1",
+  "status": "published",
+  "keywords": ["móc tay", "dây xích", "mắt bính"],
+  "needs": ["Dây cotton to, mềm"],
+  "without": ["dụng cụ điện"],
+  "alternative": "Nếu vòng khó kéo qua, nới lỏng tay. Dây càng to thì mắt móc càng dễ nhìn.",
+  "limit": "Dây móc tay hợp làm đồ trang trí nhẹ. Không dùng để treo hay kéo vật nặng. Người lớn giám sát và cắt dây.",
+  "why": "Mỗi vòng mới luồn qua vòng cũ nên tạo thành dây xích liên tục.",
+  "source": "https://www.yarnspirations.com/blogs/how-to/how-to-finger-crochet",
+  "publisher": "Yarnspirations · How to Finger Crochet",
+  "reviewed": "2026-12-23",
+  "title": "Móc dây xích bằng ngón tay",
+  "use": "Biến sợi thừa thành dây buộc gói, quai kéo khóa hay viền túi vải.",
+  "benefit": "Dùng tay thay kim móc, hợp để trẻ tập tạo chuỗi vòng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tạo vòng đầu",
+      "body": "Đặt đầu dây ngắn vắt qua phần dây dài thành một vòng. Giữ chỗ hai đoạn dây chéo nhau.",
+      "alt": "Vòng dây cam đầu tiên",
+      "image": "/lessons/p2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kéo một đoạn gập",
+      "body": "Luồn hai ngón qua vòng, kẹp phần dây dài và kéo một đoạn gập qua. Không kéo cả đuôi dây qua.",
+      "alt": "Đoạn dây gập được kéo qua vòng",
+      "image": "/lessons/p2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chừa chỗ cho ngón tay",
+      "body": "Giữ vòng mới, kéo nhẹ đuôi ngắn để nút đầu gọn lại. Vòng vẫn phải đủ rộng cho ngón tay.",
+      "alt": "Ngón tay giữ vòng mới",
+      "image": "/lessons/p2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Móc từng mắt",
+      "body": "Kéo một đoạn dây dài qua vòng đang có để tạo vòng tiếp theo. Mỗi lần kéo ra thêm một mắt chữ V.",
+      "alt": "Chuỗi vòng nối tiếp nhau",
+      "image": "/lessons/p2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khóa mắt cuối",
+      "body": "Khi dây đủ dài, nhờ người lớn cắt chừa một đuôi. Luồn hết đuôi đó qua vòng cuối rồi kéo nhẹ.",
+      "alt": "Hàng mắt dây hình chữ V",
+      "image": "/lessons/p2-1/5.webp"
+    }
+  ]
+}

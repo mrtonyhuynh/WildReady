@@ -1,0 +1,60 @@
+{
+  "key": "p1-7",
+  "slug": "p1-7",
+  "status": "published",
+  "keywords": ["thước đo góc", "ống hút", "dây dọi", "clinometer", "góc ngẩng"],
+  "needs": [
+    "Thước nửa tròn có lỗ giữa",
+    "Ống hút",
+    "Băng dính",
+    "Chỉ",
+    "Vòng đệm nhẹ"
+  ],
+  "without": ["máy đo điện tử"],
+  "alternative": "Nếu chưa có thước đo góc, làm trước trên mẫu bìa có vạch góc in sẵn.",
+  "limit": "Không bao giờ ngắm Mặt Trời. Chọn cây ở phía đối diện nắng, đứng yên cùng người lớn. Dụng cụ chỉ cho kết quả gần đúng.",
+  "why": "Chỉ luôn rủ thẳng xuống. Khi ống nghiêng lên, độ lệch của chỉ so với vạch 90 độ chính là góc ngẩng.",
+  "source": "https://www.rgs.org/schools/resources-for-schools/make-your-own-fieldwork-equipment-clinometer",
+  "publisher": "Royal Geographical Society",
+  "reviewed": "2026-12-23",
+  "title": "Làm thước đo góc ngẩng bằng ống hút",
+  "use": "Đo gần đúng góc nhìn lên ngọn cây hoặc đỉnh một cột thấp từ mặt đất.",
+  "benefit": "Thấy góc ngẩng thay đổi ra sao khi đứng gần hay xa vật.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chuẩn bị thước",
+      "body": "Lấy thước đo góc hình nửa tròn có lỗ giữa cạnh thẳng. Thêm ống hút, chỉ và vòng đệm nhẹ.",
+      "alt": "Thước nửa tròn, chỉ, vòng đệm và ống hút",
+      "image": "/lessons/p1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dán ống ngắm",
+      "body": "Dán ống hút dọc cạnh thẳng. Giữ hai đầu ống thông và các vạch số nhìn được.",
+      "alt": "Ống hút sát cạnh thẳng",
+      "image": "/lessons/p1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Làm dây dọi",
+      "body": "Buộc chỉ vào lỗ giữa cạnh thẳng. Buộc vòng đệm ở đầu kia, đủ dài để thả qua mép cong.",
+      "alt": "Chỉ buộc ở giữa thước và vật nặng",
+      "image": "/lessons/p1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thử khi nằm ngang",
+      "body": "Giữ ống phía trên, mép cong phía dưới. Khi ống nằm ngang, chỉ phải đi qua vạch 90 độ.",
+      "alt": "Chỉ thả thẳng dưới ống ngang",
+      "image": "/lessons/p1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đọc góc ngẩng",
+      "body": "Ngắm ngọn cây ở phía tránh nắng. Nhờ bạn đọc vạch khi chỉ đứng yên. Lấy số lớn trừ số nhỏ giữa vạch đó và 90. Ví dụ 60 độ cho góc ngẩng 30 độ.",
+      "alt": "Thước nghiêng trong khi chỉ vẫn thẳng đứng",
+      "image": "/lessons/p1-7/5.webp"
+    }
+  ]
+}

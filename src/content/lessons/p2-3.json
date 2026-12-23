@@ -1,0 +1,54 @@
+{
+  "key": "p2-3",
+  "slug": "p2-3",
+  "status": "published",
+  "keywords": ["đan vách", "xoắn đôi", "cọc"],
+  "needs": ["Hàng cọc nhẵn có đế", "Hai sợi dây khác màu"],
+  "without": ["dụng cụ điện"],
+  "alternative": "Nếu cọc nghiêng, dừng lại và dán thẳng trước khi đan tiếp.",
+  "limit": "Mẫu này chỉ làm đồ trang trí nhẹ, không phải giỏ đựng vật nặng. Người lớn chuẩn bị que đầu tù.",
+  "why": "Hai sợi bắt chéo quanh từng cọc giúp hàng đan giữ cọc gần nhau.",
+  "source": "https://www.textileindie.com/wp-content/uploads/2024/10/Basket-Weaving-Booklet.pdf#page=12",
+  "publisher": "Textile Indie · Basket Weaving",
+  "reviewed": "2026-12-23",
+  "title": "Đan hai sợi xoắn quanh hàng cọc",
+  "use": "Đan thành giỏ, mép khay hoặc tấm chắn nhỏ trên khung có cọc.",
+  "benefit": "Thử kỹ thuật đan vách trên mô hình nhỏ bằng que và sợi mềm.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai màu",
+      "body": "Dùng một sợi đỏ và một sợi màu kem để nhìn rõ. Tập với hàng cọc nhẵn đã được giữ chắc.",
+      "alt": "Hai màu dây cạnh hàng cọc đứng",
+      "image": "/lessons/p2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ôm cọc đầu",
+      "body": "Buộc hai đầu dây vào nhau ở sau cọc đầu. Đưa một sợi ra trước, giữ sợi kia ở sau cọc.",
+      "alt": "Hai sợi ôm hai phía cọc",
+      "image": "/lessons/p2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đổi chỗ giữa hai cọc",
+      "body": "Bắt chéo hai sợi trong khe. Sợi ở sau ra trước cọc kế, sợi ở trước vòng ra sau.",
+      "alt": "Hai sợi bắt chéo ở khe",
+      "image": "/lessons/p2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lặp cùng chiều",
+      "body": "Tới mỗi khe lại đổi chỗ hai sợi theo cùng một chiều. Mỗi cọc đều được hai sợi ôm hai phía.",
+      "alt": "Dây đỏ và kem đổi chỗ qua mỗi cọc",
+      "image": "/lessons/p2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dồn hàng",
+      "body": "Đẩy nhẹ hàng vừa đan xuống. Quấn quanh cọc cuối rồi quay lại đan hàng mới. Buộc hai đầu ở mặt sau khi xong.",
+      "alt": "Các hàng dây đan sát nhau",
+      "image": "/lessons/p2-3/5.webp"
+    }
+  ]
+}

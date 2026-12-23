@@ -1,0 +1,59 @@
+{
+  "key": "p3-1",
+  "slug": "p3-1",
+  "status": "published",
+  "keywords": ["khung chữ A", "đường đồng mức", "dốc nhẹ"],
+  "needs": [
+    "Khung chữ A cứng có thanh ngang",
+    "Dây dọi",
+    "Bút chì",
+    "Que đánh dấu"
+  ],
+  "without": ["máy đo cao độ", "điện"],
+  "alternative": "Nếu không có khung, người lớn có thể dùng ván thẳng và thước thủy để tìm các điểm ngang nhau.",
+  "limit": "Chỉ thử trên dốc thoải cùng người lớn. Kiểm tra vạch chuẩn trước mỗi lần dùng. Không dùng kết quả này để xây móng hay đào rãnh lớn.",
+  "why": "Hai chân khung ở cùng độ cao khi dây dọi nằm đúng vạch đã hiệu chỉnh. Nối các điểm đó sẽ tạo đường đồng mức.",
+  "source": "https://www.permaculture.org.uk/design-methods/using-frame",
+  "publisher": "Permaculture Association",
+  "reviewed": "2026-12-23",
+  "title": "Tìm đường ngang trên dốc bằng khung chữ A",
+  "use": "Đánh dấu hàng trồng rau, hàng hoa hoặc lối đi ngang sườn dốc nhẹ để nước không chảy thẳng xuống.",
+  "benefit": "Dây dọi cho biết hai chân khung có ngang nhau hay chưa, không cần thiết bị điện.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt khung trên hai dấu",
+      "body": "Dùng khung cứng có dây dọi buộc ở đỉnh. Đặt hai chân trên nền dốc nhẹ. Đánh dấu chỗ mỗi chân chạm đất.",
+      "alt": "Khung chữ A có dây dọi",
+      "image": "/lessons/p3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi vạch đầu",
+      "body": "Chờ quả nặng đứng yên, không chạm đất. Đánh dấu nơi dây cắt thanh ngang.",
+      "alt": "Vạch bút chì tại vị trí dây",
+      "image": "/lessons/p3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đổi chỗ hai chân",
+      "body": "Đặt chân trái vào đúng dấu của chân phải và ngược lại. Đợi dây đứng yên rồi ghi vạch thứ hai.",
+      "alt": "Hai chân đổi chỗ ở hai mốc đỏ",
+      "image": "/lessons/p3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tìm vạch chuẩn",
+      "body": "Đánh dấu chính giữa hai vạch. Khi dây nằm ở dấu giữa, hai chân khung cao ngang nhau. Nếu hai vạch trùng, dùng luôn vạch đó.",
+      "alt": "Vạch giữa trên thanh ngang",
+      "image": "/lessons/p3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đi từng nhịp",
+      "body": "Giữ một chân, xoay chân kia đến khi dây trùng vạch chuẩn. Cắm que ở chân vừa di chuyển. Giữ chân đó rồi xoay chân còn lại. Nối các dấu.",
+      "alt": "Que đánh dấu cạnh chân khung",
+      "image": "/lessons/p3-1/5.webp"
+    }
+  ]
+}

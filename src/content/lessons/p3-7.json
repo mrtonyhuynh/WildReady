@@ -1,0 +1,59 @@
+{
+  "key": "p3-7",
+  "slug": "p3-7",
+  "status": "published",
+  "keywords": ["phủ bìa các-tông", "phủ gốc", "đổi bãi cỏ"],
+  "needs": [
+    "Bìa các-tông nâu trơn",
+    "Phân ủ chín",
+    "Lá khô hoặc mùn phủ",
+    "Nước"
+  ],
+  "without": ["máy xới", "tấm nhựa"],
+  "alternative": "Nếu chưa có phân ủ, phủ bìa bằng lá khô hoặc lớp mùn hữu cơ phù hợp và chờ phân hủy.",
+  "limit": "Cỏ thân bò có thể mọc lại từ thân ngầm. Để bìa xa gốc cây đang sống, giữ ẩm vừa phải và chờ bìa mềm trước khi trồng.",
+  "why": "Bìa chồng mép che ánh sáng khiến cỏ khó tiếp tục mọc. Lớp hữu cơ phía trên giữ bìa tại chỗ và bổ sung vật liệu cho đất.",
+  "source": "https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard",
+  "publisher": "Oregon State University Extension Service",
+  "reviewed": "2026-12-23",
+  "title": "Tạo luống mới bằng bìa phủ kín cỏ",
+  "use": "Tạo luống hoa hoặc rau nhỏ trên bãi cỏ mà không phải lật toàn bộ thảm cỏ.",
+  "benefit": "Các tấm bìa chồng mép che cỏ, còn lớp phủ giúp giữ ẩm và phân hủy.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Gỡ sạch băng dính",
+      "body": "Chọn bìa nâu trơn, không phủ bóng. Nhờ người lớn gỡ ghim, băng dính và nhãn nhựa.",
+      "alt": "Bìa nâu đã dọn sạch",
+      "image": "/lessons/p3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ẩm nền",
+      "body": "Cắt cỏ thấp rồi tưới cho đất ẩm. Tránh nơi hay đọng nước hoặc sát thân cây đang sống.",
+      "alt": "Nước tưới lên bãi cỏ thấp",
+      "image": "/lessons/p3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chồng các mép bìa",
+      "body": "Trải một lớp bìa. Chồng các mép lên nhau khoảng một gang tay, che kín khe và lỗ để cỏ không đón sáng.",
+      "alt": "Các tấm bìa chồng mép",
+      "image": "/lessons/p3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Làm ướt bìa",
+      "body": "Tưới nhẹ để bìa mềm và ôm sát mặt đất. Nhìn lại xem các mép có bị xô ra không.",
+      "alt": "Nước làm ướt bìa",
+      "image": "/lessons/p3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Phủ giữ bìa",
+      "body": "Rải phân ủ chín rồi phủ lá khô hoặc mùn. Chờ cỏ bên dưới yếu đi và bìa mềm mục trước khi trồng.",
+      "alt": "Lớp mùn phủ lên bìa",
+      "image": "/lessons/p3-7/5.webp"
+    }
+  ]
+}

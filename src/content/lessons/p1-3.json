@@ -1,0 +1,54 @@
+{
+  "key": "p1-3",
+  "slug": "p1-3",
+  "status": "published",
+  "keywords": ["đường đồng mức", "mặt cắt địa hình", "dải giấy", "độ cao"],
+  "needs": ["Bản đồ địa hình", "Dải giấy", "Bút chì", "Giấy ô vuông"],
+  "without": ["máy tính"],
+  "alternative": "Nếu không có giấy ô vuông, vẽ trục ngang và đánh dấu các mức cao bằng nhau trên giấy thường.",
+  "limit": "Đường nối giữa các điểm chỉ là hình dạng ước lượng. Mặt cắt đơn giản có thể làm sườn nhìn cao hoặc dốc hơn thực tế.",
+  "why": "Các dấu trên dải giấy ghi nơi tuyến cắt đường đồng mức. Đặt mỗi dấu ở đúng độ cao sẽ biến lát cắt trên bản đồ thành hình sườn núi.",
+  "source": "https://www.hofstra.edu/pdf/academics/colleges/seas/ctl/misp/2014/misp_lesson_topomaps_l1_tg.pdf#page=3",
+  "publisher": "Hofstra University · Topographic Maps",
+  "reviewed": "2026-12-23",
+  "title": "Vẽ hình sườn đồi từ bản đồ",
+  "use": "Hình dung đường đi qua đồi sẽ lên, xuống và dốc ở đoạn nào.",
+  "benefit": "Biến các đường cong trên bản đồ thành một hình nhìn ngang dễ hiểu.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kẻ đường cắt",
+      "body": "Chọn một đường thẳng qua đồi trên bản đồ có ghi độ cao. Gọi hai đầu là A và B.",
+      "alt": "Đường thẳng cắt qua các vòng độ cao",
+      "image": "/lessons/p1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Áp dải giấy",
+      "body": "Đặt cạnh dài của dải giấy sát đường vừa kẻ. Ghi A và B để không lật ngược.",
+      "alt": "Dải giấy đặt dọc đường cắt",
+      "image": "/lessons/p1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi từng độ cao",
+      "body": "Mỗi chỗ đường đồng mức gặp mép giấy, đánh một vạch. Ghi độ cao từng vạch dựa vào số và khoảng cao trong chú giải.",
+      "alt": "Nét chì đánh dấu trên mép giấy",
+      "image": "/lessons/p1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chuyển lên giấy ô vuông",
+      "body": "Đặt dải giấy ở dưới. Quy ước mỗi ô lên cao là 10 m, chẳng hạn. Từ mỗi vạch, chấm thẳng lên đúng độ cao.",
+      "alt": "Các điểm cao thấp trên giấy ô vuông",
+      "image": "/lessons/p1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nối từ trái sang phải",
+      "body": "Nối các chấm theo thứ tự từ A tới B. Hình vừa vẽ cho thấy chỗ nào lên dốc, xuống dốc hay gần bằng.",
+      "alt": "Đường nối các điểm tạo hình quả đồi",
+      "image": "/lessons/p1-3/5.webp"
+    }
+  ]
+}

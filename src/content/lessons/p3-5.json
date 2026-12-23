@@ -1,0 +1,54 @@
+{
+  "key": "p3-5",
+  "slug": "p3-5",
+  "status": "published",
+  "keywords": ["tưới từ đáy", "khay cây con", "hút nước"],
+  "needs": ["Chậu cây con có lỗ đáy", "Khay hứng sạch", "Nước sạch"],
+  "without": ["bình tưới điện", "phun mạnh"],
+  "alternative": "Nếu khay không có lỗ thoát, tưới nhẹ mặt đất bằng bình có vòi nhỏ thay vì ngâm cả khay.",
+  "limit": "Đổ bỏ nước thừa sau khi đất đã ẩm. Ngâm lâu làm rễ thiếu khí và tăng nguy cơ cây con bị thối.",
+  "why": "Đất hút nước qua lỗ đáy khay, làm ẩm bầu đất mà không xối hạt và lá.",
+  "source": "https://farmtoschool.osu.edu/module-4-review/",
+  "publisher": "Ohio State University · Farm to School",
+  "reviewed": "2026-12-23",
+  "title": "Tưới từ đáy để hạt không trôi",
+  "use": "Tưới khay rau mầm, chậu cây nhỏ hoặc cây con có lỗ thoát nước.",
+  "benefit": "Nước đi vào bầu đất từ dưới lên, tránh làm hạt nhỏ trôi khỏi mặt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem đáy chậu",
+      "body": "Chọn chậu nhỏ có lỗ thoát thông, đất chạm tới đáy. Dùng khay sạch, không thủng.",
+      "alt": "Chậu nhỏ có lỗ thoát bên khay",
+      "image": "/lessons/p3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đổ nước vào khay",
+      "body": "Rót một lớp nước nông, đủ ngập các lỗ đáy khi đặt chậu vào.",
+      "alt": "Lớp nước nông trong khay",
+      "image": "/lessons/p3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cho đất hút nước",
+      "body": "Đặt chậu vào khay. Nước từ từ đi lên qua các khe nhỏ trong đất. Không rót lên hạt.",
+      "alt": "Chậu đứng trong nước",
+      "image": "/lessons/p3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kiểm tra mặt đất",
+      "body": "Chạm nhẹ vào đất ở mép chậu. Khi lớp đất trên vừa ẩm và chậu nặng lên thì lấy ra.",
+      "alt": "Đầu ngón tay kiểm tra đất",
+      "image": "/lessons/p3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Để ráo",
+      "body": "Đặt chậu lên giá cho nước thừa chảy ra. Đổ bỏ nước trong khay, không ngâm chậu cả ngày.",
+      "alt": "Chậu nhấc khỏi khay để ráo",
+      "image": "/lessons/p3-5/5.webp"
+    }
+  ]
+}

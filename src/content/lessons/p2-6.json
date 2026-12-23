@@ -1,0 +1,54 @@
+{
+  "key": "p2-6",
+  "slug": "p2-6",
+  "status": "published",
+  "keywords": ["nút vuông", "macrame", "dây lõi"],
+  "needs": ["Bốn đoạn dây mềm, băng dính giấy"],
+  "without": ["dụng cụ điện"],
+  "alternative": "Nếu dải xoắn, hai nửa nút cùng bắt đầu một bên. Hãy đổi bên ở nửa nút kế.",
+  "limit": "Dải nút chỉ trang trí hoặc buộc nhẹ. Không dùng làm dây treo hay chịu lực.",
+  "why": "Nút vuông gồm hai nửa nút thắt ngược hướng quanh hai dây lõi.",
+  "source": "https://www.theknotsmanual.com/macrame/macrame-square-knot/",
+  "publisher": "The Knots Manual",
+  "reviewed": "2026-12-23",
+  "title": "Thắt dải nút vuông bằng bốn dây",
+  "use": "Làm dải trang trí, dây đánh dấu sách hay quai kéo khóa.",
+  "benefit": "Một nút lặp lại tạo dải phẳng, hữu ích cho đồ trang trí nhẹ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xếp bốn dây",
+      "body": "Cố định đầu trên. Hai dây giữa làm lõi, luôn giữ thẳng. Chỉ di chuyển hai dây ngoài.",
+      "alt": "Hai dây trắng giữa dây đỏ và xanh",
+      "image": "/lessons/p2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tạo vòng bên trái",
+      "body": "Đưa dây ngoài bên trái qua trước hai dây lõi, rồi luồn dưới dây ngoài bên phải. Chừa vòng bên trái.",
+      "alt": "Dây ngoài tạo vòng cạnh hai dây lõi",
+      "image": "/lessons/p2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Luồn từ bên phải",
+      "body": "Đưa dây phải ra sau hai dây lõi rồi xỏ lên qua vòng bên trái. Kéo đều hai đầu để khép nửa nút.",
+      "alt": "Dây còn lại luồn qua vòng",
+      "image": "/lessons/p2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Làm ngược bên",
+      "body": "Bắt đầu từ bên phải, đi trước hai dây lõi và dưới dây trái. Dây trái đi sau lõi rồi xỏ lên qua vòng bên phải.",
+      "alt": "Hai dây ngoài đổi bên sau nửa nút",
+      "image": "/lessons/p2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kéo đều",
+      "body": "Siết nhẹ hai dây ngoài. Hai nửa vừa làm tạo một nút vuông. Lặp trái rồi phải để dải nằm phẳng.",
+      "alt": "Dải nút vuông phẳng",
+      "image": "/lessons/p2-6/5.webp"
+    }
+  ]
+}

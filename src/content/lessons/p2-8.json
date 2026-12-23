@@ -1,0 +1,59 @@
+{
+  "key": "p2-8",
+  "slug": "p2-8",
+  "status": "published",
+  "keywords": ["lưới mắt trám", "thắt lưới", "đan lưới"],
+  "needs": [
+    "Tám đoạn dây mềm",
+    "Lọ nhựa rỗng",
+    "Băng dính giấy",
+    "Một dây viền"
+  ],
+  "without": ["dụng cụ điện"],
+  "alternative": "Buộc các nút cùng độ cao. Giữ mắt lưới rộng vừa phải để dễ thao tác.",
+  "limit": "Tập cùng người lớn trên lọ nhựa nhẹ. Không dùng lưới để treo vật, không trùm lên đầu hoặc quấn quanh cổ.",
+  "why": "Mỗi nút nối hai sợi từ hai mắt cạnh nhau. Bắt đầu hàng lệch để tạo lưới.",
+  "source": "https://katiecrackernuts.blogspot.com/2014/07/pin-my-way-macrame-hanging-candle-holder.html",
+  "publisher": "Katie Crackernuts · Macramé",
+  "reviewed": "2026-12-23",
+  "title": "Thắt lưới mắt trám quanh lọ",
+  "use": "Làm áo lưới cho lọ bút, bọc đồ trang trí hoặc giữ các cuộn len nhỏ.",
+  "benefit": "Các hàng nút biến nhiều sợi rời thành túi lưới nhỏ cho đồ nhẹ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy lọ làm khuôn",
+      "body": "Chọn lọ nhựa rỗng và tám sợi dây dài bằng nhau. Buộc chung tám đầu bằng một nút.",
+      "alt": "Lọ và các đoạn dây",
+      "image": "/lessons/p2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chia đều quanh đáy",
+      "body": "Úp lọ. Đặt nút vào giữa đáy, xòe tám sợi đều ra các phía. Dán tạm nút cho khỏi trượt.",
+      "alt": "Nút chung ở giữa đáy lọ",
+      "image": "/lessons/p2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghép từng đôi",
+      "body": "Chập hai sợi cạnh nhau, vòng thành khoen rồi luồn cả hai đuôi qua. Buộc bốn đôi ngang nhau quanh đáy.",
+      "alt": "Hàng nút đầu quanh đáy",
+      "image": "/lessons/p2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đổi bạn cho từng sợi",
+      "body": "Lấy một sợi của đôi này ghép với một sợi của đôi bên cạnh. Buộc thấp hơn một chút. Làm quanh lọ để khép hàng.",
+      "alt": "Hàng nút sau nằm giữa hai nút trước",
+      "image": "/lessons/p2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tạo mắt trám",
+      "body": "Lặp lại cách đổi đôi tới gần miệng lọ. Luồn một dây qua hàng mắt cuối và buộc gọn. Tháo băng dính, lật lọ lên.",
+      "alt": "Lưới mắt trám ôm thân lọ",
+      "image": "/lessons/p2-8/5.webp"
+    }
+  ]
+}

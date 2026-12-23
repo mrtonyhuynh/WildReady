@@ -1,0 +1,54 @@
+{
+  "key": "p3-3",
+  "slug": "p3-3",
+  "status": "published",
+  "keywords": ["độ sâu thấm nước", "rễ cây", "thời gian tưới"],
+  "needs": ["Bay nhỏ", "Thước", "Nước tưới", "Người lớn giúp đào"],
+  "without": ["máy đo độ ẩm", "điện"],
+  "alternative": "Đất cát và đất sét giữ nước khác nhau. Thử ở vài điểm và so sánh sau cùng một lần tưới.",
+  "limit": "Một lát đất chỉ cho biết tình trạng ở điểm vừa kiểm tra. Không đào gần dây điện, ống nước hoặc rễ lớn.",
+  "why": "Lát đất cho thấy nước đã xuống tới đâu. Tưới quá nông có thể chỉ làm ướt mặt đất.",
+  "source": "https://extension.usu.edu/yardandgarden/research/water-wise-landscaping-monitoring-irrigation-with-probes",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "title": "Xem nước tưới thấm sâu đến đâu",
+  "use": "Điều chỉnh thời gian tưới cho chậu lớn, luống rau hoặc cây mới trồng.",
+  "benefit": "Quan sát đất thật giúp biết nước có tới vùng rễ thay vì chỉ làm ướt mặt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tưới như thường ngày",
+      "body": "Chọn một luống nhỏ. Ghi lại đã tưới bao lâu để lần sau dễ so.",
+      "alt": "Vòi tưới bên hàng rau",
+      "image": "/lessons/p3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chờ nước ngấm",
+      "body": "Đợi nước trên mặt rút hết và có thời gian thấm xuống. Chọn điểm gần vùng rễ nhưng tránh sát gốc.",
+      "alt": "Lớp đất trên mặt đã ẩm",
+      "image": "/lessons/p3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Mở một khe hẹp",
+      "body": "Người lớn dùng bay lấy một lát đất nhỏ để lộ mặt đất thẳng đứng. Dừng nếu gặp rễ lớn hoặc vật lạ.",
+      "alt": "Bay mở khe nhỏ cạnh cây",
+      "image": "/lessons/p3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tìm ranh giới ẩm và khô",
+      "body": "Sờ đất ở vài độ sâu. Tìm chỗ đất chuyển từ ẩm sang khô, dùng thước đo từ mặt luống xuống đó.",
+      "alt": "Thước đo cạnh phần đất sẫm màu",
+      "image": "/lessons/p3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lấp lại rồi điều chỉnh",
+      "body": "Lấp kín khe. Nếu mới ướt lớp mặt, lần sau tưới chậm và lâu hơn rồi đo lại. Nếu sũng nước, giảm lượng tưới.",
+      "alt": "Lấp đất lại",
+      "image": "/lessons/p3-3/5.webp"
+    }
+  ]
+}

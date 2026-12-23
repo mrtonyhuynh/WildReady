@@ -1,0 +1,58 @@
+{
+  "key": "p1-6",
+  "slug": "p1-6",
+  "status": "published",
+  "keywords": ["bóng nắng", "tỉ lệ", "tam giác đồng dạng", "chiều cao"],
+  "needs": [
+    "Que hoặc cọc nhỏ đã biết chiều cao",
+    "Thước dây hoặc dây đánh dấu",
+    "Phấn"
+  ],
+  "without": ["thang", "đo trực tiếp vật cao"],
+  "alternative": "Nếu không có nắng rõ hoặc bóng bị che, dời bài tập sang lúc có bóng sắc nét.",
+  "limit": "Chỉ dùng khi bóng rõ trên đất phẳng. Nhìn xuống đất, không nhìn thẳng vào Mặt Trời.",
+  "why": "Cùng lúc, nắng tạo góc gần như nhau cho vật cao và que. Vì vậy chiều cao và chiều dài bóng của chúng có cùng tỉ lệ.",
+  "source": "https://fi.edu/en/science-and-education/science-recipes/tall-trees",
+  "publisher": "The Franklin Institute",
+  "reviewed": "2026-12-23",
+  "title": "Đo chiều cao bằng hai cái bóng",
+  "use": "Ước lượng chiều cao hàng rào, cột hoặc cây mà không phải trèo.",
+  "benefit": "So bóng của vật cao với bóng của một que đo được.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm bóng rõ",
+      "body": "Chọn cây có bóng rõ trên nền ngang. Tìm chỗ gần đó có nắng để cắm que.",
+      "alt": "Bóng cây rõ trên bãi cỏ",
+      "image": "/lessons/p1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dựng que thẳng",
+      "body": "Cắm que thẳng đứng. Đo riêng phần nhô lên khỏi đất. Thử với phần nhô cao 1 m.",
+      "alt": "Que dựng thẳng gần cây",
+      "image": "/lessons/p1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đo bóng que",
+      "body": "Đo từ chân que đến chóp bóng. Ví dụ bóng que dài 0,5 m.",
+      "alt": "Đo từ chân que tới đầu bóng",
+      "image": "/lessons/p1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo bóng cây ngay sau đó",
+      "body": "Đo từ gốc cây đến bóng của ngọn. Ví dụ bóng cây dài 4 m. Đừng đợi lâu vì bóng sẽ dịch đi.",
+      "alt": "Thước dây nằm dọc bóng cây",
+      "image": "/lessons/p1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So hai chiều dài",
+      "body": "Bóng cây dài gấp 8 lần bóng que vì 4 chia 0,5 bằng 8. Vậy cây cao gấp 8 lần que, tức khoảng 8 m.",
+      "alt": "Phác họa cây, que và hai bóng",
+      "image": "/lessons/p1-6/5.webp"
+    }
+  ]
+}

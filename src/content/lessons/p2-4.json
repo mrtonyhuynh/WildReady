@@ -1,0 +1,54 @@
+{
+  "key": "p2-4",
+  "slug": "p2-4",
+  "status": "published",
+  "keywords": ["lót cốc", "dây cuộn", "khâu xoắn"],
+  "needs": ["Dây bông", "Chỉ màu", "Kim đầu tù", "Người lớn hỗ trợ"],
+  "without": ["dụng cụ điện"],
+  "alternative": "Nếu vòng bị bung, khâu thêm ở khe nối. Giữ vòng dây nằm phẳng.",
+  "limit": "Chỉ dùng kê đồ nguội, nhẹ. Không kê nồi nóng hay vật nặng. Người lớn giám sát và cất kim đầu tù.",
+  "why": "Các mũi chỉ nối những vòng dây cạnh nhau. Chỉ tương phản giúp nhìn chỗ khâu.",
+  "source": "https://blog.berroco.com/2023/02/23/diy-yarn-wrapped-coasters/",
+  "publisher": "Berroco · DIY Yarn Wrapped Coasters",
+  "reviewed": "2026-12-23",
+  "title": "Khâu dây cuộn thành tấm lót",
+  "use": "Làm tấm lót cốc, đáy giỏ hoặc đế cho hộp đựng bút.",
+  "benefit": "Tận dụng dây thừa thành tấm lót nhỏ bằng cách khâu vòng nối vòng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn dây mềm",
+      "body": "Lấy dây bông mềm và chỉ màu dễ thấy. Nhờ người lớn xỏ kim đầu tù, thắt nút ở đuôi chỉ.",
+      "alt": "Dây bông và chỉ xanh",
+      "image": "/lessons/p2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cuộn tâm",
+      "body": "Uốn đầu dây thành vòng nhỏ trên bàn. Giữ tâm nằm phẳng rồi cuộn thêm một vòng sát bên.",
+      "alt": "Tâm cuộn xoắn phẳng",
+      "image": "/lessons/p2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nối hai vòng",
+      "body": "Cùng người lớn luồn kim qua vài thớ của vòng trong. Vòng chỉ ôm dây ngoài rồi kéo vừa khít.",
+      "alt": "Kim nối hai vòng dây",
+      "image": "/lessons/p2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cuộn đến đâu khâu đến đó",
+      "body": "Thêm từng đoạn dây, khâu vào vòng trước ở nhiều điểm quanh vòng. Đặt xuống bàn để kiểm tra độ phẳng.",
+      "alt": "Mũi chỉ xanh giữ vòng ngoài",
+      "image": "/lessons/p2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ chặt đuôi dây",
+      "body": "Ép đầu cuối sát vòng trước. Khâu vài mũi liền, thắt chỉ và giấu nút phía dưới. Để người lớn cất kim.",
+      "alt": "Tấm lót dây cuộn tròn",
+      "image": "/lessons/p2-4/5.webp"
+    }
+  ]
+}

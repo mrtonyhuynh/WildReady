@@ -1,0 +1,60 @@
+{
+  "key": "p1-4",
+  "slug": "p1-4",
+  "status": "published",
+  "keywords": ["bản đồ", "la bàn", "định vị", "giao điểm"],
+  "needs": [
+    "Bản đồ sân đã xoay đúng hướng",
+    "Hai mốc dễ nhận ra",
+    "Thước thẳng",
+    "Bút chì",
+    "Người lớn hướng dẫn"
+  ],
+  "without": ["điện thoại"],
+  "alternative": "Thử đứng ở nơi đã biết trên sơ đồ rồi kiểm tra xem hai nét có cắt đúng chỗ không.",
+  "limit": "Chỉ tập ở nơi quen cùng người lớn. Không dựa vào bài tập này để tự đi rừng. Hai đường gần song song sẽ cho kết quả dễ sai.",
+  "why": "Từ mỗi mốc đã biết, đường ngắm ngược trở về sẽ đi qua vị trí người quan sát. Giao điểm hai đường cho vị trí ước lượng.",
+  "source": "https://resources.finalsite.net/images/v1731350265/cusd80com/xxahdpn96ukdsggyesgl/Land_Navigation_Army_Manual.pdf#page=69",
+  "publisher": "Land Navigation · Resection",
+  "reviewed": "2026-12-23",
+  "title": "Tìm chỗ đứng bằng hai mốc nhìn thấy",
+  "use": "Tập tìm chỗ đứng trên sơ đồ sân trường, khu vườn hay công viên quen thuộc.",
+  "benefit": "Hiểu vì sao hai mốc đã biết có thể giúp suy ra một điểm chưa biết.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai mốc",
+      "body": "Tập ở sân quen cùng người lớn. Chọn hai vật dễ nhận ra ở hai hướng gần vuông góc, như tháp nước và mái đình.",
+      "alt": "Tháp nước và mái đình ở hai phía",
+      "image": "/lessons/p1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Giữ bản đồ đúng hướng",
+      "body": "Dùng bản đồ sân đã xoay khớp với thực tế. Tìm đúng hai mốc trên giấy. Từ đây không xoay bản đồ nữa.",
+      "alt": "Hai chấm xanh trên bản đồ",
+      "image": "/lessons/p1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kẻ từ mốc đầu",
+      "body": "Đặt mép thước qua chấm tháp nước. Xoay thước để mép thước hướng tới tháp thật. Kẻ từ chấm về phía mình.",
+      "alt": "Thước đặt qua mốc bên trái",
+      "image": "/lessons/p1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đổi sang mốc còn lại",
+      "body": "Làm tương tự với mái đình. Chỉ xoay thước. Kéo nét thứ hai cho cắt nét thứ nhất.",
+      "alt": "Thước đặt qua mốc bên phải",
+      "image": "/lessons/p1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khoanh chỗ giao",
+      "body": "Hai nét gặp nhau gần chỗ đang đứng trên giấy. Kiểm tra bằng mốc thứ ba. Nếu ba nét cách xa nhau, làm lại.",
+      "alt": "Vòng tròn nhỏ khoanh chỗ hai đường cắt nhau",
+      "image": "/lessons/p1-4/5.webp"
+    }
+  ]
+}

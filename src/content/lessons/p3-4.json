@@ -1,0 +1,60 @@
+{
+  "key": "p3-4",
+  "slug": "p3-4",
+  "status": "published",
+  "keywords": ["bình đất nung", "tưới chậm", "olla"],
+  "needs": [
+    "Chậu đất nung không tráng men",
+    "Nút bần vừa lỗ đáy",
+    "Đĩa đậy kín",
+    "Khay thử",
+    "Nước sạch"
+  ],
+  "without": ["máy bơm", "điện"],
+  "alternative": "Dùng chậu đất nung nhỏ không tráng men có thể bịt kín lỗ đáy. Người lớn kiểm tra không rò trước khi chôn.",
+  "limit": "Nước chỉ thấm quanh bình và tốc độ tùy loại đất, cây. Đậy miệng bình để tránh rác và muỗi. Không dùng bình nứt.",
+  "why": "Thành đất nung không tráng men cho nước thấm chậm vào đất quanh bình.",
+  "source": "https://extension.arizona.edu/publication/irrigating-ollas",
+  "publisher": "University of Arizona Cooperative Extension",
+  "reviewed": "2026-12-23",
+  "title": "Tưới chậm bằng chậu đất nung chôn dưới đất",
+  "use": "Giữ ẩm quanh cây trong chậu lớn hoặc luống nhỏ khi muốn tưới sát vùng rễ.",
+  "benefit": "Nước thấm qua thành bình từ từ thay vì chảy tràn trên mặt đất.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chậu thấm nước",
+      "body": "Dùng chậu đất nung không tráng men, không sơn, không nứt. Chọn đĩa đậy vừa miệng.",
+      "alt": "Chậu đất nung có lỗ ở đáy",
+      "image": "/lessons/p3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Bịt lỗ đáy",
+      "body": "Nhờ người lớn ấn nút bần vừa khít vào lỗ thoát nước. Nước cần thấm qua thành chậu, không chảy tuột qua đáy.",
+      "alt": "Nút bần bịt lỗ thoát",
+      "image": "/lessons/p3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thử trước khi chôn",
+      "body": "Đặt chậu lên khay khô, đổ nước vào. Thành chậu sẫm dần là bình thường. Nếu đáy chảy thành dòng, bịt lại.",
+      "alt": "Thử chậu bằng nước",
+      "image": "/lessons/p3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chôn sát vùng trồng",
+      "body": "Đặt chậu vào hố bên cạnh chỗ định trồng. Chừa miệng cao hơn mặt đất một chút. Lấp đất áp sát thành chậu.",
+      "alt": "Chậu vùi gần hết trong đất",
+      "image": "/lessons/p3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Châm nước và đậy kín",
+      "body": "Đổ nước vào rồi đậy đĩa để ngăn muỗi và rác. Kiểm tra đất quanh chậu và châm thêm khi gần cạn.",
+      "alt": "Đĩa úp trên miệng chậu",
+      "image": "/lessons/p3-4/5.webp"
+    }
+  ]
+}

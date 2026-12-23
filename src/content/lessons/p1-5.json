@@ -1,0 +1,54 @@
+{
+  "key": "p1-5",
+  "slug": "p1-5",
+  "status": "published",
+  "keywords": ["đo chiều cao", "que ngắm", "tam giác đồng dạng", "cây"],
+  "needs": ["Que nhẵn đầu tù", "Thước dây", "Bạn cùng đo", "Nền phẳng"],
+  "without": ["thang", "đo trực tiếp thân cây"],
+  "alternative": "Nếu cây quá cao hoặc tán khuất, chọn cột thấp hơn hoặc chỉ tập với cây vẽ trên giấy.",
+  "limit": "Chỉ ước lượng trên nền phẳng. Không đưa đầu que sát mắt. Đứng xa đường xe và dây điện, không đi lùi khi ngắm.",
+  "why": "Đoạn que cao bằng khoảng từ mắt tới nắm tay. Khi nó che vừa cả cây, chiều cao cây gần bằng khoảng cách đến cây.",
+  "source": "https://extension.usu.edu/forestry/resources/kids-and-teachers/tree-height",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "title": "Ước lượng chiều cao cây bằng que",
+  "use": "Ước lượng chiều cao cây hoặc cột thấp mà không cần trèo lên đo.",
+  "benefit": "Dùng que nhỏ để so với vật cao ở nơi nền bằng phẳng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn nền phẳng",
+      "body": "Chọn cây đứng thẳng, nhìn rõ cả gốc và ngọn. Đứng trên bãi phẳng, tránh đường xe và dây điện.",
+      "alt": "Cây đứng riêng trên bãi bằng",
+      "image": "/lessons/p1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lấy độ dài đoạn que",
+      "body": "Nhờ bạn đo từ mắt đến nắm tay khi tay duỗi ngang. Cầm que sao cho phần nhô lên trên nắm tay dài bằng số vừa đo.",
+      "alt": "So chiều dài que với cánh tay",
+      "image": "/lessons/p1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Giữ que thẳng đứng",
+      "body": "Duỗi tay ra trước, giữ que thẳng. Nhắm một mắt. Căn mép trên nắm tay trùng gốc cây trong tầm nhìn.",
+      "alt": "Cánh tay duỗi và que dựng đứng",
+      "image": "/lessons/p1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Căn hai đầu cùng lúc",
+      "body": "Nếu đầu que chưa tới ngọn, đứng xa cây hơn. Nếu vượt ngọn, đứng gần hơn. Hạ que và nhìn đường mỗi lần đổi chỗ.",
+      "alt": "Que che vừa chiều cao cây khi nhìn từ chỗ đứng",
+      "image": "/lessons/p1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đo trên mặt đất",
+      "body": "Khi hai đầu vừa khớp, đánh dấu chỗ đứng. Khoảng cách từ dấu tới gốc xấp xỉ chiều cao cây. Ví dụ đo được 8 m thì cây cao khoảng 8 m.",
+      "alt": "Thước dây trải từ điểm đứng đến gốc",
+      "image": "/lessons/p1-5/5.webp"
+    }
+  ]
+}

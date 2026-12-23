@@ -1,0 +1,54 @@
+{
+  "key": "p1-2",
+  "slug": "p1-2",
+  "status": "published",
+  "keywords": ["đường đồng mức", "độ cao", "độ dốc", "bản đồ địa hình"],
+  "needs": ["Bản đồ có đường đồng mức", "Bút chì", "Mẩu giấy"],
+  "without": ["dụng cụ đo độ cao"],
+  "alternative": "Nếu bản đồ không ghi khoảng cao đều, chỉ so sánh nơi đường sít và thưa. Đừng tự đoán độ cao.",
+  "limit": "Chỉ so độ dốc khi khoảng cao giữa các đường đồng mức bằng nhau. Bản đồ không cho biết mọi gồ ghề nhỏ trên mặt đất.",
+  "why": "Mỗi đường đồng mức nối các điểm cùng độ cao. Khi cùng chênh cao được vẽ trong khoảng cách ngắn hơn, sườn dốc hơn.",
+  "source": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf#page=1",
+  "publisher": "USGS · Topographic Map Symbols",
+  "reviewed": "2026-12-23",
+  "title": "Nhìn đường đồng mức để biết bên nào dốc",
+  "use": "So sánh sườn đồi, tìm đoạn đường lên dốc gắt hoặc chọn nơi đi bộ thoải hơn trên bản đồ.",
+  "benefit": "Nhìn được chỗ đất dốc gắt hay thoải trước khi đi.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm hình ngọn đồi",
+      "body": "Tìm các đường cong lồng vào nhau. Đọc số ghi trên đường để biết phía nào cao hơn.",
+      "alt": "Đường đồng mức bao quanh đồi",
+      "image": "/lessons/p1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Theo một đường",
+      "body": "Rê ngón tay dọc một đường đồng mức. Mọi điểm trên đường ấy đều cao bằng nhau.",
+      "alt": "Ngón tay chỉ một đường cong",
+      "image": "/lessons/p1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm chỗ sít",
+      "body": "Nhìn ngang qua các đường. Nơi nhiều đường nằm sát nhau, đi một đoạn ngắn đã lên cao nhiều. Đó là sườn dốc.",
+      "alt": "Đầu bút chỉ các đường nằm sát nhau",
+      "image": "/lessons/p1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tìm chỗ thưa",
+      "body": "Ở nơi các đường cách xa nhau, đi xa hơn mới lên cao chừng ấy. Sườn này thoải hơn.",
+      "alt": "Đường thưa ở phía sườn thoải",
+      "image": "/lessons/p1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So trên cùng bản đồ",
+      "body": "Dùng một mẩu giấy dài bằng nhau đặt ngang hai sườn. Bên cắt qua nhiều đường hơn thường dốc hơn.",
+      "alt": "Hai sườn có mật độ đường khác nhau",
+      "image": "/lessons/p1-2/5.webp"
+    }
+  ]
+}

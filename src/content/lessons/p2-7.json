@@ -1,0 +1,54 @@
+{
+  "key": "p2-7",
+  "slug": "p2-7",
+  "status": "published",
+  "keywords": ["đĩa bện", "kumihimo", "bảy sợi"],
+  "needs": ["Bìa cứng tròn, bảy sợi len hoặc chỉ"],
+  "without": ["dụng cụ điện"],
+  "alternative": "Giữ một rãnh trống để dễ đếm. Luôn chuyển sợi thứ ba tính từ chỗ trống.",
+  "limit": "Dây chỉ trang trí và buộc nhẹ, không dùng để treo hay chịu lực. Người lớn cắt rãnh bìa.",
+  "why": "Di chuyển sợi theo cùng một quy tắc quanh đĩa sẽ đan bảy sợi thành dây.",
+  "source": "https://www.redtedart.com/friendship-bracelets-with-cardboard/",
+  "publisher": "Red Ted Art",
+  "reviewed": "2026-12-23",
+  "title": "Bện bảy sợi bằng đĩa tám khe",
+  "use": "Bện dây tròn để buộc gói, làm quai kéo hoặc dây đánh dấu đồ dùng.",
+  "benefit": "Đĩa bìa đơn giản giúp thử kiểu tết tròn với bảy sợi.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chia tám khe",
+      "body": "Nhờ người lớn cắt đĩa bìa tròn, tạo lỗ giữa và tám khe cách đều ở mép.",
+      "alt": "Đĩa bìa tám khe",
+      "image": "/lessons/p2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gom bảy sợi",
+      "body": "Chọn bảy sợi dài bằng nhau, khác màu cho dễ nhìn. Buộc chung một đầu rồi đẩy nút qua lỗ giữa.",
+      "alt": "Bảy sợi buộc chung một đầu",
+      "image": "/lessons/p2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Để trống một khe",
+      "body": "Gài mỗi sợi vào một khe. Xoay đĩa để khe trống hướng về mình. Nút chung nằm dưới đĩa.",
+      "alt": "Một khe còn trống trên đĩa",
+      "image": "/lessons/p2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đếm đến sợi thứ ba",
+      "body": "Từ khe trống, đếm theo chiều kim đồng hồ, bỏ qua hai sợi đầu. Nhấc sợi thứ ba sang khe trống.",
+      "alt": "Ngón tay chuyển sợi vào khe trống",
+      "image": "/lessons/p2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xoay rồi lặp lại",
+      "body": "Xoay đĩa cho khe mới trống hướng về mình. Lặp đúng chiều cũ, kéo nhẹ dây bên dưới. Đủ dài thì tháo bảy sợi và buộc chung.",
+      "alt": "Dây bện ra ở mặt sau",
+      "image": "/lessons/p2-7/5.webp"
+    }
+  ]
+}

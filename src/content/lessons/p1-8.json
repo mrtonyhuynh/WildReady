@@ -1,0 +1,59 @@
+{
+  "key": "p1-8",
+  "slug": "p1-8",
+  "status": "published",
+  "keywords": ["bóng que", "hướng đông tây", "vòng tròn", "quan sát Mặt Trời"],
+  "needs": [
+    "Que thẳng",
+    "Dây hoặc thước",
+    "Phấn hoặc viên sỏi",
+    "Nền phẳng có nắng buổi sáng và chiều"
+  ],
+  "without": ["la bàn"],
+  "alternative": "Đánh dấu chân que để phát hiện nếu que bị xê dịch. Nếu que đổ, thử lại vào sáng hôm khác.",
+  "limit": "Đây chỉ là cách tìm hướng đông tây gần đúng trong bài quan sát. Không dùng làm cách dẫn đường duy nhất. Bóng mờ, que nghiêng và nền dốc làm sai kết quả.",
+  "why": "Khi đầu bóng đi qua cùng một vòng tròn vào buổi sáng và chiều, hai vị trí tạo thành một đường gần đông tây trên nền ngang.",
+  "source": "https://www.scoutsociety.org/repository/orienteering/finding-direction-without-a-compass.html",
+  "publisher": "Scout Society of Rosemead",
+  "reviewed": "2026-12-23",
+  "title": "Tìm gần đúng hướng đông và tây bằng bóng que",
+  "use": "Quan sát bóng que đổi vị trí trong ngày và tập đánh dấu hướng ngoài sân.",
+  "benefit": "Tìm đường đông tây gần đúng mà không cần dùng kim la bàn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Dựng que buổi sáng",
+      "body": "Chọn sân đất phẳng có nắng cả ngày. Cắm que thẳng đứng, để yên đến chiều.",
+      "alt": "Que đứng trên nền đất phẳng",
+      "image": "/lessons/p1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đánh dấu chóp bóng",
+      "body": "Đặt sỏi đúng đầu bóng que buổi sáng. Đây là dấu thứ nhất.",
+      "alt": "Viên sỏi ở đầu bóng sáng",
+      "image": "/lessons/p1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Vẽ vòng tròn",
+      "body": "Dùng dây đo từ chân que tới sỏi. Giữ nguyên độ dài dây rồi vạch vòng tròn quanh chân que qua viên sỏi.",
+      "alt": "Dây vạch vòng tròn quanh que",
+      "image": "/lessons/p1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chờ bóng dài trở lại",
+      "body": "Buổi trưa bóng ngắn đi. Buổi chiều, đợi chóp bóng chạm vòng tròn lần nữa rồi đặt viên sỏi thứ hai.",
+      "alt": "Đầu bóng chiều chạm vòng tròn",
+      "image": "/lessons/p1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nối hai viên sỏi",
+      "body": "Kẻ đường thẳng giữa hai dấu. Dấu buổi sáng chỉ gần hướng tây, dấu buổi chiều gần hướng đông.",
+      "alt": "Đường nối hai viên sỏi",
+      "image": "/lessons/p1-8/5.webp"
+    }
+  ]
+}

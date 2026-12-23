@@ -4308,5 +4308,341 @@
     "risk": "screen",
     "requires": "Khăn vuông chắc, không trơn, Hai chai nhựa rỗng có nắp",
     "need": "Gói hai chai nhẹ, hai hộp hình trụ hoặc hai ống đựng bút khi không có túi."
+  },
+  {
+    "id": "p1-1",
+    "title": "Đo đường uốn khúc bằng sợi dây",
+    "topic": 9,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản đồ có thước tỉ lệ, Sợi dây mảnh, Bút chì",
+    "need": "Ước lượng chiều dài đường mòn uốn quanh đồi, bờ hồ hoặc qua nhiều khúc rẽ."
+  },
+  {
+    "id": "p1-2",
+    "title": "Nhìn đường đồng mức để biết bên nào dốc",
+    "topic": 9,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản đồ có đường đồng mức, Bút chì, Mẩu giấy",
+    "need": "So sánh sườn đồi, tìm đoạn đường lên dốc gắt hoặc chọn nơi đi bộ thoải hơn trên bản đồ."
+  },
+  {
+    "id": "p1-3",
+    "title": "Vẽ hình sườn đồi từ bản đồ",
+    "topic": 9,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản đồ địa hình, Dải giấy, Bút chì, Giấy ô vuông",
+    "need": "Hình dung đường đi qua đồi sẽ lên, xuống và dốc ở đoạn nào."
+  },
+  {
+    "id": "p1-4",
+    "title": "Tìm chỗ đứng bằng hai mốc nhìn thấy",
+    "topic": 9,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bản đồ sân đã xoay đúng hướng, Hai mốc dễ nhận ra, Thước thẳng, Bút chì, Người lớn hướng dẫn",
+    "need": "Tập tìm chỗ đứng trên sơ đồ sân trường, khu vườn hay công viên quen thuộc."
+  },
+  {
+    "id": "p1-5",
+    "title": "Ước lượng chiều cao cây bằng que",
+    "topic": 9,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Que nhẵn đầu tù, Thước dây, Bạn cùng đo, Nền phẳng",
+    "need": "Ước lượng chiều cao cây hoặc cột thấp mà không cần trèo lên đo."
+  },
+  {
+    "id": "p1-6",
+    "title": "Đo chiều cao bằng hai cái bóng",
+    "topic": 9,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Que hoặc cọc nhỏ đã biết chiều cao, Thước dây hoặc dây đánh dấu, Phấn",
+    "need": "Ước lượng chiều cao hàng rào, cột hoặc cây mà không phải trèo."
+  },
+  {
+    "id": "p1-7",
+    "title": "Làm thước đo góc ngẩng bằng ống hút",
+    "topic": 9,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thước nửa tròn có lỗ giữa, Ống hút, Băng dính, Chỉ, Vòng đệm nhẹ",
+    "need": "Đo gần đúng góc nhìn lên ngọn cây hoặc đỉnh một cột thấp từ mặt đất."
+  },
+  {
+    "id": "p1-8",
+    "title": "Tìm gần đúng hướng đông và tây bằng bóng que",
+    "topic": 9,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Que thẳng, Dây hoặc thước, Phấn hoặc viên sỏi, Nền phẳng có nắng buổi sáng và chiều",
+    "need": "Quan sát bóng que đổi vị trí trong ngày và tập đánh dấu hướng ngoài sân."
+  },
+  {
+    "id": "p2-1",
+    "title": "Móc dây xích bằng ngón tay",
+    "topic": 13,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây cotton to, mềm",
+    "need": "Biến sợi thừa thành dây buộc gói, quai kéo khóa hay viền túi vải."
+  },
+  {
+    "id": "p2-2",
+    "title": "Đan dây ống bằng lõi bìa",
+    "topic": 13,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống bìa, Bốn que kem, Len mềm, Băng dính",
+    "need": "Làm dây trang trí, dây buộc gói quà nhẹ hoặc thân cho con rắn len."
+  },
+  {
+    "id": "p2-3",
+    "title": "Đan hai sợi xoắn quanh hàng cọc",
+    "topic": 13,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hàng cọc nhẵn có đế, Hai sợi dây khác màu",
+    "need": "Đan thành giỏ, mép khay hoặc tấm chắn nhỏ trên khung có cọc."
+  },
+  {
+    "id": "p2-4",
+    "title": "Khâu dây cuộn thành tấm lót",
+    "topic": 13,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây bông, Chỉ màu, Kim đầu tù, Người lớn hỗ trợ",
+    "need": "Làm tấm lót cốc, đáy giỏ hoặc đế cho hộp đựng bút."
+  },
+  {
+    "id": "p2-5",
+    "title": "Đan tấm tròn trên khung bìa",
+    "topic": 13,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đĩa bìa, Len nhiều màu, Người lớn dùng kéo",
+    "need": "Làm tấm lót, miếng đắp trang trí hoặc một mặt túi nhỏ."
+  },
+  {
+    "id": "p2-6",
+    "title": "Thắt dải nút vuông bằng bốn dây",
+    "topic": 13,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bốn đoạn dây mềm, băng dính giấy",
+    "need": "Làm dải trang trí, dây đánh dấu sách hay quai kéo khóa."
+  },
+  {
+    "id": "p2-7",
+    "title": "Bện bảy sợi bằng đĩa tám khe",
+    "topic": 13,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bìa cứng tròn, bảy sợi len hoặc chỉ",
+    "need": "Bện dây tròn để buộc gói, làm quai kéo hoặc dây đánh dấu đồ dùng."
+  },
+  {
+    "id": "p2-8",
+    "title": "Thắt lưới mắt trám quanh lọ",
+    "topic": 13,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tám đoạn dây mềm, Lọ nhựa rỗng, Băng dính giấy, Một dây viền",
+    "need": "Làm áo lưới cho lọ bút, bọc đồ trang trí hoặc giữ các cuộn len nhỏ."
+  },
+  {
+    "id": "p3-1",
+    "title": "Tìm đường ngang trên dốc bằng khung chữ A",
+    "topic": 5,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khung chữ A cứng có thanh ngang, Dây dọi, Bút chì, Que đánh dấu",
+    "need": "Đánh dấu hàng trồng rau, hàng hoa hoặc lối đi ngang sườn dốc nhẹ để nước không chảy thẳng xuống."
+  },
+  {
+    "id": "p3-2",
+    "title": "Đo lượng nước vòi phun bằng cốc hứng",
+    "topic": 5,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cốc đáy phẳng, miệng nhẵn, Thước chia milimét, Đồng hồ, Giấy bút",
+    "need": "Kiểm tra vòi phun ở bãi cỏ, luống hoa hoặc khu tưới nhỏ để điều chỉnh thời gian tưới."
+  },
+  {
+    "id": "p3-3",
+    "title": "Xem nước tưới thấm sâu đến đâu",
+    "topic": 5,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bay nhỏ, Thước, Nước tưới, Người lớn giúp đào",
+    "need": "Điều chỉnh thời gian tưới cho chậu lớn, luống rau hoặc cây mới trồng."
+  },
+  {
+    "id": "p3-4",
+    "title": "Tưới chậm bằng chậu đất nung chôn dưới đất",
+    "topic": 5,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Chậu đất nung không tráng men, Nút bần vừa lỗ đáy, Đĩa đậy kín, Khay thử, Nước sạch",
+    "need": "Giữ ẩm quanh cây trong chậu lớn hoặc luống nhỏ khi muốn tưới sát vùng rễ."
+  },
+  {
+    "id": "p3-5",
+    "title": "Tưới từ đáy để hạt không trôi",
+    "topic": 5,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Chậu cây con có lỗ đáy, Khay hứng sạch, Nước sạch",
+    "need": "Tưới khay rau mầm, chậu cây nhỏ hoặc cây con có lỗ thoát nước."
+  },
+  {
+    "id": "p3-6",
+    "title": "Cho cỏ mọc trước khi gieo rau",
+    "topic": 5,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nước, Cào nhỏ hoặc tay có găng, Thẻ đánh dấu",
+    "need": "Chuẩn bị một luống nhỏ gieo rau hoặc hoa bằng cách loại bớt đợt cỏ dại đầu tiên."
+  },
+  {
+    "id": "p3-7",
+    "title": "Tạo luống mới bằng bìa phủ kín cỏ",
+    "topic": 5,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bìa các-tông nâu trơn, Phân ủ chín, Lá khô hoặc mùn phủ, Nước",
+    "need": "Tạo luống hoa hoặc rau nhỏ trên bãi cỏ mà không phải lật toàn bộ thảm cỏ."
+  },
+  {
+    "id": "p3-8",
+    "title": "Dùng tấm ván tìm chỗ sên ẩn",
+    "topic": 5,
+    "phase": 7,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tấm ván sạch không dằm, Găng tay làm vườn, Sổ và bút, Người lớn hỗ trợ",
+    "need": "Kiểm tra xem sên có trốn gần luống rau, cây con hoặc chậu ngoài trời không."
   }
 ]

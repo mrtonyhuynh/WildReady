@@ -1,0 +1,54 @@
+{
+  "key": "p2-5",
+  "slug": "p2-5",
+  "status": "published",
+  "keywords": ["dệt tròn", "khung dệt", "nan"],
+  "needs": ["Đĩa bìa", "Len nhiều màu", "Người lớn dùng kéo"],
+  "without": ["dụng cụ điện"],
+  "alternative": "Nếu sợi tuột, đặt lại vào rãnh. Chọn số rãnh lẻ để các nan được che tốt hơn.",
+  "limit": "Tấm dệt không dùng dưới đồ nóng hay vật nặng. Người lớn cắt rãnh trên bìa.",
+  "why": "Sợi ngang luồn trên rồi dưới các nan. Nan lẻ làm vị trí đan đổi qua mỗi vòng.",
+  "source": "https://happyhooligans.ca/cardboard-circle-yarn-weaving/",
+  "publisher": "Happy Hooligans",
+  "reviewed": "2026-12-23",
+  "title": "Đan tấm tròn trên khung bìa",
+  "use": "Làm tấm lót, miếng đắp trang trí hoặc một mặt túi nhỏ.",
+  "benefit": "Một miếng bìa thành khung dệt tròn có thể dùng lại cho nhiều màu len.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Làm đĩa có số khe lẻ",
+      "body": "Nhờ người lớn cắt đĩa bìa, đục lỗ giữa và tạo số khe lẻ quanh mép, chẳng hạn 15 khe.",
+      "alt": "Đĩa bìa có khe quanh vành",
+      "image": "/lessons/p2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Căng nan như bánh xe",
+      "body": "Từ mặt sau, đưa len qua lỗ giữa ra trước, kéo đến một khe rồi vòng ra sau. Lặp cho từng khe. Buộc hai đầu ở mặt sau.",
+      "alt": "Sợi trắng tỏa từ tâm",
+      "image": "/lessons/p2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bắt đầu từ tâm",
+      "body": "Buộc len màu vào một nan gần tâm. Luồn trên một nan, dưới một nan, cứ thế đi vòng quanh.",
+      "alt": "Sợi đỏ đan quanh tâm",
+      "image": "/lessons/p2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đổi màu nếu thích",
+      "body": "Đẩy từng vòng sát vào tâm, đừng kéo làm cong bìa. Khi thay màu, buộc đầu sợi mới vào đuôi sợi cũ ở mặt sau.",
+      "alt": "Các vòng màu nối nhau",
+      "image": "/lessons/p2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ mép",
+      "body": "Buộc đầu len vào nan gần nhất. Nhờ người lớn cắt từng cặp nan ở mặt sau và buộc ngay từng cặp. Buộc nan lẻ vào nút cạnh nó.",
+      "alt": "Tấm đan tròn đỏ vàng",
+      "image": "/lessons/p2-5/5.webp"
+    }
+  ]
+}

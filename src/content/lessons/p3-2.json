@@ -1,0 +1,59 @@
+{
+  "key": "p3-2",
+  "slug": "p3-2",
+  "status": "published",
+  "keywords": ["vòi phun", "cốc hứng", "độ phủ nước"],
+  "needs": [
+    "Cốc đáy phẳng, miệng nhẵn",
+    "Thước chia milimét",
+    "Đồng hồ",
+    "Giấy bút"
+  ],
+  "without": ["thiết bị đo chuyên dụng", "điện"],
+  "alternative": "Nếu không có cốc đo, dùng các lon sạch giống nhau và so mực nước bằng thước.",
+  "limit": "Kết quả chỉ đúng cho lần thử, vị trí và thời tiết đó. Gió làm lệch tia nước. Tránh thử khi có gió.",
+  "why": "Lượng nước trong từng cốc cho thấy vòi phun tưới được bao nhiêu và chỗ nào nhận ít nước.",
+  "source": "https://extension.usu.edu/cwel/research/simple-sprinkler-performance-testing-for-summit-county",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "title": "Đo lượng nước vòi phun bằng cốc hứng",
+  "use": "Kiểm tra vòi phun ở bãi cỏ, luống hoa hoặc khu tưới nhỏ để điều chỉnh thời gian tưới.",
+  "benefit": "Các cốc đặt thành lưới giúp nhìn ra chỗ khô và chỗ nhận nhiều nước.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cốc giống nhau",
+      "body": "Dùng cốc thấp, đáy phẳng, thành thẳng và miệng không sắc. Lau khô hết các cốc.",
+      "alt": "Các cốc thấp có cùng kích thước",
+      "image": "/lessons/p3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xếp thành hàng",
+      "body": "Rải cốc cách đều nhau cả gần và xa vòi. Giữ các miệng cốc nằm ngang, không bị lá che.",
+      "alt": "Cốc rải đều quanh vòi",
+      "image": "/lessons/p3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bấm giờ",
+      "body": "Nhờ người lớn mở vòi trong 10 phút rồi tắt. Nếu có cốc sắp tràn, dừng sớm và ghi thời gian thực tế.",
+      "alt": "Tia nước phun trên các cốc",
+      "image": "/lessons/p3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo độ sâu",
+      "body": "Đặt thước đứng trong từng cốc. Ghi số milimét nước bên cạnh vị trí cốc, kể cả cốc khô.",
+      "alt": "Thước đứng trong cốc nước",
+      "image": "/lessons/p3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So từng chỗ",
+      "body": "Cốc chỉ có 2 mm nhận ít nước bằng nửa cốc có 4 mm. Kiểm tra vật cản và vị trí vòi trước khi tăng thời gian tưới.",
+      "alt": "Các cốc và sổ ghi kết quả",
+      "image": "/lessons/p3-2/5.webp"
+    }
+  ]
+}

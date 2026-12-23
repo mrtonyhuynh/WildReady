@@ -1,0 +1,54 @@
+{
+  "key": "p3-6",
+  "slug": "p3-6",
+  "status": "published",
+  "keywords": ["luống giả", "hạt cỏ dại", "làm cỏ trước gieo"],
+  "needs": ["Nước", "Cào nhỏ hoặc tay có găng", "Thẻ đánh dấu"],
+  "without": ["thuốc diệt cỏ", "xới sâu"],
+  "alternative": "Nếu mưa làm đất đủ ẩm, có thể chờ hạt cỏ dại nảy mầm mà không tưới thêm.",
+  "limit": "Không phải hạt cỏ dại nào cũng nảy mầm cùng lúc. Nhổ thật nông để không đưa thêm hạt sâu lên mặt. Làm cùng người lớn.",
+  "why": "Làm ẩm mặt đất trước giúp một số hạt cỏ dại mọc. Nhổ chúng trước khi gieo cây sẽ giảm cỏ cạnh tranh.",
+  "source": "https://horticulture.ucdavis.edu/sites/g/files/dgvnsk1816/files/extension_material_files/FennimoreSeedbedPrep.pdf",
+  "publisher": "University of California, Davis",
+  "reviewed": "2026-12-23",
+  "title": "Cho cỏ mọc trước khi gieo rau",
+  "use": "Chuẩn bị một luống nhỏ gieo rau hoặc hoa bằng cách loại bớt đợt cỏ dại đầu tiên.",
+  "benefit": "Nhổ cỏ trước khi gieo giúp cây mới có chỗ và ánh sáng để lớn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chuẩn bị luống trống",
+      "body": "Làm phẳng đất như khi sắp gieo rau. Chưa gieo gì vào lúc này.",
+      "alt": "Luống đất phẳng chưa gieo",
+      "image": "/lessons/p3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tưới để gọi cỏ mọc",
+      "body": "Tưới vừa ẩm mặt luống. Giữ ẩm trong những ngày tiếp theo để hạt cỏ gần mặt đất nảy mầm.",
+      "alt": "Tưới ẩm mặt đất trống",
+      "image": "/lessons/p3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chờ đợt mầm đầu",
+      "body": "Quan sát mỗi ngày. Khi nhiều mầm vừa nhú, xử lý lúc chúng còn nhỏ và dễ lấy ra.",
+      "alt": "Đợt cỏ non mới mọc",
+      "image": "/lessons/p3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chỉ gạt lớp mặt",
+      "body": "Người lớn dùng cuốc nhỏ lướt thật nông để cắt mầm. Gom cỏ ra ngoài. Không xới sâu làm hạt khác trồi lên.",
+      "alt": "Cuốc nhỏ lướt sát mặt đất",
+      "image": "/lessons/p3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Gieo rau ngay sau đó",
+      "body": "Rạch hàng nhỏ vừa đủ sâu theo gói hạt. Gieo rau, lấp nhẹ và tưới. Đừng xới lại cả luống.",
+      "alt": "Gieo hạt vào đường nông",
+      "image": "/lessons/p3-6/5.webp"
+    }
+  ]
+}

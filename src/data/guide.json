@@ -102,5 +102,29 @@
   {
     "title": "Ghép bìa và tận dụng vải",
     "ids": ["n3-5", "n3-6", "n3-7", "n3-8"]
+  },
+  {
+    "title": "Đọc đường và độ dốc trên bản đồ",
+    "ids": ["p1-1", "p1-2", "p1-3", "p1-4"]
+  },
+  {
+    "title": "Đo ngoài trời bằng que và bóng",
+    "ids": ["p1-5", "p1-6", "p1-7", "p1-8"]
+  },
+  {
+    "title": "Móc, đan và cuộn dây",
+    "ids": ["p2-1", "p2-2", "p2-3", "p2-4"]
+  },
+  {
+    "title": "Dệt vòng và thắt lưới",
+    "ids": ["p2-5", "p2-6", "p2-7", "p2-8"]
+  },
+  {
+    "title": "Tìm đường ngang và kiểm tra nước tưới",
+    "ids": ["p3-1", "p3-2", "p3-3", "p3-4"]
+  },
+  {
+    "title": "Ươm cây và kiểm soát cỏ, sên",
+    "ids": ["p3-5", "p3-6", "p3-7", "p3-8"]
   }
 ]

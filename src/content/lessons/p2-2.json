@@ -1,0 +1,54 @@
+{
+  "key": "p2-2",
+  "slug": "p2-2",
+  "status": "published",
+  "keywords": ["đan ống", "lõi bìa", "que kem"],
+  "needs": ["Ống bìa", "Bốn que kem", "Len mềm", "Băng dính"],
+  "without": ["dụng cụ điện"],
+  "alternative": "Nếu que trượt, người lớn dán lại chắc hơn. Dùng len mềm để vòng dễ nhấc.",
+  "limit": "Dây ống chỉ để trang trí hoặc buộc đồ rất nhẹ. Không dùng để kéo hay chịu lực. Người lớn cắt ống và giám sát.",
+  "why": "Bốn chốt giữ các vòng len. Vòng dưới được nhấc qua chốt vào trong ống.",
+  "source": "https://www.pbs.org/parents/crafts-and-experiments/tp-roll-spool-knitting",
+  "publisher": "PBS Kids",
+  "reviewed": "2026-12-23",
+  "title": "Đan dây ống bằng lõi bìa",
+  "use": "Làm dây trang trí, dây buộc gói quà nhẹ hoặc thân cho con rắn len.",
+  "benefit": "Ống bìa và que tạo dụng cụ đan dây rỗng có thể dùng lại.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy bốn que nhẵn",
+      "body": "Chọn lõi bìa tròn cứng, bốn que kem đầu tròn, băng dính và len mềm.",
+      "alt": "Ống bìa, que kem và len",
+      "image": "/lessons/p2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm bốn trụ",
+      "body": "Dán que cách đều quanh ống, nhô lên khỏi miệng bằng nhau. Thả đuôi len xuống lòng ống.",
+      "alt": "Bốn que gắn quanh lõi",
+      "image": "/lessons/p2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Quấn vòng đầu",
+      "body": "Quấn len một vòng quanh từng que, luôn đi cùng một chiều. Để vòng hơi lỏng cho dễ nhấc.",
+      "alt": "Vòng len trên mỗi que",
+      "image": "/lessons/p2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhấc dưới qua trên",
+      "body": "Đặt sợi dài ngang phía trên vòng cũ. Nhấc vòng dưới qua sợi mới và qua đầu que vào trong ống. Lặp ở que kế.",
+      "alt": "Tay nhấc vòng qua đầu que",
+      "image": "/lessons/p2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thu dây đã đan",
+      "body": "Kéo nhẹ đuôi bên dưới sau mỗi lượt. Khi đủ dài, luồn đuôi len cuối qua cả bốn vòng, tháo khỏi que rồi siết.",
+      "alt": "Dây len chui từ đáy ống",
+      "image": "/lessons/p2-2/5.webp"
+    }
+  ]
+}

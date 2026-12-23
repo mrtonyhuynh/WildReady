@@ -1,0 +1,59 @@
+{
+  "key": "p3-8",
+  "slug": "p3-8",
+  "status": "published",
+  "keywords": ["sên trần", "bẫy ván", "kiểm tra vườn"],
+  "needs": [
+    "Tấm ván sạch không dằm",
+    "Găng tay làm vườn",
+    "Sổ và bút",
+    "Người lớn hỗ trợ"
+  ],
+  "without": ["thuốc diệt sên", "chạm tay trần"],
+  "alternative": "Có thể dùng miếng bìa cứng sạch đặt trên đất ẩm. Thay khi bìa nhũn.",
+  "limit": "Tấm ván chỉ gom sên ở gần đó, không loại bỏ hết. Đeo găng và nhờ người lớn xử lý. Không chạm sên bằng tay trần.",
+  "why": "Sên tìm chỗ tối và ẩm để ẩn ban ngày. Mặt dưới tấm ván có thể giúp phát hiện chúng.",
+  "source": "https://extension.colostate.edu/resource/slugs/",
+  "publisher": "Colorado State University Extension",
+  "reviewed": "2026-12-23",
+  "title": "Dùng tấm ván tìm chỗ sên ẩn",
+  "use": "Kiểm tra xem sên có trốn gần luống rau, cây con hoặc chậu ngoài trời không.",
+  "benefit": "Có thể phát hiện sên ban ngày mà không phải tìm khắp mặt lá.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn nơi nghi có sên",
+      "body": "Tìm vùng đất râm gần chỗ lá bị cắn hoặc có vệt nhớt. Lá thủng chưa chắc do sên.",
+      "alt": "Đất râm bên luống rau",
+      "image": "/lessons/p3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ẩm ván",
+      "body": "Chọn tấm gỗ sạch, không dằm, không hóa chất. Làm ẩm nhẹ nếu trời khô.",
+      "alt": "Tấm ván được làm ẩm",
+      "image": "/lessons/p3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt lúc chiều mát",
+      "body": "Đặt ván trên đất cạnh luống. Kê một mép hơi nhô lên cho sên bò vào, tránh đè cây.",
+      "alt": "Ván nằm cạnh cây",
+      "image": "/lessons/p3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xem mặt dưới buổi sáng",
+      "body": "Người lớn đeo găng, nâng ván từ một bên. Quan sát cả mặt dưới và nền đất. Trẻ không chạm vào sên.",
+      "alt": "Tay mang găng nhấc ván có sên bên dưới",
+      "image": "/lessons/p3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi lại chỗ có sên",
+      "body": "Ghi số sên và vị trí tấm ván. So vài buổi sáng để biết chỗ cần kiểm tra kỹ. Nhờ người lớn thu dọn và rửa tay.",
+      "alt": "Kiểm tra ván cạnh sổ ghi",
+      "image": "/lessons/p3-8/5.webp"
+    }
+  ]
+}

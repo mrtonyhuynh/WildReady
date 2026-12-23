@@ -1,0 +1,54 @@
+{
+  "key": "p1-1",
+  "slug": "p1-1",
+  "status": "published",
+  "keywords": ["bản đồ địa hình", "đường cong", "tỉ lệ bản đồ", "dây"],
+  "needs": ["Bản đồ có thước tỉ lệ", "Sợi dây mảnh", "Bút chì"],
+  "without": ["thước dây"],
+  "alternative": "Nếu không có dây, đánh dấu từng đoạn ngắn của đường lên mép giấy rồi cộng các đoạn.",
+  "limit": "Kết quả là khoảng cách theo nét đường trên bản đồ. Đường thật có thể đổi, lên xuống hoặc có lối vòng.",
+  "why": "Dây mềm uốn theo đường cong. Khi duỗi thẳng, chiều dài dây có thể so với thước tỉ lệ bản đồ.",
+  "source": "https://shop.osmaps.com/content/downloads/os-map-reading-made-easy-leaflet.pdf#page=11",
+  "publisher": "Ordnance Survey",
+  "reviewed": "2026-12-23",
+  "title": "Đo đường uốn khúc bằng sợi dây",
+  "use": "Ước lượng chiều dài đường mòn uốn quanh đồi, bờ hồ hoặc qua nhiều khúc rẽ.",
+  "benefit": "Đo được đường đi quanh co thay vì chỉ đo một đoạn thẳng giữa hai điểm.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai đầu đường",
+      "body": "Tìm điểm đi, điểm đến và thanh tỉ lệ trên cùng một bản đồ giấy. Chọn dây mảnh, không co giãn.",
+      "alt": "Dây đỏ bên bản đồ đường mòn",
+      "image": "/lessons/p1-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Giữ đầu dây",
+      "body": "Đặt đầu dây ngay điểm đi. Dùng ngón tay giữ cho dây không xê dịch.",
+      "alt": "Đầu dây giữ ở điểm xuất phát",
+      "image": "/lessons/p1-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Uốn theo từng khúc",
+      "body": "Cho dây ôm sát nét đường. Giữ từng khúc đã uốn rồi mới làm khúc kế, đừng kéo tắt qua chỗ cong.",
+      "alt": "Dây ôm theo từng khúc cong",
+      "image": "/lessons/p1-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kẹp ở đích",
+      "body": "Khi tới điểm đến, kẹp đúng chỗ đó trên dây. Nhấc dây lên, giữ nguyên chỗ kẹp.",
+      "alt": "Đầu ngón tay giữ điểm cuối",
+      "image": "/lessons/p1-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So với thanh tỉ lệ",
+      "body": "Duỗi dây sát thanh tỉ lệ, bắt đầu ở số 0. Nếu một thanh là 1 km, dây dài hai thanh rưỡi nghĩa là khoảng 2,5 km.",
+      "alt": "Dây duỗi dọc thanh tỉ lệ",
+      "image": "/lessons/p1-1/5.webp"
+    }
+  ]
+}
