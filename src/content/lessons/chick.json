@@ -1,0 +1,81 @@
+{
+  "slug": "chick",
+  "key": "t7-1",
+  "status": "published",
+  "keywords": ["gà con", "máng uống", "nước sạch", "nền khô", "chuồng"],
+  "needs": [
+    "Máng uống phù hợp kích cỡ đàn gà",
+    "Nước sạch",
+    "Nền hoặc bệ phẳng, chắc"
+  ],
+  "without": ["điện", "thiết bị tự động", "thuốc pha nước"],
+  "alternative": "Nếu chưa có bệ, đặt máng trên miếng kê phẳng, chắc và sạch; kiểm tra máng không lắc, không nghiêng khi gà chen uống.",
+  "limit": "Không dùng chậu sâu cho gà con nhỏ vì có thể làm ướt lạnh hoặc đuối nước. Không đặt máng dưới chỗ dột. Nếu gà bỏ uống, yếu hoặc có dấu hiệu bệnh, hỏi cán bộ thú y; không tự pha thuốc vào nước.",
+  "why": "Máng đúng cỡ giúp cả đàn tiếp cận nước sạch. Bệ dưới máng hạn chế chất độn chuồng bị ướt; kiểm tra và vệ sinh máng thường xuyên.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets",
+  "publisher": "University of Minnesota Extension · Raising layer chicks and pullets",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn máng đúng cỡ đàn",
+      "body": "Chọn máng uống dạng chuông có khay nông và đủ mép uống cho đàn.",
+      "alt": "Máng uống chuông có khay nông, hai gà trưởng thành đứng hai bên",
+      "image": "/lessons/chick/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn chỗ bằng, có mái",
+      "body": "Đặt máng ở nền bằng, dưới mái che, nơi gà đi tới dễ dàng.",
+      "alt": "Máng uống trong chuồng khô có mái che và lối đi tới thông thoáng",
+      "image": "/lessons/chick/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kê máng trên tấm phẳng",
+      "body": "Đặt máng lên tấm kê phẳng, chắc để giảm chất độn bị ướt quanh máng.",
+      "alt": "Máng chuông đặt ngay ngắn trên tấm ván phẳng sát nền lót",
+      "warning": "Gà con nhỏ không dùng chậu sâu; chọn máng nông phù hợp lứa tuổi.",
+      "image": "/lessons/chick/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Châm nước sạch vừa mức",
+      "body": "Rót nước sạch vào bình chuông theo hướng dẫn, giữ nước trong khay, không để tràn.",
+      "alt": "Ca sạch rót nước vào bình chuông, dòng nước hướng vào miệng bình",
+      "image": "/lessons/chick/4.webp",
+      "warning": "Gà con nhỏ dùng máng nông phù hợp lứa tuổi; không đặt chậu sâu làm chúng ướt hoặc đuối nước."
+    },
+    {
+      "id": "step-5",
+      "title": "Quan sát gà uống thoải mái",
+      "body": "Quan sát gà đứng vững và cúi mỏ vừa tới mép khay uống; không phải trèo vào khay.",
+      "alt": "Hai gà trưởng thành cúi mỏ vừa tới mặt nước ở mép khay nông",
+      "image": "/lessons/chick/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Thay nước và vệ sinh mỗi ngày",
+      "body": "Thay nước bẩn hoặc cạn mỗi ngày; rửa máng định kỳ và thay phần lót bị ướt.",
+      "alt": "Máng được nhấc để lau phần lót ẩm, gà đứng xa bề mặt đang vệ sinh",
+      "image": "/lessons/chick/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Bố trí nào giữ nước uống dễ tiếp cận và chất độn chuồng khô hơn?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Máng chuông trên tấm phẳng, gà uống ở khay nông",
+        "image": "/lessons/chick/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chậu sâu trên lớp lót ướt, gà khó tiếp cận",
+        "image": "/lessons/chick/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Bệ dưới máng giúp hạn chế làm ướt chất độn; máng sạch và dễ tiếp cận giúp gà có nước uống."
+  }
+}

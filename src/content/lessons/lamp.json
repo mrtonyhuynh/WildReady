@@ -1,0 +1,75 @@
+{
+  "slug": "lamp",
+  "key": "t5-1",
+  "keywords": ["đèn LED", "watt", "lumen", "điện năng", "nhãn"],
+  "needs": ["Nhãn bóng đèn"],
+  "without": ["điện", "Internet", "dụng cụ"],
+  "alternative": "Có thể chụp nhãn bóng cũ để so sánh khi đến cửa hàng.",
+  "why": "Lumen (lm) cho biết lượng ánh sáng phát ra. Watt (W) cho biết công suất điện. Hai bóng cùng số lumen có thể tiêu thụ điện khác nhau.",
+  "limit": "Bài này chỉ so sánh nhãn của các mẫu phù hợp với bộ đèn. Số liệu minh họa. Chi phí thực tế còn phụ thuộc giá mua, thời gian dùng và giá điện.",
+  "publisher": "ENERGY STAR · Learn About Brightness",
+  "source": "https://www.energystar.gov/products/learn-about-brightness",
+  "status": "draft",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem nhãn bóng cũ",
+      "body": "Nếu ánh sáng hiện tại vừa đủ, tìm số đi kèm ký hiệu lm trên hộp cũ.",
+      "alt": "Dòng 800 lm trên hộp bóng đèn.",
+      "image": "/lessons/lamp/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Nhớ mức sáng cần tìm",
+      "body": "Ví dụ, nếu bóng cũ ghi 800 lm, hãy tìm bóng mới phát ra khoảng 800 lm.",
+      "alt": "Hộp ghi 800 lm cạnh đèn bàn đang sáng.",
+      "image": "/lessons/lamp/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "So cùng lượng sáng",
+      "body": "Đặt cạnh nhau hai mẫu cùng 800 lm, đều phù hợp với bộ đèn nhà bạn.",
+      "alt": "Hai hộp đều ghi 800 lm.",
+      "image": "/lessons/lamp/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đọc công suất thực",
+      "body": "Tìm số W tiêu thụ. Bỏ qua dòng quảng cáo “tương đương 60 W”.",
+      "alt": "Hộp ghi 8 W và dòng tương đương 60 W.",
+      "image": "/lessons/lamp/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ưu tiên số W thấp hơn",
+      "body": "Cùng 800 lm, bóng 8 W dùng ít điện hơn bóng 10 W khi bật lâu như nhau.",
+      "alt": "Hai hộp cùng 800 lm, bên trái 10 W và bên phải 8 W.",
+      "image": "/lessons/lamp/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Ước tính phần tiết kiệm",
+      "body": "Chênh 2 W trong 1.000 giờ sử dụng tương đương 2 kWh điện, tức 2 số điện.",
+      "alt": "Máy tính bên cạnh bóng đèn.",
+      "image": "/lessons/lamp/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cần 600 lm. Bật cùng thời gian, bóng nào dùng ít điện hơn?",
+    "answer": "a",
+    "reason": "Hai bóng cùng 600 lm. Bóng 7 W tiết kiệm 2 W công suất so với bóng 9 W.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Bóng 600 lumen, 7 watt.",
+        "image": "/lessons/lamp/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Bóng 600 lumen, 9 watt.",
+        "image": "/lessons/lamp/b.webp"
+      }
+    ]
+  }
+}

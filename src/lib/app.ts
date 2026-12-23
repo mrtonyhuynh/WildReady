@@ -32,13 +32,25 @@ function save() {
 }
 const slug = document.body.dataset.slug;
 if ($("#learn")) {
-  const latest = Object.entries(data).sort(
-    (a, b) => b[1].updated - a[1].updated,
-  )[0];
-  if (latest) {
-    $("#learn span").textContent = latest[1].completed ? "Ôn lại" : "Học tiếp";
-    $<HTMLAnchorElement>("#learn").href =
-      "/bai-hoc/" + encodeURIComponent(latest[0]) + "/";
+  const latest = Object.entries(data)
+    .filter(([id]) =>
+      all("[data-lesson]").some((el) => el.dataset.lesson === id),
+    )
+    .sort((a, b) => b[1].updated - a[1].updated)[0];
+  const featured = $("#learn").dataset.feature!;
+  if (data[featured])
+    $("#learn span").textContent = data[featured].completed
+      ? "Ôn lại"
+      : "Học tiếp";
+  if (latest && latest[0] !== featured) {
+    const source = all("[data-lesson]").find(
+      (el) => el.dataset.lesson === latest[0],
+    )!;
+    const resume = $<HTMLAnchorElement>("#resume");
+    resume.hidden = false;
+    resume.href = source.getAttribute("href")!;
+    $("#resume span").textContent =
+      (latest[1].completed ? "Ôn lại · " : "Học tiếp · ") + source.dataset.name;
   }
 }
 for (const node of all("[data-progress]")) {
@@ -93,6 +105,10 @@ if ($("#search")) {
       if (!el.hidden) hits++;
     }
     $("#none").hidden = hits > 0;
+    $("#hits").textContent = hits + " bài học";
+    $("#reset").hidden =
+      !topic &&
+      !["context", "search", "material", "missing"].some((id) => val(id));
   }
   $(".filters").addEventListener("input", () => {
     topic = null;
@@ -216,6 +232,7 @@ if (slug) {
         row.completed = true;
         save();
       }
+      if ($("#nextLesson")) $("#nextLesson").hidden = !row.completed;
       if (row.completed) $("#finish").textContent = "Xem lộ trình →";
     };
   show();

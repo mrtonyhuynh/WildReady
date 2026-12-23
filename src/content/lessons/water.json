@@ -1,0 +1,76 @@
+{
+  "slug": "water",
+  "key": "t1-1",
+  "status": "published",
+  "keywords": ["nước uống", "can nước", "vòi", "cốc sạch", "bảo quản"],
+  "needs": ["Can có vòi", "Cốc sạch", "Xà phòng"],
+  "without": ["điện", "nước máy", "dụng cụ chạy điện"],
+  "alternative": "Nếu can không có vòi, dùng can miệng hẹp có nắp và rót thẳng vào cốc sạch; không múc bằng tay hay cốc đã dùng.",
+  "limit": "Không dùng can từng đựng xăng, thuốc trừ sâu, thuốc tẩy hoặc hóa chất. Bài này chỉ hướng dẫn lấy nước đã được xử lý an toàn; nếu nguồn nước có nguy cơ ô nhiễm, làm theo thông báo y tế địa phương.",
+  "why": "Nắp kín và vòi giúp tay, cốc bẩn không chạm vào phần nước còn lại. Cất can mát, tránh nắng trực tiếp và hóa chất.",
+  "source": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html",
+  "publisher": "CDC · Safe Water Storage",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhận đúng can dùng cho nước",
+      "body": "Chọn can sạch có nắp kín và vòi để đựng nước uống đã an toàn.",
+      "alt": "Can có nắp và vòi đặt trên kệ.",
+      "warning": "Không dùng can từng đựng hóa chất. Cách rót này không làm sạch nước bẩn.",
+      "image": "/lessons/water/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Rửa tay trước khi rót",
+      "body": "Rửa tay bằng xà phòng, tráng sạch rồi lau khô trước khi chạm vào vòi và cốc.",
+      "alt": "Rửa tay bằng xà phòng dưới vòi nước.",
+      "image": "/lessons/water/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt cốc dưới vòi",
+      "body": "Đưa cốc sạch tới ngay dưới đầu vòi, không để miệng cốc chạm vòi.",
+      "alt": "Cốc sạch nằm dưới vòi, miệng cốc cách đầu vòi một khoảng nhỏ.",
+      "image": "/lessons/water/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Mở vòi vừa đủ",
+      "body": "Xoay tay gạt cho nước chảy vào cốc; giữ ngón tay trên tay gạt, tránh chạm đầu vòi.",
+      "alt": "Một bàn tay xoay tay gạt và dòng nước rơi gọn vào cốc.",
+      "image": "/lessons/water/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đóng vòi sau khi lấy",
+      "body": "Vặn tay gạt về vị trí đóng ngay khi đủ nước; lau giọt đọng bên ngoài nếu cần.",
+      "alt": "Tay đóng vòi, dòng nước dừng và cốc đã có nước.",
+      "image": "/lessons/water/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Đậy nắp, cất chỗ mát",
+      "body": "Đóng nắp can và đặt can ở nơi sạch, mát, tránh nắng và xa xăng dầu hoặc thuốc trừ sâu.",
+      "alt": "Can đậy kín trên kệ trong nhà.",
+      "image": "/lessons/water/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cốc nào được đặt đúng khi lấy nước?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Mở vòi cho nước chảy vào cốc sạch, không chạm miệng cốc vào vòi",
+        "image": "/lessons/water/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đầu vòi lọt vào miệng cốc.",
+        "image": "/lessons/water/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Để khoảng trống giữa cốc và vòi để miệng cốc không làm bẩn đầu vòi."
+  }
+}

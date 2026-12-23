@@ -41,7 +41,7 @@ test("wrong answers never complete, retries count once", async ({ page }) => {
   expect(await completed()).toBe(false);
   await page.locator("[data-answer=a]").dblclick();
   await page.goto("/lo-trinh/");
-  await expect(page.locator("#score")).toHaveText("1/1 bài đã hoàn thành");
+  await expect(page.locator("#score")).toHaveText("1/11 bài đã hoàn thành");
 });
 test("interrupted download keeps verified copy and no incomplete download is served", async ({
   page,
@@ -53,11 +53,11 @@ test("interrupted download keeps verified copy and no incomplete download is ser
   });
   const button = page.locator("[data-download=all]");
   const status = page.locator("[data-status=all]");
-  await context.route("**/wood/3.svg?*", (r) => r.abort());
+  await context.route("**/lessons/xep-cui/3.webp?*", (r) => r.abort());
   await button.click();
   await expect(status).not.toHaveText("");
   await expect(status).toContainText("thất bại");
-  await context.unroute("**/wood/3.svg?*");
+  await context.unroute("**/lessons/xep-cui/3.webp?*");
   await button.click();
   await expect(status).toContainText("Sẵn sàng");
   await context.setOffline(true);

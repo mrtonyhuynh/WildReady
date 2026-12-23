@@ -1,0 +1,76 @@
+{
+  "slug": "maps",
+  "key": "t10-1",
+  "keywords": ["Google Maps", "Android", "GPS", "chỉ đường", "mất mạng"],
+  "needs": ["Điện thoại Android", "Internet khi tải"],
+  "without": ["dữ liệu di động nếu có Wi-Fi"],
+  "alternative": "Nếu khu vực không hỗ trợ tải, chuẩn bị bản đồ giấy và ghi lại các mốc chính trước khi đi.",
+  "why": "Google Maps chỉ có thể dẫn đường lái xe ngoại tuyến khi toàn tuyến nằm trong vùng đã lưu. Bản đồ tải về có hạn sử dụng.",
+  "limit": "Tải bài WildReady chỉ lưu hướng dẫn. Bạn vẫn phải tải vùng bản đồ trong Google Maps. Các màn hình là hình minh họa.",
+  "publisher": "Google Maps Trợ giúp · Bản đồ ngoại tuyến trên Android",
+  "source": "https://support.google.com/maps/answer/6291838?co=GENIE.Platform%3DAndroid&hl=vi",
+  "status": "published",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Mở Google Maps trên Android",
+      "body": "Kết nối Internet và đăng nhập Google Maps khi còn mạng.",
+      "alt": "Màn hình bản đồ trên điện thoại có kết nối mạng.",
+      "image": "/lessons/maps/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chạm ảnh tài khoản",
+      "body": "Tìm ảnh tròn hoặc chữ cái của bạn ở góc trên bên phải.",
+      "alt": "Ngón tay chạm ảnh tài khoản ở góc trên bên phải.",
+      "image": "/lessons/maps/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Mở bản đồ ngoại tuyến",
+      "body": "Trong menu tài khoản, chọn “Bản đồ ngoại tuyến”.",
+      "alt": "Mục Bản đồ ngoại tuyến được đánh dấu trong menu tài khoản.",
+      "image": "/lessons/maps/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tự chọn khu vực",
+      "body": "Nhấn “Chọn bản đồ riêng của bạn”.",
+      "alt": "Nút chọn bản đồ riêng ở đầu danh sách.",
+      "image": "/lessons/maps/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ trọn đường đi trong khung",
+      "body": "Kéo hoặc thu nhỏ bản đồ để cả điểm đi, điểm đến và đường nối đều nằm trong khung.",
+      "alt": "Hai ngón tay điều chỉnh vùng bản đồ.",
+      "image": "/lessons/maps/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Tải và kiểm tra",
+      "body": "Nhấn “Tải xuống”. Chờ tải xong, rồi thử mở vùng vừa lưu khi tắt mạng.",
+      "alt": "Ngón tay chọn Tải xuống.",
+      "warning": "Khi mất mạng, Google Maps không chỉ đường đi bộ, xe đạp hay giao thông công cộng.",
+      "image": "/lessons/maps/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khung màu cam nào chứa trọn đường màu xanh?",
+    "answer": "b",
+    "reason": "Cần lưu cả đoạn đường vòng giữa hai điểm để dùng chỉ đường lái xe khi mất mạng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Hai điểm nằm trong khung nhưng đường vòng ra ngoài.",
+        "image": "/lessons/maps/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Cả hai điểm và đoạn đường vòng đều nằm trong khung.",
+        "image": "/lessons/maps/b.webp"
+      }
+    ]
+  }
+}

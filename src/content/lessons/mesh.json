@@ -1,0 +1,83 @@
+{
+  "slug": "mesh",
+  "key": "t9-1",
+  "status": "published",
+  "keywords": ["lưới chống muỗi", "vá lưới", "kim chỉ", "lỗ rách"],
+  "needs": ["Miếng lưới vá sạch, cùng loại mắt lưới", "Kim đầu tù và chỉ mảnh"],
+  "without": ["keo không rõ thành phần", "lửa"],
+  "alternative": "Nếu không có kim đầu tù, người lớn có thể dùng kim may phù hợp và thao tác chậm trên mặt bàn; lỗ lớn hoặc mép lưới mục cần thợ may hoặc thay lưới.",
+  "limit": "Chỉ vá một lỗ nhỏ trên lưới sạch, khô và tháo khỏi giường. Nếu đây là màn tẩm hóa chất, làm đúng nhãn và hướng dẫn chăm sóc; đường vá không xác nhận màn còn đủ khả năng bảo vệ.",
+  "why": "Khâu kín mép rách bằng chỉ giúp khép lỗ nhỏ; miếng vá cần phủ qua vùng yếu để đường khâu bám vào lưới lành. Lưới mục, rách lớn hoặc nhiều lỗ cần sửa chuyên nghiệp hay thay thế.",
+  "source": "https://epidemics.ifrc.org/volunteer/action/37-mosquito-nets-bed-nets",
+  "publisher": "IFRC · Epidemic Control Toolkit · Action 37: Mosquito nets / bed nets",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tháo lưới khỏi chỗ treo",
+      "body": "Đặt phần lưới rách lên mặt bàn sạch, đủ sáng. Không may khi lưới đang treo.",
+      "alt": "Tháo tấm lưới rách xuống bàn.",
+      "image": "/lessons/mesh/1.webp",
+      "warning": "Kim nhọn gây đâm. Làm trên bàn, cất kim ngay sau khi may. Không khâu màn khi đang treo trên người hoặc giường; tránh kéo căng làm rách rộng thêm."
+    },
+    {
+      "id": "step-2",
+      "title": "Xem kích thước chỗ rách",
+      "body": "Nhìn cả hai mặt và tìm sợi lưới còn nguyên quanh lỗ. Nếu rách lan rộng hoặc sợi mục, mang đi sửa.",
+      "alt": "Cận cảnh một lỗ nhỏ giữa vùng lưới còn nguyên xung quanh.",
+      "image": "/lessons/mesh/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt miếng vá phủ qua lỗ",
+      "body": "Cắt miếng lưới cùng loại, bo góc và đặt phủ ra ngoài mép rách trên mọi phía.",
+      "alt": "Miếng vá lưới bo góc phủ lỗ, phần phủ chạm vùng lưới nguyên.",
+      "image": "/lessons/mesh/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xỏ chỉ, chừa đuôi",
+      "body": "Xỏ chỉ mảnh qua kim. Chừa đuôi ngắn; không buộc nút lớn làm nặng hoặc xé mắt lưới.",
+      "alt": "Luồn chỉ qua mắt kim.",
+      "image": "/lessons/mesh/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khâu quanh mép vá",
+      "body": "Luồn kim qua miếng vá và lưới nền xen kẽ từng mắt nhỏ. Giữ mũi khâu sát mép, không siết chun.",
+      "alt": "Kim xuyên qua mép vá và lưới bên dưới.",
+      "image": "/lessons/mesh/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Khóa chỉ và cắt gọn",
+      "body": "Kết thúc bằng vài mũi lặp trên phần lưới lành. Buộc gọn chỉ, cắt phần thừa mà không cắt lưới.",
+      "alt": "Cắt chỉ thừa sau khi khâu kín quanh miếng vá.",
+      "image": "/lessons/mesh/6.webp"
+    },
+    {
+      "id": "step-7",
+      "title": "Soi lại cả hai mặt",
+      "body": "Nhấc lưới trước nền sáng, xem còn khe hở hoặc sợi bung không. Nếu còn, vá lại trước khi dùng.",
+      "alt": "Tấm lưới được nâng trước nền sáng; vùng vá liền, không còn lỗ hở.",
+      "image": "/lessons/mesh/7.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Miếng vá nào phủ kín lỗ và nằm phẳng trên lưới lành?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Miếng vá hẹp để lộ mép rách",
+        "image": "/lessons/mesh/b.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Miếng vá phủ qua lỗ rách và nằm phẳng",
+        "image": "/lessons/mesh/a.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Miếng vá phải phủ qua mép rách và được khâu nhẹ quanh chu vi, không kéo dúm mắt lưới."
+  }
+}

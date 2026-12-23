@@ -1,0 +1,80 @@
+{
+  "slug": "rice",
+  "key": "t8-1",
+  "status": "published",
+  "keywords": ["gạo khô", "thùng thực phẩm", "nắp kín", "mọt gạo", "ẩm"],
+  "needs": [
+    "Gạo khô",
+    "Hộp hoặc thùng sạch, khô, dùng cho thực phẩm và có nắp khít",
+    "Muỗng khô"
+  ],
+  "without": ["điện", "tủ lạnh", "thuốc diệt côn trùng"],
+  "alternative": "Nếu thiếu thùng lớn, chia gạo vào các hũ thực phẩm sạch, khô, có nắp vặn kín. Dùng lượng vừa sức để mỗi lần mở không làm đổ.",
+  "limit": "Không đổ gạo ẩm vào hộp kín và không xịt thuốc diệt côn trùng vào gạo hoặc tủ đựng thực phẩm. Nếu thấy mọt, tơ, ấu trùng hay nhiều hạt bị đục, cách ly gói đó và làm sạch chỗ cất; không trộn với gạo lành.",
+  "why": "Nắp khít hạn chế côn trùng và hơi ẩm lọt vào. Kệ khô, sạch và việc dùng gạo cũ trước giúp dễ kiểm tra, giảm đổ vãi.",
+  "source": "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/pantry-pests-insects-found-in-stored-food",
+  "publisher": "University of Minnesota Extension · Pantry pests: Insects found in stored food",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hộp khô, tháo nắp",
+      "body": "Dùng hộp thực phẩm sạch, khô, cứng. Nhấc nắp ra trước khi cho gạo vào.",
+      "alt": "Tay nhấc nắp hộp sạch trước khi đổ gạo.",
+      "image": "/lessons/rice/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Soi kỹ dấu hiệu mọt",
+      "body": "Soi mặt gạo và bao bì để tìm mọt, tơ, lỗ nhỏ hoặc vụn bất thường.",
+      "alt": "Một con mọt giữa các hạt gạo dưới kính lúp.",
+      "warning": "Nếu thấy mọt, tơ hay nhiều hạt bị đục, tách riêng gói đó và kiểm tra thực phẩm đặt cạnh.",
+      "image": "/lessons/rice/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Rót gạo vào hộp đang mở",
+      "body": "Giữ miệng bao thấp và rót gạo khô vào hộp mở; đặt nắp sang bên.",
+      "alt": "Gạo đang chảy từ bao nghiêng vào hộp mở, nắp nằm riêng trên bàn",
+      "image": "/lessons/rice/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chừa khoảng trống phía trên",
+      "body": "Dừng khi gạo còn thấp hơn vành hộp để hạt không cản nắp.",
+      "alt": "Mặt gạo thấp hơn vành hộp, khoảng trống được chỉ rõ",
+      "image": "/lessons/rice/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đóng nắp khít quanh vành",
+      "body": "Đặt nắp thẳng rồi ấn hoặc vặn đều quanh mép đến khi kín.",
+      "alt": "Hai tay ép nắp lên miệng hộp đã có gạo, mép nắp khít quanh vành",
+      "image": "/lessons/rice/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Cất hộp trên kệ khô",
+      "body": "Đặt hộp cách chỗ rò nước và nguồn nóng; đưa gạo cũ ra trước để dùng trước.",
+      "alt": "Hộp gạo có nắp trên kệ cao, tách khỏi bồn nước và bếp",
+      "image": "/lessons/rice/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Hộp nào giúp gạo khô được bảo vệ tốt hơn khi cất?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Bao gạo mở sát chỗ nước rò",
+        "image": "/lessons/rice/b.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Hũ gạo sạch có nắp kín trên kệ khô",
+        "image": "/lessons/rice/a.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Hộp khít giảm côn trùng và hơi ẩm lọt vào; khu vực khô giúp bảo vệ gạo."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "papers",
+  "key": "t11-1",
+  "title": "Bảo vệ giấy tờ khi sơ tán",
+  "keywords": ["giấy tờ", "sơ tán", "túi chống nước", "bản sao", "bản số"],
+  "needs": [
+    "Bản sao giấy tờ cần thiết",
+    "Túi hoặc hộp chống nước",
+    "Nơi cất dễ lấy"
+  ],
+  "without": ["Máy in tại chỗ", "Tủ hồ sơ lớn"],
+  "alternative": "Nếu chưa thể sao giấy, lưu bản số có mật khẩu trên thiết bị hoặc dịch vụ đáng tin cậy mà gia đình truy cập được.",
+  "limit": "Không để giấy tờ gốc duy nhất trong túi thường xuyên mang theo. Không trì hoãn sơ tán để tìm giấy tờ; làm theo hướng dẫn của cơ quan địa phương.",
+  "why": "Bản sao được giữ khô và cất cùng nhau dễ mang theo khi cần rời nhà. Một bản số bảo vệ bằng mật khẩu là phương án dự phòng nếu bản giấy thất lạc.",
+  "source": "https://www.ready.gov/sites/default/files/2024-03/ready-gov_full-suite_hazard-info-sheets.pdf#page=13",
+  "publisher": "FEMA · Ready.gov",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn giấy cần mang",
+      "body": "Gom bản sao giấy tờ nhận dạng, bảo hiểm và thông tin liên hệ cần thiết của gia đình.",
+      "alt": "Các bản sao xếp thành một tập nhỏ trên bàn.",
+      "image": "/lessons/papers/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dùng bản sao thay bản gốc",
+      "body": "Đặt bản sao vào tập; cất giấy tờ gốc quan trọng tại chỗ an toàn riêng.",
+      "alt": "Tập bản sao nằm trong túi, giấy gốc đặt ở hộp lưu trữ khác.",
+      "image": "/lessons/papers/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn túi chống nước",
+      "body": "Kiểm tra túi hoặc hộp chống nước sạch, khóa còn nguyên và đủ chỗ cho tập giấy.",
+      "alt": "Hai tay kiểm tra đường khóa ép của túi.",
+      "image": "/lessons/papers/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt giấy phẳng bên trong",
+      "body": "Xếp giấy phẳng, không gập góc; chừa một ít khoảng trống để khóa túi dễ dàng.",
+      "alt": "Tập hồ sơ phẳng lọt trong túi chống nước, mép giấy không nhô ra.",
+      "image": "/lessons/papers/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tạo bản số có bảo vệ",
+      "body": "Lưu bản số bằng mật khẩu trên thiết bị hoặc dịch vụ đáng tin cậy; chỉ người nhà cần thiết biết cách truy cập.",
+      "alt": "Điện thoại đặt cạnh túi giấy tờ.",
+      "image": "/lessons/papers/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Cất nơi dễ lấy",
+      "body": "Để túi hồ sơ ở chỗ khô, dễ lấy trên đường ra. Khi có lệnh sơ tán, rời đi theo hướng dẫn, không quay lại tìm đồ.",
+      "alt": "Túi hồ sơ đặt cạnh lối ra thông thoáng, cửa mở hướng ra ngoài.",
+      "image": "/lessons/papers/6.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cách chuẩn bị nào giữ bản giấy khô và sẵn sàng hơn?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Bản sao phẳng trong túi chống nước, cất nơi dễ lấy",
+        "image": "/lessons/papers/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Giấy rời trong túi vải hở đặt dưới sàn",
+        "image": "/lessons/papers/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Túi chống nước bảo vệ bản sao khỏi ẩm; nơi cất dễ lấy giúp chuẩn bị nhanh. Không trì hoãn sơ tán theo lệnh địa phương."
+  },
+  "status": "published",
+  "reviewed": "2026-12-23"
+}

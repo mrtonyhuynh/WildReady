@@ -1,0 +1,87 @@
+{
+  "slug": "pack",
+  "key": "t12-1",
+  "title": "Xếp balô để mang đỡ mỏi",
+  "keywords": ["ba lô", "xếp đồ", "trọng lượng", "dây đeo", "đồ thiết yếu"],
+  "needs": [
+    "Ba lô vừa thân người",
+    "Đồ thật sự cần mang",
+    "Mặt phẳng để thử xếp"
+  ],
+  "without": ["Cân điện tử", "Ngăn phụ chuyên dụng"],
+  "alternative": "Nếu ba lô không có ngăn, gom đồ nhỏ vào túi vải nhẹ để chúng không trượt. Đồ quá nặng thì chia bớt sang người hoặc phương tiện khác.",
+  "limit": "Không nhồi đồ đến mức phải chúi người về trước. Nếu thấy đau, tê hoặc khó thở, dừng mang và giảm tải; cần hỗ trợ sức khỏe thì hỏi nhân viên y tế.",
+  "why": "Đồ nặng đặt thấp và gần lưng giúp tải ít lắc ra xa cơ thể. Hai quai ôm vừa vai giữ ba lô ổn định; chỉ mang đồ cần thiết và kiểm tra tư thế khi đi.",
+  "source": "https://www.orthoinfo.org/staying-healthy/home--recreational-safety/backpack-safety/",
+  "publisher": "American Academy of Orthopaedic Surgeons (AAOS) · Backpack Safety",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Bày đồ trước mặt",
+      "body": "Đặt ba lô rỗng và toàn bộ đồ dự định mang lên mặt phẳng. Nhìn một lượt trước khi xếp.",
+      "alt": "Ba lô mở miệng và các vật dụng rời bày riêng trên bàn.",
+      "image": "/lessons/pack/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Giữ lại đồ cần dùng",
+      "body": "Chọn vật dụng cần cho chuyến đi; để đồ thừa sang bên để giảm tải ngay từ đầu.",
+      "alt": "Người soạn đồ chọn vật dụng trên bàn.",
+      "image": "/lessons/pack/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt món nặng sát lưng",
+      "body": "Cho món nặng nhất vào ngăn chính, thấp và sát mặt lưng của ba lô.",
+      "alt": "Sách nặng tựa sát mặt lưng bên trong ba lô.",
+      "image": "/lessons/pack/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chèn đồ nhẹ quanh món nặng",
+      "body": "Xếp đồ nhẹ ở phía ngoài và lấp khe vừa đủ để món nặng không trượt khi ba lô nghiêng.",
+      "alt": "Đồ mềm chèn quanh sách, chai đứng trong ngăn bên.",
+      "image": "/lessons/pack/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đeo cả hai quai",
+      "body": "Đóng khóa. Ngồi xuống ghế, luồn lần lượt hai tay vào quai. Nhờ người hỗ trợ nếu khó nhấc.",
+      "alt": "Ngồi trên ghế để đeo ba lô.",
+      "image": "/lessons/pack/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Chỉnh quai vừa vai",
+      "body": "Kéo đều hai quai để ba lô nằm gọn sát lưng, không đung đưa.",
+      "alt": "Đứng thẳng và chỉnh cả hai quai.",
+      "image": "/lessons/pack/6.webp"
+    },
+    {
+      "id": "step-7",
+      "title": "Đi thử và kiểm tra",
+      "body": "Đi vài bước trên nền bằng. Nếu ba lô kéo người chúi, lắc mạnh hoặc gây đau, dừng lại và giảm tải.",
+      "alt": "Đi thử với ba lô trên đường bằng.",
+      "image": "/lessons/pack/7.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cách xếp nào giữ tải gần cơ thể hơn?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Sách nặng ở ngăn ngoài, xa lưng",
+        "image": "/lessons/pack/b.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Sách nặng sát lưng, đồ nhẹ phía ngoài",
+        "image": "/lessons/pack/a.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Đặt vật nặng thấp và gần lưng giúp tải ổn định hơn; chỉ mang vật dụng cần thiết."
+  },
+  "status": "published",
+  "reviewed": "2026-12-23"
+}

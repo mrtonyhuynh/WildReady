@@ -1,0 +1,108 @@
+{
+  "slug": "kit",
+  "key": "t4-1",
+  "title": "Chuẩn bị túi sơ cứu cơ bản",
+  "keywords": ["túi sơ cứu", "vật tư", "gạc", "găng tay", "kiểm tra hạn dùng"],
+  "needs": [
+    "Túi hoặc hộp sạch, khô",
+    "Danh sách vật tư sơ cứu phù hợp",
+    "Nhãn ghi kiểm kê"
+  ],
+  "without": ["Dụng cụ điều trị chuyên môn", "Thuốc không rõ hướng dẫn"],
+  "alternative": "Dùng hộp sạch có nắp nếu chưa có túi. Chọn vật tư theo hướng dẫn của tổ chức y tế đáng tin cậy và nhu cầu gia đình.",
+  "limit": "Bài này chỉ giúp chọn, sắp xếp và kiểm tra vật tư; không hướng dẫn chẩn đoán, dùng thuốc hay xử trí chấn thương. Không dùng vật tư rách bao, bẩn hoặc quá hạn.",
+  "why": "Túi gọn, chia nhóm rõ và được kiểm tra định kỳ giúp nhận ra vật tư thiếu, hỏng hoặc hết hạn. Chọn bộ vật tư theo số người và nhu cầu riêng của gia đình.",
+  "source": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/anatomy-of-a-first-aid-kit.html",
+  "publisher": "American Red Cross · Make a First Aid Kit: What to Include",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn túi sạch, khô",
+      "body": "Đặt túi hoặc hộp sạch lên mặt phẳng khô. Mở các ngăn để nhìn rõ chỗ chứa.",
+      "alt": "Túi vải mở phẳng trên bàn khô, các ngăn nhìn thấy rõ.",
+      "image": "/lessons/kit/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gom vật tư theo danh sách",
+      "body": "Đối chiếu danh sách phù hợp với gia đình; gom các vật tư còn nguyên bao bì thành nhóm.",
+      "alt": "Găng tay, gạc và vật tư đóng gói được chia thành cụm riêng.",
+      "image": "/lessons/kit/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Để găng tay dễ lấy",
+      "body": "Để găng tay dùng một lần không chứa latex, còn nguyên bao ở ngăn dễ lấy.",
+      "alt": "Hai găng tay sạch được xếp cạnh miệng ngăn túi.",
+      "image": "/lessons/kit/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xếp gạc và băng sạch",
+      "body": "Gom gạc vô khuẩn, băng cuộn và băng dán theo loại; giữ bao gói khép kín.",
+      "alt": "Các gói gạc và cuộn băng ngay ngắn thành một hàng.",
+      "image": "/lessons/kit/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ vật tư nhỏ cùng nhóm",
+      "body": "Đặt băng dính và gói lau sát trùng còn nguyên bao vào túi nhỏ để không thất lạc.",
+      "alt": "Túi con trong suốt chứa vật tư đóng gói nhỏ, khóa kéo khép.",
+      "image": "/lessons/kit/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Chừa chỗ cho vật tư bổ sung",
+      "body": "Sắp túi chườm lạnh tức thời và các vật tư gia đình cần trong một ngăn riêng.",
+      "alt": "Túi chườm lạnh phẳng nằm cạnh ngăn gạc, không chèn ép.",
+      "image": "/lessons/kit/6.webp"
+    },
+    {
+      "id": "step-7",
+      "title": "Cất dụng cụ riêng an toàn",
+      "body": "Cất kéo và nhíp vào ngăn riêng, che đầu nhọn và hướng vào trong.",
+      "alt": "Kéo và nhíp được bọc riêng.",
+      "image": "/lessons/kit/7.webp"
+    },
+    {
+      "id": "step-8",
+      "title": "Để hướng dẫn và liên hệ cùng túi",
+      "body": "Cất tờ hướng dẫn sơ cứu đáng tin cậy và số liên hệ khẩn cấp trong ngăn khô, dễ nhìn.",
+      "alt": "Thẻ liên hệ và tập hướng dẫn gọn nằm trong túi ngoài.",
+      "image": "/lessons/kit/8.webp"
+    },
+    {
+      "id": "step-9",
+      "title": "Kiểm tra bao gói và hạn dùng",
+      "body": "Tách riêng gói rách, ẩm hoặc quá hạn để thay mới.",
+      "alt": "Một gói nguyên vẹn đặt cạnh gói bị rách.",
+      "image": "/lessons/kit/9.webp"
+    },
+    {
+      "id": "step-10",
+      "title": "Đóng túi và ghi lần kiểm tra",
+      "body": "Đóng túi, ghi ngày kiểm tra ở thẻ kiểm kê bên ngoài rồi đặt lại nơi dễ lấy.",
+      "alt": "Túi sơ cứu đã đóng, thẻ kiểm kê nhỏ gắn trên quai.",
+      "image": "/lessons/kit/10.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Túi nào sẵn sàng để kiểm tra định kỳ?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Vật tư rời lẫn nhau, vài bao bị hở",
+        "image": "/lessons/kit/b.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Vật tư còn bao gói nguyên, chia ngăn gọn",
+        "image": "/lessons/kit/a.webp"
+      }
+    ],
+    "answer": "b",
+    "reason": "Bao gói nguyên và các nhóm được sắp rõ giúp kiểm kê, phát hiện vật tư cần thay. Bài học không hướng dẫn điều trị."
+  },
+  "status": "published",
+  "reviewed": "2026-12-23"
+}

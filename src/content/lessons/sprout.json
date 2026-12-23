@@ -1,0 +1,101 @@
+{
+  "slug": "sprout",
+  "key": "t6-1",
+  "status": "published",
+  "keywords": ["rau cải", "hạt giống", "ươm hạt", "khay ươm", "tưới nhẹ"],
+  "needs": [
+    "Hạt cải còn hạn dùng",
+    "Khay có lỗ thoát nước",
+    "Giá thể sạch và nước"
+  ],
+  "without": ["đèn trồng cây chuyên dụng"],
+  "alternative": "Có thể dùng cốc tái dùng sạch có lỗ thoát nước thay khay. Chọn vị trí sáng tự nhiên; làm theo hướng dẫn trên gói hạt cho giống và mùa vụ tại địa phương.",
+  "limit": "Hạt cải và giống rau khác nhau về độ sâu, nhiệt độ và thời gian nảy mầm. Ưu tiên nhãn gói hạt và hướng dẫn địa phương; không để khay úng hoặc khô kéo dài.",
+  "why": "Giá thể tơi và ẩm giúp hạt tiếp xúc với nước, còn lỗ thoát hạn chế đọng nước. Gieo theo hướng dẫn của gói hạt; tưới nhẹ để không dồn hạt. Ánh sáng đủ sau khi nảy mầm giúp cây con phát triển chắc.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+  "publisher": "University of Minnesota Extension · Starting seeds indoors",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chuẩn bị khay sạch",
+      "body": "Rửa khay, kiểm tra lỗ thoát nước rồi đặt lên khay hứng. Dùng giá thể sạch, không lấy đất bẩn sát đường.",
+      "alt": "Khay ươm sạch có ô và lỗ dưới đáy, đặt trên khay hứng.",
+      "image": "/lessons/sprout/1.webp",
+      "warning": "Dùng khay sạch, có lỗ thoát. Không ăn hạt giống xử lý hóa chất. Rửa tay sau khi làm; giữ khay tránh vật nuôi và nước bẩn."
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ẩm giá thể",
+      "body": "Cho giá thể vào khay và tưới một ít nước. Trộn nhẹ đến khi ẩm đều, không sũng nước.",
+      "alt": "Tay trộn giá thể nâu sẫm ẩm đều; khay hứng không đầy nước.",
+      "image": "/lessons/sprout/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tạo hốc theo gói hạt",
+      "body": "Dùng đầu ngón tay tạo hốc nông. Độ sâu theo nhãn gói hạt; nếu không rõ, dùng quy tắc khoảng hai lần bề rộng hạt.",
+      "alt": "Đầu ngón tay tạo hốc nông cạnh hạt cải nhỏ, không có thước/nhãn chữ.",
+      "image": "/lessons/sprout/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gieo hạt thưa",
+      "body": "Thả một hoặc vài hạt theo chỉ dẫn vào mỗi ô. Chừa khoảng để cây con không chen chúc.",
+      "alt": "Hạt nhỏ rơi riêng vào các ô, không thành đám dày.",
+      "image": "/lessons/sprout/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Phủ lớp giá thể mỏng",
+      "body": "Rắc giá thể mịn phủ hạt theo độ sâu khuyến nghị. Gạt phẳng nhẹ, không nén chặt.",
+      "alt": "Lớp giá thể mỏng phủ hạt trong ô, bề mặt tơi.",
+      "image": "/lessons/sprout/5.webp"
+    },
+    {
+      "id": "step-6",
+      "title": "Tưới nhẹ mặt khay",
+      "body": "Dùng vòi phun tia nhỏ hoặc muỗng rót sát mặt. Dừng khi giá thể ẩm; tránh làm hạt trôi.",
+      "alt": "Giọt nước nhỏ rơi đều trên mặt ô, hạt không bị xô.",
+      "image": "/lessons/sprout/6.webp"
+    },
+    {
+      "id": "step-7",
+      "title": "Đặt nơi sáng dịu",
+      "body": "Để khay nơi ấm và sáng phù hợp hướng dẫn giống. Theo dõi ẩm mỗi ngày, không để đọng nước.",
+      "alt": "Khay đặt cạnh cửa sổ sáng dịu, ánh nắng không gắt chiếu trực tiếp.",
+      "image": "/lessons/sprout/7.webp"
+    },
+    {
+      "id": "step-8",
+      "title": "Chăm cây mới nhú",
+      "body": "Khi mầm xuất hiện, cho đủ sáng và giữ ẩm vừa. Nếu mọc dày, tỉa cây yếu theo hướng dẫn giống.",
+      "alt": "Các mầm cải xanh non có lá mầm; một ô dày được tỉa còn cây khỏe.",
+      "image": "/lessons/sprout/8.webp"
+    },
+    {
+      "id": "step-9",
+      "title": "Chọn cây khỏe để chuyển",
+      "body": "Khi cây đủ lá thật theo hướng dẫn, làm quen dần với điều kiện ngoài trời rồi chuyển nhẹ cả bầu.",
+      "alt": "Cây cải có lá thật được nhấc cùng bầu rễ sang đất ẩm, không kéo thân.",
+      "image": "/lessons/sprout/9.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Hạt nào được gieo thưa, phủ nông và tưới nhẹ?",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Hạt gieo thưa gần mặt giá thể, được tưới tia nhẹ",
+        "image": "/lessons/sprout/a.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Hạt tụ thành đám sâu dưới giá thể, bị tưới mạnh",
+        "image": "/lessons/sprout/b.webp"
+      }
+    ],
+    "answer": "a",
+    "reason": "Gieo theo hướng dẫn độ sâu trên gói hạt, chừa khoảng và tưới nhẹ để hạt không bị dồn hoặc trôi."
+  }
+}

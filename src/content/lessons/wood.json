@@ -17,14 +17,14 @@
       "title": "Nhìn ba khoảng hở",
       "body": "Để hở dưới đáy, hai bên và giữa củi với mái che.",
       "alt": "Củi trên giá có chân, hai bên thoáng và mái cao hơn chồng củi.",
-      "image": "/wood/1.svg"
+      "image": "/lessons/xep-cui/1.webp"
     },
     {
       "id": "step-2",
       "title": "Chọn chỗ khô thoáng",
       "body": "Tìm nền phẳng ngoài trời, có nắng, xa nhà và không đọng nước.",
-      "alt": "Vùng đất trống được khoanh trên nền khô.",
-      "image": "/wood/2.svg"
+      "alt": "Khoảng đất trống, khô và thoáng.",
+      "image": "/lessons/xep-cui/2.webp"
     },
     {
       "id": "step-3",
@@ -32,35 +32,35 @@
       "body": "Dùng giá vững có hai thanh đỡ song song. Thử độ chắc trước khi đặt củi.",
       "alt": "Hai thanh đỡ trên chân kê nhấc khỏi đất.",
       "warning": "Không dùng khúc tròn dễ lăn làm chân kê.",
-      "image": "/wood/3.svg"
+      "image": "/lessons/xep-cui/3.webp"
     },
     {
       "id": "step-4",
       "title": "Đặt lớp đầu tiên",
       "body": "Đặt ngang từng thanh củi qua cả hai thanh đỡ, mặt chẻ phẳng úp xuống.",
       "alt": "Mặt phẳng của các thanh củi nằm ngang trên hai thanh đỡ.",
-      "image": "/wood/4.svg"
+      "image": "/lessons/xep-cui/4.webp"
     },
     {
       "id": "step-5",
       "title": "Giữ một hàng thoáng",
       "body": "Xếp thấp, chừa khe nhỏ cho gió lùa. Dừng nếu chồng củi bắt đầu nghiêng.",
-      "alt": "Những luồng gió đi qua một hàng củi có khe hở.",
-      "image": "/wood/5.svg"
+      "alt": "Củi xếp một hàng trên giá, có khe giữa các thanh.",
+      "image": "/lessons/xep-cui/5.webp"
     },
     {
       "id": "step-6",
       "title": "Chỉ che phía trên",
       "body": "Để mái chắn mưa cao hơn lớp củi trên cùng. Giữ các mặt bên thoáng.",
       "alt": "Mưa rơi xuống mái, khoảng trống tách mái và củi.",
-      "image": "/wood/6.svg"
+      "image": "/lessons/xep-cui/6.webp"
     },
     {
       "id": "step-7",
       "title": "Kiểm tra sau mưa",
       "body": "Nhìn lại đáy và hai bên. Nếu nước đọng hoặc bạt trùm kín, hãy chỉnh lại.",
-      "alt": "So sánh chồng củi bị trùm kín với chồng củi kê cao thoáng bên.",
-      "image": "/wood/7.svg"
+      "alt": "Sau mưa, người ngồi kiểm tra khoảng hở dưới giá củi.",
+      "image": "/lessons/xep-cui/7.webp"
     }
   ],
   "quiz": {
@@ -69,12 +69,12 @@
       {
         "id": "a",
         "alt": "Mái cao, hai bên thoáng",
-        "image": "/wood/open.svg"
+        "image": "/lessons/xep-cui/a.webp"
       },
       {
         "id": "b",
         "alt": "Bạt phủ kín cả hai bên",
-        "image": "/wood/closed.svg"
+        "image": "/lessons/xep-cui/b.webp"
       }
     ],
     "answer": "a",

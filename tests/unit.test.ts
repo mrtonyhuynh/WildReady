@@ -1,3 +1,5 @@
+import { readFileSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
 import catalog from "../src/data/catalog.json";
 import woodLesson from "../src/content/lessons/wood.json";
@@ -33,4 +35,29 @@ describe("catalog data", () => {
     ]);
     expect(catalog.some((entry) => entry.id === woodLesson.key)).toBe(true);
   });
+});
+
+it("covers every starter topic with distinct WebP steps and quiz choices", () => {
+  const dir = "src/content/lessons/";
+  const starter = catalog
+    .filter((c) => c.phase === 1)
+    .map((c) => c.id)
+    .sort();
+  const lessons = readdirSync(dir)
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => JSON.parse(readFileSync(dir + f, "utf8")) as typeof woodLesson);
+  expect(lessons.map((l) => l.key).sort()).toEqual(starter);
+  const hashes = new Set<string>();
+  for (const lesson of lessons) {
+    for (const card of [...lesson.steps, ...lesson.quiz.options]) {
+      expect(card.image.startsWith("/lessons/" + lesson.slug + "/")).toBe(true);
+      const bytes = readFileSync(
+        (lesson.status === "published" ? "public" : "src/review") + card.image,
+      );
+      expect(bytes.toString("ascii", 8, 12)).toBe("WEBP");
+      const hash = createHash("sha256").update(bytes).digest("hex");
+      expect(hashes.has(hash), card.image).toBe(false);
+      hashes.add(hash);
+    }
+  }
 });

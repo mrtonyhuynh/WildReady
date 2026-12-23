@@ -27,6 +27,7 @@ import {
   Users,
   ChevronRight,
 } from "@lucide/astro";
+import stages from "../data/stages.json";
 import catalog from "../data/catalog.json";
 import topics from "../data/topics.json";
 import "../styles.css";
@@ -39,6 +40,7 @@ import "@fontsource/be-vietnam-pro/vietnamese-700.css";
 import "@fontsource/be-vietnam-pro/latin-800.css";
 import "@fontsource/be-vietnam-pro/vietnamese-800.css";
 export const getStaticPaths = (async () => {
+  const order = stages.flatMap((s) => s.ids);
   const lessons = (await getCollection("lessons"))
     .filter((e) => e.data.status === "published")
     .map(({ data: d }) => {
@@ -51,7 +53,12 @@ export const getStaticPaths = (async () => {
         throw Error("Check catalog and review " + d.key);
       return { ...row, ...d, url: "/bai-hoc/" + d.slug + "/" };
     })
-    .sort((a, b) => a.phase - b.phase || a.topic - b.topic);
+    .sort(
+      (a, b) =>
+        a.phase - b.phase ||
+        order.indexOf(a.key) - order.indexOf(b.key) ||
+        a.topic - b.topic,
+    );
   for (const k of ["slug", "key"] as const)
     if (new Set(lessons.map((x) => x[k])).size !== lessons.length)
       throw Error("Duplicate " + k);
@@ -67,6 +74,7 @@ export const getStaticPaths = (async () => {
 const { lessons } = Astro.props;
 const route = Astro.params.route;
 const lesson = lessons.find((l) => route === "bai-hoc/" + l.slug);
+const nextLesson = lesson ? lessons[lessons.indexOf(lesson) + 1] : undefined;
 const first = lessons.find((l) => l.key === "t2-1")!;
 const nav = [
   ["", "Trang chủ", House],
@@ -134,12 +142,12 @@ const isGuide = route === "cam-nang",
       <p id="notice" role="status" hidden></p>
       {!route && (
         <>
+          <a hidden class="resume" id="resume">
+            <BookOpen size={21} />
+            <span></span>
+            <ChevronRight size={19} />
+          </a>
           <section class="hero">
-            <img
-              src="/stack.svg"
-              class="pile"
-              alt="Củi được kê cao dưới mái che"
-            />
             <div class="copy">
               <div class="tag">
                 <Flame size={17} /> Lửa & nhiên liệu
@@ -153,7 +161,12 @@ const isGuide = route === "cam-nang",
                 <Clock3 />1 phút <i /> <Layers />
                 {first.steps.length} bước
               </p>
-              <a id="learn" class="primary" href={first.url}>
+              <a
+                id="learn"
+                data-feature={first.slug}
+                class="primary"
+                href={first.url}
+              >
                 <span>Bắt đầu học</span>
                 <ArrowRight size={21} />
               </a>
@@ -230,61 +243,84 @@ const isGuide = route === "cam-nang",
         </>
       )}
       {(path || isGuide || saved) && (
-        <section id="results">
-          {lessons.map((l) => (
-            <article
-              class="item"
-              data-entry={l.slug}
-              data-length={l.steps.length}
-              data-terms={[
-                l.title,
-                topics[l.topic],
-                ...l.keywords,
-                ...l.needs,
-                l.need,
-                l.requires,
-              ].join(" ")}
-              data-contexts={l.contexts.join(",")}
-              data-needs={l.needs.join("|")}
-              data-without={l.without.join("|")}
-              data-topic={l.topic}
-            >
-              <a href={l.url}>
-                <img
-                  class="thumb"
-                  src={l.key === "t2-1" ? "/stack.svg" : l.steps[0].image}
-                  alt=""
-                />
-                <div>
-                  <small>
-                    {topics[l.topic]} · {l.steps.length} bước
-                  </small>
-                  <h3>{l.title}</h3>
-                  <small data-progress={l.slug}></small>
-                </div>
-                <ChevronRight />
+        <section id="results" class:list={{ library: isGuide, journey: path }}>
+          {isGuide && (
+            <div class="between matches">
+              <strong id="hits" aria-live="polite"></strong>
+              <a href="/cam-nang/" id="reset" hidden>
+                Xóa bộ lọc
               </a>
-              {saved && (
-                <div class="actions">
-                  <button disabled data-download={l.slug}>
-                    Tải bài
-                  </button>
-                  <button hidden data-remove={l.slug}>
-                    Xóa bản tải
-                  </button>
-                  <span role="status" data-status={l.slug}></span>
-                </div>
-              )}
-            </article>
+            </div>
+          )}
+          {lessons.map((l, i) => (
+            <>
+              {path &&
+                stages.map(
+                  (stage, index) =>
+                    stage.ids[0] === l.key && (
+                      <h2 class="stage">
+                        <span>{index + 1}</span>
+                        {stage.title}
+                      </h2>
+                    ),
+                )}
+              <article
+                class="item"
+                data-entry={l.slug}
+                data-length={l.steps.length}
+                data-terms={[
+                  l.title,
+                  topics[l.topic],
+                  ...l.keywords,
+                  ...l.needs,
+                  l.need,
+                  l.requires,
+                ].join(" ")}
+                data-contexts={l.contexts.join(",")}
+                data-needs={l.needs.join("|")}
+                data-without={l.without.join("|")}
+                data-topic={l.topic}
+              >
+                <a href={l.url}>
+                  <img
+                    class="thumb"
+                    src={"/covers/" + l.slug + ".webp"}
+                    alt=""
+                  />
+                  <div>
+                    <small>
+                      {topics[l.topic]} · {l.steps.length} bước
+                    </small>
+                    <h3>
+                      {path ? i + 1 + ". " : ""}
+                      {l.title}
+                    </h3>
+                    <small data-progress={l.slug}></small>
+                  </div>
+                  <ChevronRight />
+                </a>
+                {saved && (
+                  <div class="actions">
+                    <button disabled data-download={l.slug}>
+                      Tải bài
+                    </button>
+                    <button hidden data-remove={l.slug}>
+                      Xóa bản tải
+                    </button>
+                    <span role="status" data-status={l.slug}></span>
+                  </div>
+                )}
+              </article>
+            </>
           ))}
           {isGuide && (
             <p id="none" hidden>
-              Chưa có bài phù hợp. <a href="/cam-nang/">Xóa bộ lọc</a>
+              Chưa có bài phù hợp. Hãy thử bỏ bớt điều kiện.
             </p>
           )}
         </section>
       )}
-      {(!route || isGuide) && (
+      {!route && (
         <section>
           <div class="between">
             <h2>Khám phá chủ đề</h2>
@@ -302,8 +338,22 @@ const isGuide = route === "cam-nang",
               return (
                 <Tag
                   class="topic"
+                  data-lesson={
+                    count === 1
+                      ? lessons.find((l) => l.topic === i)?.slug
+                      : undefined
+                  }
+                  data-name={
+                    count === 1
+                      ? lessons.find((l) => l.topic === i)?.title
+                      : undefined
+                  }
                   href={
-                    count ? "/cam-nang/?topic=" + i + "#results" : undefined
+                    count === 1
+                      ? lessons.find((l) => l.topic === i)?.url
+                      : count
+                        ? "/cam-nang/?topic=" + i + "#results"
+                        : undefined
                   }
                 >
                   <div class="tile">
@@ -311,7 +361,13 @@ const isGuide = route === "cam-nang",
                   </div>
                   <div>
                     <strong>{name}</strong>
-                    <small>{count ? count + " bài học" : "Sắp có"}</small>
+                    <small>
+                      {count === 1
+                        ? lessons.find((l) => l.topic === i)?.title
+                        : count
+                          ? count + " bài học"
+                          : "Sắp có"}
+                    </small>
                   </div>
                   {count > 0 && <ChevronRight size={19} />}
                 </Tag>
@@ -391,6 +447,16 @@ const isGuide = route === "cam-nang",
             <p id="reason" hidden>
               {lesson.quiz.reason}
             </p>
+            {nextLesson && (
+              <a
+                hidden
+                class="primary nextLesson"
+                id="nextLesson"
+                href={nextLesson.url}
+              >
+                Bài tiếp theo · {nextLesson.title} <ArrowRight size={19} />
+              </a>
+            )}
             <a id="finish" href="/lo-trinh/">
               Bỏ qua và xem lộ trình →
             </a>
