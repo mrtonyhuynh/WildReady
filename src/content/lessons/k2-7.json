@@ -1,0 +1,54 @@
+{
+  "status": "published",
+  "key": "k2-7",
+  "slug": "k2-7",
+  "keywords": ["Bí", "Phấn", "Hoa"],
+  "needs": ["Cây bí có hoa đực và hoa cái", "Cọ nhỏ sạch"],
+  "without": ["điện lưới"],
+  "alternative": "Có thể dùng nhị hoa đực chạm nhẹ vào nhụy hoa cái thay cho cọ.",
+  "limit": "Làm buổi sáng khi hoa vừa nở. Tránh làm rách hoa. Người lớn giúp nhận biết hoa nếu chưa chắc.",
+  "why": "Phấn từ hoa đực cần được đưa tới nhụy hoa cái để hoa cái có thể đậu quả.",
+  "source": "https://ucanr.edu/sites/default/files/2019-12/317041.pdf",
+  "publisher": "University of California Agriculture and Natural Resources",
+  "title": "Thụ phấn cho hoa bí bằng cọ",
+  "use": "Giúp bí ngòi, bí đỏ hoặc bí đao đậu quả khi vườn ít ong.",
+  "benefit": "Quan sát được phấn hoa di chuyển từ hoa đực sang hoa cái.",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm hoa đực",
+      "body": "Buổi sáng, tìm hoa vừa nở có cuống thon. Nhìn phần nhị có phấn vàng ở giữa.",
+      "alt": "Hoa bí đực trên cuống thon",
+      "image": "/lessons/k2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm hoa cái",
+      "body": "Trên cây cùng loại, tìm hoa có phần phình như quả bí nhỏ ngay dưới cánh hoa.",
+      "alt": "Hoa bí cái có quả non ngay dưới cánh",
+      "image": "/lessons/k2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lấy phấn",
+      "body": "Dùng cọ sạch và khô quét nhẹ lên nhị hoa đực. Nhìn đầu cọ xem có phấn vàng.",
+      "alt": "Cọ quét phấn trên nhị",
+      "image": "/lessons/k2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chuyển phấn",
+      "body": "Chạm cọ lên các phần của đầu nhụy ở giữa hoa cái. Đừng ép mạnh làm dập hoa.",
+      "alt": "Đầu cọ chạm nhụy hoa cái",
+      "image": "/lessons/k2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Theo dõi quả",
+      "body": "Vài ngày sau, xem quả non có lớn lên không. Nếu quả teo, thử lại với cặp hoa mới.",
+      "alt": "Quả bí mọc dài thêm",
+      "image": "/lessons/k2-7/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "status": "published",
+  "key": "k2-2",
+  "slug": "k2-2",
+  "keywords": ["Đất", "Thoát", "Nước"],
+  "needs": ["Xẻng nhỏ do người lớn dùng", "Nước", "Thước kẻ", "Đồng hồ"],
+  "without": ["điện lưới"],
+  "alternative": "Ví dụ nước hạ 2 cm trong 15 phút. Nếu giữ tốc độ đó, một giờ sẽ hạ khoảng 8 cm.",
+  "limit": "Người lớn đào và lấp hố. Tránh dây, ống ngầm và đất dễ sạt. Che chắn, không để trẻ đến gần hố.",
+  "why": "Chỉ so hai hố có kích thước giống nhau và đã được làm ướt như nhau.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage",
+  "publisher": "Iowa State University Extension",
+  "title": "Đo tốc độ thoát nước của đất",
+  "use": "So hai chỗ trồng cây, chọn nơi đặt luống hoặc phát hiện đất hay đọng nước.",
+  "benefit": "Biết nơi nào có thể giữ nước lâu sau khi tưới.",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đào hố thử",
+      "body": "Nhờ người lớn đào hố sâu khoảng 30 cm, rộng 15–25 cm ở nơi an toàn.",
+      "alt": "Người lớn đào hố trong vườn",
+      "image": "/lessons/k2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ướt đất",
+      "body": "Đổ đầy nước vào hố. Lần này giúp đất quanh hố ngấm nước trước khi đo.",
+      "alt": "Tưới nước đầy hố",
+      "image": "/lessons/k2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đợi nước rút",
+      "body": "Chờ lần nước đầu rút hết. Nếu nước còn đọng, ghi lại thời gian và chưa đổ thêm.",
+      "alt": "Đáy hố ẩm sau lần đổ đầu",
+      "image": "/lessons/k2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo lần hai",
+      "body": "Đổ đầy lại ngay. Đặt thước thẳng đứng, vạch 0 chạm đáy. Ghi độ sâu và giờ bắt đầu.",
+      "alt": "Thước đặt thẳng khi đổ nước lại",
+      "image": "/lessons/k2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đo sau 15 phút",
+      "body": "Ví dụ từ 20 cm còn 18 cm, nước đã hạ 2 cm. So các hố sau cùng 15 phút. Nhờ người lớn lấp hố.",
+      "alt": "So mực nước trên thước với thời gian trên đồng hồ",
+      "image": "/lessons/k2-2/5.webp"
+    }
+  ]
+}

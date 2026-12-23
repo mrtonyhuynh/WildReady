@@ -1,0 +1,59 @@
+{
+  "key": "k1-7",
+  "slug": "k1-7",
+  "status": "published",
+  "keywords": ["Dây dọi", "Thẳng đứng", "Cột"],
+  "needs": [
+    "Dây",
+    "Đai ốc lớn hoặc vật nặng an toàn",
+    "Cột thấp",
+    "Người lớn hỗ trợ"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Dùng một vật nặng kín, chắc chắn thay cho đai ốc.",
+  "limit": "Tập trên cọc thấp, nhẹ, không phải cột nhà. Người lớn giữ dây. Tránh đứng ngay dưới đai ốc.",
+  "why": "Trái Đất kéo đai ốc xuống dưới. Khi đứng yên, sợi dây cho ta một đường thẳng đứng để so với cọc.",
+  "source": "https://maya.nmai.si.edu/sites/default/files/resources/lesson-plans/Observing%20and%20Tracking%20Shadows.pdf#page=6",
+  "publisher": "Smithsonian · National Museum of the American Indian",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn vật nặng",
+      "body": "Lấy đoạn dây mềm và một đai ốc đủ nặng để kéo dây thẳng.",
+      "alt": "Đai ốc và sợi dây cam",
+      "image": "/lessons/k1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Buộc chắc",
+      "body": "Nhờ người lớn luồn dây qua lỗ đai ốc, buộc chắc rồi kéo thử sát mặt đất.",
+      "alt": "Đai ốc đã buộc vào dây",
+      "image": "/lessons/k1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Treo cạnh cọc",
+      "body": "Giữ đầu dây trên cao cạnh cọc thấp. Để đai ốc lơ lửng, không chạm cọc hay đất.",
+      "alt": "Dây dọi treo tự do cạnh cọc",
+      "image": "/lessons/k1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chờ dây đứng yên",
+      "body": "So khe hở phía trên và phía dưới. Nếu khe rộng dần, cọc đang nghiêng về một phía.",
+      "alt": "Khe giữa dây và cọc nghiêng rộng dần",
+      "image": "/lessons/k1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra hai phía",
+      "body": "Với cọc tập, nhờ người lớn chỉnh cho khe đều. Chuyển sang mặt bên cạnh và kiểm tra lại.",
+      "alt": "Cọc đã thẳng và song song với dây",
+      "image": "/lessons/k1-7/5.webp"
+    }
+  ],
+  "title": "Làm dây dọi để kiểm tra độ thẳng đứng",
+  "use": "Kiểm tra cọc vườn, cạnh khung hoặc tấm bảng có nghiêng không.",
+  "benefit": "Dùng trọng lực làm chuẩn để nhận ra vật nghiêng."
+}

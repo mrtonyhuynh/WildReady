@@ -1,0 +1,54 @@
+{
+  "status": "published",
+  "key": "k2-1",
+  "slug": "k2-1",
+  "keywords": ["Đất", "Cát", "Sét"],
+  "needs": ["Đất khô", "Lọ trong có nắp kín", "Nước", "Thước kẻ"],
+  "without": ["điện lưới"],
+  "alternative": "Không có thước, dùng băng dính đánh dấu từng lớp rồi so sánh.",
+  "limit": "Chỉ ước lượng thành phần hạt. Không dùng kết quả để kết luận đất sạch. Dùng lọ nhựa đậy kín, rửa tay sau khi thử.",
+  "why": "Hạt cát nặng lắng trước. Bụi mịn và sét lắng chậm hơn, thành các lớp phía trên.",
+  "source": "https://hgic.clemson.edu/factsheet/soil-texture-analysis-the-jar-test/",
+  "publisher": "Clemson Cooperative Extension",
+  "title": "Nhìn lớp đất lắng trong lọ",
+  "use": "So lượng cát, hạt mịn và sét trong đất ở các luống hoặc các chậu.",
+  "benefit": "Nhìn lớp lắng để biết đất có nhiều hạt to hay hạt mịn.",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lọc đất",
+      "body": "Chọn đất sạch. Bóp vụn các cục đất khô, nhặt bỏ lá và sỏi. Cho đất vào khoảng một phần ba lọ.",
+      "alt": "Đôi tay bóp tơi đất trong khay",
+      "image": "/lessons/k2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Thêm nước",
+      "body": "Đổ nước gần đầy, chừa chỗ để lắc. Nhờ người lớn vặn chặt nắp.",
+      "alt": "Rót nước vào lọ có đất",
+      "image": "/lessons/k2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lắc đều",
+      "body": "Giữ cả thân và nắp lọ. Lắc đến khi các cục đất rời ra và nước đục đều.",
+      "alt": "Hai tay lắc lọ đã vặn nắp",
+      "image": "/lessons/k2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Để yên",
+      "body": "Đặt lọ lên bàn. Sau một phút, đánh dấu đỉnh lớp cát. Sau hai giờ, đánh dấu lớp hạt mịn phía trên.",
+      "alt": "Lọ nước đất đục để yên trên bàn",
+      "image": "/lessons/k2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xem sau hai ngày",
+      "body": "Từ dưới lên thường là cát, hạt mịn rồi sét. So độ dày các lớp. Nếu ranh giới mờ, chỉ ghi phần nhìn rõ.",
+      "alt": "Đất lắng thành từng lớp dưới nước",
+      "image": "/lessons/k2-1/5.webp"
+    }
+  ]
+}

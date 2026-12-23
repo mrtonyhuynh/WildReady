@@ -1,0 +1,57 @@
+{
+  "key": "k3-1",
+  "slug": "k3-1",
+  "status": "published",
+  "keywords": ["tết", "dải vải", "dây"],
+  "needs": [
+    "Ba dải vải dài màu đỏ, xanh dương và vàng",
+    "Kẹp giấy lớn hoặc băng dính giấy"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Không có ba màu vải? Dùng ba dải giấy dài để tập trước.",
+  "limit": "Dây tết thủ công chỉ dùng cho đồ nhẹ. Không dùng làm dây kéo người, leo trèo hoặc treo vật nặng.",
+  "why": "Mỗi lần đưa một dải ngoài qua dải giữa, các dải đan vào nhau và tạo thành dây.",
+  "source": "https://sewguide.com/3-strand-braid/",
+  "publisher": "SewGuide",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "body": "Chọn ba dải vải mềm dài gần bằng nhau. Xếp đỏ bên trái, vàng ở giữa, xanh bên phải.",
+      "title": "Xếp ba màu",
+      "image": "/lessons/k3-1/1.webp",
+      "alt": "Ba dải đỏ, vàng, xanh"
+    },
+    {
+      "id": "step-2",
+      "body": "Buộc chung một đầu rồi kẹp vào bàn. Xòe ba dải ra để nhìn rõ dải giữa.",
+      "title": "Giữ đầu trên",
+      "image": "/lessons/k3-1/2.webp",
+      "alt": "Ba dải được giữ bằng kẹp"
+    },
+    {
+      "id": "step-3",
+      "body": "Đưa dải đỏ bên trái đè qua dải vàng. Bây giờ đỏ ở giữa.",
+      "title": "Trái vào giữa",
+      "image": "/lessons/k3-1/3.webp",
+      "alt": "Dải đỏ vắt qua dải vàng"
+    },
+    {
+      "id": "step-4",
+      "body": "Đưa dải xanh bên phải đè qua dải đỏ. Lặp lại, cứ trái vào giữa rồi phải vào giữa.",
+      "title": "Phải vào giữa",
+      "image": "/lessons/k3-1/4.webp",
+      "alt": "Dải xanh chuyển vào giữa"
+    },
+    {
+      "id": "step-5",
+      "body": "Chừa một đoạn ở cuối để buộc cả ba dải lại. Tháo kẹp và xem hai đầu có chắc không.",
+      "title": "Khóa đuôi",
+      "image": "/lessons/k3-1/5.webp",
+      "alt": "Dây tết ba màu buộc gọn"
+    }
+  ],
+  "title": "Tết dây từ ba dải vải",
+  "use": "Tận dụng vải vụn để làm quai túi nhỏ, dây buộc khăn hoặc dây trang trí.",
+  "benefit": "Tạo dây mềm từ những dải vải thừa."
+}

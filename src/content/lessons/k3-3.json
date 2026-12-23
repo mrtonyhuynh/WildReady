@@ -1,0 +1,54 @@
+{
+  "key": "k3-3",
+  "slug": "k3-3",
+  "status": "published",
+  "keywords": ["cuộn dây", "số tám", "gỡ rối"],
+  "needs": ["Dây mềm", "Một sợi ngắn để buộc giữa"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng dây vải mềm hoặc dây len dày để tập.",
+  "limit": "Chỉ tập với dây ngắn, nhẹ ở chỗ trống. Không quấn dây quanh cổ, tay hoặc chân.",
+  "why": "Các vòng đổi hướng tạo thành hình số tám, giúp dây gọn và dễ tháo ra.",
+  "source": "https://www.animatedknots.com/figure-8-flake-knot",
+  "publisher": "Animated Knots",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "body": "Đặt dây mềm lên bàn. Gỡ các nút thắt và tìm một đầu tự do.",
+      "title": "Gỡ chỗ rối",
+      "image": "/lessons/k3-3/1.webp",
+      "alt": "Dây cam trải trên bàn"
+    },
+    {
+      "id": "step-2",
+      "body": "Uốn một vòng bên trái. Đưa dây chéo qua giữa, vòng sang phải rồi trở lại giữa.",
+      "title": "Vẽ số 8 bằng dây",
+      "image": "/lessons/k3-3/2.webp",
+      "alt": "Một vòng dây hình số 8"
+    },
+    {
+      "id": "step-3",
+      "body": "Đặt các vòng mới lên các vòng cũ. Mỗi lượt đều đổi bên và bắt chéo ở giữa.",
+      "title": "Chồng đúng đường",
+      "image": "/lessons/k3-3/3.webp",
+      "alt": "Các vòng chồng lên nhau"
+    },
+    {
+      "id": "step-4",
+      "body": "Dùng một sợi dây ngắn buộc lỏng giữa bó. Để đầu dây vừa xếp xong nằm trên cùng.",
+      "title": "Giữ phần eo",
+      "image": "/lessons/k3-3/4.webp",
+      "alt": "Sợi nhỏ buộc ngang giữa bó"
+    },
+    {
+      "id": "step-5",
+      "body": "Tháo sợi buộc giữa. Rút từ đầu nằm trên cùng để từng vòng tự mở, không kéo giật.",
+      "title": "Rút thử",
+      "image": "/lessons/k3-3/5.webp",
+      "alt": "Rút đầu trên cùng"
+    }
+  ],
+  "title": "Xếp dây hình số 8 để bớt rối",
+  "use": "Cất dây phơi, dây buộc cây hoặc dây làm đồ thủ công để rút ra từng đoạn.",
+  "benefit": "Giảm rối khi cất dây mềm."
+}

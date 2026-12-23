@@ -1,0 +1,58 @@
+{
+  "key": "k3-5",
+  "slug": "k3-5",
+  "status": "published",
+  "keywords": ["gấp giấy", "cầu giấy", "thử độ cứng"],
+  "needs": [
+    "Hai chồng sách cao bằng nhau",
+    "Hai tờ giấy cùng cỡ",
+    "Đồng xu do người lớn giữ"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Dùng các khối nhẹ thay đồng xu. Không dùng đồ dễ vỡ.",
+  "limit": "Đồng xu có thể gây hóc: người lớn giữ và thu dọn. Chỉ thử trên bàn thấp, không đặt vật nặng hoặc đưa cầu gần mặt.",
+  "why": "Các nếp gấp tạo gân nổi giúp tờ giấy chống cong tốt hơn khi đặt ngang.",
+  "source": "https://science.anu.edu.au/engagement/science-lab-experiments-home-school/paper-bridge-challenge-science-strong-shapes",
+  "publisher": "Australian National University, Science Lab",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "body": "Đặt hai chồng sách cao bằng nhau, chừa khoảng trống ở giữa. Bắc một tờ giấy qua khe.",
+      "title": "Bắc cầu phẳng",
+      "image": "/lessons/k3-5/1.webp",
+      "alt": "Giấy phẳng bắc qua hai chồng sách"
+    },
+    {
+      "id": "step-2",
+      "body": "Đặt lần lượt từng đồng xu vào giữa. Đếm xem bao nhiêu đồng thì giấy bắt đầu võng.",
+      "title": "Thử với đồng xu",
+      "image": "/lessons/k3-5/2.webp",
+      "alt": "Giấy võng xuống dưới sức nặng của đồng xu"
+    },
+    {
+      "id": "step-3",
+      "body": "Lấy tờ giấy khác cùng cỡ. Gấp lên rồi gấp xuống, lặp lại thành các nếp đều nhau.",
+      "title": "Gấp như quạt",
+      "image": "/lessons/k3-5/3.webp",
+      "alt": "Hai tay gấp giấy theo nếp quạt"
+    },
+    {
+      "id": "step-4",
+      "body": "Mở hé các nếp. Đặt cầu sao cho mỗi gân giấy chạy từ chồng sách này sang chồng kia.",
+      "title": "Đặt đúng chiều",
+      "image": "/lessons/k3-5/4.webp",
+      "alt": "Giấy gấp bắc ngang khe"
+    },
+    {
+      "id": "step-5",
+      "body": "Giữ nguyên khoảng cách giữa hai chồng sách. Thử lại với cùng loại đồng xu và so độ võng.",
+      "title": "So hai cách",
+      "image": "/lessons/k3-5/5.webp",
+      "alt": "Cầu giấy đỡ được nhiều đồng xu"
+    }
+  ],
+  "title": "Gấp gân để giấy đỡ cong",
+  "use": "Làm cứng tấm lót hộp, mái mô hình hoặc nhịp cầu giấy bằng nếp gấp.",
+  "benefit": "Nếp gấp làm tờ giấy cứng hơn mà không cần dán thêm lớp."
+}

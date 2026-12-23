@@ -30,5 +30,29 @@
   {
     "title": "Hong khô vật liệu",
     "ids": ["t2-1"]
+  },
+  {
+    "title": "Đo vật nhỏ và chia đều",
+    "ids": ["k1-1", "k1-2", "k1-3", "k1-4"]
+  },
+  {
+    "title": "Vẽ hình và căn thẳng",
+    "ids": ["k1-5", "k1-6", "k1-7", "k1-8"]
+  },
+  {
+    "title": "Thử đất, dẫn nước và gieo hạt",
+    "ids": ["k2-1", "k2-2", "k2-3", "k2-4"]
+  },
+  {
+    "title": "Ươm cây và chăm vườn",
+    "ids": ["k2-5", "k2-6", "k2-7", "k2-8"]
+  },
+  {
+    "title": "Tết, se và cất dây",
+    "ids": ["k3-1", "k3-2", "k3-3", "k3-4"]
+  },
+  {
+    "title": "Làm khung, tạo khuôn và xếp nếp",
+    "ids": ["k3-5", "k3-6", "k3-7", "k3-8"]
   }
 ]

@@ -1,0 +1,54 @@
+{
+  "key": "k1-1",
+  "slug": "k1-1",
+  "status": "published",
+  "keywords": ["Chu vi", "Dây", "Thước"],
+  "needs": ["Hộp tròn", "Dây không co giãn", "Thước", "Bút", "Dải giấy"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu dây hơi trơn, nhờ người lớn giữ đầu dây giúp.",
+  "limit": "Dây giãn hoặc quấn lệch sẽ làm số đo sai. Chỉ đo đồ vật nguội, không sắc nhọn.",
+  "why": "Đoạn dây ôm vừa một vòng chính là độ dài quanh vật, gọi là chu vi.",
+  "source": "https://scaleupstem.ncsu.edu/Fathom_Geometry_Activities.pdf#page=2",
+  "publisher": "NC State University",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn vật",
+      "body": "Đặt một hộp tròn, nhẵn lên bàn. Chọn dây không co giãn.",
+      "alt": "Hộp tròn và dây đỏ",
+      "image": "/lessons/k1-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Quấn một vòng",
+      "body": "Áp đầu dây vào thân hộp. Quấn đúng một vòng, giữ dây ngang và vừa khít.",
+      "alt": "Dây đỏ vòng ngang thân hộp",
+      "image": "/lessons/k1-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Giữ chỗ gặp nhau",
+      "body": "Bấm ngón tay vào chỗ đầu dây gặp phần dây còn lại. Đánh dấu bằng bút.",
+      "alt": "Hai ngón tay giữ chỗ dây gặp nhau",
+      "image": "/lessons/k1-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo đoạn dây",
+      "body": "Duỗi dây dọc thước. Đặt đầu dây ở vạch 0. Đọc số tại dấu bút.",
+      "alt": "Dây duỗi dọc theo thước",
+      "image": "/lessons/k1-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử lại",
+      "body": "Nếu đo được 18 cm, cắt thử dải giấy dài 18 cm. Quấn quanh hộp, hai đầu vừa chạm nhau là đúng.",
+      "alt": "Dải giấy ôm vừa thân hộp",
+      "image": "/lessons/k1-1/5.webp"
+    }
+  ],
+  "title": "Đo vòng quanh bằng dây",
+  "use": "Đo quanh chậu, thân chai hoặc hộp tròn để cắt dây buộc, làm nhãn.",
+  "benefit": "Biết cần bao nhiêu dây hoặc viền để đi quanh một vật."
+}

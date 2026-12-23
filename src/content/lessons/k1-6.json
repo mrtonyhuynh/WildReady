@@ -1,0 +1,54 @@
+{
+  "key": "k1-6",
+  "slug": "k1-6",
+  "status": "published",
+  "keywords": ["góc vuông", "tam giác 3-4-5", "đo chéo"],
+  "needs": ["Hai thanh nhẹ", "Thước dây", "Bút chì"],
+  "without": ["điện lưới"],
+  "alternative": "Có thể thu nhỏ cả ba số cùng lúc. Ví dụ đo 6 cm và 8 cm, rồi kiểm tra đường chéo 10 cm.",
+  "limit": "Dùng thanh nhỏ, nhẹ. Nhờ người lớn giữ thước dây và thu thước từ từ để tránh bật vào tay.",
+  "why": "Tam giác có cạnh 30, 40, 50 cm là bản thu nhỏ của tam giác 3-4-5 và có một góc vuông.",
+  "source": "https://www.fao.org/4/r7021e/r7021e05.htm",
+  "publisher": "Food and Agriculture Organization of the United Nations",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xếp hình chữ L",
+      "body": "Đặt hai thanh nhẹ thành chữ L. Chọn góc trong làm điểm bắt đầu cho cả hai lần đo.",
+      "alt": "Hai thanh gỗ xếp hình chữ L",
+      "image": "/lessons/k1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đánh dấu 40 cm",
+      "body": "Đặt vạch 0 ngay góc trong. Đo dọc thanh nằm ngang, đánh dấu ở 40 cm.",
+      "alt": "Thước dây đặt ngang từ góc trong",
+      "image": "/lessons/k1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đánh dấu 30 cm",
+      "body": "Đo từ đúng góc đó dọc thanh còn lại. Đánh dấu ở 30 cm.",
+      "alt": "Thước chạy dọc thanh còn lại",
+      "image": "/lessons/k1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo chéo",
+      "body": "Kéo thước thẳng từ dấu 30 đến dấu 40. Đừng đo từ góc nữa.",
+      "alt": "Thước nối chéo hai dấu",
+      "image": "/lessons/k1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chỉnh cho vừa 50 cm",
+      "body": "Giữ nguyên chỗ hai thanh gặp nhau. Xoay nhẹ một thanh tới khi hai dấu cách nhau 50 cm. Góc đó vuông.",
+      "alt": "Dây nối hai dấu tạo cạnh thứ ba",
+      "image": "/lessons/k1-6/5.webp"
+    }
+  ],
+  "title": "Kiểm tra góc vuông bằng ba số 30, 40, 50",
+  "use": "Căn góc luống rau, khung tranh hoặc góc tấm bìa khi không có ê ke.",
+  "benefit": "Đo ba độ dài là kiểm tra được góc vuông mà không cần ê ke."
+}

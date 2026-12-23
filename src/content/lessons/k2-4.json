@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "key": "k2-4",
+  "slug": "k2-4",
+  "keywords": ["Băng", "Hạt", "Gieo"],
+  "needs": [
+    "Giấy mỏng dễ tan",
+    "Hạt nhỏ",
+    "Bột mì và nước",
+    "Thước",
+    "Que chấm hồ"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Thử một đoạn ngắn trước. Dùng giấy vệ sinh trắng, không mùi, không in màu.",
+  "limit": "Chọn hạt nhỏ và làm theo khoảng cách, độ sâu trên gói hạt. Không ăn hồ bột hay hạt đã dùng.",
+  "why": "Chấm hạt trước lên giấy giúp đặt chúng cách nhau đều khi gieo.",
+  "source": "https://extension.k-state.edu/news-and-publications/news/stories/2026/03/horticulture-seed-tape.html",
+  "publisher": "Kansas State University Extension",
+  "title": "Làm băng giấy gieo hạt đều nhau",
+  "use": "Gieo hạt nhỏ như cà rốt, củ cải hoặc rau ăn lá thành hàng thẳng.",
+  "benefit": "Dễ gieo hạt đúng khoảng cách mà không phải nhặt từng hạt ngoài vườn.",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chuẩn bị dải giấy",
+      "body": "Dùng giấy mỏng dễ tan. Pha ít bột mì với nước cho sệt. Xem khoảng cách gieo trên gói hạt.",
+      "alt": "Dải giấy và bát hồ bột mì",
+      "image": "/lessons/k2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chấm hồ",
+      "body": "Đặt thước cạnh dải giấy. Chấm từng giọt hồ nhỏ cách nhau theo khoảng cách vừa xem.",
+      "alt": "Đầu que chấm hồ theo thước",
+      "image": "/lessons/k2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt từng hạt",
+      "body": "Đặt một hạt lên mỗi chấm. Dùng đầu que hơi ẩm để nhấc hạt quá nhỏ.",
+      "alt": "Mỗi chấm hồ có một hạt",
+      "image": "/lessons/k2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Để khô",
+      "body": "Để giấy khô hẳn rồi mới cuộn. Nếu chưa gieo ngay, ghi tên giống và ngày làm.",
+      "alt": "Các dải giấy nằm trên khay",
+      "image": "/lessons/k2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Gieo cả dải",
+      "body": "Trải dải giấy vào rãnh. Phủ lớp đất theo độ sâu ghi trên gói hạt rồi tưới nhẹ.",
+      "alt": "Dải giấy đặt vào rãnh đất",
+      "image": "/lessons/k2-4/5.webp"
+    }
+  ]
+}

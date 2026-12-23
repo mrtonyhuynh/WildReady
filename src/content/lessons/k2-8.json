@@ -1,0 +1,54 @@
+{
+  "status": "published",
+  "key": "k2-8",
+  "slug": "k2-8",
+  "keywords": ["Mưa", "Đo", "Nước"],
+  "needs": ["Lọ trụ trong thành thẳng", "Thước kẻ", "Mặt phẳng ngoài trời"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu không có thước dán, đặt thước dọc bên ngoài lọ sau khi mưa.",
+  "limit": "Đặt lọ vững, xa mái và cây. Không ra ngoài khi có sấm sét. Lọ tràn thì không biết được lượng mưa chính xác.",
+  "why": "Độ sâu nước trong lọ cho biết lượng mưa đã hứng được tại chỗ đặt lọ.",
+  "source": "https://www.amnh.org/explore/ology/earth/make-your-own-weather-station/make-a-rain-gauge",
+  "publisher": "American Museum of Natural History",
+  "title": "Làm lọ đo lượng mưa",
+  "use": "Theo dõi mưa ở vườn, ghi lượng mưa trong tuần và cân nhắc khi nào cần tưới.",
+  "benefit": "Cùng một chiếc lọ giúp so lượng mưa giữa nhiều ngày.",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn lọ",
+      "body": "Dùng lọ trong có đáy phẳng, thành đứng. Miệng và thân phải rộng bằng nhau.",
+      "alt": "Lọ trong suốt đáy phẳng",
+      "image": "/lessons/k2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gắn thước",
+      "body": "Đặt vạch 0 ngang đáy phía trong lọ. Dán thước thẳng đứng ở ngoài, để lộ các vạch milimét.",
+      "alt": "Thước áp sát thành lọ",
+      "image": "/lessons/k2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn chỗ hứng",
+      "body": "Đặt lọ đứng vững ở nơi thoáng, xa mái hiên, tường và tán cây.",
+      "alt": "Lọ đặt trên nền phẳng ngoài trời",
+      "image": "/lessons/k2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đọc ngang mắt",
+      "body": "Khi trời đã an toàn, cúi ngang mặt nước và đọc vạch milimét. Ví dụ nước sâu 1 cm là 10 mm mưa.",
+      "alt": "Người đọc cúi ngang mặt nước",
+      "image": "/lessons/k2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi rồi đổ hết",
+      "body": "Ghi ngày và số đo. Đổ nước, đặt lại lọ đúng chỗ. Nếu theo dõi hằng ngày, đo cùng một giờ.",
+      "alt": "Đổ nước để bắt đầu lần đo mới",
+      "image": "/lessons/k2-8/5.webp"
+    }
+  ]
+}

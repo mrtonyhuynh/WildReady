@@ -90,7 +90,7 @@ test("each full-width photo keeps its aspect ratio with instructions below", asy
 }) => {
   for (const width of [360, 768, 1440]) {
     await page.setViewportSize({ width, height: 900 });
-    for (const slug of ["xep-cui", "t9-16", "mesh"]) {
+    for (const slug of ["xep-cui", "t9-16", "mesh", "k1-8", "k2-3", "k3-6"]) {
       await page.goto("/bai-hoc/" + slug + "/");
       const geometry = await page.locator("#deck li").evaluateAll((cards) =>
         Promise.all(

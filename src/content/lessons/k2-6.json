@@ -1,0 +1,54 @@
+{
+  "status": "published",
+  "key": "k2-6",
+  "slug": "k2-6",
+  "keywords": ["Giâm", "Cành", "Rễ"],
+  "needs": ["Cây có cành thấp mềm", "Que cong hoặc ghim làm vườn", "Đất ẩm"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng viên đá sạch đặt lên cành để giữ cành áp sát đất.",
+  "limit": "Chọn cây khỏe có cành thấp dễ uốn. Không bẻ cành giòn. Nhờ người lớn nếu cần dùng kéo.",
+  "why": "Một đoạn cành vẫn nối với cây mẹ có thể tạo rễ khi được giữ trong đất ẩm.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/how-propagate-shrubs-layering",
+  "publisher": "Iowa State University Extension and Outreach",
+  "title": "Vùi cành để cây mọc rễ mới",
+  "use": "Nhân thêm hoa nhài, hoa giấy hoặc cây bụi có cành thấp dễ uốn.",
+  "benefit": "Cành vẫn nhận nước từ cây mẹ trong lúc bắt đầu mọc rễ.",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cành mềm",
+      "body": "Tìm một cành khỏe có thể uốn chạm đất mà không gãy. Giữ cành nối với cây mẹ.",
+      "alt": "Cành mềm còn liền với cây mẹ",
+      "image": "/lessons/k2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dọn đoạn sẽ vùi",
+      "body": "Ngắt lá ở đoạn giữa sẽ nằm dưới đất. Giữ lá ở ngọn.",
+      "alt": "Gỡ lá ở đoạn cành thấp",
+      "image": "/lessons/k2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Giữ cành sát đất",
+      "body": "Đặt đoạn giữa vào rãnh nông. Nhờ người lớn ghim cố định hoặc chặn bằng viên đá nhỏ.",
+      "alt": "Ghim chữ U giữ cành sát đất",
+      "image": "/lessons/k2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Phủ đất và tưới",
+      "body": "Phủ đất lên đoạn đã giữ. Để ngọn có lá nhô lên. Tưới nhẹ để đất hơi ẩm.",
+      "alt": "Tưới đất trên đoạn cành đã vùi",
+      "image": "/lessons/k2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chờ ra rễ",
+      "body": "Sau vài tuần hoặc lâu hơn, vén ít đất xem rễ. Chỉ nhờ người lớn cắt tách khi rễ đã mọc khỏe.",
+      "alt": "Rễ trắng mọc ở đoạn giữa cành",
+      "image": "/lessons/k2-6/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "status": "published",
+  "key": "k2-3",
+  "slug": "k2-3",
+  "keywords": ["Dây", "Bấc", "Tưới"],
+  "needs": ["Chậu có lỗ thoát", "Hũ nước", "Dây bông hút nước"],
+  "without": ["điện lưới"],
+  "alternative": "Có thể dùng một dải vải cotton sạch thay cho dây cotton.",
+  "limit": "Dây phải chạm đất ẩm và nước trong hũ. Người lớn kiểm tra để chậu không bị úng.",
+  "why": "Dây cotton hút nước và đưa nước từ hũ sang đất theo những khe nhỏ trong sợi.",
+  "source": "https://www.aces.edu/blog/topics/lawn-garden/preparing-indoor-plants-for-holiday-travels/",
+  "publisher": "Alabama Cooperative Extension",
+  "title": "Tưới chậm bằng dây thấm nước",
+  "use": "Giữ ẩm cho cây nhỏ ở bậu cửa, chậu rau thơm hoặc khay cây con.",
+  "benefit": "Dây hút nước từ hũ sang đất từng chút một, không cần máy bơm.",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt hũ cạnh chậu",
+      "body": "Chọn chậu có lỗ thoát nước. Tưới ẩm đất trước. Đặt hũ nước chắc chắn sát chậu.",
+      "alt": "Chậu cây, hũ nước và dây trắng",
+      "image": "/lessons/k2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ướt dây",
+      "body": "Nhúng cả đoạn dây bông vào nước. Nếu nước trượt đi, đổi sang dây hút nước tốt hơn.",
+      "alt": "Dây được ngâm ướt",
+      "image": "/lessons/k2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thả đầu thứ nhất",
+      "body": "Dìm một đầu dây xuống gần đáy hũ để vẫn chạm nước khi mực nước hạ.",
+      "alt": "Đầu dây chạm đáy hũ",
+      "image": "/lessons/k2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Vùi đầu còn lại",
+      "body": "Vùi đoạn dây còn lại vào đất ẩm gần mép chậu. Tránh làm đứt rễ.",
+      "alt": "Đầu còn lại được vùi sát mép chậu",
+      "image": "/lessons/k2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử trước khi dùng",
+      "body": "Sau vài giờ, sờ đất quanh dây. Nếu khô, kiểm tra hai đầu. Nếu đất sũng, lấy dây ra.",
+      "alt": "Dây bắc từ hũ sang chậu",
+      "image": "/lessons/k2-3/5.webp"
+    }
+  ]
+}

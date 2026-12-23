@@ -1,0 +1,60 @@
+{
+  "key": "k3-7",
+  "slug": "k3-7",
+  "status": "published",
+  "keywords": ["khuôn", "mẫu giấy", "đường viền"],
+  "needs": [
+    "Bìa hộp sạch",
+    "Bút chì",
+    "Vải",
+    "Phấn may",
+    "Kéo do người lớn dùng"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Dùng bìa mỏng từ hộp giấy sạch. Người lớn cắt nếu bìa cứng.",
+  "limit": "Người lớn cắt phần bìa cứng. Giữ ngón tay tránh đường kéo. Khuôn giúp vẽ giống nhau nhưng không thay thế kiểm tra kích thước.",
+  "why": "Một khuôn cứng giữ nguyên đường viền để nhiều miếng được vẽ theo cùng một hình.",
+  "source": "https://dsquilts.com/blogs/guides-tutorials/templates-cutting",
+  "publisher": "Denyse Schmidt Quilts",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "body": "Vẽ hình lên bìa cứng. Nhờ người lớn cắt theo nét. Đặt khuôn lên vải phẳng.",
+      "title": "Làm một khuôn",
+      "image": "/lessons/k3-7/1.webp",
+      "alt": "Khuôn bìa bo góc đặt trên vải"
+    },
+    {
+      "id": "step-2",
+      "body": "Một tay giữ khuôn, tay kia đưa phấn may sát mép. Vẽ hết một vòng.",
+      "title": "Viền quanh khuôn",
+      "image": "/lessons/k3-7/2.webp",
+      "alt": "Phấn trắng đi sát mép khuôn"
+    },
+    {
+      "id": "step-3",
+      "body": "Nhấc khuôn và đặt sang chỗ trống. Chừa khe giữa hai hình rồi vẽ lại.",
+      "title": "Dời khuôn",
+      "image": "/lessons/k3-7/3.webp",
+      "alt": "Hai đường viền cạnh nhau"
+    },
+    {
+      "id": "step-4",
+      "body": "Nhờ người lớn cắt theo cùng một phía của đường phấn trên mỗi hình.",
+      "title": "Cắt theo nét",
+      "image": "/lessons/k3-7/4.webp",
+      "alt": "Người lớn cắt theo nét"
+    },
+    {
+      "id": "step-5",
+      "body": "Xếp hai miếng lên nhau, căn cùng một góc. Nếu mép bị lệch, dùng khuôn đánh dấu chỗ cần sửa.",
+      "title": "Chồng để so",
+      "image": "/lessons/k3-7/5.webp",
+      "alt": "Hai miếng vải được chồng lên nhau"
+    }
+  ],
+  "title": "Làm khuôn để cắt nhiều miếng giống nhau",
+  "use": "Làm nhiều miếng vá, nhãn giấy hoặc túi vải nhỏ cùng kích thước.",
+  "benefit": "Giúp các miếng cắt lặp lại có đường viền gần giống nhau."
+}

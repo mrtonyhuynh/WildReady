@@ -1,0 +1,60 @@
+{
+  "key": "k1-8",
+  "slug": "k1-8",
+  "status": "published",
+  "keywords": ["Mực nước", "Ống trong", "Cùng độ cao"],
+  "needs": [
+    "Ống nhựa trong mềm",
+    "Nước sạch",
+    "Hai cọc thấp",
+    "Bút chì",
+    "Người lớn hỗ trợ"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Hai người cùng giữ hai đầu ống để nước lắng yên trước khi đánh dấu.",
+  "limit": "Ống phải không gập, không có bọt khí và hai đầu mở khi đọc mực nước. Người lớn đổ nước, lau chỗ đổ ngay.",
+  "why": "Trong ống thông nhau, mặt nước ở hai đầu hở sẽ ở cùng độ cao khi nước đứng yên.",
+  "source": "https://www.faithfulltools.com/support-files/Water_Level.pdf#page=1",
+  "publisher": "Faithfull Tools, Water finds its own level",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Uốn hình chữ U",
+      "body": "Đặt ống nhựa trong mềm thành chữ U. Để hai đầu mở và hướng lên trên.",
+      "alt": "Ống mềm uốn thành chữ U",
+      "image": "/lessons/k1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Thêm nước",
+      "body": "Nhờ bạn giữ một đầu. Rót nước vào đầu kia để nước lên cả hai nhánh, chừa chỗ trống ở trên.",
+      "alt": "Đổ nước qua phễu",
+      "image": "/lessons/k1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đuổi bọt khí",
+      "body": "Gỡ chỗ gập, nâng hạ ống nhẹ để bọt thoát ra. Dòng nước phải liền mạch.",
+      "alt": "Hai đầu ống dựng thẳng và để hở",
+      "image": "/lessons/k1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Canh dấu đầu",
+      "body": "Mỗi người giữ một đầu ống thẳng đứng cạnh cọc. Nâng hạ từ từ đến khi mặt nước bên đầu tiên ngang dấu cần lấy.",
+      "alt": "Bút chì đánh dấu ngang mặt nước",
+      "image": "/lessons/k1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đánh dấu bên kia",
+      "body": "Chờ nước đứng yên. Kiểm tra lại dấu đầu rồi đánh dấu theo mặt nước ở cọc kia. Hai dấu sẽ ngang nhau.",
+      "alt": "Hai đầu ống cùng mực nước",
+      "image": "/lessons/k1-8/5.webp"
+    }
+  ],
+  "title": "Lấy hai điểm ngang nhau bằng ống nước",
+  "use": "Đánh dấu ngang nhau trên hai cọc, hai bên kệ hoặc hai góc vườn.",
+  "benefit": "Chuyển một đường ngang quanh góc hoặc qua khoảng cách bằng nước."
+}

@@ -1,0 +1,59 @@
+{
+  "key": "k3-6",
+  "slug": "k3-6",
+  "status": "published",
+  "keywords": ["khung bìa", "thanh chéo", "giằng"],
+  "needs": [
+    "Bốn thanh bìa làm khung",
+    "Một thanh bìa chéo",
+    "Chốt giấy",
+    "Kéo do người lớn dùng"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Dùng kẹp giấy lớn nếu chưa có chốt giấy.",
+  "limit": "Người lớn cắt bìa và gắn chốt giấy. Chỉ thử bằng tay nhẹ trên bàn. Không dùng khung để đỡ người hay vật nặng.",
+  "why": "Thanh chéo chia khung chữ nhật thành tam giác, giúp khung khó xô lệch sang bên.",
+  "source": "https://hub.make.do/education/maker-academy/stronger-structures-the-triangular-brace",
+  "publisher": "Makedo Resource Hub",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "body": "Nhờ người lớn cắt hai cặp thanh bìa dài bằng nhau từng cặp. Để thêm một thanh dài làm thanh chéo.",
+      "title": "Chuẩn bị thanh",
+      "image": "/lessons/k3-6/1.webp",
+      "alt": "Bốn dải bìa và chốt giấy"
+    },
+    {
+      "id": "step-2",
+      "body": "Xếp bốn thanh thành khung chữ nhật. Nhờ người lớn nối các góc bằng chốt giấy có thể xoay.",
+      "title": "Ghép bốn góc",
+      "image": "/lessons/k3-6/2.webp",
+      "alt": "Khung chữ nhật gắn bốn góc"
+    },
+    {
+      "id": "step-3",
+      "body": "Giữ thanh dưới. Đẩy nhẹ thanh trên sang bên. Bốn cạnh vẫn nguyên nhưng khung dễ nghiêng.",
+      "title": "Thử đẩy bên",
+      "image": "/lessons/k3-6/3.webp",
+      "alt": "Khung nghiêng khi đẩy"
+    },
+    {
+      "id": "step-4",
+      "body": "Chỉnh cho khung vuông trở lại. Nhờ người lớn gắn thanh dài nối hai góc đối diện. Khung giờ có hai tam giác.",
+      "title": "Thêm thanh chéo",
+      "image": "/lessons/k3-6/4.webp",
+      "alt": "Thanh đỏ nối hai góc đối diện"
+    },
+    {
+      "id": "step-5",
+      "body": "Đẩy nhẹ như lúc đầu. Nếu khung còn xô lệch, xem thanh chéo có cong hoặc chốt có lỏng không.",
+      "title": "Thử lần nữa",
+      "image": "/lessons/k3-6/5.webp",
+      "alt": "Bàn tay thử độ vững của khung"
+    }
+  ],
+  "title": "Gia cố khung bằng thanh chéo",
+  "use": "Thử cách làm khung ảnh, khung bìa hoặc vách nhà mô hình bớt nghiêng.",
+  "benefit": "Quan sát khung thay đổi thế nào khi thêm thanh chéo."
+}

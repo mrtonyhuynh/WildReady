@@ -1,0 +1,54 @@
+{
+  "key": "k1-3",
+  "slug": "k1-3",
+  "status": "published",
+  "keywords": ["chia đều", "chia ba", "thước xiên", "ê ke"],
+  "needs": ["Giấy hình chữ nhật", "Bút chì", "Thước có vạch cm", "Ê ke"],
+  "without": ["điện lưới"],
+  "alternative": "Có thể dùng vạch 0, 4, 8 và 12 nếu hai mép giấy vừa với đoạn thước 12 cm đặt xiên.",
+  "limit": "Dải giấy phải đủ rộng để đặt xiên thước. Số đo trong ảnh chỉ minh họa. Hãy đọc vạch trên thước thật.",
+  "why": "Ba đoạn bằng nhau trên thước xiên sẽ cho ba phần bằng nhau khi kẻ các đường cùng hướng.",
+  "source": "https://circles.math.ucla.edu/circles/lib/data/Handout-4309-4104.pdf#page=3",
+  "publisher": "UCLA Circles, How to divide a segment into parts",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt dải giấy",
+      "body": "Trải dải giấy hình chữ nhật nằm ngang. Tập với miếng dài 14 cm, rộng 6 cm.",
+      "alt": "Dải giấy xanh nằm ngang",
+      "image": "/lessons/k1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt thước xiên",
+      "body": "Giữ vạch 0 ở mép trái. Xoay thước cho vạch 15 cm chạm mép phải.",
+      "alt": "Thước đặt chéo từ mép trái sang mép phải",
+      "image": "/lessons/k1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chấm hai điểm",
+      "body": "Giữ thước đứng yên. Chấm lên giấy ở vạch 5 cm và 10 cm.",
+      "alt": "Bút chì chấm điểm theo thước xiên",
+      "image": "/lessons/k1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kẻ thẳng xuống",
+      "body": "Áp cạnh ê ke sát mép dưới. Trượt ê ke và kẻ qua từng chấm, cùng hướng với mép trái.",
+      "alt": "Ê ke kẻ đường vuông góc với mép dưới",
+      "image": "/lessons/k1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So ba phần",
+      "body": "Đo lại ba đoạn ở mép dưới. Nếu có đoạn dài hơn, kiểm tra hai chấm và hướng kẻ.",
+      "alt": "Ba phần bằng nhau trên dải giấy",
+      "image": "/lessons/k1-3/5.webp"
+    }
+  ],
+  "title": "Chia ba phần đều bằng thước đặt chéo",
+  "use": "Chia dải bìa thành ba nhãn hoặc chia đều chỗ đặt hai vách ngăn.",
+  "benefit": "Chia đều được cả đoạn dài mà không cần đo từng phần bằng tay."
+}

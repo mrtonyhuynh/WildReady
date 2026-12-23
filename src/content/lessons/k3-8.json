@@ -1,0 +1,54 @@
+{
+  "key": "k3-8",
+  "slug": "k3-8",
+  "status": "published",
+  "keywords": ["mũi lược", "mũi chạy", "rút vải"],
+  "needs": ["Vải mềm", "Chỉ khác màu vải", "Kim và kéo do người lớn dùng"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng vải dệt thưa để nhìn đường kim rõ hơn.",
+  "limit": "Kim và kéo cần người lớn quan sát. Không đưa kim vào miệng. Khi nghỉ, đặt kim vào miếng vải hoặc hộp đựng.",
+  "why": "Mũi khâu chạy tạo một đường chỉ. Kéo nhẹ chỉ sẽ gom vải thành các nếp.",
+  "source": "https://www.library.sydney.edu.au/support/creative-technology/sewing",
+  "publisher": "University of Sydney Library",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "body": "Nhờ người lớn xỏ kim và thắt nút một đầu chỉ. Chọn chỉ khác màu vải để dễ nhìn.",
+      "title": "Chuẩn bị chỉ",
+      "image": "/lessons/k3-8/1.webp",
+      "alt": "Kim và chỉ sẫm trên vải vàng"
+    },
+    {
+      "id": "step-2",
+      "body": "Người lớn đưa kim lên xuống thành hàng sát mép vải. Chừa đuôi chỉ dài, rút kim và cất đi.",
+      "title": "Khâu mũi thưa",
+      "image": "/lessons/k3-8/2.webp",
+      "alt": "Hàng mũi khâu thưa"
+    },
+    {
+      "id": "step-3",
+      "body": "Giữ đầu chỉ chưa thắt nút. Nhẹ nhàng đẩy vải dọc sợi chỉ về phía đầu đã thắt.",
+      "title": "Kéo đuôi chỉ",
+      "image": "/lessons/k3-8/3.webp",
+      "alt": "Vải dồn theo sợi chỉ"
+    },
+    {
+      "id": "step-4",
+      "body": "Dùng ngón tay tách những nếp dồn cục. Dàn nếp đến khi mép vải ngắn vừa ý.",
+      "title": "Chia đều nếp",
+      "image": "/lessons/k3-8/4.webp",
+      "alt": "Hai tay chia đều nếp"
+    },
+    {
+      "id": "step-5",
+      "body": "Giữ nguyên chiều dài đã chọn. Nhờ người lớn thắt nút sát mép cuối để các nếp không trượt ra.",
+      "title": "Khóa nếp",
+      "image": "/lessons/k3-8/5.webp",
+      "alt": "Mép vải nhún đều đã chốt chỉ"
+    }
+  ],
+  "title": "Rút chỉ tạo nếp nhún",
+  "use": "Thu gọn mép vải để làm túi nhỏ, diềm rèm hoặc nếp váy búp bê.",
+  "benefit": "Tự chỉnh được độ nhún bằng cách kéo hoặc nới chỉ."
+}

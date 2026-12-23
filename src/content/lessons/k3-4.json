@@ -1,0 +1,54 @@
+{
+  "key": "k3-4",
+  "slug": "k3-4",
+  "status": "published",
+  "keywords": ["quấn chỉ", "đầu dây", "khâu"],
+  "needs": ["Dây mềm", "Chỉ bền", "Kéo do người lớn dùng"],
+  "without": ["lửa", "điện lưới"],
+  "alternative": "Chọn chỉ khác màu dây để dễ thấy phần vòng còn phải luồn.",
+  "limit": "Không dùng lửa hoặc kim. Nhờ người lớn cắt chỉ. Không dùng dây này để đỡ người hay vật nặng.",
+  "why": "Các vòng chỉ sát nhau giữ sợi dây ở đầu mút để chúng khó bung tưa.",
+  "source": "https://seascout.org/wp-content/uploads/2025/02/3323925-Sea-Scout-Manual-PDF-Posted-02182025.pdf#page=120",
+  "publisher": "Sea Scouts · Common whipping",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "body": "Gập đoạn chỉ bền thành chữ U. Đặt dọc thân dây, phần cong hướng về đầu sắp tưa.",
+      "title": "Gập chỉ thành vòng",
+      "image": "/lessons/k3-4/1.webp",
+      "alt": "Chỉ trắng gập đôi dọc dây xanh"
+    },
+    {
+      "id": "step-2",
+      "body": "Chừa đuôi ngắn ở phía sau. Dùng đầu dài quấn sát từng vòng, tiến về đầu dây. Giữ phần cong còn lộ ra.",
+      "title": "Quấn đè lên chỉ",
+      "image": "/lessons/k3-4/2.webp",
+      "alt": "Chỉ quấn sát nhau trên đầu dây"
+    },
+    {
+      "id": "step-3",
+      "body": "Đưa đầu chỉ vừa quấn qua phần chữ U còn nhô ra.",
+      "title": "Luồn qua vòng",
+      "image": "/lessons/k3-4/3.webp",
+      "alt": "Đầu chỉ xuyên qua vòng nhỏ"
+    },
+    {
+      "id": "step-4",
+      "body": "Giữ các vòng quấn. Kéo đuôi ngắn phía sau đến khi phần chữ U nằm dưới giữa lớp chỉ.",
+      "title": "Giấu mối nối",
+      "image": "/lessons/k3-4/4.webp",
+      "alt": "Kéo vòng vào dưới lớp chỉ"
+    },
+    {
+      "id": "step-5",
+      "body": "Kéo nhẹ xem lớp chỉ có trượt không. Nhờ người lớn cắt hai đầu chỉ thừa, không cắt vào dây.",
+      "title": "Thử rồi cắt",
+      "image": "/lessons/k3-4/5.webp",
+      "alt": "Đầu dây có vành chỉ trắng"
+    }
+  ],
+  "title": "Quấn chỉ chống tưa đầu dây",
+  "use": "Giữ gọn đầu dây rút, dây buộc vườn hoặc quai túi bằng chỉ, không cần lửa.",
+  "benefit": "Biết cách chặn sợi ở đầu dây mà không cần lửa."
+}

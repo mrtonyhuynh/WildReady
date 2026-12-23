@@ -3300,5 +3300,341 @@
     "risk": "screen",
     "requires": "Nhật ký một tuần và thời gian họp",
     "need": "Gia đình cần phân chia công việc và nguồn lực hợp lý."
+  },
+  {
+    "id": "k1-1",
+    "title": "Đo vòng quanh bằng dây",
+    "topic": 12,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hộp tròn, Dây không co giãn, Thước, Bút, Dải giấy",
+    "need": "Đo quanh chậu, thân chai hoặc hộp tròn để cắt dây buộc, làm nhãn."
+  },
+  {
+    "id": "k1-2",
+    "title": "Đo độ dày bằng cách xếp chồng",
+    "topic": 12,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đúng 100 tờ giấy giống nhau, Thước có vạch mm, Bút chì",
+    "need": "Ước tính độ dày của giấy, bìa hoặc thẻ mỏng cùng loại."
+  },
+  {
+    "id": "k1-3",
+    "title": "Chia ba phần đều bằng thước đặt chéo",
+    "topic": 12,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy hình chữ nhật, Bút chì, Thước có vạch cm, Ê ke",
+    "need": "Chia dải bìa thành ba nhãn hoặc chia đều chỗ đặt hai vách ngăn."
+  },
+  {
+    "id": "k1-4",
+    "title": "Tìm tâm bằng hai đường chéo",
+    "topic": 12,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tấm bìa hoặc gỗ chữ nhật, Thước thẳng, Bút chì",
+    "need": "Đặt hình vẽ giữa tấm bìa, căn nhãn hộp hoặc tìm tâm mặt bàn chữ nhật."
+  },
+  {
+    "id": "k1-5",
+    "title": "Vẽ đường tròn lớn bằng dây",
+    "topic": 12,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy lớn, Thước, Bút chì, Dây không co giãn",
+    "need": "Vẽ khuôn nắp hộp, mẫu vải tròn hoặc viền bồn hoa."
+  },
+  {
+    "id": "k1-6",
+    "title": "Kiểm tra góc vuông bằng ba số 30, 40, 50",
+    "topic": 12,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai thanh nhẹ, Thước dây, Bút chì",
+    "need": "Căn góc luống rau, khung tranh hoặc góc tấm bìa khi không có ê ke."
+  },
+  {
+    "id": "k1-7",
+    "title": "Làm dây dọi để kiểm tra độ thẳng đứng",
+    "topic": 12,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây, Đai ốc lớn hoặc vật nặng an toàn, Cột thấp, Người lớn hỗ trợ",
+    "need": "Kiểm tra cọc vườn, cạnh khung hoặc tấm bảng có nghiêng không."
+  },
+  {
+    "id": "k1-8",
+    "title": "Lấy hai điểm ngang nhau bằng ống nước",
+    "topic": 12,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống nhựa trong mềm, Nước sạch, Hai cọc thấp, Bút chì, Người lớn hỗ trợ",
+    "need": "Đánh dấu ngang nhau trên hai cọc, hai bên kệ hoặc hai góc vườn."
+  },
+  {
+    "id": "k2-1",
+    "title": "Nhìn lớp đất lắng trong lọ",
+    "topic": 5,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đất khô, Lọ trong có nắp kín, Nước, Thước kẻ",
+    "need": "So lượng cát, hạt mịn và sét trong đất ở các luống hoặc các chậu."
+  },
+  {
+    "id": "k2-2",
+    "title": "Đo tốc độ thoát nước của đất",
+    "topic": 5,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Xẻng nhỏ do người lớn dùng, Nước, Thước kẻ, Đồng hồ",
+    "need": "So hai chỗ trồng cây, chọn nơi đặt luống hoặc phát hiện đất hay đọng nước."
+  },
+  {
+    "id": "k2-3",
+    "title": "Tưới chậm bằng dây thấm nước",
+    "topic": 5,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Chậu có lỗ thoát, Hũ nước, Dây bông hút nước",
+    "need": "Giữ ẩm cho cây nhỏ ở bậu cửa, chậu rau thơm hoặc khay cây con."
+  },
+  {
+    "id": "k2-4",
+    "title": "Làm băng giấy gieo hạt đều nhau",
+    "topic": 5,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy mỏng dễ tan, Hạt nhỏ, Bột mì và nước, Thước, Que chấm hồ",
+    "need": "Gieo hạt nhỏ như cà rốt, củ cải hoặc rau ăn lá thành hàng thẳng."
+  },
+  {
+    "id": "k2-5",
+    "title": "Gấp chậu ươm bằng giấy báo",
+    "topic": 5,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Báo giấy không bóng, Cốc hình trụ, Đất ươm, Khay chống nước",
+    "need": "Ươm cây con, thử nhiều giống hoặc chia cây cho hàng xóm bằng giấy tận dụng."
+  },
+  {
+    "id": "k2-6",
+    "title": "Vùi cành để cây mọc rễ mới",
+    "topic": 5,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cây có cành thấp mềm, Que cong hoặc ghim làm vườn, Đất ẩm",
+    "need": "Nhân thêm hoa nhài, hoa giấy hoặc cây bụi có cành thấp dễ uốn."
+  },
+  {
+    "id": "k2-7",
+    "title": "Thụ phấn cho hoa bí bằng cọ",
+    "topic": 5,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cây bí có hoa đực và hoa cái, Cọ nhỏ sạch",
+    "need": "Giúp bí ngòi, bí đỏ hoặc bí đao đậu quả khi vườn ít ong."
+  },
+  {
+    "id": "k2-8",
+    "title": "Làm lọ đo lượng mưa",
+    "topic": 5,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lọ trụ trong thành thẳng, Thước kẻ, Mặt phẳng ngoài trời",
+    "need": "Theo dõi mưa ở vườn, ghi lượng mưa trong tuần và cân nhắc khi nào cần tưới."
+  },
+  {
+    "id": "k3-1",
+    "title": "Tết dây từ ba dải vải",
+    "topic": 13,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ba dải vải dài màu đỏ, xanh dương và vàng, Kẹp giấy lớn hoặc băng dính giấy",
+    "need": "Tận dụng vải vụn để làm quai túi nhỏ, dây buộc khăn hoặc dây trang trí."
+  },
+  {
+    "id": "k3-2",
+    "title": "Se hai dải vải thành dây xoắn",
+    "topic": 13,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai dải vải dài, mềm và cùng cỡ, Kẹp giấy lớn hoặc băng dính giấy",
+    "need": "Làm dây buộc nhãn cây, gói quà hoặc gom vải vụn bằng hai dải vải cũ."
+  },
+  {
+    "id": "k3-3",
+    "title": "Xếp dây hình số 8 để bớt rối",
+    "topic": 13,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây mềm, Một sợi ngắn để buộc giữa",
+    "need": "Cất dây phơi, dây buộc cây hoặc dây làm đồ thủ công để rút ra từng đoạn."
+  },
+  {
+    "id": "k3-4",
+    "title": "Quấn chỉ chống tưa đầu dây",
+    "topic": 13,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây mềm, Chỉ bền, Kéo do người lớn dùng",
+    "need": "Giữ gọn đầu dây rút, dây buộc vườn hoặc quai túi bằng chỉ, không cần lửa."
+  },
+  {
+    "id": "k3-5",
+    "title": "Gấp gân để giấy đỡ cong",
+    "topic": 13,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai chồng sách cao bằng nhau, Hai tờ giấy cùng cỡ, Đồng xu do người lớn giữ",
+    "need": "Làm cứng tấm lót hộp, mái mô hình hoặc nhịp cầu giấy bằng nếp gấp."
+  },
+  {
+    "id": "k3-6",
+    "title": "Gia cố khung bằng thanh chéo",
+    "topic": 13,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bốn thanh bìa làm khung, Một thanh bìa chéo, Chốt giấy, Kéo do người lớn dùng",
+    "need": "Thử cách làm khung ảnh, khung bìa hoặc vách nhà mô hình bớt nghiêng."
+  },
+  {
+    "id": "k3-7",
+    "title": "Làm khuôn để cắt nhiều miếng giống nhau",
+    "topic": 13,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bìa hộp sạch, Bút chì, Vải, Phấn may, Kéo do người lớn dùng",
+    "need": "Làm nhiều miếng vá, nhãn giấy hoặc túi vải nhỏ cùng kích thước."
+  },
+  {
+    "id": "k3-8",
+    "title": "Rút chỉ tạo nếp nhún",
+    "topic": 13,
+    "phase": 4,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải mềm, Chỉ khác màu vải, Kim và kéo do người lớn dùng",
+    "need": "Thu gọn mép vải để làm túi nhỏ, diềm rèm hoặc nếp váy búp bê."
   }
 ]

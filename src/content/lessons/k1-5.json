@@ -1,0 +1,54 @@
+{
+  "key": "k1-5",
+  "slug": "k1-5",
+  "status": "published",
+  "keywords": ["Hình tròn", "Tâm", "Dây"],
+  "needs": ["Giấy lớn", "Thước", "Bút chì", "Dây không co giãn"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu vòng tròn nhỏ, dùng compa với người lớn hướng dẫn.",
+  "limit": "Khoảng từ tâm tới đầu bút phải giữ nguyên. Giữ bằng ngón tay, không dùng đinh hoặc ghim nhọn.",
+  "why": "Đầu bút luôn cách điểm tâm một khoảng bằng nhau nên nét vẽ tạo thành hình tròn.",
+  "source": "https://www.open.edu/openlearn/science-maths-technology/mathematics-statistics/geometry/content-section-2.4",
+  "publisher": "The Open University, OpenLearn",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chấm tâm",
+      "body": "Trải giấy phẳng rồi đánh dấu điểm giữa vòng tròn muốn vẽ.",
+      "alt": "Chấm tâm trên tờ giấy",
+      "image": "/lessons/k1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gắn dây vào bút",
+      "body": "Buộc một đầu dây vào bút chì gần đầu viết. Dùng dây không co giãn.",
+      "alt": "Dây buộc quanh bút chì xanh",
+      "image": "/lessons/k1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Giữ khoảng cách",
+      "body": "Đặt đầu bút cách tâm 10 cm. Nhờ bạn giữ dây tại tâm sao cho dây vừa căng.",
+      "alt": "Ngón tay giữ một đầu dây tại tâm",
+      "image": "/lessons/k1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Vẽ một vòng",
+      "body": "Giữ bút thẳng đứng. Đưa bút đi quanh tâm, không để dây chùng hay tuột khỏi ngón tay.",
+      "alt": "Đầu bút vẽ cung tròn khi dây căng",
+      "image": "/lessons/k1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra nét",
+      "body": "Khi hai đầu nét gặp nhau, đo ngang qua tâm. Nếu lúc đầu để 10 cm, vòng tròn rộng 20 cm.",
+      "alt": "Đường tròn đã khép kín",
+      "image": "/lessons/k1-5/5.webp"
+    }
+  ],
+  "title": "Vẽ đường tròn lớn bằng dây",
+  "use": "Vẽ khuôn nắp hộp, mẫu vải tròn hoặc viền bồn hoa.",
+  "benefit": "Tạo vòng tròn lớn với khoảng cách từ tâm luôn như nhau."
+}

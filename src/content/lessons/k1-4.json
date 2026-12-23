@@ -1,0 +1,54 @@
+{
+  "key": "k1-4",
+  "slug": "k1-4",
+  "status": "published",
+  "keywords": ["Hình chữ nhật", "Đường chéo", "Tâm"],
+  "needs": ["Tấm bìa hoặc gỗ chữ nhật", "Thước thẳng", "Bút chì"],
+  "without": ["điện lưới"],
+  "alternative": "Có thể dùng hai sợi dây căng làm đường chéo thay cho thước.",
+  "limit": "Cách này đúng với hình chữ nhật phẳng có bốn góc vuông.",
+  "why": "Hai đường chéo của hình chữ nhật cắt nhau tại trung điểm của mỗi đường, chính là tâm.",
+  "source": "https://www.math.uh.edu/~ctucker/Math%201312/Worksheets/Section%204.3%20Completed.pdf#page=1",
+  "publisher": "University of Houston",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn bốn góc",
+      "body": "Đặt tấm hình chữ nhật nằm phẳng. Muốn giữ mặt gỗ sạch, hãy kẻ trên giấy cùng cỡ.",
+      "alt": "Tấm gỗ chữ nhật đặt phẳng",
+      "image": "/lessons/k1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt thước",
+      "body": "Nối góc trên bên trái với góc dưới bên phải bằng cạnh thước.",
+      "alt": "Thước nối hai góc đối diện",
+      "image": "/lessons/k1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kẻ đường đầu",
+      "body": "Giữ thước sát cả hai góc. Kẻ một nét chì mảnh từ góc này sang góc kia.",
+      "alt": "Bút chì kẻ đường chéo đầu tiên",
+      "image": "/lessons/k1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đổi cặp góc",
+      "body": "Nối góc dưới bên trái với góc trên bên phải rồi kẻ nét thứ hai.",
+      "alt": "Thước nối hai góc còn lại",
+      "image": "/lessons/k1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đánh dấu tâm",
+      "body": "Chấm ngay nơi hai nét cắt nhau. Từ chấm này đến bốn góc đều xa như nhau.",
+      "alt": "Chấm đỏ ở giữa chữ X",
+      "image": "/lessons/k1-4/5.webp"
+    }
+  ],
+  "title": "Tìm tâm bằng hai đường chéo",
+  "use": "Đặt hình vẽ giữa tấm bìa, căn nhãn hộp hoặc tìm tâm mặt bàn chữ nhật.",
+  "benefit": "Tìm được điểm chính giữa mà không cần đo nhiều cạnh."
+}

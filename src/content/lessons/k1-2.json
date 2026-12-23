@@ -1,0 +1,54 @@
+{
+  "key": "k1-2",
+  "slug": "k1-2",
+  "status": "published",
+  "keywords": ["Độ dày", "Giấy", "Chia đều"],
+  "needs": ["Đúng 100 tờ giấy giống nhau", "Thước có vạch mm", "Bút chì"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu thước chỉ có vạch cm, nhờ người lớn giúp đọc gần đúng.",
+  "limit": "Kết quả là trung bình gần đúng. Giấy cong hoặc xếp lệch làm phép đo kém chính xác.",
+  "why": "Một tờ quá mỏng để đọc bằng thước, nhưng 100 tờ tạo thành độ dày dễ đo hơn.",
+  "source": "https://spark.iop.org/measuring-paper",
+  "publisher": "Institute of Physics, IOP Spark",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Thử một tờ",
+      "body": "Nhìn cạnh một tờ giấy bên thước. Tờ giấy mỏng đến mức khó đọc số đo.",
+      "alt": "Một tờ giấy nhìn từ cạnh bên",
+      "image": "/lessons/k1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đếm theo nhóm",
+      "body": "Đếm 10 tờ mỗi nhóm. Làm 10 nhóm như vậy để có 100 tờ.",
+      "alt": "Mười nhóm giấy trên bàn",
+      "image": "/lessons/k1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xếp thẳng mép",
+      "body": "Chồng các nhóm lên nhau. Vỗ nhẹ cạnh xấp giấy xuống bàn để các tờ nằm ngay ngắn.",
+      "alt": "Hai tay vỗ thẳng mép xấp giấy",
+      "image": "/lessons/k1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo cả xấp",
+      "body": "Đặt vạch 0 ngang mặt bàn. Nhìn ngang mép trên của xấp và đọc độ dày theo milimét.",
+      "alt": "Thước đặt sát cạnh xấp giấy",
+      "image": "/lessons/k1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chia cho số tờ",
+      "body": "Ví dụ xấp 100 tờ dày 10 mm. Lấy 10 chia 100, mỗi tờ dày khoảng 0,1 mm.",
+      "alt": "Xấp giấy và máy tính",
+      "image": "/lessons/k1-2/5.webp"
+    }
+  ],
+  "title": "Đo độ dày bằng cách xếp chồng",
+  "use": "Ước tính độ dày của giấy, bìa hoặc thẻ mỏng cùng loại.",
+  "benefit": "Biết cách dùng phép chia để đo thứ quá nhỏ với thước thường."
+}

@@ -1,0 +1,57 @@
+{
+  "key": "k3-2",
+  "slug": "k3-2",
+  "status": "published",
+  "keywords": ["se dây", "xoắn", "sợi vải"],
+  "needs": [
+    "Hai dải vải dài, mềm và cùng cỡ",
+    "Kẹp giấy lớn hoặc băng dính giấy"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Dùng hai dải len hoặc giấy mềm có chiều dài gần bằng nhau.",
+  "limit": "Dây thử chỉ dùng cho đồ nhẹ. Không dùng để chịu lực, buộc người hoặc leo trèo.",
+  "why": "Hai bó được xoắn cùng một chiều rồi quấn quanh nhau theo chiều ngược lại, giúp dây ít tự bung.",
+  "source": "https://www.wildernesscollege.com/cordage.html",
+  "publisher": "Wilderness College",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "body": "Dùng hai màu khác nhau để dễ theo dõi. Chọn dải mềm, rộng và dài gần bằng nhau.",
+      "title": "Chọn hai dải",
+      "image": "/lessons/k3-2/1.webp",
+      "alt": "Hai dải đỏ và trắng"
+    },
+    {
+      "id": "step-2",
+      "body": "Buộc chung hai đầu trên. Kẹp nút vào mép bàn, tách hai dải thành hình chữ V.",
+      "title": "Giữ một đầu",
+      "image": "/lessons/k3-2/2.webp",
+      "alt": "Hai dải thắt nút vào nhau"
+    },
+    {
+      "id": "step-3",
+      "body": "Nhìn từ hai đầu đang cầm về phía kẹp. Xoắn từng dải sang phải vài vòng. Giữ tay để không tuột.",
+      "title": "Xoắn cùng chiều",
+      "image": "/lessons/k3-2/3.webp",
+      "alt": "Hai tay xoắn từng dải"
+    },
+    {
+      "id": "step-4",
+      "body": "Vẫn nhìn về phía kẹp, quấn hai dải quanh nhau sang trái. Làm từng đoạn ngắn, xoắn phải rồi quấn trái.",
+      "title": "Quấn ngược chiều",
+      "image": "/lessons/k3-2/4.webp",
+      "alt": "Hai dải cuốn vào nhau"
+    },
+    {
+      "id": "step-5",
+      "body": "Buộc hai đầu còn lại với nhau. Thả tay. Nếu dây bung, thử lại và nhớ đổi chiều khi quấn.",
+      "title": "Thử thả lỏng",
+      "image": "/lessons/k3-2/5.webp",
+      "alt": "Dây xoắn hai màu"
+    }
+  ],
+  "title": "Se hai dải vải thành dây xoắn",
+  "use": "Làm dây buộc nhãn cây, gói quà hoặc gom vải vụn bằng hai dải vải cũ.",
+  "benefit": "Biến hai dải rời thành một sợi dây xoắn."
+}

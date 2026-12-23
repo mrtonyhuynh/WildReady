@@ -1,0 +1,59 @@
+{
+  "status": "published",
+  "key": "k2-5",
+  "slug": "k2-5",
+  "keywords": ["Chậu", "Giấy", "Báo"],
+  "needs": [
+    "Báo giấy không bóng",
+    "Cốc hình trụ",
+    "Đất ươm",
+    "Khay chống nước"
+  ],
+  "without": ["keo"],
+  "alternative": "Dùng một cốc tròn chắc khác thay hũ để cuốn giấy.",
+  "limit": "Giấy sẽ mềm khi tưới. Đặt chậu trên khay. Người lớn giúp nếu mép giấy khó gấp.",
+  "why": "Các nếp gấp ở đáy giữ đất trong chậu giấy nhỏ.",
+  "source": "https://extension.umaine.edu/publications/2763e/",
+  "publisher": "University of Maine Cooperative Extension",
+  "title": "Gấp chậu ươm bằng giấy báo",
+  "use": "Ươm cây con, thử nhiều giống hoặc chia cây cho hàng xóm bằng giấy tận dụng.",
+  "benefit": "Ươm nhiều cây mà không phải mua chậu nhựa nhỏ.",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn khuôn",
+      "body": "Nhờ người lớn cắt dải báo thường, không bóng. Dùng cốc thành thẳng làm khuôn.",
+      "alt": "Dải báo và cốc hình trụ",
+      "image": "/lessons/k2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cuốn giấy",
+      "body": "Quấn giấy quanh cốc vài vòng. Để mép giấy thừa quá đáy cốc đủ che hơn nửa đáy.",
+      "alt": "Giấy cuốn quanh cốc, thừa mép dưới",
+      "image": "/lessons/k2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gấp đáy",
+      "body": "Gập lần lượt từng phần giấy thừa vào giữa. Đặt cốc đứng rồi ấn nhẹ cho phẳng.",
+      "alt": "Các mép giấy gập vào đáy",
+      "image": "/lessons/k2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rút khuôn",
+      "body": "Giữ thân chậu giấy bằng một tay. Xoay nhẹ và rút cốc ra bằng tay kia.",
+      "alt": "Rút khuôn khỏi chậu giấy",
+      "image": "/lessons/k2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cho đất vào",
+      "body": "Đặt chậu lên khay, cho đất tơi vào gần đầy. Khi di chuyển, đỡ cả khay để đáy giấy không rách.",
+      "alt": "Chậu báo chứa đất ươm",
+      "image": "/lessons/k2-5/5.webp"
+    }
+  ]
+}
