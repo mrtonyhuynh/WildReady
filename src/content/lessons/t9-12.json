@@ -1,0 +1,68 @@
+{
+  "key": "t9-12",
+  "slug": "t9-12",
+  "status": "published",
+  "keywords": ["Đánh dấu đường cắt thẳng", "Bút chì và thước thẳng"],
+  "needs": ["Bút chì và thước thẳng"],
+  "without": ["Internet"],
+  "alternative": "Dùng cạnh thẳng đã kiểm tra nếu thiếu thước dài.",
+  "limit": "Chỉ đánh dấu, chưa cắt khi tấm gỗ còn xê dịch.",
+  "why": "Hai điểm cùng mốc giúp canh thước thẳng.",
+  "source": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf",
+  "publisher": "OSHA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt gỗ nằm chắc",
+      "body": "Đặt gỗ trên mặt phẳng vững, không kê trên đầu gối.",
+      "alt": "Đặt gỗ nằm chắc",
+      "image": "/lessons/t9-12/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn cạnh làm mốc",
+      "body": "Chọn cạnh thẳng làm mốc; bỏ mảnh vụn khỏi mặt gỗ.",
+      "alt": "Chọn cạnh làm mốc",
+      "image": "/lessons/t9-12/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Áp thước thẳng",
+      "body": "Ép thước dọc vị trí cần đánh dấu, giữ tay ngoài đường vạch.",
+      "alt": "Áp thước thẳng",
+      "image": "/lessons/t9-12/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đánh dấu hai đầu",
+      "body": "Đánh dấu hai đầu bằng bút chì.",
+      "alt": "Đánh dấu hai đầu",
+      "image": "/lessons/t9-12/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nối dấu thành đường",
+      "body": "Nối hai dấu một nét; kiểm tra lại trước khi giao người có kinh nghiệm cắt.",
+      "alt": "Nối dấu thành đường",
+      "image": "/lessons/t9-12/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Muốn đường đánh dấu song song mép, cần làm gì?",
+    "answer": "a",
+    "reason": "Hai điểm cùng mốc giúp canh thước thẳng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đo hai điểm cùng khoảng cách từ một mép chuẩn",
+        "image": "/lessons/t9-12/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ ước lượng bằng mắt",
+        "image": "/lessons/t9-12/3.webp"
+      }
+    ]
+  }
+}

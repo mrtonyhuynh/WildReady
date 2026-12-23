@@ -1,0 +1,68 @@
+{
+  "key": "t6-34",
+  "slug": "t6-34",
+  "status": "published",
+  "keywords": ["Chia", "nước", "tưới"],
+  "needs": ["Mức nước còn lại và nhu cầu từng cây"],
+  "without": ["điện lưới"],
+  "alternative": "Chia nước bằng cùng một ca để dễ ghi lượng từng luống.",
+  "limit": "Ưu tiên nước thiết yếu cho gia đình và tuân thủ hạn chế cấp nước.",
+  "why": "Đất dưới mặt có thể còn ẩm dù bề mặt đã khô.",
+  "source": "https://extension.usu.edu/vegetableguide/leafy-greens/irrigation",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đo nước còn",
+      "body": "Ước lượng lượng nước có thể dùng trong ngày.",
+      "alt": "Đo nước còn",
+      "image": "/lessons/t6-34/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xếp ưu tiên",
+      "body": "Ưu tiên cây mới trồng và vùng rễ đang phát triển.",
+      "alt": "Xếp ưu tiên",
+      "image": "/lessons/t6-34/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kiểm tra đất",
+      "body": "Sờ đất ở vùng rễ trước khi tưới thêm.",
+      "alt": "Kiểm tra đất",
+      "image": "/lessons/t6-34/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tưới vào gốc",
+      "body": "Tưới chậm tại gốc để nước thấm vào đất.",
+      "alt": "Tưới vào gốc",
+      "image": "/lessons/t6-34/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Theo dõi",
+      "body": "Ghi lượng đã dùng và kiểm tra cây vào hôm sau.",
+      "alt": "Theo dõi",
+      "image": "/lessons/t6-34/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Trước khi chia nước, nên kiểm tra gì?",
+    "answer": "a",
+    "reason": "Đất dưới mặt có thể còn ẩm dù bề mặt đã khô.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Độ ẩm đất vùng rễ",
+        "image": "/lessons/t6-34/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ nhìn mặt đất khô",
+        "image": "/lessons/t6-34/4.webp"
+      }
+    ]
+  }
+}

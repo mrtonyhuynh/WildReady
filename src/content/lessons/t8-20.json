@@ -1,0 +1,69 @@
+{
+  "key": "t8-20",
+  "slug": "t8-20",
+  "status": "draft",
+  "keywords": ["Theo dõi nhiệt độ tủ lạnh", "Nhiệt kế tủ lạnh"],
+  "needs": ["Nhiệt kế tủ lạnh"],
+  "without": ["Internet"],
+  "alternative": "Mượn nhiệt kế phù hợp nếu tủ không hiển thị nhiệt độ thực.",
+  "limit": "Kiểm tra bằng nhiệt kế tủ lạnh, không suy từ cảm giác tay.",
+  "why": "Mức điều chỉnh không nhất thiết là nhiệt độ thực.",
+  "source": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+  "publisher": "FoodSafety.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đọc sách hướng dẫn",
+      "body": "Tìm mức nhiệt nhà sản xuất khuyến nghị cho ngăn mát.",
+      "alt": "Đọc sách hướng dẫn",
+      "image": "/lessons/t8-20/1.webp",
+      "warning": "Kiểm tra bằng nhiệt kế tủ lạnh, không suy từ cảm giác tay."
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt nhiệt kế giữa kệ",
+      "body": "Đặt nhiệt kế tủ lạnh ở vị trí dễ đọc, tránh cửa.",
+      "alt": "Đặt nhiệt kế giữa kệ",
+      "image": "/lessons/t8-20/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đóng cửa tủ",
+      "body": "Đóng cửa tủ và chờ theo hướng dẫn nhiệt kế.",
+      "alt": "Đóng cửa tủ",
+      "image": "/lessons/t8-20/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đọc sau khi ổn định",
+      "body": "Đọc số và ghi thời điểm; so với hướng dẫn của tủ.",
+      "alt": "Đọc sau khi ổn định",
+      "image": "/lessons/t8-20/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi và xử lý lệch chuẩn",
+      "body": "Ngăn mát cần giữ ở 4°C hoặc thấp hơn. Khi vượt mức, xem lại thời gian và hướng dẫn an toàn từng món.",
+      "alt": "Ghi và xử lý lệch chuẩn",
+      "image": "/lessons/t8-20/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Muốn biết nhiệt độ bảo quản thật, xem gì?",
+    "answer": "a",
+    "reason": "Mức điều chỉnh không nhất thiết là nhiệt độ thực.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nhiệt kế sau khi ổn định",
+        "image": "/lessons/t8-20/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ số mức trên núm chỉnh",
+        "image": "/lessons/t8-20/1.webp"
+      }
+    ]
+  }
+}

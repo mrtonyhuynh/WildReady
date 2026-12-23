@@ -1,0 +1,68 @@
+{
+  "key": "t6-22",
+  "slug": "t6-22",
+  "status": "published",
+  "keywords": ["Luân", "canh", "trên"],
+  "needs": ["Ghi chép vụ trước"],
+  "without": ["điện lưới"],
+  "alternative": "Ghi theo từng chậu nếu vườn không có luống cố định.",
+  "limit": "Luân canh giúp giảm một số rủi ro, không bảo đảm hết bệnh.",
+  "why": "Cây cùng họ có thể gặp chung một số sâu bệnh.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+  "publisher": "University of Minnesota Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Vẽ luống",
+      "body": "Chia vườn nhỏ thành các luống hoặc ô dễ đánh dấu.",
+      "alt": "Vẽ luống",
+      "image": "/lessons/t6-22/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi cây cũ",
+      "body": "Ghi nhóm cây đã trồng ở từng ô trong vụ trước.",
+      "alt": "Ghi cây cũ",
+      "image": "/lessons/t6-22/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nhóm theo họ",
+      "body": "Nhóm rau cùng họ để tránh trồng liên tiếp một họ ở cùng chỗ.",
+      "alt": "Nhóm theo họ",
+      "image": "/lessons/t6-22/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chọn vị trí mới",
+      "body": "Chuyển nhóm cây sang ô khác nếu diện tích cho phép.",
+      "alt": "Chọn vị trí mới",
+      "image": "/lessons/t6-22/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cập nhật sơ đồ",
+      "body": "Ghi cây vụ này để lần sau tiếp tục luân canh.",
+      "alt": "Cập nhật sơ đồ",
+      "image": "/lessons/t6-22/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cần ghi gì để lập luân canh vụ sau?",
+    "answer": "b",
+    "reason": "Cây cùng họ có thể gặp chung một số sâu bệnh.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ ghi ngày thu hoạch",
+        "image": "/lessons/t6-22/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nhóm cây từng trồng ở mỗi ô",
+        "image": "/lessons/t6-22/2.webp"
+      }
+    ]
+  }
+}

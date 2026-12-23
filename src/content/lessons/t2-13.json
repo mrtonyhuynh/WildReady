@@ -1,0 +1,69 @@
+{
+  "keywords": ["Nhận biết bếp cần ngừng sử dụng", "Hướng dẫn sử dụng của bếp"],
+  "steps": [
+    {
+      "image": "/lessons/t2-13/1.webp",
+      "body": "Nếu phát hiện mùi gas hoặc tiếng xì, rời khỏi khu vực ngay. Không tìm điểm rò.",
+      "alt": "Nhận biết từ xa",
+      "id": "step-1",
+      "title": "Nhận biết từ xa",
+      "warning": "Nghi rò gas thì rời ngay, không dừng lại thử lửa hoặc bật tắt điện."
+    },
+    {
+      "image": "/lessons/t2-13/2.webp",
+      "body": "Không chạm công tắc, điện thoại hay thiết bị trong vùng nghi rò.",
+      "alt": "Tránh nguồn phát lửa",
+      "id": "step-2",
+      "title": "Tránh nguồn phát lửa"
+    },
+    {
+      "image": "/lessons/t2-13/3.webp",
+      "body": "Từ nơi an toàn, cảnh báo người khác không vào khu vực nguy hiểm.",
+      "alt": "Cảnh báo từ xa",
+      "id": "step-3",
+      "title": "Cảnh báo từ xa"
+    },
+    {
+      "image": "/lessons/t2-13/4.webp",
+      "body": "Liên hệ đơn vị gas hoặc kỹ thuật viên đủ chuyên môn.",
+      "alt": "Gọi thợ chuyên môn",
+      "id": "step-4",
+      "title": "Gọi thợ chuyên môn"
+    },
+    {
+      "image": "/lessons/t2-13/5.webp",
+      "body": "Chờ kiểm tra và cho phép sử dụng; không tự sửa.",
+      "alt": "Chỉ dùng lại khi đạt",
+      "id": "step-5",
+      "title": "Chỉ dùng lại khi đạt"
+    }
+  ],
+  "status": "draft",
+  "key": "t2-13",
+  "alternative": "Đổi sang món dùng ngay trong lúc chờ kiểm tra.",
+  "source": "https://www.mass.gov/info-details/what-to-do-if-you-smell-gas",
+  "slug": "t2-13",
+  "why": "Rời nơi nghi rò, không thao tác điện thoại hay công tắc bên trong.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Ngửi thấy mùi gas, nên gọi hỗ trợ từ đâu?",
+    "answer": "a",
+    "reason": "Rời nơi nghi rò, không thao tác điện thoại hay công tắc bên trong.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ngoài khu vực nghi rò",
+        "image": "/lessons/t2-13/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đứng cạnh bếp",
+        "image": "/lessons/t2-13/1.webp"
+      }
+    ]
+  },
+  "needs": ["Hướng dẫn sử dụng của bếp"],
+  "limit": "Nghi rò gas thì rời ngay, không dừng lại thử lửa hoặc bật tắt điện.",
+  "publisher": "mass.gov",
+  "reviewed": "2026-12-23"
+}

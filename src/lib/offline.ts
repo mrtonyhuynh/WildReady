@@ -26,6 +26,7 @@ async function store(
   urls: string[],
   version: string,
   target: string,
+  label = id,
 ) {
   const files: Record<string, Blob> = {};
   let bytes = 0;
@@ -34,7 +35,7 @@ async function store(
     say(
       target,
       "Đang tải " +
-        (id === "@shell" ? "giao diện" : id) +
+        (id === "@shell" ? "giao diện" : label) +
         " · " +
         (i + batch.length) +
         "/" +
@@ -93,6 +94,16 @@ async function refresh(m: Manifest) {
         btn.textContent = status === "missing" ? "Tải bài" : "Cập nhật";
     }
   }
+  const all = buttons.find((b) => b.dataset.download === "all");
+  if (all) {
+    all.dataset.complete = String(ready === entries.length);
+    all.textContent =
+      ready === entries.length
+        ? "Cập nhật tất cả"
+        : ready
+          ? "Tải tiếp " + (entries.length - ready) + " bài"
+          : "Tải tất cả";
+  }
   say(
     "all",
     (ready === entries.length
@@ -124,9 +135,26 @@ async function setup() {
           await navigator.serviceWorker.ready;
           if ((await state("@shell", m.core, m.version)) !== "ready")
             await store("@shell", m.core, m.version, slug);
-          for (const [key, urls] of Object.entries(m.lessons)) {
-            if (slug === "all" || slug === key)
-              await store(key, urls, m.version, slug);
+          const entries = Object.entries(m.lessons);
+          let current = 0;
+          for (const [key, urls] of entries) {
+            current++;
+            if (slug !== "all" && slug !== key) continue;
+            if (
+              slug === "all" &&
+              btn.dataset.complete !== "true" &&
+              (await state(key, urls, m.version)) === "ready"
+            )
+              continue;
+            await store(
+              key,
+              urls,
+              m.version,
+              slug,
+              slug === "all"
+                ? "bài " + current + "/" + entries.length
+                : "bài học",
+            );
           }
           await refresh(m);
         }

@@ -6,6 +6,7 @@ const routes = [
   "/da-luu/",
   "/lo-trinh/",
   "/bai-hoc/xep-cui/",
+  "/bai-hoc/t8-15/",
 ];
 const widths = [360, 390, 768, 1440];
 

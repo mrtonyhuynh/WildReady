@@ -1,0 +1,68 @@
+{
+  "keywords": ["Chọn nơi lưu thuốc theo nhãn", "Nhãn thuốc và chỗ cất an toàn"],
+  "steps": [
+    {
+      "image": "/lessons/t4-7/1.webp",
+      "body": "Tìm nhiệt độ, ánh sáng và điều kiện bảo quản trên nhãn.",
+      "alt": "Đọc nhãn thuốc",
+      "id": "step-1",
+      "title": "Đọc nhãn thuốc"
+    },
+    {
+      "image": "/lessons/t4-7/2.webp",
+      "body": "Dùng nơi khô, tránh nắng trực tiếp nếu nhãn yêu cầu.",
+      "alt": "Chọn chỗ phù hợp",
+      "id": "step-2",
+      "title": "Chọn chỗ phù hợp"
+    },
+    {
+      "image": "/lessons/t4-7/3.webp",
+      "body": "Cất thuốc trong hộp có tên và hướng dẫn.",
+      "alt": "Giữ nguyên bao bì",
+      "id": "step-3",
+      "title": "Giữ nguyên bao bì"
+    },
+    {
+      "image": "/lessons/t4-7/4.webp",
+      "body": "Đặt ngoài tầm với, không để cạnh thực phẩm.",
+      "alt": "Khóa khỏi trẻ",
+      "id": "step-4",
+      "title": "Khóa khỏi trẻ"
+    },
+    {
+      "image": "/lessons/t4-7/5.webp",
+      "body": "Xem hạn dùng và hỏi dược sĩ khi nhãn khó hiểu.",
+      "alt": "Kiểm tra định kỳ",
+      "id": "step-5",
+      "title": "Kiểm tra định kỳ"
+    }
+  ],
+  "status": "published",
+  "key": "t4-7",
+  "alternative": "Chụp tên thuốc và hỏi dược sĩ khi khó đọc hướng dẫn.",
+  "source": "https://www.medlineplus.gov/ency/patientinstructions/000534.htm",
+  "slug": "t4-7",
+  "why": "Một số thuốc bị hỏng nếu để quá lạnh hoặc đông đá.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Dựa vào đâu để quyết định có cất thuốc trong tủ lạnh?",
+    "answer": "a",
+    "reason": "Một số thuốc bị hỏng nếu để quá lạnh hoặc đông đá.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nhãn và hướng dẫn dược sĩ",
+        "image": "/lessons/t4-7/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Cứ chọn nơi lạnh nhất",
+        "image": "/lessons/t4-7/2.webp"
+      }
+    ]
+  },
+  "needs": ["Nhãn thuốc và chỗ cất an toàn"],
+  "limit": "Không tự đổi điều kiện bảo quản hoặc dùng thuốc mất nhãn.",
+  "publisher": "medlineplus.gov",
+  "reviewed": "2026-12-23"
+}

@@ -1,0 +1,71 @@
+{
+  "keywords": [
+    "Lập lịch cấp nước mùa khô",
+    "Sổ theo dõi nguồn nước và lịch mùa"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t1-16/1.webp",
+      "body": "Liệt kê giếng, bể, nước máy và tình trạng từng nguồn.",
+      "alt": "Ghi nguồn nước",
+      "id": "step-1",
+      "title": "Ghi nguồn nước"
+    },
+    {
+      "image": "/lessons/t1-16/2.webp",
+      "body": "Ước lượng lượng dùng thiết yếu theo ngày của gia đình.",
+      "alt": "Ghi nhu cầu",
+      "id": "step-2",
+      "title": "Ghi nhu cầu"
+    },
+    {
+      "image": "/lessons/t1-16/3.webp",
+      "body": "Ghi tháng khô và thời điểm nguồn thường giảm.",
+      "alt": "Đánh dấu mùa khô",
+      "id": "step-3",
+      "title": "Đánh dấu mùa khô"
+    },
+    {
+      "image": "/lessons/t1-16/4.webp",
+      "body": "Chọn ngày, giờ và người phụ trách theo lượng nước sẵn có.",
+      "alt": "Chia lịch lấy nước",
+      "id": "step-4",
+      "title": "Chia lịch lấy nước"
+    },
+    {
+      "image": "/lessons/t1-16/5.webp",
+      "body": "Cập nhật lịch khi mực nước hoặc thông báo địa phương thay đổi.",
+      "alt": "Rà soát mỗi tuần",
+      "id": "step-5",
+      "title": "Rà soát mỗi tuần"
+    }
+  ],
+  "status": "published",
+  "key": "t1-16",
+  "alternative": "Ghi số can còn lại thay cho số lít nếu cùng cỡ.",
+  "source": "https://www.fao.org/3/i2800e/i2800e.pdf",
+  "slug": "t1-16",
+  "why": "Cả nguồn cấp lẫn mức dùng có thể đổi theo thời tiết.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Mỗi tuần cần so lại điều gì?",
+    "answer": "b",
+    "reason": "Cả nguồn cấp lẫn mức dùng có thể đổi theo thời tiết.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ xem tên tháng",
+        "image": "/lessons/t1-16/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Lượng còn lại và nhu cầu thực",
+        "image": "/lessons/t1-16/5.webp"
+      }
+    ]
+  },
+  "needs": ["Sổ theo dõi nguồn nước và lịch mùa"],
+  "limit": "Không cắt giảm nước uống thiết yếu chỉ để giữ lịch tưới.",
+  "publisher": "FAO",
+  "reviewed": "2026-12-23"
+}

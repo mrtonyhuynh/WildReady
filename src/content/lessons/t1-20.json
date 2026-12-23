@@ -1,0 +1,68 @@
+{
+  "keywords": ["Tách rác ướt và khô", "Thùng riêng và nắp đậy"],
+  "steps": [
+    {
+      "image": "/lessons/t1-20/1.webp",
+      "body": "Dùng thùng có nắp, dễ rửa và đặt cạnh nhau.",
+      "alt": "Chuẩn bị hai thùng",
+      "id": "step-1",
+      "title": "Chuẩn bị hai thùng"
+    },
+    {
+      "image": "/lessons/t1-20/2.webp",
+      "body": "Ghi rõ rác ướt và rác khô trên từng thùng.",
+      "alt": "Gắn nhãn",
+      "id": "step-2",
+      "title": "Gắn nhãn"
+    },
+    {
+      "image": "/lessons/t1-20/3.webp",
+      "body": "Bỏ thức ăn, lá ướt riêng; giấy sạch và chai khô riêng.",
+      "alt": "Tách tại chỗ",
+      "id": "step-3",
+      "title": "Tách tại chỗ"
+    },
+    {
+      "image": "/lessons/t1-20/4.webp",
+      "body": "Đậy kín thùng rác ướt sau mỗi lần bỏ.",
+      "alt": "Đậy nắp",
+      "id": "step-4",
+      "title": "Đậy nắp"
+    },
+    {
+      "image": "/lessons/t1-20/5.webp",
+      "body": "Đưa từng loại đến điểm thu gom theo quy định địa phương.",
+      "alt": "Đổ đúng lịch",
+      "id": "step-5",
+      "title": "Đổ đúng lịch"
+    }
+  ],
+  "status": "published",
+  "key": "t1-20",
+  "alternative": "Dùng hai thùng cũ sạch có nắp và ký hiệu dễ nhớ.",
+  "source": "https://www.epa.gov/recycle/composting-home",
+  "slug": "t1-20",
+  "why": "Rác ướt làm bẩn giấy và vật liệu có thể thu hồi.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Khi nào nên tách rác ướt và khô?",
+    "answer": "a",
+    "reason": "Rác ướt làm bẩn giấy và vật liệu có thể thu hồi.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ngay lúc bỏ rác",
+        "image": "/lessons/t1-20/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đợi tới lúc thu gom",
+        "image": "/lessons/t1-20/5.webp"
+      }
+    ]
+  },
+  "needs": ["Thùng riêng và nắp đậy"],
+  "limit": "Pin, thủy tinh vỡ và hóa chất phải tách riêng theo quy định địa phương.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

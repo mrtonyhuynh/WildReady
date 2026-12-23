@@ -1,0 +1,68 @@
+{
+  "key": "t6-29",
+  "slug": "t6-29",
+  "status": "published",
+  "keywords": ["Chọn", "quả", "đậu"],
+  "needs": ["Cây đậu giống phù hợp"],
+  "without": ["điện lưới"],
+  "alternative": "Hạt từ giống lai có thể không giữ tính trạng cây mẹ, hãy ghi rõ trên túi.",
+  "limit": "Không giữ hạt mốc, sâu hoặc từ cây bệnh. Tách riêng hạt để gieo khỏi đồ ăn.",
+  "why": "Quả già từ cây khỏe thường cho hạt đã phát triển đầy đủ.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-minnesota/saving-vegetable-seeds",
+  "publisher": "extension.umn.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cây",
+      "body": "Chọn cây khỏe, đúng giống và không có dấu bệnh.",
+      "alt": "Chọn cây",
+      "image": "/lessons/t6-29/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Để quả già",
+      "body": "Để vài quả trên cây cho chín khô thay vì hái non.",
+      "alt": "Để quả già",
+      "image": "/lessons/t6-29/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thu riêng",
+      "body": "Thu quả khô vào túi sạch, ghi tên giống.",
+      "alt": "Thu riêng",
+      "image": "/lessons/t6-29/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tách hạt",
+      "body": "Tách hạt và loại hạt mốc, lép hoặc bị sâu.",
+      "alt": "Tách hạt",
+      "image": "/lessons/t6-29/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Làm khô và ghi",
+      "body": "Hong nơi khô thoáng, ghi năm thu và lưu ý giống lai.",
+      "alt": "Làm khô và ghi",
+      "image": "/lessons/t6-29/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nên chọn quả từ cây nào?",
+    "answer": "a",
+    "reason": "Quả già từ cây khỏe thường cho hạt đã phát triển đầy đủ.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Cây khỏe đúng giống, quả khô già",
+        "image": "/lessons/t6-29/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Cây bệnh, quả non xanh",
+        "image": "/lessons/t6-29/4.webp"
+      }
+    ]
+  }
+}

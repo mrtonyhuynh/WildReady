@@ -1,0 +1,68 @@
+{
+  "key": "t6-33",
+  "slug": "t6-33",
+  "status": "published",
+  "keywords": ["Lập", "bản", "đồ"],
+  "needs": ["Sơ đồ vườn và vị trí nguồn tưới"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng ký hiệu vòi nước và số luống trên giấy cũ.",
+  "limit": "Không để ống vắt ngang lối đi hoặc nối nguồn tưới bẩn vào nước uống.",
+  "why": "Tuyến tưới bắt đầu từ nguồn nước, đi theo từng vùng có nhu cầu tương tự.",
+  "source": "https://extension.usu.edu/vegetableguide/leafy-greens/irrigation",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Vẽ luống",
+      "body": "Vẽ sơ đồ đơn giản các luống và lối đi.",
+      "alt": "Vẽ luống",
+      "image": "/lessons/t6-33/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đánh dấu nguồn",
+      "body": "Ghi vòi, bể hoặc điểm lấy nước.",
+      "alt": "Đánh dấu nguồn",
+      "image": "/lessons/t6-33/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Khoanh nhu cầu",
+      "body": "Đánh dấu luống cây non và cây cần nước thường xuyên.",
+      "alt": "Khoanh nhu cầu",
+      "image": "/lessons/t6-33/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chia tuyến",
+      "body": "Vạch đường tưới ngắn, tránh vướng lối đi.",
+      "alt": "Chia tuyến",
+      "image": "/lessons/t6-33/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử tại chỗ",
+      "body": "Tưới thử từng vùng và sửa sơ đồ nếu nước không tới đều.",
+      "alt": "Thử tại chỗ",
+      "image": "/lessons/t6-33/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Biểu tượng nào cần có trên bản đồ tưới?",
+    "answer": "b",
+    "reason": "Tuyến tưới bắt đầu từ nguồn nước, đi theo từng vùng có nhu cầu tương tự.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ đánh dấu cây cao nhất",
+        "image": "/lessons/t6-33/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Vị trí nguồn nước",
+        "image": "/lessons/t6-33/2.webp"
+      }
+    ]
+  }
+}

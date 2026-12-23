@@ -1,0 +1,68 @@
+{
+  "keywords": ["Tìm khe chuột xâm nhập", "Đèn pin và vị trí nghi ngờ"],
+  "steps": [
+    {
+      "image": "/lessons/t3-13/1.webp",
+      "body": "Tìm dấu phân, vết cắn hoặc lỗ quanh ống.",
+      "alt": "Chọn giờ yên tĩnh",
+      "id": "step-1",
+      "title": "Chọn giờ yên tĩnh"
+    },
+    {
+      "image": "/lessons/t3-13/2.webp",
+      "body": "Soi khe từ khoảng cách an toàn, không thò tay.",
+      "alt": "Chiếu đèn pin",
+      "id": "step-2",
+      "title": "Chiếu đèn pin"
+    },
+    {
+      "image": "/lessons/t3-13/3.webp",
+      "body": "Chụp ảnh/ghi chỗ nghi chuột để theo dõi.",
+      "alt": "Đánh dấu vị trí",
+      "id": "step-3",
+      "title": "Đánh dấu vị trí"
+    },
+    {
+      "image": "/lessons/t3-13/4.webp",
+      "body": "Đóng hộp thức ăn và dọn vụn, rác mỗi ngày.",
+      "alt": "Cất thức ăn",
+      "id": "step-4",
+      "title": "Cất thức ăn"
+    },
+    {
+      "image": "/lessons/t3-13/5.webp",
+      "body": "Sau khi chắc chắn không nhốt con vật bên trong, nhờ người phù hợp bịt khe.",
+      "alt": "Trám khe đúng vật liệu",
+      "id": "step-5",
+      "title": "Trám khe đúng vật liệu"
+    }
+  ],
+  "status": "published",
+  "key": "t3-13",
+  "alternative": "Chụp từ xa để nhờ dịch vụ kiểm soát sinh vật gây hại.",
+  "source": "https://www.cdc.gov/healthy-pets/rodent-control/index.html",
+  "slug": "t3-13",
+  "why": "Không chạm vào động vật hay chất thải khi kiểm tra.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Phát hiện khe nghi có chuột, trước hết nên làm gì?",
+    "answer": "b",
+    "reason": "Không chạm vào động vật hay chất thải khi kiểm tra.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Thò tay vào khe kiểm tra",
+        "image": "/lessons/t3-13/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ghi lại vị trí từ xa",
+        "image": "/lessons/t3-13/3.webp"
+      }
+    ]
+  },
+  "needs": ["Đèn pin và vị trí nghi ngờ"],
+  "limit": "Không chạm phân chuột, quét khô hay thò tay vào khe.",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23"
+}

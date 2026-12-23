@@ -734,3 +734,26 @@ details a {
     padding: 10px;
   }
 }
+
+#chapter {
+  width: 100%;
+  max-width: 100%;
+  font-size: 16px;
+}
+.stage {
+  scroll-margin-top: 90px;
+}
+.stage span {
+  flex-shrink: 0;
+}
+.choices.recap img {
+  border-radius: 12px;
+  max-height: 23vh;
+}
+.choices.responses {
+  grid-template-columns: 1fr;
+}
+.choices.responses button {
+  text-align: left;
+  padding: 6px 10px 10px;
+}

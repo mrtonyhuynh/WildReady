@@ -1,0 +1,69 @@
+{
+  "slug": "t9-23",
+  "key": "t9-23",
+  "status": "published",
+  "keywords": ["Túi vải", "Vải vụn", "Kim", "Chỉ"],
+  "needs": ["Túi vải", "Vải vụn", "Kim", "Chỉ"],
+  "without": ["điện", "Internet"],
+  "alternative": "Tận dụng túi vải bỏ đi làm miếng vá.",
+  "limit": "Nếu quai chịu lực bị rách, ngừng dùng túi để mang nặng.",
+  "why": "Vải lành giữ chỉ tốt hơn mép thủng.",
+  "source": "https://www.ifixit.com/Guide/Sew-on%2BPatch/16783",
+  "publisher": "ifixit.com",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lỗ thủng",
+      "body": "Lấy hết đồ ra, trải túi phẳng và kiểm tra mặt sau.",
+      "alt": "Lỗ thủng",
+      "image": "/lessons/t9-23/1.webp",
+      "warning": "Nếu quai chịu lực bị rách, ngừng dùng túi để mang nặng."
+    },
+    {
+      "id": "step-2",
+      "title": "Vùng sờn",
+      "body": "Đo cả vùng sờn quanh lỗ, không chỉ khoảng hở.",
+      "alt": "Vùng sờn",
+      "image": "/lessons/t9-23/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Miếng vá",
+      "body": "Cắt miếng vá cùng chất vải, rộng hơn vùng yếu khoảng 2 cm mỗi phía.",
+      "alt": "Miếng vá",
+      "image": "/lessons/t9-23/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đường khâu",
+      "body": "Chèn bìa trong túi, gấp mép vá và khâu quanh vào vải lành.",
+      "alt": "Đường khâu",
+      "image": "/lessons/t9-23/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Túi đã vá",
+      "body": "Khóa chỉ, cất kim, rút bìa rồi thử với khăn nhẹ.",
+      "alt": "Túi đã vá",
+      "image": "/lessons/t9-23/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nên đặt đường khâu ở đâu?",
+    "answer": "b",
+    "reason": "Vải lành giữ chỉ tốt hơn mép thủng.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t9-23/1.webp",
+        "alt": "Trên sợi đã sờn"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t9-23/4.webp",
+        "alt": "Trên vùng vải chắc"
+      }
+    ]
+  }
+}

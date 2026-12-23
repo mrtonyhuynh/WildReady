@@ -1,0 +1,68 @@
+{
+  "key": "t7-7",
+  "slug": "t7-7",
+  "status": "published",
+  "keywords": ["Kiểm tra nền chuồng sau mưa", "Chuồng đã qua mưa"],
+  "needs": ["Chuồng đã qua mưa"],
+  "without": ["Internet"],
+  "alternative": "Chụp từ cửa để so cùng vị trí sau lần mưa tiếp.",
+  "limit": "Không đi vào chuồng ngập hay gần dây điện ướt.",
+  "why": "Thoát nước kém có thể khiến nền ẩm kéo dài.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/caring-for-chickens-in-cold-weather",
+  "publisher": "UMN Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chờ mưa tạnh",
+      "body": "Chỉ kiểm tra khi mưa đã tạnh và lối đi không trơn.",
+      "alt": "Chờ mưa tạnh",
+      "image": "/lessons/t7-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Quan sát vũng nước",
+      "body": "Nhìn từ lối đi xem nước tụ ở đâu; tránh lội nền bẩn.",
+      "alt": "Quan sát vũng nước",
+      "image": "/lessons/t7-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kiểm tra chất độn",
+      "body": "Dùng que hoặc xẻng quan sát chất độn có sũng, vón hay mùi lạ không.",
+      "alt": "Kiểm tra chất độn",
+      "image": "/lessons/t7-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Mở đường thoát",
+      "body": "Thông rãnh thoát từ ngoài chuồng; không đào sát móng.",
+      "alt": "Mở đường thoát",
+      "image": "/lessons/t7-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi chỗ lặp lại",
+      "body": "Ghi điểm ướt lặp lại để sửa mái hoặc độ dốc trước đợt mưa sau.",
+      "alt": "Ghi chỗ lặp lại",
+      "image": "/lessons/t7-7/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Sau mưa cần tìm nguyên nhân nào nếu một góc luôn ướt?",
+    "answer": "a",
+    "reason": "Thoát nước kém có thể khiến nền ẩm kéo dài.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đường thoát bị cản",
+        "image": "/lessons/t7-7/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ thời điểm mưa tạnh",
+        "image": "/lessons/t7-7/1.webp"
+      }
+    ]
+  }
+}

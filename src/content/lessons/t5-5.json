@@ -1,0 +1,68 @@
+{
+  "key": "t5-5",
+  "slug": "t5-5",
+  "status": "published",
+  "keywords": ["Tận", "dụng", "ánh"],
+  "needs": ["Cửa lấy sáng và khu làm việc"],
+  "without": [],
+  "alternative": "Dời ghế thay vì di chuyển cả bàn lớn.",
+  "limit": "Tránh nắng chiếu thẳng vào mắt, màn hình và bề mặt phản sáng.",
+  "why": "Ánh sáng gián tiếp gần cửa có thể giảm chói khi đọc.",
+  "source": "https://www.energystar.gov/sites/default/files/tools/ES_TreasureHunt_Checklist_HotelsMotelsInns.pdf#page=2",
+  "publisher": "energystar.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Quan sát nắng",
+      "body": "Xem hướng và thời điểm nắng chiếu vào phòng.",
+      "alt": "Quan sát nắng",
+      "image": "/lessons/t5-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn vị trí",
+      "body": "Đưa bàn đọc hoặc sơ chế gần cửa nhưng tránh chói.",
+      "alt": "Chọn vị trí",
+      "image": "/lessons/t5-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Mở rèm",
+      "body": "Mở rèm vào ban ngày khi thời tiết phù hợp.",
+      "alt": "Mở rèm",
+      "image": "/lessons/t5-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tắt đèn không cần",
+      "body": "Tắt đèn điện ở khu vực đã đủ sáng.",
+      "alt": "Tắt đèn không cần",
+      "image": "/lessons/t5-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Điều chỉnh",
+      "body": "Dời bàn hoặc khép rèm nếu nóng, lóa hay ánh sáng yếu.",
+      "alt": "Điều chỉnh",
+      "image": "/lessons/t5-5/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nên đặt bàn ở đâu để tận dụng sáng ban ngày?",
+    "answer": "a",
+    "reason": "Ánh sáng gián tiếp gần cửa có thể giảm chói khi đọc.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Bàn kê gần cửa sáng dịu",
+        "image": "/lessons/t5-5/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Bàn ở góc tối với đèn bật",
+        "image": "/lessons/t5-5/4.webp"
+      }
+    ]
+  }
+}

@@ -41,7 +41,7 @@ test("wrong answers never complete, retries count once", async ({ page }) => {
   expect(await completed()).toBe(false);
   await page.locator("[data-answer=a]").dblclick();
   await page.goto("/lo-trinh/");
-  await expect(page.locator("#score")).toHaveText("1/57 bài đã hoàn thành");
+  await expect(page.locator("#score")).toHaveText("1/206 bài đã hoàn thành");
 });
 test("interrupted download keeps verified copy and no incomplete download is served", async ({
   page,
@@ -57,6 +57,8 @@ test("interrupted download keeps verified copy and no incomplete download is ser
   await button.click();
   await expect(status).not.toHaveText("");
   await expect(status).toContainText("thất bại");
+  await expect(button).toContainText("Tải tiếp");
+  await context.route("**/lessons/chick/1.webp?*", (r) => r.abort());
   await context.unroute("**/lessons/xep-cui/3.webp?*");
   await button.click();
   await expect(status).toContainText("Sẵn sàng");

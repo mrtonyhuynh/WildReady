@@ -1,0 +1,68 @@
+{
+  "key": "t8-10",
+  "slug": "t8-10",
+  "status": "published",
+  "keywords": ["Chia thực phẩm theo bữa", "Hộp phù hợp và số khẩu phần"],
+  "needs": ["Hộp phù hợp và số khẩu phần"],
+  "without": ["Internet"],
+  "alternative": "Thiếu tủ lạnh thì chỉ làm vừa đủ bữa.",
+  "limit": "Món dễ hỏng cần làm lạnh kịp thời. Chia phần không kéo dài hạn dùng.",
+  "why": "Ghi ngày giúp theo dõi thời gian bảo quản thực tế.",
+  "source": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+  "publisher": "foodsafety.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rửa tay và mặt bàn",
+      "body": "Rửa tay bằng xà phòng; lau mặt bàn sạch trước khi chia thức ăn.",
+      "alt": "Rửa tay và mặt bàn",
+      "image": "/lessons/t8-10/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chia phần theo bữa",
+      "body": "Ước số phần gia đình sẽ dùng trong mỗi bữa.",
+      "alt": "Chia phần theo bữa",
+      "image": "/lessons/t8-10/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Dùng hộp sạch",
+      "body": "Chia món vào hộp nông, sạch, dùng được cho thực phẩm.",
+      "alt": "Dùng hộp sạch",
+      "image": "/lessons/t8-10/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đậy kín và ghi ngày",
+      "body": "Đậy kín, ghi tên món và ngày chuẩn bị.",
+      "alt": "Đậy kín và ghi ngày",
+      "image": "/lessons/t8-10/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Làm lạnh món dễ hỏng",
+      "body": "Cất ngay vào tủ lạnh ở 4°C trở xuống. Bỏ món dễ hỏng nếu để ngoài quá 2 giờ, hoặc quá 1 giờ khi trời trên 32°C.",
+      "alt": "Làm lạnh món dễ hỏng",
+      "image": "/lessons/t8-10/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Trước khi cất phần ăn, cần ghi gì?",
+    "answer": "a",
+    "reason": "Ghi ngày giúp theo dõi thời gian bảo quản thực tế.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tên món và ngày chia",
+        "image": "/lessons/t8-10/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ số người ăn",
+        "image": "/lessons/t8-10/2.webp"
+      }
+    ]
+  }
+}

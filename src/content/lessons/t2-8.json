@@ -1,0 +1,69 @@
+{
+  "keywords": ["Nhận biết cảnh báo khí CO", "Máy báo CO và hướng dẫn hãng"],
+  "steps": [
+    {
+      "image": "/lessons/t2-8/1.webp",
+      "body": "Đọc tên khí carbon monoxide và biểu tượng trên thiết bị.",
+      "alt": "Nhận diện báo CO",
+      "id": "step-1",
+      "title": "Nhận diện báo CO",
+      "warning": "Nếu có báo động, ra ngoài ngay và gọi cứu hộ từ nơi thoáng. Không quay lại lấy đồ."
+    },
+    {
+      "image": "/lessons/t2-8/2.webp",
+      "body": "Lắp/đặt thiết bị theo vị trí, hạn dùng và hướng dẫn hãng.",
+      "alt": "Kiểm tra nguồn",
+      "id": "step-2",
+      "title": "Kiểm tra nguồn"
+    },
+    {
+      "image": "/lessons/t2-8/3.webp",
+      "body": "Dùng nút test đúng lịch, không tạo khí để thử cảm biến.",
+      "alt": "Thử đúng cách",
+      "id": "step-3",
+      "title": "Thử đúng cách"
+    },
+    {
+      "image": "/lessons/t2-8/4.webp",
+      "body": "Khi còi báo hoặc có triệu chứng, đưa mọi người ra ngoài và gọi trợ giúp.",
+      "alt": "Rời nhà khi báo",
+      "id": "step-4",
+      "title": "Rời nhà khi báo"
+    },
+    {
+      "image": "/lessons/t2-8/5.webp",
+      "body": "Chờ lực lượng chuyên môn xác nhận an toàn trước khi trở vào.",
+      "alt": "Không vào lại",
+      "id": "step-5",
+      "title": "Không vào lại"
+    }
+  ],
+  "status": "draft",
+  "key": "t2-8",
+  "alternative": "Không có máy báo vẫn phải rời nơi nghi có khí CO, không dựa vào mùi.",
+  "source": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+  "slug": "t2-8",
+  "why": "CO không màu, không mùi. Không chờ xác định nguyên nhân mới rời đi.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Báo động CO vang lên, ưu tiên gì?",
+    "answer": "a",
+    "reason": "CO không màu, không mùi. Không chờ xác định nguyên nhân mới rời đi.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ra ngoài ngay và gọi trợ giúp",
+        "image": "/lessons/t2-8/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đứng lại thử nút test",
+        "image": "/lessons/t2-8/3.webp"
+      }
+    ]
+  },
+  "needs": ["Máy báo CO và hướng dẫn hãng"],
+  "limit": "Nếu có báo động, ra ngoài ngay và gọi cứu hộ từ nơi thoáng. Không quay lại lấy đồ.",
+  "publisher": "cdc.gov",
+  "reviewed": "2026-12-23"
+}

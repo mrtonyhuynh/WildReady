@@ -1,0 +1,71 @@
+{
+  "key": "t7-15",
+  "slug": "t7-15",
+  "status": "published",
+  "keywords": [
+    "Lập danh sách vật tư trước khi nuôi vịt",
+    "Diện tích nuôi, nguồn nước và dự toán"
+  ],
+  "needs": ["Diện tích nuôi, nguồn nước và dự toán"],
+  "without": ["Internet"],
+  "alternative": "Lập bảng đồ đã có và đồ cần mua trước khi quyết định quy mô.",
+  "limit": "Đừng nhập đàn khi chưa có chỗ ở và nước sạch ổn định.",
+  "why": "Thiếu nguồn cấp hằng ngày khiến chi phí và rủi ro tăng.",
+  "source": "https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-laboratory/duck-housing-and-management",
+  "publisher": "vet.cornell.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đo khu nuôi",
+      "body": "Ghi diện tích sử dụng được và số vịt dự kiến.",
+      "alt": "Đo khu nuôi",
+      "image": "/lessons/t7-15/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm kê máng và lưới",
+      "body": "Liệt kê chỗ trú, máng ăn, máng uống và vật liệu rào.",
+      "alt": "Kiểm kê máng và lưới",
+      "image": "/lessons/t7-15/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tính nguồn nước",
+      "body": "Xác định nguồn nước sạch, khả năng bổ sung và thoát nước.",
+      "alt": "Tính nguồn nước",
+      "image": "/lessons/t7-15/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi khoản chi",
+      "body": "Ghi giá từng món, chi phí vận chuyển và khoản dự phòng.",
+      "alt": "Ghi khoản chi",
+      "image": "/lessons/t7-15/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Hỏi thú y trước",
+      "body": "Đối chiếu quy định địa phương và hỏi cán bộ thú y trước khi mua đàn.",
+      "alt": "Hỏi thú y trước",
+      "image": "/lessons/t7-15/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Trước khi mua vịt, cần xác nhận khoản nào dùng hàng ngày?",
+    "answer": "a",
+    "reason": "Thiếu nguồn cấp hằng ngày khiến chi phí và rủi ro tăng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nước sạch và thức ăn",
+        "image": "/lessons/t7-15/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ giá lưới ban đầu",
+        "image": "/lessons/t7-15/2.webp"
+      }
+    ]
+  }
+}

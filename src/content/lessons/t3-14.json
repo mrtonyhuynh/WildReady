@@ -1,0 +1,68 @@
+{
+  "keywords": ["Chọn nền đặt lều", "Khu đất được phép cắm trại"],
+  "steps": [
+    {
+      "image": "/lessons/t3-14/1.webp",
+      "body": "Xác nhận khu đất cho phép dựng lều.",
+      "alt": "Kiểm tra được phép",
+      "id": "step-1",
+      "title": "Kiểm tra được phép"
+    },
+    {
+      "image": "/lessons/t3-14/2.webp",
+      "body": "Chọn chỗ phẳng, cao hơn đường nước chảy.",
+      "alt": "Tìm nền cao",
+      "id": "step-2",
+      "title": "Tìm nền cao"
+    },
+    {
+      "image": "/lessons/t3-14/3.webp",
+      "body": "Tránh lòng suối, cành chết, taluy và dây điện.",
+      "alt": "Tránh nguy cơ",
+      "id": "step-3",
+      "title": "Tránh nguy cơ"
+    },
+    {
+      "image": "/lessons/t3-14/4.webp",
+      "body": "Gỡ đá/cành nhọn mà không đào bới nơi cấm.",
+      "alt": "Dọn mặt nền",
+      "id": "step-4",
+      "title": "Dọn mặt nền"
+    },
+    {
+      "image": "/lessons/t3-14/5.webp",
+      "body": "Dựng theo hướng dẫn, kiểm tra cửa thoát thông thoáng.",
+      "alt": "Đặt lều thử",
+      "id": "step-5",
+      "title": "Đặt lều thử"
+    }
+  ],
+  "status": "published",
+  "key": "t3-14",
+  "alternative": "Nếu không có chỗ an toàn, chuyển đến nơi lưu trú được phép.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm",
+  "slug": "t3-14",
+  "why": "Khe khô vẫn có thể bị nước tràn nhanh khi mưa phía thượng nguồn.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Chọn nền lều ở đâu khi có nguy cơ mưa?",
+    "answer": "a",
+    "reason": "Khe khô vẫn có thể bị nước tràn nhanh khi mưa phía thượng nguồn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nơi được phép, cao ráo và phẳng",
+        "image": "/lessons/t3-14/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Lòng khe đang khô",
+        "image": "/lessons/t3-14/3.webp"
+      }
+    ]
+  },
+  "needs": ["Khu đất được phép cắm trại"],
+  "limit": "Tránh lòng suối, chân dốc, cây mục và vùng có nguy cơ lũ.",
+  "publisher": "NPS",
+  "reviewed": "2026-12-23"
+}

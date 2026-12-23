@@ -1,0 +1,68 @@
+{
+  "key": "t4-15",
+  "slug": "t4-15",
+  "status": "draft",
+  "keywords": ["Học", "ép", "tim"],
+  "needs": ["Giảng viên sơ cứu và mô hình tập"],
+  "without": [],
+  "alternative": "Hỏi cơ sở y tế địa phương về lớp thực hành gần nhất.",
+  "limit": "Chỉ tập trên mô hình với giảng viên. Không tập ép lên người khỏe mạnh.",
+  "why": "Mô hình cho phép tập lực ép mà không làm đau người thật.",
+  "source": "https://cpr.heart.org/en/courses-and-kits/hands-only-cpr",
+  "publisher": "American Heart Association",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tập với giảng viên",
+      "body": "Đăng ký lớp thực hành CPR có hướng dẫn trực tiếp.",
+      "alt": "Tập với giảng viên",
+      "image": "/lessons/t4-15/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm tra an toàn",
+      "body": "Tập nhận diện tình huống trên mô hình theo chỉ dẫn lớp.",
+      "alt": "Kiểm tra an toàn",
+      "image": "/lessons/t4-15/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt tay",
+      "body": "Đặt gót bàn tay giữa ngực mô hình người lớn.",
+      "alt": "Đặt tay",
+      "image": "/lessons/t4-15/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ép theo nhịp",
+      "body": "Thực hành ép mạnh, nhanh và đều theo phản hồi giảng viên.",
+      "alt": "Ép theo nhịp",
+      "image": "/lessons/t4-15/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Rà soát kỹ năng",
+      "body": "Dùng phản hồi mô hình để chỉnh vị trí và nhịp ép.",
+      "alt": "Rà soát kỹ năng",
+      "image": "/lessons/t4-15/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nên thực hành động tác ép ngực trên vật nào?",
+    "answer": "b",
+    "reason": "Mô hình cho phép tập lực ép mà không làm đau người thật.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Người tập thử ép lên bạn cùng lớp",
+        "image": "/lessons/t4-15/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Mô hình CPR đặt trên thảm tập",
+        "image": "/lessons/t4-15/2.webp"
+      }
+    ]
+  }
+}

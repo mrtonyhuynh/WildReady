@@ -1,0 +1,69 @@
+{
+  "slug": "t12-12",
+  "key": "t12-12",
+  "status": "published",
+  "keywords": ["Sổ chi tiêu", "Hóa đơn"],
+  "needs": ["Sổ chi tiêu", "Hóa đơn"],
+  "without": ["điện", "Internet"],
+  "alternative": "Nếu không họp cùng lúc, nhờ mỗi người ghi một ý vào sổ chung.",
+  "limit": "Không cắt nhu cầu thiết yếu về ăn uống, sức khỏe hoặc an toàn để đạt chỉ tiêu.",
+  "why": "Một thay đổi cụ thể giúp gia đình kiểm tra tác dụng vào tuần sau.",
+  "source": "https://files.consumerfinance.gov/f/documents/cfpb_well-being_monthly-budget.pdf",
+  "publisher": "files.consumerfinance.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Cuộc họp",
+      "body": "Chọn lúc mọi người rảnh. Mỗi người kể một điều làm được và một khó khăn.",
+      "alt": "Cuộc họp",
+      "image": "/lessons/t12-12/1.webp",
+      "warning": "Không cắt nhu cầu thiết yếu về ăn uống, sức khỏe hoặc an toàn để đạt chỉ tiêu."
+    },
+    {
+      "id": "step-2",
+      "title": "Hóa đơn",
+      "body": "Cộng chi trong tuần, tách khoản mua dùng nhiều tuần.",
+      "alt": "Hóa đơn",
+      "image": "/lessons/t12-12/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chênh lệch",
+      "body": "So với mức đã dự kiến, ví dụ dự chi 900.000 nhưng chi 950.000 đồng.",
+      "alt": "Chênh lệch",
+      "image": "/lessons/t12-12/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thay đổi",
+      "body": "Chọn một thay đổi nhỏ, như kiểm kê gạo trước khi mua. Giao người theo dõi.",
+      "alt": "Thay đổi",
+      "image": "/lessons/t12-12/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lịch hẹn",
+      "body": "Hẹn ngày xem lại, ghi cả tiền tiết kiệm và thời gian phải bỏ thêm.",
+      "alt": "Lịch hẹn",
+      "image": "/lessons/t12-12/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chi thực tế cao hơn dự kiến 50.000 đồng, nên làm gì?",
+    "answer": "b",
+    "reason": "Một thay đổi cụ thể giúp gia đình kiểm tra tác dụng vào tuần sau.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t12-12/2.webp",
+        "alt": "Bỏ qua hóa đơn lẻ"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t12-12/4.webp",
+        "alt": "Chọn một khoản để thử điều chỉnh"
+      }
+    ]
+  }
+}

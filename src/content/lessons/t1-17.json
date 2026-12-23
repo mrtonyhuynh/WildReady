@@ -1,0 +1,68 @@
+{
+  "keywords": ["Chọn chỗ đặt thùng thu nước mưa", "Sân có chỗ đặt thùng vững"],
+  "steps": [
+    {
+      "image": "/lessons/t1-17/1.webp",
+      "body": "Chọn mặt đất chắc, không nằm trên lối đi.",
+      "alt": "Chọn nền phẳng",
+      "id": "step-1",
+      "title": "Chọn nền phẳng"
+    },
+    {
+      "image": "/lessons/t1-17/2.webp",
+      "body": "Tránh nơi ngập, sát móng yếu hoặc gần nguồn ô nhiễm.",
+      "alt": "Tránh điểm trũng",
+      "id": "step-2",
+      "title": "Tránh điểm trũng"
+    },
+    {
+      "image": "/lessons/t1-17/3.webp",
+      "body": "Dùng bệ rộng, chịu tải đầy nước và đặt cân bằng.",
+      "alt": "Kiểm tra chân đế",
+      "id": "step-3",
+      "title": "Kiểm tra chân đế"
+    },
+    {
+      "image": "/lessons/t1-17/4.webp",
+      "body": "Đặt thùng chắc chắn, không kê tạm bằng gạch rời.",
+      "alt": "Đặt thùng",
+      "id": "step-4",
+      "title": "Đặt thùng"
+    },
+    {
+      "image": "/lessons/t1-17/5.webp",
+      "body": "Dẫn nước tràn ra nơi thoát phù hợp, tránh xói nền.",
+      "alt": "Gắn ống tràn",
+      "id": "step-5",
+      "title": "Gắn ống tràn"
+    }
+  ],
+  "status": "published",
+  "key": "t1-17",
+  "alternative": "Chọn thùng nhỏ hơn đặt trực tiếp trên nền chắc.",
+  "source": "https://www.epa.gov/system/files/documents/2022-04/green-infrastructure-toolbox_rainwater-harvesting.pdf",
+  "slug": "t1-17",
+  "why": "Thùng đầy rất nặng và cần nền không bị lún lệch.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Đặt thùng nước mưa ở đâu?",
+    "answer": "a",
+    "reason": "Thùng đầy rất nặng và cần nền không bị lún lệch.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nền phẳng và chịu được tải",
+        "image": "/lessons/t1-17/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỗ trũng dễ đọng nước",
+        "image": "/lessons/t1-17/2.webp"
+      }
+    ]
+  },
+  "needs": ["Sân có chỗ đặt thùng vững"],
+  "limit": "Mỗi lít nước nặng khoảng 1 kg. Không dùng giá kê tạm hoặc chắn lối thoát.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

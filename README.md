@@ -1,6 +1,6 @@
 # WildReady
 
-Vietnamese household skills guide. Phase 3 covers the first 60 catalog entries. 57 lessons are published. Three drafts (t5-1, t5-2, t8-3) await expert review and are excluded from the website and offline library. The 240-item catalog includes planned lessons. The AI-generated WebP scenes are illustrative, including the simulated phone screens. Published images live in public/lessons and public/covers. Draft images under src/review are excluded from the static site.
+Vietnamese household skills guide. Phase 4 covers all 240 catalog entries. 206 lessons are available. 34 drafts await expert review and stay outside the static site and offline library. New lessons use five photo steps and reuse two relevant photos for the quiz. The AI-generated WebP scenes are illustrative, including the simulated phone screens. Published images live in public/lessons and public/covers. Draft images under src/review are excluded from the static site.
 
 ## Run locally
 

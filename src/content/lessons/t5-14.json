@@ -1,0 +1,68 @@
+{
+  "key": "t5-14",
+  "slug": "t5-14",
+  "status": "draft",
+  "keywords": ["Xác", "định", "lúc"],
+  "needs": ["Dấu hiệu bất thường và liên hệ thợ có chuyên môn"],
+  "without": [],
+  "alternative": "Gọi đơn vị điện lực khi nghi sự cố ở đường cấp bên ngoài nhà.",
+  "limit": "Nếu có khói hoặc lửa, sơ tán và gọi cứu hỏa. Không chạm nước hoặc thiết bị nghi rò điện.",
+  "why": "Mùi khét hoặc vết cháy có thể báo nguy cơ cháy điện.",
+  "source": "https://www.esfi.org/wp-content/uploads/2021/06/Electrical-Fire-Safety-Checklist.pdf#page=1",
+  "publisher": "esfi.org",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhận biết từ xa",
+      "body": "Nhận biết từ xa nếu có mùi khét, tia lửa hoặc ổ cắm cháy sém. Không đến gần để ngửi.",
+      "alt": "Nhận biết từ xa",
+      "image": "/lessons/t5-14/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ngắt nếu an toàn",
+      "body": "Rời xa khu vực; ngắt nguồn chính chỉ khi làm được an toàn.",
+      "alt": "Ngắt nếu an toàn",
+      "image": "/lessons/t5-14/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cảnh báo người nhà",
+      "body": "Không cho ai dùng ổ hoặc thiết bị có dấu hiệu lỗi.",
+      "alt": "Cảnh báo người nhà",
+      "image": "/lessons/t5-14/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gọi thợ",
+      "body": "Liên hệ thợ điện có chuyên môn; mô tả dấu hiệu nhìn thấy.",
+      "alt": "Gọi thợ",
+      "image": "/lessons/t5-14/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chờ xử lý",
+      "body": "Không tháo ổ, nối tạm hay bật lại trước khi được kiểm tra.",
+      "alt": "Chờ xử lý",
+      "image": "/lessons/t5-14/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Dấu hiệu nào cần gọi thợ điện?",
+    "answer": "a",
+    "reason": "Mùi khét hoặc vết cháy có thể báo nguy cơ cháy điện.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ổ cắm cháy sém hoặc có mùi khét",
+        "image": "/lessons/t5-14/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Vỏ ổ sạch và mát",
+        "image": "/lessons/t5-14/4.webp"
+      }
+    ]
+  }
+}

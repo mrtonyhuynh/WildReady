@@ -1,0 +1,69 @@
+{
+  "slug": "t11-6",
+  "key": "t11-6",
+  "status": "draft",
+  "keywords": ["Bản đồ", "Thông báo giao thông"],
+  "needs": ["Bản đồ", "Thông báo giao thông"],
+  "without": [],
+  "alternative": "Nghe lực lượng điều phối tại chỗ nếu bản đồ chưa cập nhật.",
+  "limit": "Không đi bộ hay lái xe vào vùng nước ngập. Tuân thủ lệnh sơ tán.",
+  "why": "Nước có thể che hố sâu, dòng chảy và mặt đường đã hỏng.",
+  "source": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+  "publisher": "weather.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đường ngập",
+      "body": "Xem nơi ngập và tuyến bị đóng theo thông báo chính thức.",
+      "alt": "Đường ngập",
+      "image": "/lessons/t11-6/1.webp",
+      "warning": "Không đi bộ hay lái xe vào vùng nước ngập. Tuân thủ lệnh sơ tán."
+    },
+    {
+      "id": "step-2",
+      "title": "Chốt chặn",
+      "body": "Nếu thấy nước phủ đường, dừng từ xa và quay lại khi an toàn.",
+      "alt": "Chốt chặn",
+      "image": "/lessons/t11-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Điểm thấp",
+      "body": "Đánh dấu ngầm, cầu thấp và đoạn trũng cần tránh.",
+      "alt": "Điểm thấp",
+      "image": "/lessons/t11-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đường vòng",
+      "body": "Chỉ chọn tuyến thay thế đã xác nhận còn mở, không băng nước.",
+      "alt": "Đường vòng",
+      "image": "/lessons/t11-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Điểm trú",
+      "body": "Nếu chưa có lối đi an toàn, tìm điểm trú được chỉ dẫn và báo vị trí.",
+      "alt": "Điểm trú",
+      "image": "/lessons/t11-6/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nước đã che mặt đường, chọn gì?",
+    "answer": "a",
+    "reason": "Nước có thể che hố sâu, dòng chảy và mặt đường đã hỏng.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t11-6/2.webp",
+        "alt": "Quay lại nơi an toàn"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t11-6/1.webp",
+        "alt": "Đi thử để đo sâu"
+      }
+    ]
+  }
+}

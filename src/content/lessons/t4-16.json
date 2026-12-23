@@ -1,0 +1,68 @@
+{
+  "key": "t4-16",
+  "slug": "t4-16",
+  "status": "published",
+  "keywords": ["Cập", "nhật", "lịch"],
+  "needs": ["Sổ tiêm chủng và thông tin trạm y tế"],
+  "without": [],
+  "alternative": "Mất sổ thì liên hệ nơi từng tiêm, không tự đoán mũi còn thiếu.",
+  "limit": "Không tự quyết định bỏ hoặc tiêm lại liều khi hồ sơ chưa rõ.",
+  "why": "Sổ có ngày và loại vắc xin giúp cơ sở y tế kiểm tra lịch sử tiêm.",
+  "source": "https://iris.who.int/bitstream/10665/175905/2/WHO_IVB_15.05_eng.pdf",
+  "publisher": "WHO",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Mang sổ",
+      "body": "Đem sổ tiêm hoặc hồ sơ điện tử của từng thành viên.",
+      "alt": "Mang sổ",
+      "image": "/lessons/t4-16/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đối chiếu mũi",
+      "body": "Cùng nhân viên y tế rà tên vaccine và ngày từng liều.",
+      "alt": "Đối chiếu mũi",
+      "image": "/lessons/t4-16/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đánh dấu chỗ thiếu",
+      "body": "Ghi câu hỏi nếu ngày hoặc loại vaccine chưa rõ.",
+      "alt": "Đánh dấu chỗ thiếu",
+      "image": "/lessons/t4-16/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hỏi lịch phù hợp",
+      "body": "Nhờ trạm xác nhận liều tiếp theo theo lịch quốc gia.",
+      "alt": "Hỏi lịch phù hợp",
+      "image": "/lessons/t4-16/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cập nhật hồ sơ",
+      "body": "Sau tiêm, kiểm tra nhân viên ghi ngày và liều vào sổ.",
+      "alt": "Cập nhật hồ sơ",
+      "image": "/lessons/t4-16/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Ai nên xác nhận mũi tiêm còn thiếu?",
+    "answer": "b",
+    "reason": "Sổ có ngày và loại vắc xin giúp cơ sở y tế kiểm tra lịch sử tiêm.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tự đoán liều tiếp theo theo tuổi",
+        "image": "/lessons/t4-16/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nhân viên y tế đối chiếu sổ tiêm",
+        "image": "/lessons/t4-16/2.webp"
+      }
+    ]
+  }
+}

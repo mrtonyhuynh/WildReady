@@ -1,0 +1,72 @@
+{
+  "keywords": [
+    "Ngăn muỗi ở lu chứa nước",
+    "Lu chứa nước",
+    "nắp hoặc lưới phù hợp"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t1-10/1.webp",
+      "body": "Dùng nắp khít với miệng lu, không có khe lớn.",
+      "alt": "Chọn nắp vừa",
+      "id": "step-1",
+      "title": "Chọn nắp vừa"
+    },
+    {
+      "image": "/lessons/t1-10/2.webp",
+      "body": "Lau sạch vành để nắp nằm phẳng.",
+      "alt": "Kiểm tra vành lu",
+      "id": "step-2",
+      "title": "Kiểm tra vành lu"
+    },
+    {
+      "image": "/lessons/t1-10/3.webp",
+      "body": "Đặt nắp kín sau mỗi lần lấy nước.",
+      "alt": "Đậy lu",
+      "id": "step-3",
+      "title": "Đậy lu"
+    },
+    {
+      "image": "/lessons/t1-10/4.webp",
+      "body": "Gắn lưới chống muỗi lên khe thông hoặc miệng tràn.",
+      "alt": "Bịt lỗ thông",
+      "id": "step-4",
+      "title": "Bịt lỗ thông"
+    },
+    {
+      "image": "/lessons/t1-10/5.webp",
+      "body": "Tìm khe, rách lưới và larva; sửa nắp, không tự đổ hóa chất.",
+      "alt": "Kiểm tra hàng tuần",
+      "id": "step-5",
+      "title": "Kiểm tra hàng tuần"
+    }
+  ],
+  "status": "published",
+  "key": "t1-10",
+  "alternative": "Cố định lưới chống muỗi sạch nếu chưa có nắp vừa.",
+  "source": "https://www.epa.gov/system/files/documents/2021-07/sw_wnv_0.pdf",
+  "slug": "t1-10",
+  "why": "Muỗi vẫn lọt qua lỗ thông không có lưới.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Lu đã đậy nắp nhưng còn lỗ thông, nên làm gì?",
+    "answer": "b",
+    "reason": "Muỗi vẫn lọt qua lỗ thông không có lưới.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ kiểm tra nắp chính",
+        "image": "/lessons/t1-10/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Che lỗ bằng lưới mịn vừa khít",
+        "image": "/lessons/t1-10/4.webp"
+      }
+    ]
+  },
+  "needs": ["Lu chứa nước", "nắp hoặc lưới phù hợp"],
+  "limit": "Không bịt kín đường thông khí hoặc ống tràn.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

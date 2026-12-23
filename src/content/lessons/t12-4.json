@@ -1,0 +1,69 @@
+{
+  "slug": "t12-4",
+  "key": "t12-4",
+  "status": "published",
+  "keywords": ["Đồng hồ", "Sổ"],
+  "needs": ["Đồng hồ", "Sổ"],
+  "without": ["điện", "Internet"],
+  "alternative": "Dùng đồng hồ treo tường thay điện thoại.",
+  "limit": "Dùng số đo để chia việc hợp lý, không ép người khác chạy đua.",
+  "why": "Lấy giờ xong trừ giờ bắt đầu rồi trừ thời gian gián đoạn.",
+  "source": "https://www.pcc.edu/online/students/knowledge-nook/time-management-procrastination/tracking-your-time/",
+  "publisher": "pcc.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Danh sách",
+      "body": "Chọn một việc lặp lại, như quét sân. Xác định khi nào tính là xong.",
+      "alt": "Danh sách",
+      "image": "/lessons/t12-4/1.webp",
+      "warning": "Dùng số đo để chia việc hợp lý, không ép người khác chạy đua."
+    },
+    {
+      "id": "step-2",
+      "title": "Giờ đầu",
+      "body": "Ghi giờ bắt đầu, ví dụ 7 giờ 10.",
+      "alt": "Giờ đầu",
+      "image": "/lessons/t12-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Quét sân",
+      "body": "Khi làm, ghi riêng khoảng dừng như 5 phút nghe điện thoại.",
+      "alt": "Quét sân",
+      "image": "/lessons/t12-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giờ cuối",
+      "body": "Ghi giờ xong, ví dụ 7 giờ 40. Tổng thời gian trôi qua là 30 phút.",
+      "alt": "Giờ cuối",
+      "image": "/lessons/t12-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Sổ thời gian",
+      "body": "Trừ 5 phút nghỉ còn 25 phút làm. Đo lại vài ngày để lên lịch.",
+      "alt": "Sổ thời gian",
+      "image": "/lessons/t12-4/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Làm từ 7 giờ 10 đến 7 giờ 40, nghỉ 5 phút. Thời gian làm thực tế?",
+    "answer": "b",
+    "reason": "Lấy giờ xong trừ giờ bắt đầu rồi trừ thời gian gián đoạn.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t12-4/4.webp",
+        "alt": "30 phút"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t12-4/5.webp",
+        "alt": "25 phút"
+      }
+    ]
+  }
+}

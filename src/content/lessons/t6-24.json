@@ -1,0 +1,68 @@
+{
+  "key": "t6-24",
+  "slug": "t6-24",
+  "status": "published",
+  "keywords": ["Dùng", "lưới", "che"],
+  "needs": ["Lưới và khung đỡ"],
+  "without": ["điện lưới"],
+  "alternative": "Thử che một luống nhỏ trước, kiểm tra nhiệt độ dưới lưới.",
+  "limit": "Theo dõi nhiệt dưới lưới và nhu cầu thụ phấn khi cây ra hoa.",
+  "why": "Khung đỡ giữ khoảng trống cho cây phát triển và thông gió.",
+  "source": "https://extension.umn.edu/yard-and-garden-news/how-use-row-covers-protect-plants",
+  "publisher": "University of Minnesota Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn lưới",
+      "body": "Chọn mắt lưới phù hợp sinh vật cần ngăn và ánh sáng cây cần.",
+      "alt": "Chọn lưới",
+      "image": "/lessons/t6-24/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dựng khung",
+      "body": "Dựng cung đỡ để lưới không đè lên lá.",
+      "alt": "Dựng khung",
+      "image": "/lessons/t6-24/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Phủ kín",
+      "body": "Phủ lưới qua luống, chừa độ rộng cho cây lớn.",
+      "alt": "Phủ kín",
+      "image": "/lessons/t6-24/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cố định mép",
+      "body": "Chèn mép lưới để giảm khe hở; vẫn mở được khi chăm cây.",
+      "alt": "Cố định mép",
+      "image": "/lessons/t6-24/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra",
+      "body": "Xem cây có đủ sáng, thông thoáng và không bị côn trùng lọt vào.",
+      "alt": "Kiểm tra",
+      "image": "/lessons/t6-24/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Bộ phận nào giúp lưới không chạm lá?",
+    "answer": "a",
+    "reason": "Khung đỡ giữ khoảng trống cho cây phát triển và thông gió.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Khung cung đỡ lưới",
+        "image": "/lessons/t6-24/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Lưới đặt trực tiếp lên cây",
+        "image": "/lessons/t6-24/4.webp"
+      }
+    ]
+  }
+}

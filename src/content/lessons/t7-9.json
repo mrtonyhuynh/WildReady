@@ -1,0 +1,71 @@
+{
+  "key": "t7-9",
+  "slug": "t7-9",
+  "status": "published",
+  "keywords": [
+    "Bố trí chỗ rửa tay ngoài chuồng",
+    "Nước sạch, xà phòng, nơi thoát nước"
+  ],
+  "needs": ["Nước sạch, xà phòng, nơi thoát nước"],
+  "without": ["Internet"],
+  "alternative": "Dùng bình sạch có vòi, xà phòng và chậu hứng riêng.",
+  "limit": "Không xả nước bẩn vào máng ăn hay nguồn nước.",
+  "why": "Tay nhìn sạch vẫn có thể mang mầm bệnh.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/poultry-biosecurity-basics",
+  "publisher": "UMN Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn lối riêng",
+      "body": "Đặt chỗ rửa tay ở ngoài khu nuôi, gần lối ra.",
+      "alt": "Chọn lối riêng",
+      "image": "/lessons/t7-9/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt vòi và xà phòng",
+      "body": "Chuẩn bị nước sạch có vòi, xà phòng và khăn dùng riêng.",
+      "alt": "Đặt vòi và xà phòng",
+      "image": "/lessons/t7-9/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bố trí chỗ hong",
+      "body": "Đặt giá hong tay hoặc khăn ở chỗ khô, có mái.",
+      "alt": "Bố trí chỗ hong",
+      "image": "/lessons/t7-9/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rửa trước khi vào bếp",
+      "body": "Rửa tay sau chạm chim, phân, thức ăn chăn nuôi hoặc dụng cụ.",
+      "alt": "Rửa trước khi vào bếp",
+      "image": "/lessons/t7-9/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ nước đọng xa chuồng",
+      "body": "Hứng nước rửa và dẫn đi để không tạo vũng cạnh chuồng.",
+      "alt": "Giữ nước đọng xa chuồng",
+      "image": "/lessons/t7-9/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Sau khi ra khỏi chuồng, làm gì trước khi vào bếp?",
+    "answer": "a",
+    "reason": "Tay nhìn sạch vẫn có thể mang mầm bệnh.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Rửa tay với nước sạch và xà phòng",
+        "image": "/lessons/t7-9/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ lau tay vào khăn",
+        "image": "/lessons/t7-9/3.webp"
+      }
+    ]
+  }
+}

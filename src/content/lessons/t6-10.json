@@ -1,0 +1,68 @@
+{
+  "key": "t6-10",
+  "slug": "t6-10",
+  "status": "published",
+  "keywords": ["Thử", "độ", "nảy"],
+  "needs": ["Hạt giống", "khăn ẩm"],
+  "without": ["điện lưới"],
+  "alternative": "Thử 10 hạt, nếu 8 hạt nảy thì mẫu đạt 80%.",
+  "limit": "Mẫu nhỏ chỉ để ước lượng. Không ăn hạt thử hoặc hạt đã xử lý.",
+  "why": "Đếm mẫu giúp ước lượng khả năng nảy của cả gói.",
+  "source": "https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy mẫu",
+      "body": "Đếm 10 hạt từ cùng một gói để thử đơn giản.",
+      "alt": "Lấy mẫu",
+      "image": "/lessons/t6-10/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ẩm khăn",
+      "body": "Làm ẩm khăn giấy rồi vắt để khăn ẩm, không nhỏ nước.",
+      "alt": "Làm ẩm khăn",
+      "image": "/lessons/t6-10/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xếp hạt",
+      "body": "Đặt hạt cách nhau, gấp khăn và để trong túi thoáng.",
+      "alt": "Xếp hạt",
+      "image": "/lessons/t6-10/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Theo dõi",
+      "body": "Đặt nơi ấm phù hợp; kiểm tra hằng ngày và giữ ẩm vừa.",
+      "alt": "Theo dõi",
+      "image": "/lessons/t6-10/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đếm nảy mầm",
+      "body": "Đếm hạt nảy sau thời gian trên gói; ghi số để quyết định gieo.",
+      "alt": "Đếm nảy mầm",
+      "image": "/lessons/t6-10/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Vật liệu nào giữ hạt ẩm khi thử?",
+    "answer": "a",
+    "reason": "Đếm mẫu giúp ước lượng khả năng nảy của cả gói.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Khăn giấy ẩm vừa",
+        "image": "/lessons/t6-10/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Khăn giấy khô cong",
+        "image": "/lessons/t6-10/4.webp"
+      }
+    ]
+  }
+}

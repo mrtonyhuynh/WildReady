@@ -1,0 +1,68 @@
+{
+  "key": "t7-17",
+  "slug": "t7-17",
+  "status": "published",
+  "keywords": ["Ghi lượng thức ăn thừa ở ao", "Ao nuôi và nhật ký cho ăn"],
+  "needs": ["Ao nuôi và nhật ký cho ăn"],
+  "without": ["Internet"],
+  "alternative": "Dùng cùng một cốc đong để so giữa các ngày.",
+  "limit": "Không tự tăng thức ăn khi cá bỏ ăn, nổi đầu hoặc có dấu hiệu bất thường.",
+  "why": "Cùng điều kiện giúp thấy thay đổi rõ hơn.",
+  "source": "https://extension.msstate.edu/natural-resources/fisheries/pond-and-lake-management/pond-and-lake-water-quality",
+  "publisher": "extension.msstate.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chia khẩu phần nhỏ",
+      "body": "Chia lượng thức ăn theo hướng dẫn cho loài và cỡ cá.",
+      "alt": "Chia khẩu phần nhỏ",
+      "image": "/lessons/t7-17/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Rải một điểm cố định",
+      "body": "Cho ăn ở cùng một khu, tránh rải quá rộng.",
+      "alt": "Rải một điểm cố định",
+      "image": "/lessons/t7-17/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Quan sát cá ăn",
+      "body": "Quan sát thời gian cá ăn; dừng nếu thức ăn còn nổi nhiều.",
+      "alt": "Quan sát cá ăn",
+      "image": "/lessons/t7-17/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi phần còn lại",
+      "body": "Ghi giờ, lượng cho và phần thừa nhìn thấy.",
+      "alt": "Ghi phần còn lại",
+      "image": "/lessons/t7-17/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giảm lượng lần sau",
+      "body": "Điều chỉnh lần sau theo hướng dẫn thức ăn; không đổ thức ăn thừa vào ao.",
+      "alt": "Giảm lượng lần sau",
+      "image": "/lessons/t7-17/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Muốn so thức ăn thừa giữa các lần nên làm gì?",
+    "answer": "a",
+    "reason": "Cùng điều kiện giúp thấy thay đổi rõ hơn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Quan sát cùng điểm và cùng khoảng thời gian",
+        "image": "/lessons/t7-17/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Thay liên tục chỗ rải",
+        "image": "/lessons/t7-17/1.webp"
+      }
+    ]
+  }
+}

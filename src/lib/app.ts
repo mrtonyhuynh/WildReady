@@ -61,6 +61,14 @@ for (const node of all("[data-progress]")) {
         : "";
 }
 if ($("#score")) {
+  const chapter = $<HTMLSelectElement>("#chapter");
+  chapter.addEventListener("change", () => {
+    if (!chapter.value) return;
+    const target = document.getElementById(chapter.value)!;
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: "start" });
+    chapter.value = "";
+  });
   const count = all("[data-entry]").filter(
     (el) => data[el.dataset.entry!]?.completed,
   ).length;

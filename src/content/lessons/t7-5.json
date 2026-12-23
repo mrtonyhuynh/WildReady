@@ -1,0 +1,68 @@
+{
+  "key": "t7-5",
+  "slug": "t7-5",
+  "status": "published",
+  "keywords": ["Kiểm tra hàng rào chuồng", "Hàng rào và cổng chuồng"],
+  "needs": ["Hàng rào và cổng chuồng"],
+  "without": ["Internet"],
+  "alternative": "Dùng dây màu buộc gần vị trí hỏng để dễ tìm lại.",
+  "limit": "Không trèo hoặc tựa lên lưới yếu. Giữ đàn ở khu an toàn trong lúc sửa.",
+  "why": "Lưới nguyên ở trên vẫn có thể bị đào hở bên dưới.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs",
+  "publisher": "UMN Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tuần tra mép rào",
+      "body": "Đi dọc chuồng, nhìn chân rào và các góc khuất.",
+      "alt": "Tuần tra mép rào",
+      "image": "/lessons/t7-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm tra chốt cổng",
+      "body": "Đóng mở cổng nhẹ nhàng; chốt phải giữ cổng khép.",
+      "alt": "Kiểm tra chốt cổng",
+      "image": "/lessons/t7-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm lỗ dưới lưới",
+      "body": "Dùng đèn pin tìm khe hở dưới chân lưới.",
+      "alt": "Tìm lỗ dưới lưới",
+      "image": "/lessons/t7-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Quan sát mối nối",
+      "body": "Quan sát dây buộc, mối nối và phần lưới rách.",
+      "alt": "Quan sát mối nối",
+      "image": "/lessons/t7-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đánh dấu chỗ cần vá",
+      "body": "Đánh dấu vị trí hỏng rồi sửa khi chuồng trống; không để gà ra ngoài.",
+      "alt": "Đánh dấu chỗ cần vá",
+      "image": "/lessons/t7-5/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chặn gà chui qua khe sát đất cần kiểm tra đâu?",
+    "answer": "a",
+    "reason": "Lưới nguyên ở trên vẫn có thể bị đào hở bên dưới.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chân lưới quanh chuồng",
+        "image": "/lessons/t7-5/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ chốt trên cổng",
+        "image": "/lessons/t7-5/2.webp"
+      }
+    ]
+  }
+}

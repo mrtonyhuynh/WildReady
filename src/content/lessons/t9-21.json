@@ -1,0 +1,69 @@
+{
+  "slug": "t9-21",
+  "key": "t9-21",
+  "status": "published",
+  "keywords": ["Giày", "Dây giày"],
+  "needs": ["Giày", "Dây giày"],
+  "without": ["điện", "Internet"],
+  "alternative": "Lấy dây còn lành từ đôi giày cũ cùng cỡ.",
+  "limit": "Dây không được quét đất hoặc làm tê chân.",
+  "why": "Cân từ đầu giúp còn đủ dây để thắt nơ hai bên.",
+  "source": "https://www.rei.com/learn/expert-advice/lacing-running-shoes.html",
+  "publisher": "rei.com",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Dây đứt",
+      "body": "Đặt giày cạnh chiếc còn nguyên để nhớ kiểu xỏ.",
+      "alt": "Dây đứt",
+      "image": "/lessons/t9-21/1.webp",
+      "warning": "Dây không được quét đất hoặc làm tê chân."
+    },
+    {
+      "id": "step-2",
+      "title": "Lỗ xỏ",
+      "body": "Rút dây hỏng, kiểm tra mép lỗ có sắc làm đứt dây không.",
+      "alt": "Lỗ xỏ",
+      "image": "/lessons/t9-21/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Độ dài",
+      "body": "So dây mới với tổng chiều dài hai đoạn cũ.",
+      "alt": "Độ dài",
+      "image": "/lessons/t9-21/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Dây bắt chéo",
+      "body": "Xỏ cặp lỗ dưới cùng, cân hai đầu rồi bắt chéo lên từng cặp.",
+      "alt": "Dây bắt chéo",
+      "image": "/lessons/t9-21/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nơ buộc",
+      "body": "Thắt nơ, giấu phần dư và đi thử vài bước trên nền phẳng.",
+      "alt": "Nơ buộc",
+      "image": "/lessons/t9-21/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi nào nên cân hai đầu dây?",
+    "answer": "b",
+    "reason": "Cân từ đầu giúp còn đủ dây để thắt nơ hai bên.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t9-21/5.webp",
+        "alt": "Sau khi thắt nơ thật chặt"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t9-21/4.webp",
+        "alt": "Ngay ở cặp lỗ đầu"
+      }
+    ]
+  }
+}

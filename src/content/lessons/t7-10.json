@@ -1,0 +1,68 @@
+{
+  "key": "t7-10",
+  "slug": "t7-10",
+  "status": "published",
+  "keywords": ["Kiểm tra lưới chắn thú săn mồi", "Lưới chắn và đèn pin"],
+  "needs": ["Lưới chắn và đèn pin"],
+  "without": ["Internet"],
+  "alternative": "Ghi lại khe nghi ngờ rồi kiểm tra từ ngoài khi đủ sáng.",
+  "limit": "Không đối đầu thú hoang hoặc thò tay qua lưới.",
+  "why": "Thú có thể luồn qua khe hoặc đào dưới lưới.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs",
+  "publisher": "UMN Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chờ trời sáng",
+      "body": "Kiểm tra hàng rào lúc đủ sáng; dùng đèn pin khi trời tối.",
+      "alt": "Chờ trời sáng",
+      "image": "/lessons/t7-10/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Rọi dọc lưới",
+      "body": "Rọi dọc mép lưới, tìm chỗ bung hoặc mắt lưới giãn.",
+      "alt": "Rọi dọc lưới",
+      "image": "/lessons/t7-10/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kiểm tra chân lưới",
+      "body": "Nhìn chỗ lưới chạm đất; tìm khe đào hoặc chân lưới hở.",
+      "alt": "Kiểm tra chân lưới",
+      "image": "/lessons/t7-10/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Siết mối buộc",
+      "body": "Thay dây buộc hỏng khi đàn đã ở chỗ an toàn.",
+      "alt": "Siết mối buộc",
+      "image": "/lessons/t7-10/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đóng kín trước tối",
+      "body": "Trước hoàng hôn, kiểm tra cổng đã gài và lỗ hở đã chặn.",
+      "alt": "Đóng kín trước tối",
+      "image": "/lessons/t7-10/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Lưới còn nguyên phía trên, vẫn cần xem đâu?",
+    "answer": "b",
+    "reason": "Thú có thể luồn qua khe hoặc đào dưới lưới.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ nhìn ngang tầm mắt",
+        "image": "/lessons/t7-10/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Mép sát đất",
+        "image": "/lessons/t7-10/3.webp"
+      }
+    ]
+  }
+}

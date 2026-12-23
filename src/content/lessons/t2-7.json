@@ -1,0 +1,72 @@
+{
+  "keywords": [
+    "Sắp xếp khu chứa nhiên liệu",
+    "Khu vực chứa riêng",
+    "thông thoáng"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t2-7/1.webp",
+      "body": "Đặt nhiên liệu xa bếp, lửa trần và lối thoát.",
+      "alt": "Chọn nơi riêng",
+      "id": "step-1",
+      "title": "Chọn nơi riêng"
+    },
+    {
+      "image": "/lessons/t2-7/2.webp",
+      "body": "Giữ cửa thoáng, không chất kín không gian.",
+      "alt": "Tạo thông gió",
+      "id": "step-2",
+      "title": "Tạo thông gió"
+    },
+    {
+      "image": "/lessons/t2-7/3.webp",
+      "body": "Để củi, than hoặc bình nhiên liệu theo hướng dẫn riêng.",
+      "alt": "Phân loại",
+      "id": "step-3",
+      "title": "Phân loại"
+    },
+    {
+      "image": "/lessons/t2-7/4.webp",
+      "body": "Kê củi khỏi đất ẩm, che phần trên nhưng thoáng bên.",
+      "alt": "Giữ nền khô",
+      "id": "step-4",
+      "title": "Giữ nền khô"
+    },
+    {
+      "image": "/lessons/t2-7/5.webp",
+      "body": "Dọn vật dễ cháy quanh khu chứa, cất diêm ngoài tầm trẻ.",
+      "alt": "Kiểm tra nguy cơ",
+      "id": "step-5",
+      "title": "Kiểm tra nguy cơ"
+    }
+  ],
+  "status": "published",
+  "key": "t2-7",
+  "alternative": "Chia củi theo lô trên giá thoáng nếu khu chứa hẹp.",
+  "source": "https://www.epa.gov/burnwise/best-wood-burning-practices",
+  "slug": "t2-7",
+  "why": "Thông gió giúp củi thoát ẩm, cách xa nguồn nhiệt giúp giảm nguy cơ cháy.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Kho củi nên bố trí thế nào?",
+    "answer": "b",
+    "reason": "Thông gió giúp củi thoát ẩm, cách xa nguồn nhiệt giúp giảm nguy cơ cháy.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Sát bếp cho tiện",
+        "image": "/lessons/t2-7/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Khô, thoáng và tách nguồn nhiệt",
+        "image": "/lessons/t2-7/4.webp"
+      }
+    ]
+  },
+  "needs": ["Khu vực chứa riêng", "thông thoáng"],
+  "limit": "Hướng dẫn kê và che chỉ dành cho củi khô, không áp dụng cho xăng hay gas.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

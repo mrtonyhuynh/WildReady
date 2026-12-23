@@ -1,5 +1,5 @@
 import stages from "../src/data/stages.json";
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
 import catalog from "../src/data/catalog.json";
@@ -38,12 +38,9 @@ describe("catalog data", () => {
   });
 });
 
-it("covers the entire launch set with distinct WebP steps and quiz choices", () => {
+it("covers all catalog entries with distinct WebP steps and two different quiz images", () => {
   const dir = "src/content/lessons/";
-  const starter = catalog
-    .filter((c) => c.phase <= 2)
-    .map((c) => c.id)
-    .sort();
+  const starter = catalog.map((c) => c.id).sort();
   expect(stages.flatMap((s) => s.ids).sort()).toEqual(starter);
   const lessons = readdirSync(dir)
     .filter((f) => f.endsWith(".json"))
@@ -51,7 +48,28 @@ it("covers the entire launch set with distinct WebP steps and quiz choices", () 
   expect(lessons.map((l) => l.key).sort()).toEqual(starter);
   const hashes = new Set<string>();
   for (const lesson of lessons) {
+    const published = lesson.status === "published";
+    expect(
+      existsSync("public/covers/" + lesson.slug + ".webp"),
+      lesson.slug,
+    ).toBe(published);
+    expect(existsSync("public/lessons/" + lesson.slug), lesson.slug).toBe(
+      published,
+    );
+    expect(new Set(lesson.quiz.options.map((o) => o.alt)).size).toBe(2);
+    const seen = new Set<string>();
+    expect(new Set(lesson.quiz.options.map((o) => o.image)).size).toBe(2);
+    expect(lesson.steps.length).toBe(
+      new Set(lesson.steps.map((t) => t.image)).size,
+    );
+    expect(lesson.status).toBe(
+      catalog.find((c) => c.id === lesson.key)?.risk === "review"
+        ? "draft"
+        : "published",
+    );
     for (const card of [...lesson.steps, ...lesson.quiz.options]) {
+      if (seen.has(card.image)) continue;
+      seen.add(card.image);
       expect(card.image.startsWith("/lessons/" + lesson.slug + "/")).toBe(true);
       const bytes = readFileSync(
         (lesson.status === "published" ? "public" : "src/review") + card.image,

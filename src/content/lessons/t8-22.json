@@ -1,0 +1,69 @@
+{
+  "key": "t8-22",
+  "slug": "t8-22",
+  "status": "draft",
+  "keywords": ["Rã đông an toàn", "Hướng dẫn bảo quản theo thực phẩm"],
+  "needs": ["Hướng dẫn bảo quản theo thực phẩm"],
+  "without": ["Internet"],
+  "alternative": "Chia nhỏ trước khi cấp đông để rã đông trong tủ nhanh hơn.",
+  "limit": "Không rã đông thịt trên bàn bếp hoặc trong nước nóng.",
+  "why": "Nước rỉ có thể làm nhiễm bẩn thức ăn khác.",
+  "source": "https://ask.fsis.usda.gov/article/How-do-you-thaw-food-safely",
+  "publisher": "ask.fsis.usda.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cách rã đông an toàn",
+      "body": "Chọn ngăn mát tủ lạnh hoặc phương pháp an toàn trên hướng dẫn chính thức.",
+      "alt": "Chọn cách rã đông an toàn",
+      "image": "/lessons/t8-22/1.webp",
+      "warning": "Không rã đông thịt trên bàn bếp hoặc trong nước nóng."
+    },
+    {
+      "id": "step-2",
+      "title": "Để thực phẩm kín",
+      "body": "Giữ thực phẩm trong bao kín chống rò nước.",
+      "alt": "Để thực phẩm kín",
+      "image": "/lessons/t8-22/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Rã đông trong ngăn mát",
+      "body": "Đặt trên khay trong ngăn mát, tách khỏi đồ ăn sẵn.",
+      "alt": "Rã đông trong ngăn mát",
+      "image": "/lessons/t8-22/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hứng nước rỉ",
+      "body": "Lau khay và rửa tay sau khi cầm thực phẩm sống.",
+      "alt": "Hứng nước rỉ",
+      "image": "/lessons/t8-22/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nấu sớm theo hướng dẫn",
+      "body": "Nấu ngay sau rã đông theo hướng dẫn; không để trên bàn lâu.",
+      "alt": "Nấu sớm theo hướng dẫn",
+      "image": "/lessons/t8-22/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Rã đông thịt trong ngăn mát, đặt thế nào?",
+    "answer": "b",
+    "reason": "Nước rỉ có thể làm nhiễm bẩn thức ăn khác.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Để hở ngay trên rau",
+        "image": "/lessons/t8-22/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Trong hộp kín có khay hứng ở dưới",
+        "image": "/lessons/t8-22/4.webp"
+      }
+    ]
+  }
+}

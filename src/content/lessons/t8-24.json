@@ -1,0 +1,68 @@
+{
+  "key": "t8-24",
+  "slug": "t8-24",
+  "status": "published",
+  "keywords": ["Bố trí nơi cất hành khô", "Chỗ thoáng, giỏ khô"],
+  "needs": ["Chỗ thoáng, giỏ khô"],
+  "without": ["Internet"],
+  "alternative": "Dùng rổ thưa sạch đặt trên kệ thay cho giỏ.",
+  "limit": "Chỉ dùng cách này cho hành nguyên củ đã hong khô, không áp dụng cho hành cắt.",
+  "why": "Ẩm đọng khiến hành dễ hỏng.",
+  "source": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn góc thoáng",
+      "body": "Chọn chỗ khô, thoáng, tránh nắng gắt và sát bếp nóng.",
+      "alt": "Chọn góc thoáng",
+      "image": "/lessons/t8-24/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lau khô giỏ",
+      "body": "Rửa giỏ nếu bẩn rồi hong khô hoàn toàn.",
+      "alt": "Lau khô giỏ",
+      "image": "/lessons/t8-24/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tách củ dập",
+      "body": "Để riêng củ dập hoặc ẩm để dùng trước nếu còn an toàn.",
+      "alt": "Tách củ dập",
+      "image": "/lessons/t8-24/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xếp lớp nhẹ",
+      "body": "Xếp hành khô nhẹ tay, không nén chặt khiến bí hơi.",
+      "alt": "Xếp lớp nhẹ",
+      "image": "/lessons/t8-24/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra thường xuyên",
+      "body": "Kiểm tra định kỳ và bỏ củ hỏng để tránh lan sang phần khác.",
+      "alt": "Kiểm tra thường xuyên",
+      "image": "/lessons/t8-24/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Hành khô nên đặt ở đâu?",
+    "answer": "b",
+    "reason": "Ẩm đọng khiến hành dễ hỏng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Túi kín khi còn ẩm",
+        "image": "/lessons/t8-24/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nơi khô có gió lưu thông",
+        "image": "/lessons/t8-24/1.webp"
+      }
+    ]
+  }
+}

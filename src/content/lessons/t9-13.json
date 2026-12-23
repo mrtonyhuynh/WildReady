@@ -1,0 +1,68 @@
+{
+  "key": "t9-13",
+  "slug": "t9-13",
+  "status": "published",
+  "keywords": ["Kiểm tra góc vuông", "Thước vuông"],
+  "needs": ["Thước vuông"],
+  "without": ["Internet"],
+  "alternative": "Vẽ hai đường sau khi lật thước trên cùng cạnh để phát hiện sai lệch.",
+  "limit": "Không dùng cạnh sứt làm chuẩn.",
+  "why": "Chân thước bị hở làm sai hướng lưỡi thước.",
+  "source": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf",
+  "publisher": "OSHA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm tra thước vuông",
+      "body": "Lau bụi khỏi thước và mặt gỗ.",
+      "alt": "Kiểm tra thước vuông",
+      "image": "/lessons/t9-13/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ép cạnh chuẩn",
+      "body": "Áp cạnh dày của thước sát cạnh chuẩn của gỗ.",
+      "alt": "Ép cạnh chuẩn",
+      "image": "/lessons/t9-13/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt lưỡi thước",
+      "body": "Giữ lưỡi thước phẳng trên mặt gỗ, không để kênh.",
+      "alt": "Đặt lưỡi thước",
+      "image": "/lessons/t9-13/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Vạch đường ngang",
+      "body": "Vạch đường theo cạnh lưỡi thước bằng bút chì.",
+      "alt": "Vạch đường ngang",
+      "image": "/lessons/t9-13/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đối chiếu lại",
+      "body": "Xoay thước kiểm tra từ đầu còn lại; nếu lệch, đo lại trước khi cắt.",
+      "alt": "Đối chiếu lại",
+      "image": "/lessons/t9-13/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi thử góc vuông, chân thước cần đặt ở đâu?",
+    "answer": "b",
+    "reason": "Chân thước bị hở làm sai hướng lưỡi thước.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tựa trên góc sứt",
+        "image": "/lessons/t9-13/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Áp sát cạnh chuẩn thẳng",
+        "image": "/lessons/t9-13/2.webp"
+      }
+    ]
+  }
+}

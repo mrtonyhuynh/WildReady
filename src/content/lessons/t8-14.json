@@ -1,0 +1,68 @@
+{
+  "key": "t8-14",
+  "slug": "t8-14",
+  "status": "published",
+  "keywords": ["Ghi chi phí đạm mỗi bữa", "Giá thực phẩm và số phần ăn"],
+  "needs": ["Giá thực phẩm và số phần ăn"],
+  "without": ["Internet"],
+  "alternative": "Chia tổng tiền món cho số suất tương đương khi không có cân.",
+  "limit": "Giá mỗi suất ăn khác với giá cho một gam protein.",
+  "why": "Chia tổng chi cho số phần, không dùng giá cả món cho một người.",
+  "source": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ghi giá món",
+      "body": "Ghi giá gói thực phẩm giàu đạm vừa mua.",
+      "alt": "Ghi giá món",
+      "image": "/lessons/t8-14/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đếm phần ăn",
+      "body": "Ghi số phần ăn thực tế theo nhãn hoặc cách gia đình chia.",
+      "alt": "Đếm phần ăn",
+      "image": "/lessons/t8-14/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chia giá cho số phần",
+      "body": "Món đậu giá 20.000 đồng chia 4 phần bằng nhau thì mỗi phần 5.000 đồng.",
+      "alt": "Chia giá cho số phần",
+      "image": "/lessons/t8-14/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So cùng đơn vị",
+      "body": "So các lựa chọn theo cùng khối lượng hoặc số phần.",
+      "alt": "So cùng đơn vị",
+      "image": "/lessons/t8-14/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cân nhắc khẩu phần",
+      "body": "Chọn theo ngân sách, khẩu vị và nhu cầu; không so giá nếu cỡ phần khác nhau.",
+      "alt": "Cân nhắc khẩu phần",
+      "image": "/lessons/t8-14/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Món trứng 36.000 đồng chia 4 phần bằng nhau, mỗi phần bao nhiêu?",
+    "answer": "a",
+    "reason": "Chia tổng chi cho số phần, không dùng giá cả món cho một người.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "9.000 đồng",
+        "image": "/lessons/t8-14/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "36.000 đồng",
+        "image": "/lessons/t8-14/1.webp"
+      }
+    ]
+  }
+}

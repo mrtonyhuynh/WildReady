@@ -1,0 +1,68 @@
+{
+  "key": "t6-15",
+  "slug": "t6-15",
+  "status": "published",
+  "keywords": ["Đo", "khoảng", "cách"],
+  "needs": ["Dây và thước"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng que đo có chiều dài bằng khoảng cách cần trồng.",
+  "limit": "Khoảng cách giữa hàng có thể khác khoảng cách cây trong cùng hàng.",
+  "why": "Vạch chia đều giúp giữ đúng mật độ ghi trên gói.",
+  "source": "https://extension.usu.edu/vegetableguide/leafy-greens/planting-spacing",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đọc gói giống",
+      "body": "Tìm khoảng cách hàng và cây theo giống.",
+      "alt": "Đọc gói giống",
+      "image": "/lessons/t6-15/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đo luống",
+      "body": "Dùng thước xác định chiều dài hàng trồng.",
+      "alt": "Đo luống",
+      "image": "/lessons/t6-15/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đánh dấu dây",
+      "body": "Đánh nút hoặc vạch trên dây theo khoảng cách cần lặp.",
+      "alt": "Đánh dấu dây",
+      "image": "/lessons/t6-15/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Căng dây",
+      "body": "Căng dây thẳng trên luống, không kéo làm xước cây.",
+      "alt": "Căng dây",
+      "image": "/lessons/t6-15/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Gieo theo dấu",
+      "body": "Đặt hạt tại dấu và ghi giống phù hợp.",
+      "alt": "Gieo theo dấu",
+      "image": "/lessons/t6-15/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cần xem gì trước khi đặt dấu trên dây?",
+    "answer": "a",
+    "reason": "Vạch chia đều giúp giữ đúng mật độ ghi trên gói.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Khoảng cách khuyến nghị của giống",
+        "image": "/lessons/t6-15/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Bề rộng lối đi",
+        "image": "/lessons/t6-15/4.webp"
+      }
+    ]
+  }
+}

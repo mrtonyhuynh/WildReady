@@ -1,0 +1,68 @@
+{
+  "keywords": ["Lập sơ đồ lối thoát", "Sơ đồ nhà và các cửa ra"],
+  "steps": [
+    {
+      "image": "/lessons/t3-12/1.webp",
+      "body": "Vẽ phòng, cửa chính và cửa sổ có thể mở.",
+      "alt": "Vẽ mặt bằng",
+      "id": "step-1",
+      "title": "Vẽ mặt bằng"
+    },
+    {
+      "image": "/lessons/t3-12/2.webp",
+      "body": "Vẽ đường từ mỗi phòng tới cửa ra gần nhất.",
+      "alt": "Đánh dấu lối ra",
+      "id": "step-2",
+      "title": "Đánh dấu lối ra"
+    },
+    {
+      "image": "/lessons/t3-12/3.webp",
+      "body": "Chọn lối thay thế không bị đồ đạc chặn.",
+      "alt": "Thêm lối dự phòng",
+      "id": "step-3",
+      "title": "Thêm lối dự phòng"
+    },
+    {
+      "image": "/lessons/t3-12/4.webp",
+      "body": "Đánh dấu nơi gặp nhau an toàn bên ngoài.",
+      "alt": "Chọn điểm tập hợp",
+      "id": "step-4",
+      "title": "Chọn điểm tập hợp"
+    },
+    {
+      "image": "/lessons/t3-12/5.webp",
+      "body": "Cùng gia đình đi lối đã định và cập nhật nếu đổi nhà.",
+      "alt": "Tập đi thử",
+      "id": "step-5",
+      "title": "Tập đi thử"
+    }
+  ],
+  "status": "published",
+  "key": "t3-12",
+  "alternative": "Vẽ bằng tay và tập đi từ từng phòng.",
+  "source": "https://www.ready.gov/plan",
+  "slug": "t3-12",
+  "why": "Lối dự phòng cần được cả nhà nhận biết trước sự cố.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Nếu lối chính có khói, gia đình cần chuẩn bị gì trước?",
+    "answer": "a",
+    "reason": "Lối dự phòng cần được cả nhà nhận biết trước sự cố.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Lối thay thế an toàn",
+        "image": "/lessons/t3-12/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ nhớ một cửa",
+        "image": "/lessons/t3-12/1.webp"
+      }
+    ]
+  },
+  "needs": ["Sơ đồ nhà và các cửa ra"],
+  "limit": "Không tập với lửa thật. Giữ thông thoáng lối ra.",
+  "publisher": "Ready.gov",
+  "reviewed": "2026-12-23"
+}

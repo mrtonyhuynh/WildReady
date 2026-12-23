@@ -1,0 +1,68 @@
+{
+  "keywords": ["Chèn khe cửa tránh gió lùa", "Khe cửa và vật chèn phù hợp"],
+  "steps": [
+    {
+      "image": "/lessons/t3-6/1.webp",
+      "body": "Dùng tay cảm nhận khe quanh cửa khi đóng.",
+      "alt": "Tìm luồng gió",
+      "id": "step-1",
+      "title": "Tìm luồng gió"
+    },
+    {
+      "image": "/lessons/t3-6/2.webp",
+      "body": "Làm sạch và khô khung cửa trước khi dán.",
+      "alt": "Lau bề mặt",
+      "id": "step-2",
+      "title": "Lau bề mặt"
+    },
+    {
+      "image": "/lessons/t3-6/3.webp",
+      "body": "Chọn gioăng vừa khe, chịu thời tiết và tháo được.",
+      "alt": "Chọn vật chèn",
+      "id": "step-3",
+      "title": "Chọn vật chèn"
+    },
+    {
+      "image": "/lessons/t3-6/4.webp",
+      "body": "Lắp theo hướng dẫn, không che khóa hay lỗ thoát.",
+      "alt": "Gắn một đoạn",
+      "id": "step-4",
+      "title": "Gắn một đoạn"
+    },
+    {
+      "image": "/lessons/t3-6/5.webp",
+      "body": "Đóng cửa kiểm tra kín vừa đủ và lối thoát luôn mở được.",
+      "alt": "Thử đóng mở",
+      "id": "step-5",
+      "title": "Thử đóng mở"
+    }
+  ],
+  "status": "published",
+  "key": "t3-6",
+  "alternative": "Dùng dải chắn tháo được ở cửa phù hợp rồi thử mở lại.",
+  "source": "https://energysavingtrust.org.uk/advice/draught-proofing/",
+  "slug": "t3-6",
+  "why": "Miếng chèn dày có thể gây kẹt lối thoát.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Sau khi chèn khe, cần thử gì?",
+    "answer": "a",
+    "reason": "Miếng chèn dày có thể gây kẹt lối thoát.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Mở và đóng cửa bình thường",
+        "image": "/lessons/t3-6/5.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ nhìn mặt dán",
+        "image": "/lessons/t3-6/4.webp"
+      }
+    ]
+  },
+  "needs": ["Khe cửa và vật chèn phù hợp"],
+  "limit": "Không chặn khe thông gió bắt buộc hoặc lối thoát.",
+  "publisher": "energysavingtrust.org.uk",
+  "reviewed": "2026-12-23"
+}

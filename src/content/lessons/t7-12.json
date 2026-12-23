@@ -1,0 +1,68 @@
+{
+  "key": "t7-12",
+  "slug": "t7-12",
+  "status": "published",
+  "keywords": ["Ghi lịch thú y", "Lịch được thú y địa phương tư vấn"],
+  "needs": ["Lịch được thú y địa phương tư vấn"],
+  "without": [],
+  "alternative": "Chụp giấy hẹn để giữ bản sao.",
+  "limit": "Không tự chọn thuốc hoặc thay lịch đã được thú y xác nhận.",
+  "why": "Lịch phụ thuộc loài, tuổi và tình hình tại địa phương.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/poultry-biosecurity-basics",
+  "publisher": "UMN Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy sổ tiêm",
+      "body": "Tìm sổ đàn và các ghi chú chăm sóc hiện có.",
+      "alt": "Lấy sổ tiêm",
+      "image": "/lessons/t7-12/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gom giấy hẹn",
+      "body": "Gom ngày, loại vật nuôi và câu hỏi cần trao đổi.",
+      "alt": "Gom giấy hẹn",
+      "image": "/lessons/t7-12/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gọi cơ sở thú y",
+      "body": "Hỏi thú y địa phương về lịch phù hợp đàn và khu vực.",
+      "alt": "Gọi cơ sở thú y",
+      "image": "/lessons/t7-12/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi lịch đã xác nhận",
+      "body": "Chỉ ghi lịch sau khi chuyên môn xác nhận; không tự chọn thuốc hay lịch tiêm.",
+      "alt": "Ghi lịch đã xác nhận",
+      "image": "/lessons/t7-12/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đặt nhắc lịch",
+      "body": "Đặt lịch nhắc và cất sổ ở nơi người chăm cùng tìm được.",
+      "alt": "Đặt nhắc lịch",
+      "image": "/lessons/t7-12/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Ai xác nhận lịch chăm sóc thú y của đàn?",
+    "answer": "b",
+    "reason": "Lịch phụ thuộc loài, tuổi và tình hình tại địa phương.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tự chép lịch đàn khác",
+        "image": "/lessons/t7-12/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Cơ sở thú y phụ trách",
+        "image": "/lessons/t7-12/3.webp"
+      }
+    ]
+  }
+}

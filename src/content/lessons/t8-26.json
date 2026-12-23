@@ -1,0 +1,71 @@
+{
+  "key": "t8-26",
+  "slug": "t8-26",
+  "status": "published",
+  "keywords": [
+    "Lập lịch sử dụng rau sau thu hoạch",
+    "Lịch thu hoạch và thực đơn"
+  ],
+  "needs": ["Lịch thu hoạch và thực đơn"],
+  "without": ["Internet"],
+  "alternative": "Khi thiếu chỗ lạnh, chỉ thu lượng có thể dùng kịp.",
+  "limit": "Không dùng rau có dấu hiệu hư hỏng. Tuân thủ bảo quản từng loại.",
+  "why": "Cần tính cả độ tươi và tốc độ xuống chất lượng.",
+  "source": "https://www.cdc.gov/foodsafety/pdfs/fruit-veggie-safety-H.pdf",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ghi ngày thu hoạch",
+      "body": "Ghi ngày và loại rau vừa thu hoạch.",
+      "alt": "Ghi ngày thu hoạch",
+      "image": "/lessons/t8-26/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xếp rau cần dùng trước",
+      "body": "Đặt rau cũ hơn ra trước để dùng trước.",
+      "alt": "Xếp rau cần dùng trước",
+      "image": "/lessons/t8-26/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lên món theo độ tươi",
+      "body": "Lên bữa gần nhất với rau dễ héo, không để quên trong giỏ.",
+      "alt": "Lên món theo độ tươi",
+      "image": "/lessons/t8-26/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rửa trước khi chế biến",
+      "body": "Rửa rau dưới nước sạch ngay trước khi cắt hoặc nấu.",
+      "alt": "Rửa trước khi chế biến",
+      "image": "/lessons/t8-26/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cất lạnh phần cần lạnh",
+      "body": "Làm lạnh rau đã cắt hoặc món chín theo hướng dẫn an toàn thực phẩm.",
+      "alt": "Cất lạnh phần cần lạnh",
+      "image": "/lessons/t8-26/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Rau nào nên lên món trước?",
+    "answer": "b",
+    "reason": "Cần tính cả độ tươi và tốc độ xuống chất lượng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ chọn theo ngày ghi sổ",
+        "image": "/lessons/t8-26/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Rau lá còn tốt nhưng nhanh héo",
+        "image": "/lessons/t8-26/2.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "key": "t8-21",
+  "slug": "t8-21",
+  "status": "draft",
+  "keywords": [
+    "Xử lý thực phẩm khi mất điện",
+    "Nhiệt kế và thời điểm mất điện"
+  ],
+  "needs": ["Nhiệt kế và thời điểm mất điện"],
+  "without": ["Internet"],
+  "alternative": "Khi không xác minh được thời gian và nhiệt độ an toàn, bỏ thực phẩm dễ hỏng đáng ngờ.",
+  "limit": "Không nếm để kiểm tra. Không dựa riêng vào mùi hoặc màu.",
+  "why": "Mỗi lần mở cửa làm thoát khí lạnh.",
+  "source": "https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage",
+  "publisher": "foodsafety.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ghi lúc mất điện",
+      "body": "Ghi giờ mất điện và thời gian dự kiến có lại.",
+      "alt": "Ghi lúc mất điện",
+      "image": "/lessons/t8-21/1.webp",
+      "warning": "Không nếm để kiểm tra. Không dựa riêng vào mùi hoặc màu."
+    },
+    {
+      "id": "step-2",
+      "title": "Giữ cửa tủ đóng",
+      "body": "Hạn chế mở cửa tủ lạnh để giữ lạnh lâu hơn.",
+      "alt": "Giữ cửa tủ đóng",
+      "image": "/lessons/t8-21/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Theo dõi nhiệt độ",
+      "body": "Đọc nhiệt kế thiết bị nếu có; không thử bằng cách nếm.",
+      "alt": "Theo dõi nhiệt độ",
+      "image": "/lessons/t8-21/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kiểm tra từng món",
+      "body": "Tủ lạnh đóng kín thường giữ lạnh khoảng 4 giờ. Kiểm tra theo hướng dẫn riêng cho từng nhóm thực phẩm.",
+      "alt": "Kiểm tra từng món",
+      "image": "/lessons/t8-21/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Bỏ món rủi ro theo hướng dẫn",
+      "body": "Nếu mất điện hơn 4 giờ và không có nguồn lạnh khác, bỏ thịt, cá, sữa và đồ thừa dễ hỏng trong ngăn mát.",
+      "alt": "Bỏ món rủi ro theo hướng dẫn",
+      "image": "/lessons/t8-21/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi vừa mất điện, hành động nào giúp giữ lạnh?",
+    "answer": "a",
+    "reason": "Mỗi lần mở cửa làm thoát khí lạnh.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Hạn chế mở tủ",
+        "image": "/lessons/t8-21/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Liên tục mở xem từng món",
+        "image": "/lessons/t8-21/4.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "keywords": ["Lập danh bạ cấp cứu", "Số liên lạc đã xác minh tại địa phương"],
+  "steps": [
+    {
+      "image": "/lessons/t4-5/1.webp",
+      "body": "Liệt kê cơ sở y tế, cứu hộ và người thân.",
+      "alt": "Xác định người cần gọi",
+      "id": "step-1",
+      "title": "Xác định người cần gọi",
+      "warning": "Không gọi số cấp cứu để thử đường dây."
+    },
+    {
+      "image": "/lessons/t4-5/2.webp",
+      "body": "Lấy số từ cơ quan/cơ sở chính thức tại địa phương.",
+      "alt": "Xác minh số",
+      "id": "step-2",
+      "title": "Xác minh số"
+    },
+    {
+      "image": "/lessons/t4-5/3.webp",
+      "body": "Ghi địa chỉ nhà, mốc đường và người liên hệ.",
+      "alt": "Ghi thông tin cần nói",
+      "id": "step-3",
+      "title": "Ghi thông tin cần nói"
+    },
+    {
+      "image": "/lessons/t4-5/4.webp",
+      "body": "Dán danh bạ dễ thấy và lưu trong điện thoại.",
+      "alt": "Lưu nhiều nơi",
+      "id": "step-4",
+      "title": "Lưu nhiều nơi"
+    },
+    {
+      "image": "/lessons/t4-5/5.webp",
+      "body": "Gọi số không khẩn cấp để xác nhận; rà lại định kỳ.",
+      "alt": "Thử cập nhật",
+      "id": "step-5",
+      "title": "Thử cập nhật"
+    }
+  ],
+  "status": "draft",
+  "key": "t4-5",
+  "alternative": "Để một bản giấy gần cửa và lưu trên điện thoại.",
+  "source": "https://www.ready.gov/plan",
+  "slug": "t4-5",
+  "why": "Đường dây khẩn cấp cần dành cho sự cố thật.",
+  "without": [],
+  "quiz": {
+    "question": "Làm sao xác nhận số cấp cứu còn đúng?",
+    "answer": "a",
+    "reason": "Đường dây khẩn cấp cần dành cho sự cố thật.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đối chiếu nguồn chính thức",
+        "image": "/lessons/t4-5/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Gọi thử số khẩn cấp",
+        "image": "/lessons/t4-5/5.webp"
+      }
+    ]
+  },
+  "needs": ["Số liên lạc đã xác minh tại địa phương"],
+  "limit": "Không gọi số cấp cứu để thử đường dây.",
+  "publisher": "Ready.gov",
+  "reviewed": "2026-12-23"
+}

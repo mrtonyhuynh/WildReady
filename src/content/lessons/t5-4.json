@@ -1,0 +1,68 @@
+{
+  "key": "t5-4",
+  "slug": "t5-4",
+  "status": "published",
+  "keywords": ["Đọc", "nhãn", "dung"],
+  "needs": ["Nhãn thông số pin"],
+  "without": [],
+  "alternative": "Tra đúng mã pin trong tài liệu hãng nếu nhãn mờ.",
+  "limit": "Không mở vỏ pin để đọc thông số. Không so mAh nếu điện áp danh định khác nhau.",
+  "why": "Wh biểu thị năng lượng. Muốn so mAh phải biết cả điện áp tương ứng.",
+  "source": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+  "publisher": "faa.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm nhãn",
+      "body": "Xoay pin dự phòng để tìm nhãn thông số của nhà sản xuất.",
+      "alt": "Tìm nhãn",
+      "image": "/lessons/t5-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đọc Wh",
+      "body": "Tìm năng lượng ghi bằng Wh; nếu chỉ có mAh, ghi đúng đơn vị.",
+      "alt": "Đọc Wh",
+      "image": "/lessons/t5-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi ngõ ra",
+      "body": "Đọc điện áp và dòng ở cổng dùng để so thiết bị.",
+      "alt": "Ghi ngõ ra",
+      "image": "/lessons/t5-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ước lượng",
+      "body": "So thông số nhãn với nhu cầu thiết bị; tính hao hụt thực tế.",
+      "alt": "Ước lượng",
+      "image": "/lessons/t5-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dùng đúng hướng dẫn",
+      "body": "Dùng cáp phù hợp và làm theo giới hạn trên nhãn.",
+      "alt": "Dùng đúng hướng dẫn",
+      "image": "/lessons/t5-4/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Thông tin nào giúp so năng lượng dự trữ?",
+    "answer": "a",
+    "reason": "Wh biểu thị năng lượng. Muốn so mAh phải biết cả điện áp tương ứng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nhãn pin có dòng Wh rõ ràng",
+        "image": "/lessons/t5-4/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ nhìn kích thước vỏ pin",
+        "image": "/lessons/t5-4/4.webp"
+      }
+    ]
+  }
+}

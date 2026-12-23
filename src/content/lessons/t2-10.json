@@ -1,0 +1,72 @@
+{
+  "keywords": [
+    "Lập lịch bảo dưỡng bếp gas",
+    "Sổ bảo dưỡng và thông tin thợ gas"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t2-10/1.webp",
+      "body": "Tìm chu kỳ bảo dưỡng trong sổ bếp gas.",
+      "alt": "Xem lịch hãng",
+      "id": "step-1",
+      "title": "Xem lịch hãng",
+      "warning": "Nghi rò gas phải rời khu vực, không bật tắt điện và gọi trợ giúp từ bên ngoài."
+    },
+    {
+      "image": "/lessons/t2-10/2.webp",
+      "body": "Ghi ngày thay ống, vệ sinh và lần thợ kiểm tra.",
+      "alt": "Ghi lần gần nhất",
+      "id": "step-2",
+      "title": "Ghi lần gần nhất"
+    },
+    {
+      "image": "/lessons/t2-10/3.webp",
+      "body": "Chọn thợ gas đủ chuyên môn tại địa phương.",
+      "alt": "Đặt lịch trước",
+      "id": "step-3",
+      "title": "Đặt lịch trước"
+    },
+    {
+      "image": "/lessons/t2-10/4.webp",
+      "body": "Không chỉnh van, đầu đốt hoặc dây dẫn nếu không được đào tạo.",
+      "alt": "Không tự tháo",
+      "id": "step-4",
+      "title": "Không tự tháo"
+    },
+    {
+      "image": "/lessons/t2-10/5.webp",
+      "body": "Ghi hạng mục, ngày và khuyến nghị lần sau.",
+      "alt": "Lưu biên nhận",
+      "id": "step-5",
+      "title": "Lưu biên nhận"
+    }
+  ],
+  "status": "draft",
+  "key": "t2-10",
+  "alternative": "Nhờ nhà cung cấp xác nhận lịch nếu mất sổ hướng dẫn.",
+  "source": "https://www.nfpa.org/education-and-research/home-fire-safety/cooking",
+  "slug": "t2-10",
+  "why": "Lịch và cách bảo dưỡng phụ thuộc thiết kế bếp.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Bếp gas đến kỳ bảo dưỡng, ai nên kiểm tra?",
+    "answer": "a",
+    "reason": "Lịch và cách bảo dưỡng phụ thuộc thiết kế bếp.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Người có chuyên môn đúng loại bếp",
+        "image": "/lessons/t2-10/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Người nhà tự tháo van",
+        "image": "/lessons/t2-10/4.webp"
+      }
+    ]
+  },
+  "needs": ["Sổ bảo dưỡng và thông tin thợ gas"],
+  "limit": "Nghi rò gas phải rời khu vực, không bật tắt điện và gọi trợ giúp từ bên ngoài.",
+  "publisher": "NFPA",
+  "reviewed": "2026-12-23"
+}

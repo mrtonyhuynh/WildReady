@@ -1,0 +1,73 @@
+{
+  "keywords": [
+    "Lên thứ tự nấu để giảm số lần nhóm bếp",
+    "Thực đơn một ngày",
+    "thời gian nấu"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t2-12/1.webp",
+      "body": "Ghi món, thời gian ngâm và thời gian nấu.",
+      "alt": "Liệt kê món",
+      "id": "step-1",
+      "title": "Liệt kê món",
+      "warning": "Không để bếp cháy mà không có người trông. Tách thực phẩm sống và chín."
+    },
+    {
+      "image": "/lessons/t2-12/2.webp",
+      "body": "Rửa/cắt nguyên liệu trước khi nhóm bếp.",
+      "alt": "Xếp việc sơ chế",
+      "id": "step-2",
+      "title": "Xếp việc sơ chế"
+    },
+    {
+      "image": "/lessons/t2-12/3.webp",
+      "body": "Nấu liền các món cần bếp để giảm lần bật tắt.",
+      "alt": "Gom món cần nhiệt",
+      "id": "step-3",
+      "title": "Gom món cần nhiệt"
+    },
+    {
+      "image": "/lessons/t2-12/4.webp",
+      "body": "Dùng nắp vừa để giữ nhiệt khi công thức cho phép.",
+      "alt": "Đậy nắp phù hợp",
+      "id": "step-4",
+      "title": "Đậy nắp phù hợp"
+    },
+    {
+      "image": "/lessons/t2-12/5.webp",
+      "body": "Tắt bếp khi không nấu; không để lửa chờ.",
+      "alt": "Tắt sau mỗi lượt",
+      "id": "step-5",
+      "title": "Tắt sau mỗi lượt"
+    }
+  ],
+  "status": "draft",
+  "key": "t2-12",
+  "alternative": "Ưu tiên món ít công đoạn khi thiếu nhiên liệu.",
+  "source": "https://energysavingtrust.org.uk/top-five-tips-save-energy-kitchen/",
+  "slug": "t2-12",
+  "why": "Sơ chế sẵn giúp chuyển món ngay mà vẫn có người trông bếp.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Cách nào giảm thời gian bếp chờ?",
+    "answer": "a",
+    "reason": "Sơ chế sẵn giúp chuyển món ngay mà vẫn có người trông bếp.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chuẩn bị nguyên liệu trước",
+        "image": "/lessons/t2-12/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Để bếp cháy trong lúc đi tìm đồ",
+        "image": "/lessons/t2-12/4.webp"
+      }
+    ]
+  },
+  "needs": ["Thực đơn một ngày", "thời gian nấu"],
+  "limit": "Không để bếp cháy mà không có người trông. Tách thực phẩm sống và chín.",
+  "publisher": "energysavingtrust.org.uk",
+  "reviewed": "2026-12-23"
+}

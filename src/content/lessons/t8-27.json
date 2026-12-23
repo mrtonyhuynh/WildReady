@@ -1,0 +1,68 @@
+{
+  "key": "t8-27",
+  "slug": "t8-27",
+  "status": "published",
+  "keywords": ["Làm giá phơi dụng cụ ăn uống", "Khay thoát nước và giá"],
+  "needs": ["Khay thoát nước và giá"],
+  "without": ["Internet"],
+  "alternative": "Dùng rổ sạch có chân đặt trên khay hứng.",
+  "limit": "Giá phải vững, không đặt dao sắc lẫn bát hoặc để nước bắn từ bồn rửa.",
+  "why": "Nước đọng làm dụng cụ lâu khô.",
+  "source": "https://www.cdc.gov/food-safety/prevention/index.html",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rửa khay và giá",
+      "body": "Rửa giá và khay bằng xà phòng, tráng sạch.",
+      "alt": "Rửa khay và giá",
+      "image": "/lessons/t8-27/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt khay hứng",
+      "body": "Đặt khay dưới giá để hứng nước nhỏ.",
+      "alt": "Đặt khay hứng",
+      "image": "/lessons/t8-27/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chừa khe thoát nước",
+      "body": "Kiểm tra nước thoát được, không đọng quanh mép.",
+      "alt": "Chừa khe thoát nước",
+      "image": "/lessons/t8-27/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt đồ úp xuống",
+      "body": "Úp bát đĩa trên giá, chừa khoảng cách cho khí lưu thông.",
+      "alt": "Đặt đồ úp xuống",
+      "image": "/lessons/t8-27/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Hong khô rồi cất",
+      "body": "Chờ khô hẳn trước khi xếp vào tủ kín.",
+      "alt": "Hong khô rồi cất",
+      "image": "/lessons/t8-27/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Giá phơi bát cần đặc điểm nào?",
+    "answer": "a",
+    "reason": "Nước đọng làm dụng cụ lâu khô.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Thoáng và thoát nước",
+        "image": "/lessons/t8-27/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Khay luôn ngập đáy bát",
+        "image": "/lessons/t8-27/2.webp"
+      }
+    ]
+  }
+}

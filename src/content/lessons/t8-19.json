@@ -1,0 +1,68 @@
+{
+  "key": "t8-19",
+  "slug": "t8-19",
+  "status": "published",
+  "keywords": ["Chắn côn trùng cho mâm cơm", "Lồng bàn hoặc lưới sạch"],
+  "needs": ["Lồng bàn hoặc lưới sạch"],
+  "without": ["Internet"],
+  "alternative": "Dùng nắp sạch vừa khít hoặc hộp thực phẩm có nắp.",
+  "limit": "Lồng bàn chỉ chắn côn trùng, không thay cho làm lạnh.",
+  "why": "Côn trùng có thể chui qua khe ở mép.",
+  "source": "https://www.cdc.gov/food-safety/prevention/index.html",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rửa tay",
+      "body": "Rửa tay trước khi chuẩn bị bữa ăn.",
+      "alt": "Rửa tay",
+      "image": "/lessons/t8-19/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm sạch lồng bàn",
+      "body": "Rửa lồng bàn bằng nước sạch và chất rửa phù hợp.",
+      "alt": "Làm sạch lồng bàn",
+      "image": "/lessons/t8-19/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Để khô trước dùng",
+      "body": "Để lồng bàn khô hoàn toàn, kiểm tra không dính bụi bẩn.",
+      "alt": "Để khô trước dùng",
+      "image": "/lessons/t8-19/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Che kín mâm",
+      "body": "Che kín thức ăn bằng lồng bàn sạch trong lúc chờ ăn.",
+      "alt": "Che kín mâm",
+      "image": "/lessons/t8-19/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cất lồng bàn sạch",
+      "body": "Sau bữa, rửa nếu bẩn rồi cất nơi khô ráo.",
+      "alt": "Cất lồng bàn sạch",
+      "image": "/lessons/t8-19/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chọn lồng bàn thế nào?",
+    "answer": "b",
+    "reason": "Côn trùng có thể chui qua khe ở mép.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ cần sạch dù nhỏ hơn mâm",
+        "image": "/lessons/t8-19/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Phủ hết mâm, mép không hở",
+        "image": "/lessons/t8-19/4.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "t9-24",
+  "key": "t9-24",
+  "status": "published",
+  "keywords": ["Cành khô", "Dây", "Găng tay"],
+  "needs": ["Cành khô", "Dây", "Găng tay"],
+  "without": ["điện", "Internet"],
+  "alternative": "Dùng dây vải bền thay dây mua mới.",
+  "limit": "Chỉ quét sân, tránh quét bụi độc hoặc vật sắc.",
+  "why": "Hai đai giúp bó cành ít xoay rời nhau.",
+  "source": "https://www.hgtv.com/lifestyle/holidays/how-to-make-a-witchs-broom",
+  "publisher": "hgtv.com",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Cành rụng",
+      "body": "Nhặt cành rụng mảnh, còn dẻo, từ cây quen thuộc.",
+      "alt": "Cành rụng",
+      "image": "/lessons/t9-24/1.webp",
+      "warning": "Chỉ quét sân, tránh quét bụi độc hoặc vật sắc."
+    },
+    {
+      "id": "step-2",
+      "title": "Loại cành sắc",
+      "body": "Đeo găng, loại cành gai, mốc, giòn hoặc có nhựa lạ.",
+      "alt": "Loại cành sắc",
+      "image": "/lessons/t9-24/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bó cành",
+      "body": "Xếp gốc cùng phía, phần ngọn xòe thành mặt quét.",
+      "alt": "Bó cành",
+      "image": "/lessons/t9-24/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hai đai",
+      "body": "Quấn chặt hai đai dây cách nhau một bàn tay ở đầu cầm.",
+      "alt": "Hai đai",
+      "image": "/lessons/t9-24/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Quét thử",
+      "body": "Lắc nhẹ để loại cành lỏng, thử quét lá trên sân khô.",
+      "alt": "Quét thử",
+      "image": "/lessons/t9-24/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Bó thế nào để chổi ít tuột?",
+    "answer": "a",
+    "reason": "Hai đai giúp bó cành ít xoay rời nhau.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t9-24/4.webp",
+        "alt": "Hai đai chắc ở đầu cầm"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t9-24/3.webp",
+        "alt": "Chỉ xếp cành cạnh nhau"
+      }
+    ]
+  }
+}

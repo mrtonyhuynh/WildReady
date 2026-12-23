@@ -1,0 +1,68 @@
+{
+  "key": "t7-6",
+  "slug": "t7-6",
+  "status": "published",
+  "keywords": ["Chọn chỗ làm ổ đẻ", "Ổ đẻ và sơ đồ chuồng"],
+  "needs": ["Ổ đẻ và sơ đồ chuồng"],
+  "without": ["Internet"],
+  "alternative": "Dùng ổ có sẵn đã làm sạch nếu phù hợp với đàn.",
+  "limit": "Không lót bằng vật liệu ẩm, mốc hoặc có cạnh sắc.",
+  "why": "Lót khô giúp ổ ít bẩn và dễ thay.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs",
+  "publisher": "UMN Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn góc yên",
+      "body": "Quan sát chỗ ít người qua lại, tránh cửa gió lùa và nơi ướt.",
+      "alt": "Chọn góc yên",
+      "image": "/lessons/t7-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm tra nền ổ",
+      "body": "Chạm kiểm tra nền; chọn bề mặt chắc, khô, không dột.",
+      "alt": "Kiểm tra nền ổ",
+      "image": "/lessons/t7-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt ổ vừa tầm",
+      "body": "Đặt ổ thấp vừa tầm đàn gà, không chồng chênh.",
+      "alt": "Đặt ổ vừa tầm",
+      "image": "/lessons/t7-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lót vật liệu khô",
+      "body": "Lót lớp sạch và khô; thay nếu bẩn hoặc ẩm.",
+      "alt": "Lót vật liệu khô",
+      "image": "/lessons/t7-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ lối vào thoáng",
+      "body": "Để lối vào rộng, lấy trứng được mà không giẫm lên ổ.",
+      "alt": "Giữ lối vào thoáng",
+      "image": "/lessons/t7-6/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Lót ổ đẻ bằng gì?",
+    "answer": "b",
+    "reason": "Lót khô giúp ổ ít bẩn và dễ thay.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chất độn ẩm từ nền",
+        "image": "/lessons/t7-6/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Vật liệu sạch và khô",
+        "image": "/lessons/t7-6/4.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "t11-10",
+  "key": "t11-10",
+  "status": "published",
+  "keywords": ["Hộp kín", "Kệ chắc"],
+  "needs": ["Hộp kín", "Kệ chắc"],
+  "without": ["điện", "Internet"],
+  "alternative": "Dùng túi kín có sẵn, để bản sao ở nơi an toàn khác.",
+  "limit": "Không di chuyển thiết bị điện khi ẩm ướt hoặc đi vào nước để cứu đồ.",
+  "why": "Thời gian thoát an toàn quan trọng hơn tài sản.",
+  "source": "https://www.fema.gov/sites/default/files/documents/fema_protect-your-property-storm-surge.pdf?id=aa1d1107-da8f-4077-b51f-43e8c23d6e33#page=4",
+  "publisher": "fema.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Phòng khô",
+      "body": "Chỉ sắp đồ khi nhà còn khô, còn thời gian và chưa có lệnh rời đi.",
+      "alt": "Phòng khô",
+      "image": "/lessons/t11-10/1.webp",
+      "warning": "Không di chuyển thiết bị điện khi ẩm ướt hoặc đi vào nước để cứu đồ."
+    },
+    {
+      "id": "step-2",
+      "title": "Hộp giấy tờ",
+      "body": "Đặt giấy tờ quan trọng vào túi hoặc hộp kín chống nước.",
+      "alt": "Hộp giấy tờ",
+      "image": "/lessons/t11-10/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kệ cao",
+      "body": "Chuyển đồ nhẹ lên kệ vững trong tầm tay, tránh chất cao dễ đổ.",
+      "alt": "Kệ cao",
+      "image": "/lessons/t11-10/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lối thoát",
+      "body": "Dọn lối ra, giữ túi khẩn cấp ngay nơi dễ lấy.",
+      "alt": "Lối thoát",
+      "image": "/lessons/t11-10/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Túi mang đi",
+      "body": "Rời đi theo chỉ dẫn. Không quay lại lấy tài sản khi nước dâng.",
+      "alt": "Túi mang đi",
+      "image": "/lessons/t11-10/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Có lệnh sơ tán trong lúc đang dọn, ưu tiên gì?",
+    "answer": "b",
+    "reason": "Thời gian thoát an toàn quan trọng hơn tài sản.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t11-10/3.webp",
+        "alt": "Tiếp tục xếp đồ lên cao"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t11-10/5.webp",
+        "alt": "Rời đi theo chỉ dẫn"
+      }
+    ]
+  }
+}

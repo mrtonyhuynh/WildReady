@@ -1,0 +1,68 @@
+{
+  "key": "t7-14",
+  "slug": "t7-14",
+  "status": "published",
+  "keywords": ["Tách dụng cụ giữa các chuồng", "Dụng cụ riêng, nhãn màu"],
+  "needs": ["Dụng cụ riêng, nhãn màu"],
+  "without": ["Internet"],
+  "alternative": "Dùng dây màu khác nhau nếu thiếu nhãn.",
+  "limit": "Không mang dụng cụ bẩn sang khu khác.",
+  "why": "Dụng cụ có thể mang chất bẩn giữa các chuồng.",
+  "source": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/biosecurity-basics/control-what-comes",
+  "publisher": "aphis.usda.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chia màu theo chuồng",
+      "body": "Chọn màu riêng cho từng chuồng, dùng màu dễ nhìn.",
+      "alt": "Chia màu theo chuồng",
+      "image": "/lessons/t7-14/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dán nhãn dụng cụ",
+      "body": "Gắn thẻ màu lên xẻng, chổi và xô tương ứng.",
+      "alt": "Dán nhãn dụng cụ",
+      "image": "/lessons/t7-14/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Để dụng cụ đúng khu",
+      "body": "Treo dụng cụ trong khu được phân công, không đặt xuống lối chung.",
+      "alt": "Để dụng cụ đúng khu",
+      "image": "/lessons/t7-14/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Làm sạch sau dùng",
+      "body": "Làm sạch dụng cụ theo hướng dẫn thú y hoặc nhãn chất vệ sinh.",
+      "alt": "Làm sạch sau dùng",
+      "image": "/lessons/t7-14/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Không mượn chéo",
+      "body": "Nếu phải chuyển chuồng, làm sạch và khử trùng theo quy trình trước khi dùng.",
+      "alt": "Không mượn chéo",
+      "image": "/lessons/t7-14/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Xô của chuồng bên bị thiếu, làm sao tránh dùng nhầm?",
+    "answer": "b",
+    "reason": "Dụng cụ có thể mang chất bẩn giữa các chuồng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Dùng chung rồi trả ngay",
+        "image": "/lessons/t7-14/5.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Dùng xô riêng có nhãn",
+        "image": "/lessons/t7-14/3.webp"
+      }
+    ]
+  }
+}

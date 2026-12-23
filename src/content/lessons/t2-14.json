@@ -1,0 +1,72 @@
+{
+  "keywords": [
+    "Kiểm tra báo khói theo hướng dẫn hãng",
+    "Thiết bị báo khói còn hạn"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t2-14/1.webp",
+      "body": "Kiểm tra ngày sản xuất và hạn thay trên vỏ báo khói.",
+      "alt": "Đọc hạn thiết bị",
+      "id": "step-1",
+      "title": "Đọc hạn thiết bị",
+      "warning": "Không leo lên ghế, không tháo pin để tắt báo động thật."
+    },
+    {
+      "image": "/lessons/t2-14/2.webp",
+      "body": "Tìm nút thử theo hướng dẫn hãng.",
+      "alt": "Chọn nút test",
+      "id": "step-2",
+      "title": "Chọn nút test"
+    },
+    {
+      "image": "/lessons/t2-14/3.webp",
+      "body": "Thông báo mọi người trước khi phát âm báo thử.",
+      "alt": "Báo trước gia đình",
+      "id": "step-3",
+      "title": "Báo trước gia đình"
+    },
+    {
+      "image": "/lessons/t2-14/4.webp",
+      "body": "Nhấn nút test, xác nhận còi hoạt động đúng.",
+      "alt": "Thử theo hãng",
+      "id": "step-4",
+      "title": "Thử theo hãng"
+    },
+    {
+      "image": "/lessons/t2-14/5.webp",
+      "body": "Đặt lịch thử ít nhất mỗi tháng một lần. Nếu còi không hoạt động, xử lý ngay theo hướng dẫn hãng.",
+      "alt": "Ghi lịch",
+      "id": "step-5",
+      "title": "Ghi lịch"
+    }
+  ],
+  "status": "published",
+  "key": "t2-14",
+  "alternative": "Nhờ kỹ thuật viên thử thiết bị ngoài tầm với.",
+  "source": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+  "slug": "t2-14",
+  "why": "Nút thử cho phép kiểm tra theo thiết kế mà không cần tạo lửa.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Kiểm tra còi báo khói bằng gì?",
+    "answer": "b",
+    "reason": "Nút thử cho phép kiểm tra theo thiết kế mà không cần tạo lửa.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đốt giấy sát đầu báo",
+        "image": "/lessons/t2-14/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nút thử theo hướng dẫn",
+        "image": "/lessons/t2-14/2.webp"
+      }
+    ]
+  },
+  "needs": ["Thiết bị báo khói còn hạn"],
+  "limit": "Không leo lên ghế, không tháo pin để tắt báo động thật.",
+  "publisher": "usfa.fema.gov",
+  "reviewed": "2026-12-23"
+}

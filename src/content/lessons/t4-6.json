@@ -1,0 +1,72 @@
+{
+  "keywords": [
+    "Nhận biết dấu hiệu kiệt sức vì nóng",
+    "Hướng dẫn cơ quan y tế về nắng nóng"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t4-6/1.webp",
+      "body": "Chú ý đau đầu, chóng mặt, buồn nôn, yếu hoặc vã mồ hôi khi nóng.",
+      "alt": "Nhận biết dấu hiệu",
+      "id": "step-1",
+      "title": "Nhận biết dấu hiệu",
+      "warning": "Lú lẫn, co giật hay bất tỉnh là dấu hiệu cấp cứu. Không cho uống nếu không tỉnh táo."
+    },
+    {
+      "image": "/lessons/t4-6/2.webp",
+      "body": "Đưa người có triệu chứng ra khỏi nắng tới chỗ mát.",
+      "alt": "Dừng lao động",
+      "id": "step-2",
+      "title": "Dừng lao động"
+    },
+    {
+      "image": "/lessons/t4-6/3.webp",
+      "body": "Nhờ người ở cùng và liên hệ cơ sở y tế để được hướng dẫn.",
+      "alt": "Gọi hỗ trợ",
+      "id": "step-3",
+      "title": "Gọi hỗ trợ"
+    },
+    {
+      "image": "/lessons/t4-6/4.webp",
+      "body": "Nếu lú lẫn, co giật hoặc ngất, gọi cấp cứu ngay.",
+      "alt": "Theo dõi diễn biến",
+      "id": "step-4",
+      "title": "Theo dõi diễn biến"
+    },
+    {
+      "image": "/lessons/t4-6/5.webp",
+      "body": "Lập lịch nghỉ, nước uống và làm việc giờ mát; không để người bệnh một mình.",
+      "alt": "Phòng lần sau",
+      "id": "step-5",
+      "title": "Phòng lần sau"
+    }
+  ],
+  "status": "draft",
+  "key": "t4-6",
+  "alternative": "Nếu thiếu mái che, chuyển đến bóng râm và nhờ người gọi trợ giúp.",
+  "source": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+  "slug": "t4-6",
+  "why": "Thay đổi ý thức khi quá nóng có thể là dấu hiệu đe dọa tính mạng.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Người làm ngoài nắng bắt đầu lú lẫn, nên làm gì?",
+    "answer": "b",
+    "reason": "Thay đổi ý thức khi quá nóng có thể là dấu hiệu đe dọa tính mạng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đợi đến giờ nghỉ tiếp",
+        "image": "/lessons/t4-6/5.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Gọi cấp cứu ngay và làm mát",
+        "image": "/lessons/t4-6/4.webp"
+      }
+    ]
+  },
+  "needs": ["Hướng dẫn cơ quan y tế về nắng nóng"],
+  "limit": "Lú lẫn, co giật hay bất tỉnh là dấu hiệu cấp cứu. Không cho uống nếu không tỉnh táo.",
+  "publisher": "cdc.gov",
+  "reviewed": "2026-12-23"
+}

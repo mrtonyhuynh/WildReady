@@ -1,0 +1,68 @@
+{
+  "key": "t9-14",
+  "slug": "t9-14",
+  "status": "published",
+  "keywords": ["Chọn giấy nhám", "Bề mặt cần làm nhẵn"],
+  "needs": ["Bề mặt cần làm nhẵn"],
+  "without": ["Internet"],
+  "alternative": "Thử giấy mịn trước để hạn chế lấy đi quá nhiều vật liệu.",
+  "limit": "Không chà gỗ sơn cũ, gỗ tẩm hoặc vật liệu không rõ thành phần.",
+  "why": "Thử trước giúp nhận ra vết xước quá sâu.",
+  "source": "https://www.osha.gov/etools/woodworking/production/machines-tools/handheld-sander",
+  "publisher": "OSHA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn bề mặt cần làm",
+      "body": "Quan sát gỗ có sơn cũ, dằm hay chỉ ráp nhẹ.",
+      "alt": "Nhìn bề mặt cần làm",
+      "image": "/lessons/t9-14/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn nhám thô nếu gồ",
+      "body": "Chọn độ nhám thô hơn cho chỗ gồ rõ; không chà mạnh quá mức.",
+      "alt": "Chọn nhám thô nếu gồ",
+      "image": "/lessons/t9-14/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chuyển nhám mịn",
+      "body": "Dùng giấy mịn hơn để làm đều vết xước.",
+      "alt": "Chuyển nhám mịn",
+      "image": "/lessons/t9-14/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thử ở góc khuất",
+      "body": "Thử nhẹ ở góc khuất và kiểm tra bề mặt.",
+      "alt": "Thử ở góc khuất",
+      "image": "/lessons/t9-14/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lau bụi sau chà",
+      "body": "Lau bụi bằng khăn; nếu có lớp sơn cũ không rõ thành phần, dừng và hỏi người có chuyên môn.",
+      "alt": "Lau bụi sau chà",
+      "image": "/lessons/t9-14/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Trước khi chà toàn bộ tấm gỗ nên thử ở đâu?",
+    "answer": "a",
+    "reason": "Thử trước giúp nhận ra vết xước quá sâu.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Góc khuất nhỏ",
+        "image": "/lessons/t9-14/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Giữa mặt chính",
+        "image": "/lessons/t9-14/1.webp"
+      }
+    ]
+  }
+}

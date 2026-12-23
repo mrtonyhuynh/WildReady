@@ -1,0 +1,68 @@
+{
+  "key": "t5-9",
+  "slug": "t5-9",
+  "status": "draft",
+  "keywords": ["Nhận", "biết", "pin"],
+  "needs": ["Quan sát bên ngoài thiết bị"],
+  "without": [],
+  "alternative": "Hỏi nhà sản xuất cách xử lý từ xa, không tự tháo hay gửi pin hỏng.",
+  "limit": "Nếu có khói hoặc nhiệt bất thường, tránh xa và gọi cứu hỏa. Không tự tháo pin.",
+  "why": "Vỏ phồng có thể là dấu hiệu hỏng bên trong pin.",
+  "source": "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+  "publisher": "epa.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Quan sát vỏ",
+      "body": "Tìm dấu hiệu pin đội vỏ, khe hở mới hoặc biến dạng.",
+      "alt": "Quan sát vỏ",
+      "image": "/lessons/t5-9/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ngừng dùng",
+      "body": "Nếu pin phồng, tắt thiết bị nếu an toàn và ngừng sạc.",
+      "alt": "Ngừng dùng",
+      "image": "/lessons/t5-9/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tránh đè ép",
+      "body": "Không chọc, bẻ, ép hoặc tự tháo pin.",
+      "alt": "Tránh đè ép",
+      "image": "/lessons/t5-9/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Để xa vật cháy",
+      "body": "Không chạm hoặc di chuyển pin nóng, xì khói hay bốc cháy. Rời xa và gọi cứu hỏa.",
+      "alt": "Để xa vật cháy",
+      "image": "/lessons/t5-9/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Hỏi nơi xử lý",
+      "body": "Liên hệ nhà sản xuất hoặc điểm thu gom pin để xử lý đúng.",
+      "alt": "Hỏi nơi xử lý",
+      "image": "/lessons/t5-9/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi thấy vỏ pin đội lên, nên làm gì?",
+    "answer": "a",
+    "reason": "Vỏ phồng có thể là dấu hiệu hỏng bên trong pin.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ngừng sạc và để riêng an toàn",
+        "image": "/lessons/t5-9/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ấn mạnh vỏ pin cho phẳng",
+        "image": "/lessons/t5-9/4.webp"
+      }
+    ]
+  }
+}

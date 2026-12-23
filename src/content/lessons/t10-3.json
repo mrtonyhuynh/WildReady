@@ -1,0 +1,69 @@
+{
+  "slug": "t10-3",
+  "key": "t10-3",
+  "status": "published",
+  "keywords": ["Bản đồ giấy", "Thước"],
+  "needs": ["Bản đồ giấy", "Thước"],
+  "without": ["điện", "Internet"],
+  "alternative": "Đặt mép giấy dọc tuyến, đánh dấu từng đoạn rồi so thanh tỉ lệ.",
+  "limit": "Bản in phóng to hoặc thu nhỏ cần dùng thanh tỉ lệ đã in cùng bản đồ.",
+  "why": "Mỗi centimet bằng 250 m. Bốn lần là 1 km.",
+  "source": "https://www.library.illinois.edu/max/collections/maps-new/maps-topographic-maps-new/topographic-maps-interpretation/",
+  "publisher": "library.illinois.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Bản đồ",
+      "body": "Tìm tỉ lệ trên bản đồ gốc, ví dụ 1:25.000.",
+      "alt": "Bản đồ",
+      "image": "/lessons/t10-3/1.webp",
+      "warning": "Bản in phóng to hoặc thu nhỏ cần dùng thanh tỉ lệ đã in cùng bản đồ."
+    },
+    {
+      "id": "step-2",
+      "title": "Tỉ lệ",
+      "body": "Đọc 1 cm trên giấy bằng 25.000 cm ngoài thực địa, tức 250 m.",
+      "alt": "Tỉ lệ",
+      "image": "/lessons/t10-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thước đo",
+      "body": "Đo đoạn định đi. Đường cong thì chia đoạn ngắn rồi cộng.",
+      "alt": "Thước đo",
+      "image": "/lessons/t10-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Phép nhân",
+      "body": "Ví dụ đo được 4 cm. Nhân 4 với 250 m được 1.000 m.",
+      "alt": "Phép nhân",
+      "image": "/lessons/t10-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tuyến đường",
+      "body": "Ghi 1 km cạnh tuyến. Tính thêm đường vòng nếu có.",
+      "alt": "Tuyến đường",
+      "image": "/lessons/t10-3/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Với bản đồ gốc 1:25.000, đoạn 4 cm dài khoảng bao nhiêu?",
+    "answer": "a",
+    "reason": "Mỗi centimet bằng 250 m. Bốn lần là 1 km.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t10-3/4.webp",
+        "alt": "Một kilômét"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t10-3/2.webp",
+        "alt": "Chỉ 250 mét"
+      }
+    ]
+  }
+}

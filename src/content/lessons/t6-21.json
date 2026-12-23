@@ -1,0 +1,68 @@
+{
+  "key": "t6-21",
+  "slug": "t6-21",
+  "status": "published",
+  "keywords": ["Nhận", "biết", "phân"],
+  "needs": ["Mẫu phân ủ và thời gian ủ"],
+  "without": ["điện lưới"],
+  "alternative": "Để ủ thêm khi vật liệu còn nóng hoặc còn nguyên nhiều mảnh.",
+  "limit": "Không dùng mùi hoặc màu để khẳng định phân đã loại hết tác nhân gây bệnh.",
+  "why": "Màu sẫm, mùi đất và kết cấu vụn là dấu hiệu tham khảo, không chứng minh an toàn.",
+  "source": "https://extension.usu.edu/yardandgarden/research/using-compost-in-utah-gardens",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Quan sát màu",
+      "body": "Tìm vật liệu sẫm, vụn và khó nhận ra nguyên liệu ban đầu.",
+      "alt": "Quan sát màu",
+      "image": "/lessons/t6-21/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ngửi nhẹ",
+      "body": "Kiểm tra mùi đất; nếu hôi nồng thì tiếp tục ủ.",
+      "alt": "Ngửi nhẹ",
+      "image": "/lessons/t6-21/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kiểm tra nhiệt",
+      "body": "So nhiệt đống với môi trường; nếu còn nóng, để ủ tiếp.",
+      "alt": "Kiểm tra nhiệt",
+      "image": "/lessons/t6-21/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ủ ổn định",
+      "body": "Để vật liệu chín thêm và kiểm tra lại sau một thời gian.",
+      "alt": "Ủ ổn định",
+      "image": "/lessons/t6-21/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dùng thận trọng",
+      "body": "Chỉ trộn compost hoai; vật liệu chưa chín có thể hại cây.",
+      "alt": "Dùng thận trọng",
+      "image": "/lessons/t6-21/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Dấu hiệu nào phù hợp với compost hoai?",
+    "answer": "a",
+    "reason": "Màu sẫm, mùi đất và kết cấu vụn là dấu hiệu tham khảo, không chứng minh an toàn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Vụn tơi và mùi đất",
+        "image": "/lessons/t6-21/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nóng, ướt và mùi chua",
+        "image": "/lessons/t6-21/4.webp"
+      }
+    ]
+  }
+}

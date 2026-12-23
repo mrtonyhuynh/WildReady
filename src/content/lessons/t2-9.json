@@ -1,0 +1,72 @@
+{
+  "keywords": [
+    "Chọn vị trí bếp ngoài trời",
+    "Sơ đồ sân và quy định phòng cháy"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t2-9/1.webp",
+      "body": "Kiểm tra quy định đốt lửa và cảnh báo cháy tại địa phương.",
+      "alt": "Xem quy định",
+      "id": "step-1",
+      "title": "Xem quy định",
+      "warning": "Không dùng bếp đốt trong nhà, lều, gara hoặc dưới mái kín."
+    },
+    {
+      "image": "/lessons/t2-9/2.webp",
+      "body": "Chọn nền phẳng ngoài trời, xa cỏ khô và vật dễ cháy.",
+      "alt": "Chọn nền trống",
+      "id": "step-2",
+      "title": "Chọn nền trống"
+    },
+    {
+      "image": "/lessons/t2-9/3.webp",
+      "body": "Đặt bếp cách nhà, mái hiên và vật liệu cháy theo hướng dẫn bếp.",
+      "alt": "Đo khoảng cách",
+      "id": "step-3",
+      "title": "Đo khoảng cách"
+    },
+    {
+      "image": "/lessons/t2-9/4.webp",
+      "body": "Dọn lá khô và chuẩn bị phương tiện dập phù hợp.",
+      "alt": "Dọn vùng quanh",
+      "id": "step-4",
+      "title": "Dọn vùng quanh"
+    },
+    {
+      "image": "/lessons/t2-9/5.webp",
+      "body": "Không để lửa/bếp đang dùng một mình; tắt hẳn sau khi nấu.",
+      "alt": "Giám sát liên tục",
+      "id": "step-5",
+      "title": "Giám sát liên tục"
+    }
+  ],
+  "status": "draft",
+  "key": "t2-9",
+  "alternative": "Không có vị trí đạt yêu cầu thì chọn món dùng ngay.",
+  "source": "https://www.usfa.fema.gov/prevention/outdoor-fires/",
+  "slug": "t2-9",
+  "why": "Gara vẫn có thể tích tụ khí CO.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Nơi nào phù hợp hơn cho bếp đốt ngoài trời?",
+    "answer": "b",
+    "reason": "Gara vẫn có thể tích tụ khí CO.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Trong gara mở cửa",
+        "image": "/lessons/t2-9/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nền trống thoáng xa vật cháy",
+        "image": "/lessons/t2-9/2.webp"
+      }
+    ]
+  },
+  "needs": ["Sơ đồ sân và quy định phòng cháy"],
+  "limit": "Không dùng bếp đốt trong nhà, lều, gara hoặc dưới mái kín.",
+  "publisher": "usfa.fema.gov",
+  "reviewed": "2026-12-23"
+}

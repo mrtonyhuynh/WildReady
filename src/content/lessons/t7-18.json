@@ -1,0 +1,71 @@
+{
+  "key": "t7-18",
+  "slug": "t7-18",
+  "status": "published",
+  "keywords": [
+    "Lên lịch chăm vật nuôi khi vắng nhà",
+    "Người chăm thay và lịch công việc"
+  ],
+  "needs": ["Người chăm thay và lịch công việc"],
+  "without": ["Internet"],
+  "alternative": "Nhờ người thay làm thử một buổi khi bạn còn ở nhà.",
+  "limit": "Chỉ giao việc cho người đã được hướng dẫn. Để sẵn số thú y.",
+  "why": "Xác nhận giúp phát hiện nhầm đơn vị hoặc bỏ lịch.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs",
+  "publisher": "UMN Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Liệt kê công việc",
+      "body": "Ghi giờ cho ăn, thay nước và việc cần quan sát mỗi ngày.",
+      "alt": "Liệt kê công việc",
+      "image": "/lessons/t7-18/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn người thay",
+      "body": "Chọn người có thể làm việc và chỉ rõ khi nào gọi chủ.",
+      "alt": "Chọn người thay",
+      "image": "/lessons/t7-18/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi lượng và giờ",
+      "body": "Viết lượng thức ăn theo hướng dẫn và giờ cho ăn thường lệ.",
+      "alt": "Ghi lượng và giờ",
+      "image": "/lessons/t7-18/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Để dụng cụ sẵn",
+      "body": "Đặt dụng cụ sạch, thức ăn khô và sổ ở một chỗ dễ thấy.",
+      "alt": "Để dụng cụ sẵn",
+      "image": "/lessons/t7-18/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xác nhận lịch trước đi",
+      "body": "Cùng người chăm rà lịch; để số thú y và người liên hệ gần nhất.",
+      "alt": "Xác nhận lịch trước đi",
+      "image": "/lessons/t7-18/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Trước khi đi vắng, kiểm tra việc bàn giao thế nào?",
+    "answer": "a",
+    "reason": "Xác nhận giúp phát hiện nhầm đơn vị hoặc bỏ lịch.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nhờ người thay nhắc lại giờ và lượng",
+        "image": "/lessons/t7-18/5.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ để sẵn đồ",
+        "image": "/lessons/t7-18/4.webp"
+      }
+    ]
+  }
+}

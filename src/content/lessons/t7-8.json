@@ -1,0 +1,68 @@
+{
+  "key": "t7-8",
+  "slug": "t7-8",
+  "status": "published",
+  "keywords": ["Tạo bóng râm cho chuồng", "Khu chuồng và mái che"],
+  "needs": ["Khu chuồng và mái che"],
+  "without": ["Internet"],
+  "alternative": "Đặt máng ở phần râm có sẵn khi chờ làm mái.",
+  "limit": "Không phủ kín các mặt hoặc dùng khung dễ đổ.",
+  "why": "Không khí cần lưu thông dưới mái.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/preventing-heat-stress-in-poultry",
+  "publisher": "UMN Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Theo dõi nắng",
+      "body": "Quan sát lúc nắng chiếu trực tiếp vào khu đàn.",
+      "alt": "Theo dõi nắng",
+      "image": "/lessons/t7-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn chỗ che",
+      "body": "Chọn vị trí tạo bóng nhưng không chắn cửa thông gió.",
+      "alt": "Chọn chỗ che",
+      "image": "/lessons/t7-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Dựng khung chắc",
+      "body": "Dựng khung thấp, chân đứng chắc trên nền bằng.",
+      "alt": "Dựng khung chắc",
+      "image": "/lessons/t7-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Căng mái che",
+      "body": "Căng lưới che nắng vừa đủ; buộc chắc, không để mép quật vào đàn.",
+      "alt": "Căng mái che",
+      "image": "/lessons/t7-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ gió lưu thông",
+      "body": "Kiểm tra lại luồng gió và bỏ vật cản quanh chuồng.",
+      "alt": "Giữ gió lưu thông",
+      "image": "/lessons/t7-8/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Che nắng mà chuồng vẫn nóng bí, nên xem gì?",
+    "answer": "b",
+    "reason": "Không khí cần lưu thông dưới mái.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Có thể bịt thêm mấy mặt",
+        "image": "/lessons/t7-8/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Khe thông gió",
+        "image": "/lessons/t7-8/5.webp"
+      }
+    ]
+  }
+}

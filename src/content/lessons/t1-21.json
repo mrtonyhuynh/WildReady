@@ -1,0 +1,68 @@
+{
+  "keywords": ["Làm giá phơi khăn thoáng", "Thanh tre hoặc dây phơi"],
+  "steps": [
+    {
+      "image": "/lessons/t1-21/1.webp",
+      "body": "Đặt giá ở nơi có gió, tránh bụi bếp và khói.",
+      "alt": "Chọn chỗ thoáng",
+      "id": "step-1",
+      "title": "Chọn chỗ thoáng"
+    },
+    {
+      "image": "/lessons/t1-21/2.webp",
+      "body": "Dùng tre hoặc dây phơi chịu tải, không có dằm sắc.",
+      "alt": "Chọn thanh chắc",
+      "id": "step-2",
+      "title": "Chọn thanh chắc"
+    },
+    {
+      "image": "/lessons/t1-21/3.webp",
+      "body": "Buộc vào điểm chắc, kéo thử nhẹ trước khi treo khăn.",
+      "alt": "Cố định hai đầu",
+      "id": "step-3",
+      "title": "Cố định hai đầu"
+    },
+    {
+      "image": "/lessons/t1-21/4.webp",
+      "body": "Trải khăn phẳng và chừa khe giữa các khăn.",
+      "alt": "Treo có khoảng cách",
+      "id": "step-4",
+      "title": "Treo có khoảng cách"
+    },
+    {
+      "image": "/lessons/t1-21/5.webp",
+      "body": "Lau thanh phơi thường xuyên và cất khăn khô.",
+      "alt": "Giữ giá sạch",
+      "id": "step-5",
+      "title": "Giữ giá sạch"
+    }
+  ],
+  "status": "published",
+  "key": "t1-21",
+  "alternative": "Dùng lưng ghế sạch chắc chắn ở nơi thoáng.",
+  "source": "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+  "slug": "t1-21",
+  "why": "Hai mặt khăn tiếp xúc không khí sẽ thoát ẩm nhanh hơn.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Cách nào giúp khăn mau khô?",
+    "answer": "b",
+    "reason": "Hai mặt khăn tiếp xúc không khí sẽ thoát ẩm nhanh hơn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chồng khăn trên cùng một móc",
+        "image": "/lessons/t1-21/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Trải riêng, chừa khe",
+        "image": "/lessons/t1-21/4.webp"
+      }
+    ]
+  },
+  "needs": ["Thanh tre hoặc dây phơi"],
+  "limit": "Không treo lên dây điện hay thanh yếu.",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23"
+}

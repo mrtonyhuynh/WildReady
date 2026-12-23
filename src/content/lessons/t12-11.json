@@ -1,0 +1,69 @@
+{
+  "slug": "t12-11",
+  "key": "t12-11",
+  "status": "published",
+  "keywords": ["Hóa đơn", "Sổ"],
+  "needs": ["Hóa đơn", "Sổ"],
+  "without": ["điện", "Internet"],
+  "alternative": "Dùng mặt sau lịch để ghi nếu không có hóa đơn.",
+  "limit": "Số tiền minh họa. Tách tiền đã trả và ước tính chưa thanh toán.",
+  "why": "Chọn ghi tổng hoặc từng phần để không tính một khoản hai lần.",
+  "source": "https://files.consumerfinance.gov/f/documents/cfpb_well-being_monthly-budget.pdf",
+  "publisher": "files.consumerfinance.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Vòi hỏng",
+      "body": "Đánh dấu khoản ngoài dự kiến, ví dụ thay vòi bị rò.",
+      "alt": "Vòi hỏng",
+      "image": "/lessons/t12-11/1.webp",
+      "warning": "Số tiền minh họa. Tách tiền đã trả và ước tính chưa thanh toán."
+    },
+    {
+      "id": "step-2",
+      "title": "Hóa đơn",
+      "body": "Giữ hóa đơn hoặc ghi ngay ngày, lý do và số tiền.",
+      "alt": "Hóa đơn",
+      "image": "/lessons/t12-11/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi chi",
+      "body": "Tách tiền vật tư, tiền công. Tránh cộng lại tổng hóa đơn lần nữa.",
+      "alt": "Ghi chi",
+      "image": "/lessons/t12-11/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tổng tháng",
+      "body": "Cuối tháng cộng các khoản, như 80.000 + 120.000 = 200.000 đồng.",
+      "alt": "Tổng tháng",
+      "image": "/lessons/t12-11/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dự phòng",
+      "body": "So với phần dự phòng, ghi phần còn lại hoặc thiếu cho tháng tới.",
+      "alt": "Dự phòng",
+      "image": "/lessons/t12-11/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Hóa đơn đã tính cả vật tư và công, cộng thế nào?",
+    "answer": "a",
+    "reason": "Chọn ghi tổng hoặc từng phần để không tính một khoản hai lần.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t12-11/2.webp",
+        "alt": "Ghi tổng hóa đơn một lần"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t12-11/3.webp",
+        "alt": "Cộng tổng rồi thêm vật tư"
+      }
+    ]
+  }
+}

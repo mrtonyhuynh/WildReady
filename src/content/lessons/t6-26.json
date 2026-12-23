@@ -1,0 +1,68 @@
+{
+  "key": "t6-26",
+  "slug": "t6-26",
+  "status": "published",
+  "keywords": ["Kiểm", "tra", "rệp"],
+  "needs": ["Cây trồng và kính lúp nếu có"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng chế độ chụp gần để xem ảnh nếu không có kính lúp.",
+  "limit": "Không kết luận chỉ từ một lá quăn. Kiểm tra cả đọt và các cây gần đó.",
+  "why": "Rệp thường ẩn ở mặt dưới lá hoặc quanh chồi non.",
+  "source": "https://extension.umn.edu/som/node/5246",
+  "publisher": "University of Minnesota Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn lá",
+      "body": "Chọn vài lá non và lá có dấu hiệu quăn.",
+      "alt": "Chọn lá",
+      "image": "/lessons/t6-26/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lật mặt dưới",
+      "body": "Đỡ lá nhẹ rồi xem dọc gân ở mặt dưới.",
+      "alt": "Lật mặt dưới",
+      "image": "/lessons/t6-26/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm cụm nhỏ",
+      "body": "Tìm côn trùng mềm nhỏ, vỏ lột hoặc chất dính.",
+      "alt": "Tìm cụm nhỏ",
+      "image": "/lessons/t6-26/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi mật độ",
+      "body": "Ghi cây, số lá có dấu hiệu và chụp ảnh rõ.",
+      "alt": "Ghi mật độ",
+      "image": "/lessons/t6-26/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Theo dõi",
+      "body": "Kiểm tra lại; hỏi khuyến nông nếu lan rộng hoặc cây suy yếu.",
+      "alt": "Theo dõi",
+      "image": "/lessons/t6-26/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Rệp thường dễ thấy ở đâu?",
+    "answer": "a",
+    "reason": "Rệp thường ẩn ở mặt dưới lá hoặc quanh chồi non.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Mặt dưới lá gần gân",
+        "image": "/lessons/t6-26/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Giữa lối đi trên đất",
+        "image": "/lessons/t6-26/4.webp"
+      }
+    ]
+  }
+}

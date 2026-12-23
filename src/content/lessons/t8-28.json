@@ -1,0 +1,68 @@
+{
+  "key": "t8-28",
+  "slug": "t8-28",
+  "status": "published",
+  "keywords": ["Làm sạch bình nước cá nhân", "Bình, bàn chải, nước sạch"],
+  "needs": ["Bình, bàn chải, nước sạch"],
+  "without": ["Internet"],
+  "alternative": "Dùng bàn chải mềm phù hợp miệng bình và chải kỹ phần ren.",
+  "limit": "Chỉ tháo phần hãng cho phép, không cạy gioăng liền.",
+  "why": "Hơi ẩm dễ bị giữ lại trong ren và khe nắp.",
+  "source": "https://www.cdc.gov/food-safety/prevention/index.html",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tháo nắp và gioăng",
+      "body": "Tháo các bộ phận rời như nắp hoặc gioăng theo hướng dẫn bình.",
+      "alt": "Tháo nắp và gioăng",
+      "image": "/lessons/t8-28/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Rửa bằng bàn chải",
+      "body": "Rửa thân và khe bằng bàn chải sạch cùng nước xà phòng.",
+      "alt": "Rửa bằng bàn chải",
+      "image": "/lessons/t8-28/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tráng sạch",
+      "body": "Tráng đến khi hết bọt và cặn.",
+      "alt": "Tráng sạch",
+      "image": "/lessons/t8-28/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hong khô riêng",
+      "body": "Đặt úp thân bình, hong riêng nắp cho khô hoàn toàn.",
+      "alt": "Hong khô riêng",
+      "image": "/lessons/t8-28/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cất mở nắp",
+      "body": "Cất bình khô với nắp hé để tránh ẩm bí; vệ sinh lại thường xuyên.",
+      "alt": "Cất mở nắp",
+      "image": "/lessons/t8-28/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Để bình khô nhanh sau khi rửa, nên làm gì?",
+    "answer": "b",
+    "reason": "Hơi ẩm dễ bị giữ lại trong ren và khe nắp.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đóng nắp khi còn ướt",
+        "image": "/lessons/t8-28/5.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Hong riêng thân, nắp và gioăng tháo được",
+        "image": "/lessons/t8-28/4.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "key": "t6-32",
+  "slug": "t6-32",
+  "status": "published",
+  "keywords": ["Thu", "rau", "cải"],
+  "needs": ["Luống cải đủ tuổi"],
+  "without": ["điện lưới"],
+  "alternative": "Chỉ hái lá ngoài ở giống phù hợp thu nhiều lần.",
+  "limit": "Chỉ áp dụng với giống cải có thể hái lá nhiều đợt. Tuân thủ thời gian cách ly sau dùng thuốc.",
+  "why": "Chừa tâm sinh trưởng cho phép một số loại cải lá tiếp tục ra lá.",
+  "source": "https://extension.usu.edu/vegetableguide/leafy-greens/harvest-storage",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cây",
+      "body": "Chọn lá ngoài đủ lớn, cây khỏe và sạch.",
+      "alt": "Chọn cây",
+      "image": "/lessons/t6-32/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chuẩn bị kéo",
+      "body": "Dùng kéo sạch, sắc và rổ sạch.",
+      "alt": "Chuẩn bị kéo",
+      "image": "/lessons/t6-32/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cắt lá ngoài",
+      "body": "Cắt từng lá ngoài, giữ tâm cây và lá non.",
+      "alt": "Cắt lá ngoài",
+      "image": "/lessons/t6-32/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thu vừa đủ",
+      "body": "Chỉ hái lượng dùng; không làm dập phần còn lại.",
+      "alt": "Thu vừa đủ",
+      "image": "/lessons/t6-32/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tưới và ghi",
+      "body": "Tưới nếu đất khô, ghi ngày để theo dõi đợt sau.",
+      "alt": "Tưới và ghi",
+      "image": "/lessons/t6-32/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Muốn thu nhiều đợt, nên giữ phần nào?",
+    "answer": "b",
+    "reason": "Chừa tâm sinh trưởng cho phép một số loại cải lá tiếp tục ra lá.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Toàn bộ gốc và tâm",
+        "image": "/lessons/t6-32/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Tâm cây và lá non",
+        "image": "/lessons/t6-32/2.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "t12-6",
+  "key": "t12-6",
+  "status": "published",
+  "keywords": ["Giỏ nhỏ", "Lối đi thoáng"],
+  "needs": ["Giỏ nhỏ", "Lối đi thoáng"],
+  "without": ["điện", "Internet"],
+  "alternative": "Dùng nhiều túi nhỏ chắc nếu không có giỏ.",
+  "limit": "Không có một mức cân an toàn cho mọi người. Vật cồng kềnh cần xe đẩy hoặc hỗ trợ.",
+  "why": "Giỏ nhỏ dễ giữ gần người và quan sát đường hơn.",
+  "source": "https://www.hse.gov.uk/msd/manual-handling/reduce-risk-injury.htm",
+  "publisher": "hse.gov.uk",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đống hàng",
+      "body": "Xem đường đi, dọn chỗ vấp và chọn nơi đặt xuống trước.",
+      "alt": "Đống hàng",
+      "image": "/lessons/t12-6/1.webp",
+      "warning": "Không có một mức cân an toàn cho mọi người. Vật cồng kềnh cần xe đẩy hoặc hỗ trợ."
+    },
+    {
+      "id": "step-2",
+      "title": "Giỏ nhỏ",
+      "body": "Chọn giỏ nhỏ có tay cầm chắc, không che tầm nhìn.",
+      "alt": "Giỏ nhỏ",
+      "image": "/lessons/t12-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chia phần",
+      "body": "Chia đồ thành nhiều phần. Thử một phần nhẹ trước.",
+      "alt": "Chia phần",
+      "image": "/lessons/t12-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ôm gần",
+      "body": "Giữ giỏ gần thân, bước xoay cả người thay vì vặn lưng.",
+      "alt": "Ôm gần",
+      "image": "/lessons/t12-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đường đi",
+      "body": "Đi nhiều lượt, nghỉ giữa các chuyến và giảm lượng nếu khó giữ.",
+      "alt": "Đường đi",
+      "image": "/lessons/t12-6/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nếu giỏ che tầm nhìn thì làm gì?",
+    "answer": "b",
+    "reason": "Giỏ nhỏ dễ giữ gần người và quan sát đường hơn.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t12-6/4.webp",
+        "alt": "Cố nâng cao hơn"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t12-6/3.webp",
+        "alt": "Bớt đồ rồi chia lượt"
+      }
+    ]
+  }
+}

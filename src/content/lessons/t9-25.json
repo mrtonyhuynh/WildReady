@@ -1,0 +1,69 @@
+{
+  "slug": "t9-25",
+  "key": "t9-25",
+  "status": "published",
+  "keywords": ["Chai sạch", "Đầu tưới vặn ren"],
+  "needs": ["Chai sạch", "Đầu tưới vặn ren"],
+  "without": ["điện", "Internet"],
+  "alternative": "Dùng ca nhỏ rót chậm sát đất nếu thiếu đầu vừa ren.",
+  "limit": "Chỉ dùng chai không từng chứa hóa chất. Đánh dấu chai dành riêng để tưới.",
+  "why": "Ren lệch có thể làm hỏng cổ chai và rò nước.",
+  "source": "https://nutleyskitchengardens.co.uk/collections/sowing-and-growing/products/nutleys-bottle-top-waterers-set-of-4",
+  "publisher": "nutleyskitchengardens.co.uk",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chai sạch",
+      "body": "Chọn chai nước uống sạch, còn nguyên miệng ren.",
+      "alt": "Chai sạch",
+      "image": "/lessons/t9-25/1.webp",
+      "warning": "Chỉ dùng chai không từng chứa hóa chất. Đánh dấu chai dành riêng để tưới."
+    },
+    {
+      "id": "step-2",
+      "title": "Đầu tưới",
+      "body": "So đầu tưới với cổ chai, thử vặn nhẹ khi chai rỗng.",
+      "alt": "Đầu tưới",
+      "image": "/lessons/t9-25/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Châm nước",
+      "body": "Tháo đầu, đổ nước tưới vào chai và chừa khoảng trống.",
+      "alt": "Châm nước",
+      "image": "/lessons/t9-25/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Khớp ren",
+      "body": "Đặt đầu tưới thẳng ren, vặn bằng tay đến vừa kín.",
+      "alt": "Khớp ren",
+      "image": "/lessons/t9-25/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tia nước",
+      "body": "Nghiêng trên đất trống thử tia, rồi tưới sát mặt đất.",
+      "alt": "Tia nước",
+      "image": "/lessons/t9-25/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nếu đầu tưới bị kẹt khi mới vặn thì sao?",
+    "answer": "b",
+    "reason": "Ren lệch có thể làm hỏng cổ chai và rò nước.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t9-25/4.webp",
+        "alt": "Dùng kìm siết mạnh"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t9-25/2.webp",
+        "alt": "Tháo ra so lại ren"
+      }
+    ]
+  }
+}

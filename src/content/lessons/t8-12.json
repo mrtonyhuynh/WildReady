@@ -1,0 +1,69 @@
+{
+  "key": "t8-12",
+  "slug": "t8-12",
+  "status": "draft",
+  "keywords": ["Theo dõi hao hụt trong bếp", "Sổ ghi lượng bỏ đi"],
+  "needs": ["Sổ ghi lượng bỏ đi"],
+  "without": ["Internet"],
+  "alternative": "Ghi bằng bát hoặc phần ăn khi không có cân.",
+  "limit": "Không cố ăn đồ nghi hỏng để giảm số ghi hao hụt.",
+  "why": "Cùng lượng hao hụt có thể do mua dư hoặc bảo quản sai.",
+  "source": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Để riêng thùng ghi",
+      "body": "Đặt sổ hoặc thùng cân ở chỗ không cản thao tác nấu.",
+      "alt": "Để riêng thùng ghi",
+      "image": "/lessons/t8-12/1.webp",
+      "warning": "Không cố ăn đồ nghi hỏng để giảm số ghi hao hụt."
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi món bỏ",
+      "body": "Sau bữa, ghi tên món hoặc phần thức ăn bị bỏ.",
+      "alt": "Ghi món bỏ",
+      "image": "/lessons/t8-12/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ước lượng lượng",
+      "body": "Ước lượng bằng bát, ca hoặc cân nếu có; dùng cùng đơn vị.",
+      "alt": "Ước lượng lượng",
+      "image": "/lessons/t8-12/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi lý do",
+      "body": "Ghi nguyên nhân quan sát được như nấu dư, hỏng hoặc quên dùng.",
+      "alt": "Ghi lý do",
+      "image": "/lessons/t8-12/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chọn một thay đổi thử",
+      "body": "Tuần sau thử đổi khẩu phần hoặc xếp món cần dùng trước; không giữ món nghi hỏng.",
+      "alt": "Chọn một thay đổi thử",
+      "image": "/lessons/t8-12/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Vì sao cần ghi cả lý do bỏ thức ăn?",
+    "answer": "a",
+    "reason": "Cùng lượng hao hụt có thể do mua dư hoặc bảo quản sai.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Để biết nên mua ít hay đổi cách cất",
+        "image": "/lessons/t8-12/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Để khỏi phải ghi lượng",
+        "image": "/lessons/t8-12/3.webp"
+      }
+    ]
+  }
+}

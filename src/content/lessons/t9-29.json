@@ -1,0 +1,69 @@
+{
+  "slug": "t9-29",
+  "key": "t9-29",
+  "status": "published",
+  "keywords": ["Đai ốc", "Cờ lê"],
+  "needs": ["Đai ốc", "Cờ lê"],
+  "without": ["điện", "Internet"],
+  "alternative": "Mang đai ốc mẫu đi mượn đúng cỡ.",
+  "limit": "Không nối ống tăng lực hay chèn miếng kim loại vào miệng cờ lê.",
+  "why": "Miệng quá rộng dễ trượt và làm tròn góc.",
+  "source": "https://www.ccohs.ca/oshanswers/safety_haz/hand_tools/wrenches.html",
+  "publisher": "ccohs.ca",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đai ốc",
+      "body": "Lau khô đai ốc rời và kiểm tra sáu mặt còn nguyên.",
+      "alt": "Đai ốc",
+      "image": "/lessons/t9-29/1.webp",
+      "warning": "Không nối ống tăng lực hay chèn miếng kim loại vào miệng cờ lê."
+    },
+    {
+      "id": "step-2",
+      "title": "Hai cỡ cờ lê",
+      "body": "Chọn miệng cờ lê gần bằng khoảng cách giữa hai mặt đối diện.",
+      "alt": "Hai cỡ cờ lê",
+      "image": "/lessons/t9-29/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Miệng rộng",
+      "body": "Thử đặt nhẹ. Nếu lắc ngang rõ, đổi xuống cỡ nhỏ hơn.",
+      "alt": "Miệng rộng",
+      "image": "/lessons/t9-29/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Miệng vừa",
+      "body": "Đẩy miệng cờ lê ôm hết hai mặt phẳng, không tì lên góc.",
+      "alt": "Miệng vừa",
+      "image": "/lessons/t9-29/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tư thế cầm",
+      "body": "Giữ thẳng với đai ốc và thử độ khớp trước khi dùng lực.",
+      "alt": "Tư thế cầm",
+      "image": "/lessons/t9-29/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chọn cờ lê nào?",
+    "answer": "b",
+    "reason": "Miệng quá rộng dễ trượt và làm tròn góc.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t9-29/3.webp",
+        "alt": "Có khe rộng, lắc được"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t9-29/4.webp",
+        "alt": "Ôm đều hai mặt phẳng"
+      }
+    ]
+  }
+}

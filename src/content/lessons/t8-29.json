@@ -1,0 +1,68 @@
+{
+  "key": "t8-29",
+  "slug": "t8-29",
+  "status": "published",
+  "keywords": ["Đọc bảng dinh dưỡng", "Nhãn thực phẩm đóng gói"],
+  "needs": ["Nhãn thực phẩm đóng gói"],
+  "without": ["Internet"],
+  "alternative": "So hai sản phẩm cùng đơn vị trên 100 g nếu có.",
+  "limit": "Khẩu phần trên nhãn không phải chỉ định riêng cho từng người.",
+  "why": "Cần phân biệt số trên mỗi khẩu phần với số cho cả gói.",
+  "source": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+  "publisher": "U.S. FDA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm cỡ khẩu phần",
+      "body": "Tìm dòng cỡ khẩu phần trước khi đọc các con số.",
+      "alt": "Tìm cỡ khẩu phần",
+      "image": "/lessons/t8-29/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đọc số phần mỗi gói",
+      "body": "Kiểm tra một gói có bao nhiêu khẩu phần.",
+      "alt": "Đọc số phần mỗi gói",
+      "image": "/lessons/t8-29/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "So dinh dưỡng cùng cỡ",
+      "body": "So sánh hai nhãn theo cùng lượng hoặc cùng số khẩu phần.",
+      "alt": "So dinh dưỡng cùng cỡ",
+      "image": "/lessons/t8-29/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xem chất cần hạn chế",
+      "body": "Xem đường, muối và chất dinh dưỡng liên quan mục tiêu gia đình.",
+      "alt": "Xem chất cần hạn chế",
+      "image": "/lessons/t8-29/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chọn theo nhu cầu",
+      "body": "Chọn phù hợp nhu cầu và hướng dẫn chuyên môn; nhãn không thay tư vấn y tế.",
+      "alt": "Chọn theo nhu cầu",
+      "image": "/lessons/t8-29/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Gói có 2 khẩu phần, ăn hết thì tính thế nào?",
+    "answer": "a",
+    "reason": "Cần phân biệt số trên mỗi khẩu phần với số cho cả gói.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nhân số mỗi phần với 2",
+        "image": "/lessons/t8-29/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ tính một phần",
+        "image": "/lessons/t8-29/1.webp"
+      }
+    ]
+  }
+}

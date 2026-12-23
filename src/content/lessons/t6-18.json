@@ -1,0 +1,68 @@
+{
+  "key": "t6-18",
+  "slug": "t6-18",
+  "status": "published",
+  "keywords": ["Chọn", "giống", "theo"],
+  "needs": ["Lịch mùa tại địa phương"],
+  "without": ["điện lưới"],
+  "alternative": "Thử ít hạt trước khi gieo cả luống ở mùa mới.",
+  "limit": "Không suy mùa gieo từ ảnh trên bao. Xem đúng giống và vùng khí hậu.",
+  "why": "Mỗi giống có yêu cầu nhiệt độ và thời gian sinh trưởng riêng.",
+  "source": "https://extension.usu.edu/yardandgarden/research/home-vegetable-garden-variety-recommendations-for-utah",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xác định mùa",
+      "body": "Ghi thời điểm gieo dự kiến và mùa mưa/nắng tại nơi ở.",
+      "alt": "Xác định mùa",
+      "image": "/lessons/t6-18/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xem giống",
+      "body": "Đọc thời gian sinh trưởng và ngưỡng nhiệt trên nhãn.",
+      "alt": "Xem giống",
+      "image": "/lessons/t6-18/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Hỏi địa phương",
+      "body": "Tra lịch khuyến nông hoặc hỏi cán bộ nông nghiệp gần nhà.",
+      "alt": "Hỏi địa phương",
+      "image": "/lessons/t6-18/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So điều kiện",
+      "body": "Chọn giống có thời gian thu phù hợp mùa và diện tích.",
+      "alt": "So điều kiện",
+      "image": "/lessons/t6-18/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi quyết định",
+      "body": "Ghi giống, ngày gieo dự kiến và nguồn lịch đã dùng.",
+      "alt": "Ghi quyết định",
+      "image": "/lessons/t6-18/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Căn cứ nào giúp chọn giống theo mùa?",
+    "answer": "b",
+    "reason": "Mỗi giống có yêu cầu nhiệt độ và thời gian sinh trưởng riêng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ nhìn ảnh cây trên bao",
+        "image": "/lessons/t6-18/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Lịch địa phương và thông tin giống",
+        "image": "/lessons/t6-18/2.webp"
+      }
+    ]
+  }
+}

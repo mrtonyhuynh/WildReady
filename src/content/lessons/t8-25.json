@@ -1,0 +1,68 @@
+{
+  "key": "t8-25",
+  "slug": "t8-25",
+  "status": "published",
+  "keywords": ["Sắp củ quả tránh dập", "Khay đựng và rau củ nguyên vẹn"],
+  "needs": ["Khay đựng và rau củ nguyên vẹn"],
+  "without": ["Internet"],
+  "alternative": "Dùng nhiều khay nông thay một giỏ sâu.",
+  "limit": "Không để củ quả dưới đồ nặng hoặc lẫn thực phẩm sống có thể rò nước.",
+  "why": "Sức nặng có thể làm dập phần mềm ở dưới.",
+  "source": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lót khay sạch",
+      "body": "Lót khay sạch và khô trước khi xếp rau củ.",
+      "alt": "Lót khay sạch",
+      "image": "/lessons/t8-25/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Phân loại củ quả",
+      "body": "Tách loại dễ dập khỏi củ cứng, nặng.",
+      "alt": "Phân loại củ quả",
+      "image": "/lessons/t8-25/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Để món nặng dưới",
+      "body": "Đặt củ nặng bên dưới, quả mềm ở lớp trên.",
+      "alt": "Để món nặng dưới",
+      "image": "/lessons/t8-25/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chừa khoảng trống",
+      "body": "Không nhồi đầy; để khoảng trống giúp lấy món không làm đổ.",
+      "alt": "Chừa khoảng trống",
+      "image": "/lessons/t8-25/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra dập mỗi ngày",
+      "body": "Quan sát hằng ngày, chuyển món dập còn dùng được sang chế biến sớm.",
+      "alt": "Kiểm tra dập mỗi ngày",
+      "image": "/lessons/t8-25/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Xếp quả mềm cùng củ nặng thế nào?",
+    "answer": "a",
+    "reason": "Sức nặng có thể làm dập phần mềm ở dưới.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tách khay để quả không chịu lực",
+        "image": "/lessons/t8-25/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đè củ nặng lên quả",
+        "image": "/lessons/t8-25/3.webp"
+      }
+    ]
+  }
+}

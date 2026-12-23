@@ -1,0 +1,69 @@
+{
+  "slug": "t12-7",
+  "key": "t12-7",
+  "status": "published",
+  "keywords": ["Khay", "Hộp", "Nhãn"],
+  "needs": ["Khay", "Hộp", "Nhãn"],
+  "without": ["điện", "Internet"],
+  "alternative": "Dùng hộp giấy sạch chia ngăn cho đồ nhẹ khô.",
+  "limit": "Cất riêng và khóa đồ sắc, hóa chất, pin và thuốc ngoài tầm trẻ.",
+  "why": "Tìm được và cất đúng chỗ cho thấy người khác hiểu cách phân loại.",
+  "source": "https://artsupplies.kcai.edu/blogs/messages-from-the-kcai-underground/creative-organization-tips-for-keeping-your-studio/",
+  "publisher": "artsupplies.kcai.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đồ chung",
+      "body": "Gom đồ thường dùng chung tại một mặt bàn, tách đồ cá nhân.",
+      "alt": "Đồ chung",
+      "image": "/lessons/t12-7/1.webp",
+      "warning": "Cất riêng và khóa đồ sắc, hóa chất, pin và thuốc ngoài tầm trẻ."
+    },
+    {
+      "id": "step-2",
+      "title": "Phân nhóm",
+      "body": "Chia theo việc như đo, ghi chép, sửa vải.",
+      "alt": "Phân nhóm",
+      "image": "/lessons/t12-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Khay",
+      "body": "Chọn một khay cho mỗi nhóm. Đồ nhỏ có nắp riêng.",
+      "alt": "Khay",
+      "image": "/lessons/t12-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhãn",
+      "body": "Dán nhãn quay ra ngoài, đặt đồ dùng thường xuyên trong tầm với.",
+      "alt": "Nhãn",
+      "image": "/lessons/t12-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Trả đồ",
+      "body": "Nhờ một người tìm và trả lại một món. Đổi nhãn nếu khó tìm.",
+      "alt": "Trả đồ",
+      "image": "/lessons/t12-7/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Đâu là cách kiểm tra cách xếp có dễ hiểu?",
+    "answer": "a",
+    "reason": "Tìm được và cất đúng chỗ cho thấy người khác hiểu cách phân loại.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t12-7/5.webp",
+        "alt": "Nhờ người khác tìm và trả đồ"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t12-7/1.webp",
+        "alt": "Chỉ đếm tổng số món"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "key": "t6-17",
+  "slug": "t6-17",
+  "status": "published",
+  "keywords": ["Nhận", "diện", "đất"],
+  "needs": ["Mẫu đất và nước"],
+  "without": ["điện lưới"],
+  "alternative": "Lặp lại sau một lần tưới tương tự trước khi thay đổi lịch.",
+  "limit": "Thử tay chỉ cho ước lượng. Đất thấm nhanh không đồng nghĩa vùng rễ đã khô.",
+  "why": "So cùng độ sâu ở vài điểm giúp nhận ra khác biệt giữa các vùng đất.",
+  "source": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-iii-drainage",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy mẫu",
+      "body": "Lấy ít đất ở vài điểm cùng khu vực trồng.",
+      "alt": "Lấy mẫu",
+      "image": "/lessons/t6-17/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Quan sát hạt",
+      "body": "Vò đất ẩm nhẹ để cảm nhận hạt thô, mịn và độ dính.",
+      "alt": "Quan sát hạt",
+      "image": "/lessons/t6-17/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thử thấm",
+      "body": "Đổ cùng lượng nước vào cốc đất và quan sát tốc độ thấm.",
+      "alt": "Thử thấm",
+      "image": "/lessons/t6-17/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi kết quả",
+      "body": "Ghi nơi lấy mẫu, lượng nước và thời gian quan sát.",
+      "alt": "Ghi kết quả",
+      "image": "/lessons/t6-17/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chọn điều chỉnh",
+      "body": "Đất khô thoát nhanh có thể cần hữu cơ; đất úng cần xử lý thoát nước.",
+      "alt": "Chọn điều chỉnh",
+      "image": "/lessons/t6-17/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Điều gì nên ghi cùng quan sát mẫu đất?",
+    "answer": "b",
+    "reason": "So cùng độ sâu ở vài điểm giúp nhận ra khác biệt giữa các vùng đất.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ ghi độ ướt của mẫu",
+        "image": "/lessons/t6-17/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Vị trí lấy mẫu",
+        "image": "/lessons/t6-17/2.webp"
+      }
+    ]
+  }
+}

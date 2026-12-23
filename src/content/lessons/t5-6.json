@@ -1,0 +1,68 @@
+{
+  "key": "t5-6",
+  "slug": "t5-6",
+  "status": "draft",
+  "keywords": ["Ưu", "tiên", "thiết"],
+  "needs": ["Danh sách thiết bị thiết yếu"],
+  "without": [],
+  "alternative": "Liên hệ cơ sở y tế để lập phương án khi không có nguồn dự phòng phù hợp.",
+  "limit": "Không tự nối điện dự phòng vào hệ thống điện nhà. Thiết bị y tế cần phương án được xác nhận trước.",
+  "why": "Ưu tiên nhu cầu duy trì sự sống trước thiết bị tiện nghi.",
+  "source": "https://www.ready.gov/power-outages",
+  "publisher": "Ready.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Liệt kê nhu cầu",
+      "body": "Ghi thiết bị y tế, liên lạc, đèn và thực phẩm cần ưu tiên.",
+      "alt": "Liệt kê nhu cầu",
+      "image": "/lessons/t5-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đánh dấu thiết yếu",
+      "body": "Đánh dấu thiết bị cần điện liên tục theo hướng dẫn chuyên môn.",
+      "alt": "Đánh dấu thiết yếu",
+      "image": "/lessons/t5-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn nguồn dự phòng",
+      "body": "Ghi pin hoặc nguồn dự phòng tương thích cho từng thiết bị.",
+      "alt": "Chọn nguồn dự phòng",
+      "image": "/lessons/t5-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lập thứ tự",
+      "body": "Ưu tiên thiết bị sống còn và liên lạc; hoãn đồ giải trí.",
+      "alt": "Lập thứ tự",
+      "image": "/lessons/t5-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cập nhật kế hoạch",
+      "body": "Cả nhà biết nơi cất đèn, pin và số liên hệ khi cúp điện.",
+      "alt": "Cập nhật kế hoạch",
+      "image": "/lessons/t5-6/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Mục nào cần được ưu tiên trong kế hoạch mất điện?",
+    "answer": "a",
+    "reason": "Ưu tiên nhu cầu duy trì sự sống trước thiết bị tiện nghi.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Máy hỗ trợ y tế và điện thoại được ghi đầu",
+        "image": "/lessons/t5-6/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Loa giải trí được ghi đầu",
+        "image": "/lessons/t5-6/4.webp"
+      }
+    ]
+  }
+}

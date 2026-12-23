@@ -1,0 +1,68 @@
+{
+  "keywords": ["Làm rèm từ vải cũ", "Vải sạch và thanh treo"],
+  "steps": [
+    {
+      "image": "/lessons/t3-7/1.webp",
+      "body": "Đo chiều rộng và chiều dài cần che.",
+      "alt": "Đo cửa sổ",
+      "id": "step-1",
+      "title": "Đo cửa sổ"
+    },
+    {
+      "image": "/lessons/t3-7/2.webp",
+      "body": "Dùng vải sạch, khô và không mục rách.",
+      "alt": "Giặt vải cũ",
+      "id": "step-2",
+      "title": "Giặt vải cũ"
+    },
+    {
+      "image": "/lessons/t3-7/3.webp",
+      "body": "Cắt theo kích thước, gấp mép tránh xổ sợi.",
+      "alt": "Cắt mép an toàn",
+      "id": "step-3",
+      "title": "Cắt mép an toàn"
+    },
+    {
+      "image": "/lessons/t3-7/4.webp",
+      "body": "Cố định thanh vào điểm chịu lực chắc chắn.",
+      "alt": "Gắn thanh treo",
+      "id": "step-4",
+      "title": "Gắn thanh treo"
+    },
+    {
+      "image": "/lessons/t3-7/5.webp",
+      "body": "Kéo thử nhẹ, giữ rèm xa bếp và lửa.",
+      "alt": "Treo và kiểm tra",
+      "id": "step-5",
+      "title": "Treo và kiểm tra"
+    }
+  ],
+  "status": "published",
+  "key": "t3-7",
+  "alternative": "Tận dụng khăn sạch có sẵn móc và thanh treo chắc.",
+  "source": "https://energysavingtrust.org.uk/advice/draught-proofing/",
+  "slug": "t3-7",
+  "why": "Cần chừa vải để tạo mép và phần treo.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Trước khi cắt rèm cần biết gì?",
+    "answer": "b",
+    "reason": "Cần chừa vải để tạo mép và phần treo.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ loại vải",
+        "image": "/lessons/t3-7/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Kích thước cửa và phần gấp mép",
+        "image": "/lessons/t3-7/1.webp"
+      }
+    ]
+  },
+  "needs": ["Vải sạch và thanh treo"],
+  "limit": "Giữ rèm xa bếp, thiết bị nóng và tránh dây thòng trong tầm trẻ.",
+  "publisher": "energysavingtrust.org.uk",
+  "reviewed": "2026-12-23"
+}

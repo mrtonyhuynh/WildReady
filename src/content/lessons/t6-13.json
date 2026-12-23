@@ -1,0 +1,68 @@
+{
+  "key": "t6-13",
+  "slug": "t6-13",
+  "status": "draft",
+  "keywords": ["Chuyển", "cây", "con"],
+  "needs": ["Cây con", "đất và chậu"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng chậu cũ sạch còn lỗ thoát nước thông.",
+  "limit": "Không để bầu khô hoặc rễ phơi dưới nắng khi chuyển.",
+  "why": "Giữ bầu giúp rễ ít bị xáo trộn, thân non rất dễ dập.",
+  "source": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+  "publisher": "University of Minnesota Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tưới trước",
+      "body": "Làm ẩm bầu cây con trước khi chuyển.",
+      "alt": "Tưới trước",
+      "image": "/lessons/t6-13/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chuẩn bị chậu",
+      "body": "Chọn chậu sạch có lỗ thoát nước và đất trồng phù hợp.",
+      "alt": "Chuẩn bị chậu",
+      "image": "/lessons/t6-13/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nâng bầu",
+      "body": "Nâng cây bằng lá hoặc bầu đất, không bóp thân mảnh.",
+      "alt": "Nâng bầu",
+      "image": "/lessons/t6-13/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt đúng độ sâu",
+      "body": "Đặt bầu vào lỗ vừa đủ, lấp nhẹ quanh rễ.",
+      "alt": "Đặt đúng độ sâu",
+      "image": "/lessons/t6-13/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tưới và dịu nắng",
+      "body": "Tưới nhẹ rồi để cây tránh nắng gắt ban đầu.",
+      "alt": "Tưới và dịu nắng",
+      "image": "/lessons/t6-13/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi chuyển cây, nên nâng cây bằng đâu?",
+    "answer": "b",
+    "reason": "Giữ bầu giúp rễ ít bị xáo trộn, thân non rất dễ dập.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Bóp chặt thân non",
+        "image": "/lessons/t6-13/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Lá hoặc bầu đất",
+        "image": "/lessons/t6-13/2.webp"
+      }
+    ]
+  }
+}

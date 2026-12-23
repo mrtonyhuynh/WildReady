@@ -21,8 +21,8 @@ test("all published lessons and quizzes work after downloading the library offli
   page,
   context,
 }) => {
-  test.setTimeout(180000);
-  expect(published).toHaveLength(57);
+  test.setTimeout(420000);
+  expect(published).toHaveLength(206);
   expect(lessons.find((lesson) => lesson.slug === "lamp")?.status).toBe(
     "draft",
   );
@@ -57,12 +57,16 @@ test("all published lessons and quizzes work after downloading the library offli
       ...lesson.quiz.options.map((option) => option.image),
     ];
     const decodedImages = await page.evaluate(async (sources) => {
-      const images = Array.from(document.images);
+      const images = Array.from(
+        document.querySelectorAll<HTMLImageElement>(
+          "[data-step] img, #quiz img",
+        ),
+      );
       const decoded: string[] = [];
       for (const source of sources) {
-        const image = images.find((candidate) =>
-          new URL(candidate.src).pathname.endsWith(source),
-        );
+        const image = images[decoded.length];
+        if (!image || new URL(image.src).pathname !== source)
+          throw Error(source);
         if (!image) continue;
         try {
           await image.decode();
@@ -90,5 +94,5 @@ test("all published lessons and quizzes work after downloading the library offli
       0,
     );
   await page.goto("/lo-trinh/");
-  await expect(page.locator("#score")).toHaveText("57/57 bài đã hoàn thành");
+  await expect(page.locator("#score")).toHaveText("206/206 bài đã hoàn thành");
 });

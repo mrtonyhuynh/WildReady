@@ -1,0 +1,69 @@
+{
+  "key": "t4-11",
+  "slug": "t4-11",
+  "status": "draft",
+  "keywords": ["Nhận", "biết", "khi"],
+  "needs": ["Hướng dẫn ứng phó dị ứng từ cơ sở y tế"],
+  "without": [],
+  "alternative": "Nếu không có bút được kê, gọi cấp cứu ngay, làm theo hướng dẫn.",
+  "limit": "Phản vệ là cấp cứu ngay cả khi triệu chứng tạm giảm. Không tự lái xe đi viện.",
+  "why": "Khó thở hoặc sưng lưỡi sau tiếp xúc có thể báo phản vệ.",
+  "source": "https://www.nhs.uk/conditions/anaphylaxis/",
+  "publisher": "nhs.uk",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhận diện",
+      "body": "Để ý khó thở, sưng lưỡi hoặc choáng sau tiếp xúc dị nguyên.",
+      "alt": "Nhận diện",
+      "image": "/lessons/t4-11/1.webp",
+      "warning": "Phản vệ là cấp cứu ngay cả khi triệu chứng tạm giảm. Không tự lái xe đi viện."
+    },
+    {
+      "id": "step-2",
+      "title": "Hành động ngay",
+      "body": "Dùng ngay bút adrenaline được kê nếu có, theo đúng hướng dẫn trên bút. Nhờ người gọi cấp cứu ngay.",
+      "alt": "Hành động ngay",
+      "image": "/lessons/t4-11/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gọi cấp cứu",
+      "body": "Nếu một mình, gọi cấp cứu ngay sau khi dùng bút. Không có bút thì gọi ngay.",
+      "alt": "Gọi cấp cứu",
+      "image": "/lessons/t4-11/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Báo rõ tình trạng",
+      "body": "Báo nghi phản vệ, vị trí và giờ dùng bút. Không để người bệnh đứng dậy hay đi lại.",
+      "alt": "Báo rõ tình trạng",
+      "image": "/lessons/t4-11/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Theo dõi",
+      "body": "Cho nằm yên; nếu khó thở, để tư thế dễ thở và chờ nhân viên y tế.",
+      "alt": "Theo dõi",
+      "image": "/lessons/t4-11/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Dấu hiệu nào cần gọi cấp cứu ngay?",
+    "answer": "b",
+    "reason": "Khó thở hoặc sưng lưỡi sau tiếp xúc có thể báo phản vệ.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ ghi ban ngứa nhẹ vào sổ",
+        "image": "/lessons/t4-11/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Người khó thở được hỗ trợ gọi cấp cứu",
+        "image": "/lessons/t4-11/2.webp"
+      }
+    ]
+  }
+}

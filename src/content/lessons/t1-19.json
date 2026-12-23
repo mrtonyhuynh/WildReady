@@ -1,0 +1,68 @@
+{
+  "keywords": ["Che đường ống tránh nắng", "Ống lộ thiên", "vật liệu che"],
+  "steps": [
+    {
+      "image": "/lessons/t1-19/1.webp",
+      "body": "Đánh dấu đoạn ống nóng hoặc phơi nắng lâu.",
+      "alt": "Tìm đoạn lộ nắng",
+      "id": "step-1",
+      "title": "Tìm đoạn lộ nắng"
+    },
+    {
+      "image": "/lessons/t1-19/2.webp",
+      "body": "Dùng vật liệu bền, thông thoáng và không bóp méo ống.",
+      "alt": "Chọn vật che",
+      "id": "step-2",
+      "title": "Chọn vật che"
+    },
+    {
+      "image": "/lessons/t1-19/3.webp",
+      "body": "Chừa khe để quan sát và thao tác khóa van.",
+      "alt": "Cắt theo chiều dài",
+      "id": "step-3",
+      "title": "Cắt theo chiều dài"
+    },
+    {
+      "image": "/lessons/t1-19/4.webp",
+      "body": "Cố định che chắn bằng dây/giá không siết vào ống.",
+      "alt": "Gắn chắc",
+      "id": "step-4",
+      "title": "Gắn chắc"
+    },
+    {
+      "image": "/lessons/t1-19/5.webp",
+      "body": "Đảm bảo van, mối nối vẫn tiếp cận và không rò.",
+      "alt": "Kiểm tra van",
+      "id": "step-5",
+      "title": "Kiểm tra van"
+    }
+  ],
+  "status": "published",
+  "key": "t1-19",
+  "alternative": "Dời ống mềm vào bóng mát sau khi tưới nếu hãng cho phép.",
+  "source": "https://www.epa.gov/watersense/fix-leak-week",
+  "slug": "t1-19",
+  "why": "Cần nhìn thấy chỗ rò và thao tác khóa van khi cần.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Khi che ống, phần nào vẫn cần tiếp cận được?",
+    "answer": "a",
+    "reason": "Cần nhìn thấy chỗ rò và thao tác khóa van khi cần.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Van và mối nối",
+        "image": "/lessons/t1-19/5.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ giữa thân ống",
+        "image": "/lessons/t1-19/4.webp"
+      }
+    ]
+  },
+  "needs": ["Ống lộ thiên", "vật liệu che"],
+  "limit": "Không dùng vật che làm bí van hoặc cản lối đi.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

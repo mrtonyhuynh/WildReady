@@ -1,0 +1,68 @@
+{
+  "key": "t6-31",
+  "slug": "t6-31",
+  "status": "published",
+  "keywords": ["Bảo", "quản", "hạt"],
+  "needs": ["Hạt đã khô", "hộp kín"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng lọ sạch, khô, kín đặt trong tủ mát và tránh nắng.",
+  "limit": "Cất xa tầm trẻ và thực phẩm. Bỏ riêng hạt bị ẩm mốc.",
+  "why": "Độ ẩm cao làm tăng nguy cơ mốc và giảm sức nảy.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-minnesota/saving-vegetable-seeds",
+  "publisher": "extension.umn.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Hong hạt",
+      "body": "Trải hạt nơi khô thoáng, tránh nắng gắt trực tiếp.",
+      "alt": "Hong hạt",
+      "image": "/lessons/t6-31/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm tra khô",
+      "body": "Hạt không còn mềm ẩm; để nguội trước khi đóng.",
+      "alt": "Kiểm tra khô",
+      "image": "/lessons/t6-31/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đóng hộp",
+      "body": "Dùng hộp kín sạch, khô và đặt gói có nhãn bên trong.",
+      "alt": "Đóng hộp",
+      "image": "/lessons/t6-31/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cất mát",
+      "body": "Để nơi mát, khô; tránh gần bếp hoặc mái nóng.",
+      "alt": "Cất mát",
+      "image": "/lessons/t6-31/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra định kỳ",
+      "body": "Xem mốc hoặc ẩm trước khi gieo; thử nảy với hạt cũ.",
+      "alt": "Kiểm tra định kỳ",
+      "image": "/lessons/t6-31/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Điều kiện nào giúp hạt giữ lâu hơn?",
+    "answer": "a",
+    "reason": "Độ ẩm cao làm tăng nguy cơ mốc và giảm sức nảy.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Mát, khô và kín",
+        "image": "/lessons/t6-31/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nóng, ẩm và mở nắp",
+        "image": "/lessons/t6-31/4.webp"
+      }
+    ]
+  }
+}

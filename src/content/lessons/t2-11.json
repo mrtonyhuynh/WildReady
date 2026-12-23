@@ -1,0 +1,69 @@
+{
+  "keywords": ["Chọn nồi theo kích thước bếp", "Kích thước bếp và đáy nồi"],
+  "steps": [
+    {
+      "image": "/lessons/t2-11/1.webp",
+      "body": "Đo vùng đỡ nồi và xem giới hạn của hãng.",
+      "alt": "Đo kiềng bếp",
+      "id": "step-1",
+      "title": "Đo kiềng bếp",
+      "warning": "Đo khi bếp nguội hẳn. Không dùng nồi chông chênh."
+    },
+    {
+      "image": "/lessons/t2-11/2.webp",
+      "body": "Đo đường kính phần đáy phẳng tiếp xúc nhiệt.",
+      "alt": "Đo đáy nồi",
+      "id": "step-2",
+      "title": "Đo đáy nồi"
+    },
+    {
+      "image": "/lessons/t2-11/3.webp",
+      "body": "Chọn đáy vừa vùng đỡ, không che lỗ thông gió.",
+      "alt": "So độ tương thích",
+      "id": "step-3",
+      "title": "So độ tương thích"
+    },
+    {
+      "image": "/lessons/t2-11/4.webp",
+      "body": "Đặt nồi cân bằng, tay cầm không chìa ra lối đi.",
+      "alt": "Đặt nồi giữa",
+      "id": "step-4",
+      "title": "Đặt nồi giữa"
+    },
+    {
+      "image": "/lessons/t2-11/5.webp",
+      "body": "Nếu nồi chao hoặc lửa tràn quanh đáy, đổi cỡ phù hợp.",
+      "alt": "Kiểm tra khi dùng",
+      "id": "step-5",
+      "title": "Kiểm tra khi dùng"
+    }
+  ],
+  "status": "draft",
+  "key": "t2-11",
+  "alternative": "Tra cỡ đáy nồi tương thích theo đúng mã bếp.",
+  "source": "https://energysavingtrust.org.uk/top-five-tips-save-energy-kitchen/",
+  "slug": "t2-11",
+  "why": "Đáy cần vừa vùng nấu và đứng vững theo hướng dẫn hãng.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Cần so phần nào của nồi với vùng nấu?",
+    "answer": "b",
+    "reason": "Đáy cần vừa vùng nấu và đứng vững theo hướng dẫn hãng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chiều dài tay cầm",
+        "image": "/lessons/t2-11/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đường kính đáy nồi",
+        "image": "/lessons/t2-11/2.webp"
+      }
+    ]
+  },
+  "needs": ["Kích thước bếp và đáy nồi"],
+  "limit": "Đo khi bếp nguội hẳn. Không dùng nồi chông chênh.",
+  "publisher": "energysavingtrust.org.uk",
+  "reviewed": "2026-12-23"
+}

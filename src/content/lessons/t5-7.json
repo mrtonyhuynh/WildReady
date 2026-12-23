@@ -1,0 +1,68 @@
+{
+  "key": "t5-7",
+  "slug": "t5-7",
+  "status": "draft",
+  "keywords": ["Theo", "dõi", "điện"],
+  "needs": ["Thiết bị đo điện cắm ngoài phù hợp"],
+  "without": [],
+  "alternative": "Tra mức chờ trong tài liệu hãng thay vì tự đo.",
+  "limit": "Không mở ổ điện, đo ở nơi ẩm hoặc dùng quá giới hạn định mức.",
+  "why": "Máy đo kín giúp xem số đo mà không tháo ổ điện.",
+  "source": "https://www.energy.gov/cmei/femp/measuring-standby-power",
+  "publisher": "U.S. Department of Energy",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn thiết bị",
+      "body": "Chỉ dùng ổ đo thương mại đúng điện áp và hướng dẫn.",
+      "alt": "Chọn thiết bị",
+      "image": "/lessons/t5-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm tra dây",
+      "body": "Không đo ổ nứt, dây hở, ẩm hoặc thiết bị công suất lớn.",
+      "alt": "Kiểm tra dây",
+      "image": "/lessons/t5-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đo thiết bị nhỏ",
+      "body": "Cắm thiết bị nhỏ theo sách hướng dẫn và đọc W khi chờ.",
+      "alt": "Đo thiết bị nhỏ",
+      "image": "/lessons/t5-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi kết quả",
+      "body": "Ghi tên thiết bị, trạng thái và số đo cùng thời điểm.",
+      "alt": "Ghi kết quả",
+      "image": "/lessons/t5-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ngắt an toàn",
+      "body": "Rút phích cầm vào đầu cắm; dừng nếu ổ nóng hay có mùi.",
+      "alt": "Ngắt an toàn",
+      "image": "/lessons/t5-7/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cách nào an toàn để xem điện chờ?",
+    "answer": "b",
+    "reason": "Máy đo kín giúp xem số đo mà không tháo ổ điện.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Mở ổ cắm để chạm dây",
+        "image": "/lessons/t5-7/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ổ đo kín dùng đúng hướng dẫn",
+        "image": "/lessons/t5-7/2.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "key": "t8-11",
+  "slug": "t8-11",
+  "status": "published",
+  "keywords": ["Đọc nhãn bảo quản sau mở gói", "Bao bì có hướng dẫn"],
+  "needs": ["Bao bì có hướng dẫn"],
+  "without": ["Internet"],
+  "alternative": "Nếu hướng dẫn mờ, hỏi nhà sản xuất trước khi dùng.",
+  "limit": "Không áp dụng thời hạn chưa mở cho sản phẩm đã mở.",
+  "why": "Thời gian sử dụng có thể ngắn đi khi đã mở.",
+  "source": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+  "publisher": "FoodSafety.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm mục sau mở",
+      "body": "Tìm dòng ghi bảo quản sau khi mở trên nhãn.",
+      "alt": "Tìm mục sau mở",
+      "image": "/lessons/t8-11/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đọc cách giữ lạnh",
+      "body": "Đọc xem cần giữ lạnh, đậy kín hay dùng hết trong bao lâu.",
+      "alt": "Đọc cách giữ lạnh",
+      "image": "/lessons/t8-11/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kiểm tra thời hạn dùng",
+      "body": "Kiểm tra hạn dùng và điều kiện bảo quản ghi trên bao bì.",
+      "alt": "Kiểm tra thời hạn dùng",
+      "image": "/lessons/t8-11/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chuyển sang hộp sạch nếu cần",
+      "body": "Nếu cần chuyển hộp, dùng vật chứa sạch, khô, phù hợp thực phẩm.",
+      "alt": "Chuyển sang hộp sạch nếu cần",
+      "image": "/lessons/t8-11/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi ngày mở",
+      "body": "Ghi ngày mở gói bên ngoài để cả nhà dễ theo dõi.",
+      "alt": "Ghi ngày mở",
+      "image": "/lessons/t8-11/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Sau khi mở gói, cần xem hướng dẫn nào?",
+    "answer": "b",
+    "reason": "Thời gian sử dụng có thể ngắn đi khi đã mở.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ hạn của bao còn kín",
+        "image": "/lessons/t8-11/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Điều kiện và thời hạn sau mở",
+        "image": "/lessons/t8-11/1.webp"
+      }
+    ]
+  }
+}

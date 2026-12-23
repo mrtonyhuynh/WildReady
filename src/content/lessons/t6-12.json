@@ -1,0 +1,68 @@
+{
+  "key": "t6-12",
+  "slug": "t6-12",
+  "status": "draft",
+  "keywords": ["Tỉa", "cây", "con"],
+  "needs": ["Khay cây con mọc dày"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu thiếu kéo phù hợp, hỏi nhà vườn trước khi tách cụm.",
+  "limit": "Không giật mạnh cây con sát nhau. Cất kéo sau khi dùng.",
+  "why": "Cắt cây thừa giúp hạn chế làm bật rễ cây bên cạnh.",
+  "source": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+  "publisher": "University of Minnesota Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cây khỏe",
+      "body": "Quan sát cây đứng vững, lá khỏe và không dập.",
+      "alt": "Chọn cây khỏe",
+      "image": "/lessons/t6-12/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ẩm nhẹ",
+      "body": "Tưới nhẹ trước để đất bớt khô, tránh làm bật rễ.",
+      "alt": "Làm ẩm nhẹ",
+      "image": "/lessons/t6-12/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tỉa cây yếu",
+      "body": "Dùng kéo sạch cắt cây yếu sát đất, không giật rễ cây bên cạnh.",
+      "alt": "Tỉa cây yếu",
+      "image": "/lessons/t6-12/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giữ khoảng",
+      "body": "Để khoảng theo hướng dẫn giống cho cây còn lại.",
+      "alt": "Giữ khoảng",
+      "image": "/lessons/t6-12/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thu dọn",
+      "body": "Gom cây bỏ đi; tưới nhẹ và đặt khay nơi đủ sáng.",
+      "alt": "Thu dọn",
+      "image": "/lessons/t6-12/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Cách nào giảm xáo rễ cây giữ lại?",
+    "answer": "b",
+    "reason": "Cắt cây thừa giúp hạn chế làm bật rễ cây bên cạnh.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Giật cả cụm cây lên",
+        "image": "/lessons/t6-12/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Dùng kéo cắt cây thừa sát đất",
+        "image": "/lessons/t6-12/2.webp"
+      }
+    ]
+  }
+}

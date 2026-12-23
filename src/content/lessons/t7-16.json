@@ -1,0 +1,71 @@
+{
+  "key": "t7-16",
+  "slug": "t7-16",
+  "status": "published",
+  "keywords": [
+    "Đánh giá nguồn nước trước khi nuôi cá",
+    "Kết quả kiểm tra nước ao"
+  ],
+  "needs": ["Kết quả kiểm tra nước ao"],
+  "without": [],
+  "alternative": "Hỏi cán bộ thủy sản về điểm xét nghiệm và cách lấy mẫu.",
+  "limit": "Nước trong vẫn có thể không phù hợp. Không tự xuống ao lấy mẫu.",
+  "why": "Một số thông số quan trọng không nhìn thấy bằng mắt.",
+  "source": "https://extension.msstate.edu/natural-resources/fisheries/pond-and-lake-management/pond-and-lake-water-quality",
+  "publisher": "extension.msstate.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy mẫu theo hướng dẫn",
+      "body": "Xin chai và cách lấy mẫu từ đơn vị xét nghiệm nước.",
+      "alt": "Lấy mẫu theo hướng dẫn",
+      "image": "/lessons/t7-16/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi vị trí và giờ",
+      "body": "Ghi ao nào, lấy lúc nào và điều kiện thời tiết gần đây.",
+      "alt": "Ghi vị trí và giờ",
+      "image": "/lessons/t7-16/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gửi nơi xét nghiệm",
+      "body": "Đậy kín mẫu, ghi nhãn rồi giao theo thời hạn phòng xét nghiệm dặn.",
+      "alt": "Gửi nơi xét nghiệm",
+      "image": "/lessons/t7-16/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chờ kết quả",
+      "body": "Đọc kết quả cùng giới hạn áp dụng cho loài cá dự định nuôi.",
+      "alt": "Chờ kết quả",
+      "image": "/lessons/t7-16/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Hỏi chuyên môn trước khi thả cá",
+      "body": "Nếu chỉ số chưa rõ hoặc ngoài ngưỡng, hỏi cán bộ thủy sản; không tự đổ hóa chất.",
+      "alt": "Hỏi chuyên môn trước khi thả cá",
+      "image": "/lessons/t7-16/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Ao trong bằng mắt có đủ căn cứ thả cá chưa?",
+    "answer": "b",
+    "reason": "Một số thông số quan trọng không nhìn thấy bằng mắt.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đủ nếu nước nhìn sạch",
+        "image": "/lessons/t7-16/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chưa, cần đối chiếu chất lượng nước theo loài",
+        "image": "/lessons/t7-16/5.webp"
+      }
+    ]
+  }
+}

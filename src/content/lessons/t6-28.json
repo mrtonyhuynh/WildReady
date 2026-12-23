@@ -1,0 +1,68 @@
+{
+  "key": "t6-28",
+  "slug": "t6-28",
+  "status": "published",
+  "keywords": ["Tách", "bụi", "sả"],
+  "needs": ["Bụi sả khỏe và đất"],
+  "without": ["điện lưới"],
+  "alternative": "Giữ nguyên bụi nếu chưa có nhánh nào đủ rễ.",
+  "limit": "Lá sả có cạnh sắc. Đeo găng và không để lưỡi dụng cụ hướng vào tay.",
+  "why": "Cụm có rễ và gốc khỏe có cơ hội hồi phục tốt hơn lá rời.",
+  "source": "https://extension.usu.edu/yardandgarden/research/lemongrass-in-the-garden",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tưới trước",
+      "body": "Tưới quanh bụi để đất mềm và rễ ít bị kéo đứt.",
+      "alt": "Tưới trước",
+      "image": "/lessons/t6-28/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn nhánh",
+      "body": "Chọn cụm khỏe có thân và rễ riêng.",
+      "alt": "Chọn nhánh",
+      "image": "/lessons/t6-28/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tách nhẹ",
+      "body": "Dùng tay hoặc dụng cụ sạch tách cụm; tránh xé vụn rễ.",
+      "alt": "Tách nhẹ",
+      "image": "/lessons/t6-28/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Trồng lại",
+      "body": "Trồng cụm vào đất tơi ở độ sâu gần như cũ.",
+      "alt": "Trồng lại",
+      "image": "/lessons/t6-28/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tưới chăm",
+      "body": "Tưới nhẹ và giữ ẩm khi cây hồi phục.",
+      "alt": "Tưới chăm",
+      "image": "/lessons/t6-28/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nên chọn cụm nào để trồng lại?",
+    "answer": "b",
+    "reason": "Cụm có rễ và gốc khỏe có cơ hội hồi phục tốt hơn lá rời.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Lá rời không có rễ",
+        "image": "/lessons/t6-28/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Cụm khỏe có rễ riêng",
+        "image": "/lessons/t6-28/2.webp"
+      }
+    ]
+  }
+}

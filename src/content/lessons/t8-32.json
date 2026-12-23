@@ -1,0 +1,68 @@
+{
+  "key": "t8-32",
+  "slug": "t8-32",
+  "status": "published",
+  "keywords": ["Đổi nông sản dư theo nhu cầu", "Nông sản dư và người trao đổi"],
+  "needs": ["Nông sản dư và người trao đổi"],
+  "without": ["Internet"],
+  "alternative": "Đổi theo bó cùng cỡ đã thống nhất nếu không có cân.",
+  "limit": "Không trao đổi đồ hỏng hoặc không rõ nguồn gốc.",
+  "why": "Hai bên cần hiểu giống nhau về phần nhận và phần giao.",
+  "source": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ghi nông sản dư",
+      "body": "Ghi loại nông sản và lượng dư sau khi giữ phần nhà cần.",
+      "alt": "Ghi nông sản dư",
+      "image": "/lessons/t8-32/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm tra còn lành",
+      "body": "Chỉ đưa phần sạch, còn dùng được; loại bỏ phần hỏng.",
+      "alt": "Kiểm tra còn lành",
+      "image": "/lessons/t8-32/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Hỏi món cần đổi",
+      "body": "Hỏi người nhận đang cần loại nào thay vì tự đoán.",
+      "alt": "Hỏi món cần đổi",
+      "image": "/lessons/t8-32/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thống nhất lượng",
+      "body": "Thống nhất lượng, thời điểm và cách vận chuyển trước khi đổi.",
+      "alt": "Thống nhất lượng",
+      "image": "/lessons/t8-32/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Trao đổi sạch và rõ",
+      "body": "Dùng túi hoặc sọt sạch, tránh lẫn với hóa chất hay vật nuôi.",
+      "alt": "Trao đổi sạch và rõ",
+      "image": "/lessons/t8-32/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Trước khi giao nông sản nên thống nhất gì?",
+    "answer": "b",
+    "reason": "Hai bên cần hiểu giống nhau về phần nhận và phần giao.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ nói nhà mình dư gì",
+        "image": "/lessons/t8-32/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Loại, chất lượng và lượng đổi",
+        "image": "/lessons/t8-32/4.webp"
+      }
+    ]
+  }
+}

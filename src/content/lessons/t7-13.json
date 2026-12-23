@@ -1,0 +1,69 @@
+{
+  "key": "t7-13",
+  "slug": "t7-13",
+  "status": "published",
+  "keywords": ["Nhận biết lúc cần báo thú y", "Danh bạ thú y, sổ quan sát"],
+  "needs": ["Danh bạ thú y, sổ quan sát"],
+  "without": [],
+  "alternative": "Gọi cơ quan thú y địa phương nếu chưa có bác sĩ phụ trách.",
+  "limit": "Không tự mổ khám, vận chuyển hay bán con bệnh. Hạn chế người ra vào.",
+  "why": "Di chuyển vật nuôi có thể làm tăng nguy cơ lây lan.",
+  "source": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/how-to-spot-sickness",
+  "publisher": "aphis.usda.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Quan sát cả đàn",
+      "body": "Quan sát từ ngoài chuồng xem con nào bỏ ăn, yếu hoặc thở khác thường.",
+      "alt": "Quan sát cả đàn",
+      "image": "/lessons/t7-13/1.webp",
+      "warning": "Không tự mổ khám, vận chuyển hay bán con bệnh. Hạn chế người ra vào."
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi thay đổi",
+      "body": "Ghi thời điểm, số con và dấu hiệu nhìn thấy; không tự chẩn đoán.",
+      "alt": "Ghi thay đổi",
+      "image": "/lessons/t7-13/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tách người khỏi đàn",
+      "body": "Hạn chế người và dụng cụ đi sang chuồng khác.",
+      "alt": "Tách người khỏi đàn",
+      "image": "/lessons/t7-13/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gọi thú y",
+      "body": "Gọi thú y địa phương, báo rõ dấu hiệu và số con bị ảnh hưởng.",
+      "alt": "Gọi thú y",
+      "image": "/lessons/t7-13/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Làm theo hướng dẫn",
+      "body": "Làm theo hướng dẫn chuyên môn; không tự cho thuốc hoặc bán chuyển đàn.",
+      "alt": "Làm theo hướng dẫn",
+      "image": "/lessons/t7-13/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nhiều con đột nhiên yếu, ưu tiên gì?",
+    "answer": "a",
+    "reason": "Di chuyển vật nuôi có thể làm tăng nguy cơ lây lan.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Báo thú y và hạn chế tiếp xúc",
+        "image": "/lessons/t7-13/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Bắt từng con đem sang chuồng khác",
+        "image": "/lessons/t7-13/1.webp"
+      }
+    ]
+  }
+}

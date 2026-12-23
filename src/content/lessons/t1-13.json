@@ -1,0 +1,68 @@
+{
+  "keywords": ["Đọc chỉ số công tơ nước", "Đồng hồ nước dễ tiếp cận"],
+  "steps": [
+    {
+      "image": "/lessons/t1-13/1.webp",
+      "body": "Lau khô mặt đồng hồ để nhìn rõ số.",
+      "alt": "Lau mặt kính",
+      "id": "step-1",
+      "title": "Lau mặt kính"
+    },
+    {
+      "image": "/lessons/t1-13/2.webp",
+      "body": "Đứng thẳng trước mặt số và ghi đủ chữ số màu đen.",
+      "alt": "Đọc dãy số",
+      "id": "step-2",
+      "title": "Đọc dãy số"
+    },
+    {
+      "image": "/lessons/t1-13/3.webp",
+      "body": "Chụp hoặc ghi số cùng ngày để đối chiếu kỳ sau.",
+      "alt": "Ghi ngày giờ",
+      "id": "step-3",
+      "title": "Ghi ngày giờ"
+    },
+    {
+      "image": "/lessons/t1-13/4.webp",
+      "body": "Ví dụ số mới 126 m³ trừ lần trước 120 m³ là 6 m³ đã dùng.",
+      "alt": "So sánh kỳ trước",
+      "id": "step-4",
+      "title": "So sánh kỳ trước"
+    },
+    {
+      "image": "/lessons/t1-13/5.webp",
+      "body": "Nếu mức dùng tăng đột ngột, kiểm tra rò rỉ và báo đơn vị cấp nước.",
+      "alt": "Kiểm tra bất thường",
+      "id": "step-5",
+      "title": "Kiểm tra bất thường"
+    }
+  ],
+  "status": "published",
+  "key": "t1-13",
+  "alternative": "Chụp mặt số để so hai lần đọc.",
+  "source": "https://www.epa.gov/watersense/fix-leak-week",
+  "slug": "t1-13",
+  "why": "Công tơ thường ghi lượng tích lũy qua nhiều kỳ.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Muốn biết lượng nước đã dùng, tính thế nào?",
+    "answer": "a",
+    "reason": "Công tơ thường ghi lượng tích lũy qua nhiều kỳ.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Số mới trừ số cũ cùng đơn vị",
+        "image": "/lessons/t1-13/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Dùng luôn toàn bộ số trên mặt đồng hồ",
+        "image": "/lessons/t1-13/2.webp"
+      }
+    ]
+  },
+  "needs": ["Đồng hồ nước dễ tiếp cận"],
+  "limit": "Không mở niêm phong hoặc xuống hố công tơ.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

@@ -1,0 +1,68 @@
+{
+  "key": "t5-10",
+  "slug": "t5-10",
+  "status": "draft",
+  "keywords": ["Đọc", "nhãn", "công"],
+  "needs": ["Nhãn tấm quang điện"],
+  "without": [],
+  "alternative": "Đọc tài liệu theo mã sản phẩm thay vì leo lên mái.",
+  "limit": "Tấm có thể phát điện khi có ánh sáng. Chỉ đọc tài liệu hoặc nhãn từ nơi an toàn.",
+  "why": "W hoặc Wp mô tả công suất, khác với năng lượng thu được suốt một ngày.",
+  "source": "https://www1.eere.energy.gov/solar/pdfs/43844.pdf",
+  "publisher": "U.S. Department of Energy",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tắt và nhìn xa",
+      "body": "Đọc nhãn ở vị trí dễ tiếp cận, không chạm dây điện.",
+      "alt": "Tắt và nhìn xa",
+      "image": "/lessons/t5-10/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm công suất",
+      "body": "Tìm mục công suất cực đại ghi W hoặc Wp.",
+      "alt": "Tìm công suất",
+      "image": "/lessons/t5-10/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi thông số khác",
+      "body": "Ghi điện áp và dòng nếu có, kèm tên tấm.",
+      "alt": "Ghi thông số khác",
+      "image": "/lessons/t5-10/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hiểu giới hạn",
+      "body": "Công suất nhãn là mức thử chuẩn; nắng, nóng và che bóng ảnh hưởng đầu ra.",
+      "alt": "Hiểu giới hạn",
+      "image": "/lessons/t5-10/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chia sẻ dữ liệu",
+      "body": "Gửi ảnh nhãn cho thợ khi cần chọn thiết bị tương thích.",
+      "alt": "Chia sẻ dữ liệu",
+      "image": "/lessons/t5-10/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Đơn vị nào thường ghi công suất tấm?",
+    "answer": "a",
+    "reason": "W hoặc Wp mô tả công suất, khác với năng lượng thu được suốt một ngày.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "W hoặc Wp trên nhãn",
+        "image": "/lessons/t5-10/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "V trên nhãn điện áp",
+        "image": "/lessons/t5-10/4.webp"
+      }
+    ]
+  }
+}

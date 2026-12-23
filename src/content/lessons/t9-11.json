@@ -1,0 +1,68 @@
+{
+  "key": "t9-11",
+  "slug": "t9-11",
+  "status": "published",
+  "keywords": ["Làm hộp chia ngăn bằng bìa", "Bìa cứng và thước"],
+  "needs": ["Bìa cứng và thước"],
+  "without": ["Internet"],
+  "alternative": "Tận dụng bìa hộp sạch đã bỏ ghim.",
+  "limit": "Không dùng bìa ẩm, bẩn hay đựng vật nặng và sắc.",
+  "why": "Thành hộp chiếm chỗ nên số đo bên ngoài có thể quá lớn.",
+  "source": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn bìa sạch",
+      "body": "Chọn bìa khô, sạch, không dính dầu hoặc hóa chất.",
+      "alt": "Chọn bìa sạch",
+      "image": "/lessons/t9-11/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đo đáy hộp",
+      "body": "Đo chiều dài và rộng đáy hộp bằng thước.",
+      "alt": "Đo đáy hộp",
+      "image": "/lessons/t9-11/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Vạch vách ngăn",
+      "body": "Vạch các dải ngăn sao cho vừa kích thước hộp.",
+      "alt": "Vạch vách ngăn",
+      "image": "/lessons/t9-11/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gấp bìa vừa khít",
+      "body": "Cắt bìa bằng kéo an toàn, gấp chân đỡ rồi lắp vào hộp.",
+      "alt": "Gấp bìa vừa khít",
+      "image": "/lessons/t9-11/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đặt đồ nhẹ vào thử",
+      "body": "Đặt đồ nhẹ vào từng ô; không dùng bìa này đựng thực phẩm ẩm.",
+      "alt": "Đặt đồ nhẹ vào thử",
+      "image": "/lessons/t9-11/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Đo phần nào để vách ngăn lọt vào hộp?",
+    "answer": "b",
+    "reason": "Thành hộp chiếm chỗ nên số đo bên ngoài có thể quá lớn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Mặt ngoài nắp",
+        "image": "/lessons/t9-11/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Lòng hộp ở đáy",
+        "image": "/lessons/t9-11/2.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "key": "t6-16",
+  "slug": "t6-16",
+  "status": "published",
+  "keywords": ["Tạo", "luống", "cao"],
+  "needs": ["Đất trũng", "cuốc và đất bổ sung"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng chậu thoát nước tốt nếu nền thường xuyên ngập.",
+  "limit": "Không đắp luống chặn đường thoát nước hoặc dẫn nước sang nhà bên.",
+  "why": "Mặt luống cao giảm thời gian rễ bị ngâm ở vùng trũng.",
+  "source": "https://extension.usu.edu/yardandgarden/research/tips-for-growing-garden-vegetables-in-utah-soil-preparation",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Quan sát sau mưa",
+      "body": "Đánh dấu nơi nước đọng và hướng nước thoát.",
+      "alt": "Quan sát sau mưa",
+      "image": "/lessons/t6-16/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn vị trí",
+      "body": "Chọn chỗ ít đọng nhất, không đào sát nền móng.",
+      "alt": "Chọn vị trí",
+      "image": "/lessons/t6-16/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tạo luống cao",
+      "body": "Dùng đất sạch phù hợp, vun luống có lối đi hai bên.",
+      "alt": "Tạo luống cao",
+      "image": "/lessons/t6-16/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Trộn đất",
+      "body": "Trộn đất mặt với hữu cơ hoai; tránh lấp bằng vật liệu lạ.",
+      "alt": "Trộn đất",
+      "image": "/lessons/t6-16/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra thoát",
+      "body": "Tưới thử nhẹ; chỉnh luống để nước không đọng quanh rễ.",
+      "alt": "Kiểm tra thoát",
+      "image": "/lessons/t6-16/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Ở chỗ trũng, cấu trúc nào nâng vùng rễ?",
+    "answer": "a",
+    "reason": "Mặt luống cao giảm thời gian rễ bị ngâm ở vùng trũng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Luống cao có lối đi rõ",
+        "image": "/lessons/t6-16/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Hố trồng sâu giữ nước",
+        "image": "/lessons/t6-16/4.webp"
+      }
+    ]
+  }
+}

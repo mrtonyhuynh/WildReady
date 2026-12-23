@@ -1,0 +1,71 @@
+{
+  "keywords": [
+    "Tìm nơi xét nghiệm nước giếng",
+    "Thông tin trạm y tế và vị trí giếng"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t1-12/1.webp",
+      "body": "Ghi địa chỉ giếng, loại giếng, tình trạng gần đây và số liên hệ.",
+      "alt": "Ghi thông tin giếng",
+      "id": "step-1",
+      "title": "Ghi thông tin giếng"
+    },
+    {
+      "image": "/lessons/t1-12/2.webp",
+      "body": "Hỏi trạm y tế, trung tâm y tế dự phòng hoặc cơ quan nước.",
+      "alt": "Tìm đơn vị",
+      "id": "step-2",
+      "title": "Tìm đơn vị"
+    },
+    {
+      "image": "/lessons/t1-12/3.webp",
+      "body": "Nêu mục đích dùng nước và hỏi xét nghiệm phù hợp.",
+      "alt": "Hỏi phép thử",
+      "id": "step-3",
+      "title": "Hỏi phép thử"
+    },
+    {
+      "image": "/lessons/t1-12/4.webp",
+      "body": "Dùng chai và cách lấy mẫu do phòng xét nghiệm cung cấp.",
+      "alt": "Lấy mẫu theo hướng dẫn",
+      "id": "step-4",
+      "title": "Lấy mẫu theo hướng dẫn"
+    },
+    {
+      "image": "/lessons/t1-12/5.webp",
+      "body": "Ghi ngày, kết quả và hướng dẫn khắc phục của đơn vị.",
+      "alt": "Lưu kết quả",
+      "id": "step-5",
+      "title": "Lưu kết quả"
+    }
+  ],
+  "status": "published",
+  "key": "t1-12",
+  "alternative": "Gọi trạm y tế để xin địa chỉ phòng thử nghiệm phù hợp.",
+  "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html",
+  "slug": "t1-12",
+  "why": "Chai và cách bảo quản phụ thuộc chỉ tiêu cần đo.",
+  "without": [],
+  "quiz": {
+    "question": "Ai quyết định loại chai lấy mẫu?",
+    "answer": "b",
+    "reason": "Chai và cách bảo quản phụ thuộc chỉ tiêu cần đo.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chủ giếng tự chọn",
+        "image": "/lessons/t1-12/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Phòng xét nghiệm",
+        "image": "/lessons/t1-12/4.webp"
+      }
+    ]
+  },
+  "needs": ["Thông tin trạm y tế và vị trí giếng"],
+  "limit": "Không tự kết luận nước uống được chỉ qua một chỉ tiêu.",
+  "publisher": "cdc.gov",
+  "reviewed": "2026-12-23"
+}

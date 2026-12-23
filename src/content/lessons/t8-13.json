@@ -1,0 +1,68 @@
+{
+  "key": "t8-13",
+  "slug": "t8-13",
+  "status": "published",
+  "keywords": ["Chọn rau theo mùa", "Lịch mùa vụ địa phương"],
+  "needs": ["Lịch mùa vụ địa phương"],
+  "without": ["Internet"],
+  "alternative": "So giá hai loại rau địa phương có thể thay nhau trong cùng món.",
+  "limit": "Đúng mùa không bảo đảm an toàn. Ưu tiên nguồn đáng tin cậy.",
+  "why": "Rau bỏ đi làm tăng giá mỗi phần thực sự ăn.",
+  "source": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Hỏi lịch mùa vụ",
+      "body": "Hỏi người bán hoặc cán bộ nông nghiệp loại rau đang đúng vụ tại vùng.",
+      "alt": "Hỏi lịch mùa vụ",
+      "image": "/lessons/t8-13/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xem nguồn gần nhà",
+      "body": "Ưu tiên nơi bán gần, rau có nguồn biết rõ.",
+      "alt": "Xem nguồn gần nhà",
+      "image": "/lessons/t8-13/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn rau tươi",
+      "body": "Chọn rau tươi, không úa nhũn hay dập nát rõ.",
+      "alt": "Chọn rau tươi",
+      "image": "/lessons/t8-13/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Mua lượng sẽ dùng",
+      "body": "Mua lượng phù hợp bữa dự kiến để dùng kịp.",
+      "alt": "Mua lượng sẽ dùng",
+      "image": "/lessons/t8-13/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi giá và mùa",
+      "body": "Ghi giá và tháng mua; lần sau đối chiếu mùa vụ địa phương.",
+      "alt": "Ghi giá và mùa",
+      "image": "/lessons/t8-13/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Rau đang rẻ nhưng dễ héo, mua bao nhiêu?",
+    "answer": "b",
+    "reason": "Rau bỏ đi làm tăng giá mỗi phần thực sự ăn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Mua hết phần giảm giá",
+        "image": "/lessons/t8-13/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Lượng dùng kịp",
+        "image": "/lessons/t8-13/4.webp"
+      }
+    ]
+  }
+}

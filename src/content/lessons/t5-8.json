@@ -1,0 +1,68 @@
+{
+  "key": "t5-8",
+  "slug": "t5-8",
+  "status": "published",
+  "keywords": ["Lập", "lịch", "sạc"],
+  "needs": ["Đèn mặt trời và vị trí có nắng"],
+  "without": [],
+  "alternative": "Dùng lịch giấy ghi thời tiết, giờ sạc và thời gian sáng thực tế.",
+  "limit": "Không sạc qua cổng hoặc nguồn điện trái hướng dẫn hãng. Không trèo lên mái để chỉnh tấm pin.",
+  "why": "Vật che làm giảm ánh sáng tới tấm pin và có thể kéo dài thời gian sạc.",
+  "source": "https://energysavingtrust.org.uk/advice/solar-panels",
+  "publisher": "energysavingtrust.org.uk",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đọc hướng dẫn",
+      "body": "Xem cách sạc và chỉ báo pin của mẫu đèn.",
+      "alt": "Đọc hướng dẫn",
+      "image": "/lessons/t5-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn chỗ nắng",
+      "body": "Đặt tấm thu nơi không bị mái hoặc tán cây che.",
+      "alt": "Chọn chỗ nắng",
+      "image": "/lessons/t5-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lau mặt tấm",
+      "body": "Lau bụi bằng khăn mềm khô khi đèn đã tắt.",
+      "alt": "Lau mặt tấm",
+      "image": "/lessons/t5-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi lịch",
+      "body": "Ghi ngày đặt, thời tiết và trạng thái đèn vào sổ.",
+      "alt": "Ghi lịch",
+      "image": "/lessons/t5-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử buổi tối",
+      "body": "Bật thử sau một ngày có nắng; đổi vị trí nếu sạc kém.",
+      "alt": "Thử buổi tối",
+      "image": "/lessons/t5-8/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Yếu tố nào cần tránh ở vị trí sạc đèn?",
+    "answer": "a",
+    "reason": "Vật che làm giảm ánh sáng tới tấm pin và có thể kéo dài thời gian sạc.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tấm pin nằm dưới tán cây rậm",
+        "image": "/lessons/t5-8/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Tấm pin đặt nơi nắng thoáng",
+        "image": "/lessons/t5-8/2.webp"
+      }
+    ]
+  }
+}

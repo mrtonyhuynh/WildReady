@@ -1,0 +1,68 @@
+{
+  "key": "t5-12",
+  "slug": "t5-12",
+  "status": "published",
+  "keywords": ["Sắp", "xếp", "tủ"],
+  "needs": ["Sách hướng dẫn tủ lạnh"],
+  "without": [],
+  "alternative": "Tra hướng dẫn trên trang của hãng bằng mã tủ.",
+  "limit": "Không tự kéo tủ nặng, chạm linh kiện hoặc tháo tấm che sau tủ.",
+  "why": "Khe thông gió giúp tủ thải nhiệt khi hoạt động.",
+  "source": "https://www.energystar.gov/products/refrigerators",
+  "publisher": "energystar.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đọc hướng dẫn",
+      "body": "Tìm khoảng hở thông gió mà hãng yêu cầu cho mẫu tủ.",
+      "alt": "Đọc hướng dẫn",
+      "image": "/lessons/t5-12/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dời đồ chắn",
+      "body": "Dọn thùng, rèm và vật chắn quanh khe thoát nhiệt.",
+      "alt": "Dời đồ chắn",
+      "image": "/lessons/t5-12/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chừa khoảng",
+      "body": "Giữ hai bên và phía sau đúng khoảng cách trong sách hướng dẫn.",
+      "alt": "Chừa khoảng",
+      "image": "/lessons/t5-12/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Sắp đồ bên trong",
+      "body": "Không nhồi kín; để luồng khí lạnh lưu thông giữa thực phẩm.",
+      "alt": "Sắp đồ bên trong",
+      "image": "/lessons/t5-12/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra cửa",
+      "body": "Đóng kín cửa và xem gioăng sạch, không bị vật cản.",
+      "alt": "Kiểm tra cửa",
+      "image": "/lessons/t5-12/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nên làm gì quanh khe thoát nhiệt?",
+    "answer": "b",
+    "reason": "Khe thông gió giúp tủ thải nhiệt khi hoạt động.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ép thùng sát lưng tủ",
+        "image": "/lessons/t5-12/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Dọn vật chắn và chừa khoảng theo hướng dẫn",
+        "image": "/lessons/t5-12/2.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "t11-12",
+  "key": "t11-12",
+  "status": "published",
+  "keywords": ["Túi dự phòng", "Lịch"],
+  "needs": ["Túi dự phòng", "Lịch"],
+  "without": ["điện", "Internet"],
+  "alternative": "Khoanh ngày trên lịch giấy dùng chung.",
+  "limit": "Thuốc và pin cần bảo quản, thải bỏ theo hướng dẫn riêng.",
+  "why": "Đặt lịch trước hạn giúp có thời gian tìm đồ thay thế.",
+  "source": "https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf#page=21",
+  "publisher": "ready.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Túi đồ",
+      "body": "Mở túi theo danh sách, kiểm tra đồ còn thiếu sau lần dùng gần nhất.",
+      "alt": "Túi đồ",
+      "image": "/lessons/t11-12/1.webp",
+      "warning": "Thuốc và pin cần bảo quản, thải bỏ theo hướng dẫn riêng."
+    },
+    {
+      "id": "step-2",
+      "title": "Hạn dùng",
+      "body": "Đọc hạn từng món và ghi ngày sớm nhất cần thay.",
+      "alt": "Hạn dùng",
+      "image": "/lessons/t11-12/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thử đèn",
+      "body": "Thử đèn pin, radio theo hướng dẫn. Để riêng thiết bị hỏng.",
+      "alt": "Thử đèn",
+      "image": "/lessons/t11-12/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thay đồ",
+      "body": "Thay món hết hạn hoặc hỏng bao bì. Bổ sung nước và đồ ăn phù hợp.",
+      "alt": "Thay đồ",
+      "image": "/lessons/t11-12/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lịch nhắc",
+      "body": "Ghi ngày kiểm tra tiếp trước hạn gần nhất, rà lại sau mỗi lần dùng.",
+      "alt": "Lịch nhắc",
+      "image": "/lessons/t11-12/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Mốc nào giúp chọn ngày kiểm tra tiếp?",
+    "answer": "a",
+    "reason": "Đặt lịch trước hạn giúp có thời gian tìm đồ thay thế.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t11-12/5.webp",
+        "alt": "Trước hạn sớm nhất"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t11-12/1.webp",
+        "alt": "Chỉ khi cần mở túi khẩn cấp"
+      }
+    ]
+  }
+}

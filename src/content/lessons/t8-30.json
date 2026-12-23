@@ -1,0 +1,71 @@
+{
+  "key": "t8-30",
+  "slug": "t8-30",
+  "status": "published",
+  "keywords": [
+    "Chọn thực phẩm dự phòng khi sơ tán",
+    "Số người và nhu cầu ăn riêng"
+  ],
+  "needs": ["Số người và nhu cầu ăn riêng"],
+  "without": ["Internet"],
+  "alternative": "Chọn bao bì dễ mở và chia phần nhỏ khi không có dụng cụ.",
+  "limit": "Chú ý dị ứng, khả năng nhai nuốt và nhu cầu riêng của từng người.",
+  "why": "Đồ sẵn dùng giảm phụ thuộc vào lửa và nước nấu.",
+  "source": "https://www.ready.gov/food",
+  "publisher": "Ready.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đếm người trong nhà",
+      "body": "Đếm số người và số ngày dự kiến cần tự chủ theo hướng dẫn địa phương.",
+      "alt": "Đếm người trong nhà",
+      "image": "/lessons/t8-30/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi nhu cầu riêng",
+      "body": "Ghi trẻ nhỏ, dị ứng và nhu cầu ăn riêng của từng người.",
+      "alt": "Ghi nhu cầu riêng",
+      "image": "/lessons/t8-30/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn món dùng ngay",
+      "body": "Chọn thức ăn ăn liền, để được an toàn theo nhãn.",
+      "alt": "Chọn món dùng ngay",
+      "image": "/lessons/t8-30/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chia nước và thức ăn",
+      "body": "Chia nước uống và thức ăn vào túi dễ mang, tránh đồ quá nặng.",
+      "alt": "Chia nước và thức ăn",
+      "image": "/lessons/t8-30/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra hạn dùng",
+      "body": "Kiểm tra hạn dùng định kỳ và thay món đã cũ.",
+      "alt": "Kiểm tra hạn dùng",
+      "image": "/lessons/t8-30/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi sơ tán có thể không có bếp, ưu tiên gì?",
+    "answer": "b",
+    "reason": "Đồ sẵn dùng giảm phụ thuộc vào lửa và nước nấu.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Món bắt buộc nấu lâu",
+        "image": "/lessons/t8-30/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Món dùng ngay phù hợp từng người",
+        "image": "/lessons/t8-30/3.webp"
+      }
+    ]
+  }
+}

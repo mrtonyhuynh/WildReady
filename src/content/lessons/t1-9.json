@@ -1,0 +1,74 @@
+{
+  "keywords": [
+    "Vệ sinh máng thu nước mưa",
+    "Máng thấp",
+    "bàn chải",
+    "găng tay"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t1-9/1.webp",
+      "body": "Chỉ làm khi máng thấp, khô và tiếp cận an toàn từ đất.",
+      "alt": "Chọn thời điểm",
+      "id": "step-1",
+      "title": "Chọn thời điểm",
+      "warning": "Chỉ làm với máng thấp, tháo rời được. Không dùng thang hoặc làm khi mưa."
+    },
+    {
+      "image": "/lessons/t1-9/2.webp",
+      "body": "Đeo găng làm vườn trước khi chạm lá mục.",
+      "alt": "Mang găng",
+      "id": "step-2",
+      "title": "Mang găng"
+    },
+    {
+      "image": "/lessons/t1-9/3.webp",
+      "body": "Lấy lá và cành bằng tay có găng, bỏ vào giỏ.",
+      "alt": "Gỡ rác lớn",
+      "id": "step-3",
+      "title": "Gỡ rác lớn"
+    },
+    {
+      "image": "/lessons/t1-9/4.webp",
+      "body": "Dùng bàn chải cán dài làm sạch cặn còn lại.",
+      "alt": "Chải máng",
+      "id": "step-4",
+      "title": "Chải máng"
+    },
+    {
+      "image": "/lessons/t1-9/5.webp",
+      "body": "Xả ít nước và quan sát nước thoát; dừng nếu cần trèo cao.",
+      "alt": "Kiểm tra dòng chảy",
+      "id": "step-5",
+      "title": "Kiểm tra dòng chảy"
+    }
+  ],
+  "status": "published",
+  "key": "t1-9",
+  "alternative": "Dùng bàn chải cán dài từ nền khô nếu với tới.",
+  "source": "https://www.epa.gov/system/files/documents/2022-04/green-infrastructure-toolbox_rainwater-harvesting.pdf",
+  "slug": "t1-9",
+  "why": "Lá bị cuốn vào ống dễ làm tắc sâu hơn.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Lá phủ kín máng, nên bắt đầu từ đâu?",
+    "answer": "a",
+    "reason": "Lá bị cuốn vào ống dễ làm tắc sâu hơn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nhặt rác lớn khi đã đeo găng",
+        "image": "/lessons/t1-9/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Xả mạnh để đẩy lá xuống ống",
+        "image": "/lessons/t1-9/5.webp"
+      }
+    ]
+  },
+  "needs": ["Máng thấp", "bàn chải", "găng tay"],
+  "limit": "Chỉ làm với máng thấp, tháo rời được. Không dùng thang hoặc làm khi mưa.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

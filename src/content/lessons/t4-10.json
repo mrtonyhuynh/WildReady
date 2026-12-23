@@ -1,0 +1,69 @@
+{
+  "key": "t4-10",
+  "slug": "t4-10",
+  "status": "published",
+  "keywords": ["Kiểm", "tra", "ve"],
+  "needs": ["Gương", "nguồn sáng"],
+  "without": [],
+  "alternative": "Nhờ người tin cậy kiểm tra vùng khuất với sự đồng ý của bạn.",
+  "limit": "Không bôi dầu hay hơ nóng để ép ve rời da. Nếu không gỡ được, nhờ cơ sở y tế.",
+  "why": "Ve có thể bám ở vùng tóc và nếp gấp khó nhìn.",
+  "source": "https://www.cdc.gov/ticks/after-a-tick-bite/",
+  "publisher": "cdc.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chuẩn bị",
+      "body": "Đưa gương và đèn đến nơi sáng.",
+      "alt": "Chuẩn bị",
+      "image": "/lessons/t4-10/1.webp",
+      "warning": "Không bôi dầu hay hơ nóng để ép ve rời da. Nếu không gỡ được, nhờ cơ sở y tế."
+    },
+    {
+      "id": "step-2",
+      "title": "Bắt đầu ở tóc",
+      "body": "Rẽ tóc và xem sát da đầu.",
+      "alt": "Bắt đầu ở tóc",
+      "image": "/lessons/t4-10/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Soi nếp gấp",
+      "body": "Kiểm tra sau tai, nách, bẹn và khoeo.",
+      "alt": "Soi nếp gấp",
+      "image": "/lessons/t4-10/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xem quần áo",
+      "body": "Giũ áo quần và kiểm tra tất.",
+      "alt": "Xem quần áo",
+      "image": "/lessons/t4-10/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Gỡ ve nếu thấy",
+      "body": "Dùng nhíp đầu mảnh sạch kẹp sát da, kéo thẳng đều rồi rửa sạch. Nếu sốt hoặc nổi ban, đi khám.",
+      "alt": "Gỡ ve nếu thấy",
+      "image": "/lessons/t4-10/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Sau khi đi rừng, vị trí nào cần soi kỹ?",
+    "answer": "b",
+    "reason": "Ve có thể bám ở vùng tóc và nếp gấp khó nhìn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ nhìn qua áo khoác bên ngoài",
+        "image": "/lessons/t4-10/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Tóc được rẽ để soi sát da đầu",
+        "image": "/lessons/t4-10/2.webp"
+      }
+    ]
+  }
+}

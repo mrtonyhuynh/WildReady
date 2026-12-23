@@ -1,0 +1,68 @@
+{
+  "keywords": ["Đo lưu lượng vòi bằng xô", "Xô có vạch và đồng hồ bấm giờ"],
+  "steps": [
+    {
+      "image": "/lessons/t1-14/1.webp",
+      "body": "Đặt xô có vạch dưới vòi trên nền phẳng.",
+      "alt": "Chuẩn bị xô",
+      "id": "step-1",
+      "title": "Chuẩn bị xô"
+    },
+    {
+      "image": "/lessons/t1-14/2.webp",
+      "body": "Chuẩn bị đồng hồ bấm giờ và chọn khoảng đo cố định.",
+      "alt": "Đặt giờ",
+      "id": "step-2",
+      "title": "Đặt giờ"
+    },
+    {
+      "image": "/lessons/t1-14/3.webp",
+      "body": "Mở vòi ở mức dùng thường ngày, bấm giờ cùng lúc.",
+      "alt": "Mở vòi",
+      "id": "step-3",
+      "title": "Mở vòi"
+    },
+    {
+      "image": "/lessons/t1-14/4.webp",
+      "body": "Dừng đúng thời điểm, đọc lượng nước theo vạch xô.",
+      "alt": "Đọc thể tích",
+      "id": "step-4",
+      "title": "Đọc thể tích"
+    },
+    {
+      "image": "/lessons/t1-14/5.webp",
+      "body": "Ví dụ hứng 2 lít trong 20 giây thì lưu lượng là 2 × 60 ÷ 20 = 6 lít/phút.",
+      "alt": "Tính và ghi",
+      "id": "step-5",
+      "title": "Tính và ghi"
+    }
+  ],
+  "status": "published",
+  "key": "t1-14",
+  "alternative": "Hứng vào ca có vạch trong 10 giây rồi nhân số lít với 6.",
+  "source": "https://www.nsw.gov.au/housing-and-construction/landlords/how-to-improve-water-efficiency-rental-properties",
+  "slug": "t1-14",
+  "why": "Đổi về lít mỗi phút để so được các vòi dù thời gian hứng khác nhau. Lấy số lít nhân 60 rồi chia số giây.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Hứng được 3 lít trong 30 giây. Lưu lượng là bao nhiêu?",
+    "answer": "b",
+    "reason": "Một phút có hai khoảng 30 giây nên nhân đôi 3 lít.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "3 lít mỗi phút",
+        "image": "/lessons/t1-14/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "6 lít mỗi phút",
+        "image": "/lessons/t1-14/5.webp"
+      }
+    ]
+  },
+  "needs": ["Xô có vạch và đồng hồ bấm giờ"],
+  "limit": "Không dùng xô quá nặng, tránh để sàn trơn.",
+  "publisher": "nsw.gov.au",
+  "reviewed": "2026-12-23"
+}

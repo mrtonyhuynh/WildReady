@@ -1,0 +1,71 @@
+{
+  "keywords": [
+    "Tìm điểm thất thoát trong đường ống tưới",
+    "Đường tưới đang hoạt động"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t1-15/1.webp",
+      "body": "Mở từng đoạn để thấy nước đang chảy.",
+      "alt": "Chạy đường tưới",
+      "id": "step-1",
+      "title": "Chạy đường tưới"
+    },
+    {
+      "image": "/lessons/t1-15/2.webp",
+      "body": "Tìm chỗ phun, rỉ hoặc đất ướt bất thường.",
+      "alt": "Quan sát nối ống",
+      "id": "step-2",
+      "title": "Quan sát nối ống"
+    },
+    {
+      "image": "/lessons/t1-15/3.webp",
+      "body": "Gắn dấu bên cạnh chỗ rò, không tháo ống đang chịu áp.",
+      "alt": "Đánh dấu điểm rò",
+      "id": "step-3",
+      "title": "Đánh dấu điểm rò"
+    },
+    {
+      "image": "/lessons/t1-15/4.webp",
+      "body": "Khóa nguồn, mở đầu ra để xả hết áp trước khi chỉnh khớp.",
+      "alt": "Khóa nguồn",
+      "id": "step-4",
+      "title": "Khóa nguồn"
+    },
+    {
+      "image": "/lessons/t1-15/5.webp",
+      "body": "Thay nối phù hợp rồi mở nước kiểm tra rò lần nữa.",
+      "alt": "Sửa và thử lại",
+      "id": "step-5",
+      "title": "Sửa và thử lại"
+    }
+  ],
+  "status": "published",
+  "key": "t1-15",
+  "alternative": "Cắm que bên cạnh điểm ướt để đánh dấu khi không có bút.",
+  "source": "https://www.epa.gov/watersense/fix-leak-week",
+  "slug": "t1-15",
+  "why": "Nước còn áp có thể làm đầu nối bật ra.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Trước khi chỉnh khớp ống tưới cần làm gì?",
+    "answer": "a",
+    "reason": "Nước còn áp có thể làm đầu nối bật ra.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Khóa nguồn và xả áp",
+        "image": "/lessons/t1-15/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Tăng lưu lượng",
+        "image": "/lessons/t1-15/1.webp"
+      }
+    ]
+  },
+  "needs": ["Đường tưới đang hoạt động"],
+  "limit": "Không tháo mối nối đang chịu áp hoặc chạm bơm điện bị ướt.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

@@ -1,0 +1,68 @@
+{
+  "key": "t6-27",
+  "slug": "t6-27",
+  "status": "published",
+  "keywords": ["Giâm", "cành", "rau"],
+  "needs": ["Cành rau thơm khỏe", "giá thể"],
+  "without": ["điện lưới"],
+  "alternative": "Thử trước với một cành húng còn khỏe, dễ ra rễ.",
+  "limit": "Chỉ giâm loại cây đã xác định và phù hợp nhân giống bằng cành.",
+  "why": "Bỏ lá ở phần gốc giúp lá không bị vùi trong giá thể ẩm.",
+  "source": "https://extension.umn.edu/planting-and-growing-guides/propagating-plants",
+  "publisher": "University of Minnesota Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cành",
+      "body": "Chọn cành khỏe, không hoa và không có dấu bệnh.",
+      "alt": "Chọn cành",
+      "image": "/lessons/t6-27/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cắt sạch",
+      "body": "Dùng kéo sạch cắt đoạn vừa phải dưới một đốt lá.",
+      "alt": "Cắt sạch",
+      "image": "/lessons/t6-27/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bỏ lá gốc",
+      "body": "Bỏ lá ở phần sẽ cắm vào giá thể.",
+      "alt": "Bỏ lá gốc",
+      "image": "/lessons/t6-27/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cắm ẩm",
+      "body": "Cắm gốc vào giá thể sạch, ẩm vừa và có lỗ thoát nước.",
+      "alt": "Cắm ẩm",
+      "image": "/lessons/t6-27/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đặt dịu sáng",
+      "body": "Để nơi sáng tán xạ, giữ ẩm nhẹ và chờ rễ hình thành.",
+      "alt": "Đặt dịu sáng",
+      "image": "/lessons/t6-27/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Phần nào của cành nên cắm vào giá thể?",
+    "answer": "b",
+    "reason": "Bỏ lá ở phần gốc giúp lá không bị vùi trong giá thể ẩm.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ngọn lá nằm dưới đất",
+        "image": "/lessons/t6-27/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đầu gốc đã bỏ lá",
+        "image": "/lessons/t6-27/2.webp"
+      }
+    ]
+  }
+}

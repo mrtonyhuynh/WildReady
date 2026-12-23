@@ -1,0 +1,68 @@
+{
+  "keywords": ["Lập lịch vệ sinh nhà tiêu", "Nhà tiêu và lịch phân công"],
+  "steps": [
+    {
+      "image": "/lessons/t1-23/1.webp",
+      "body": "Ghi ngày vệ sinh định kỳ theo hướng dẫn nhà tiêu.",
+      "alt": "Chọn lịch phù hợp",
+      "id": "step-1",
+      "title": "Chọn lịch phù hợp"
+    },
+    {
+      "image": "/lessons/t1-23/2.webp",
+      "body": "Phân công người lớn và ghi người dự phòng.",
+      "alt": "Chia người làm",
+      "id": "step-2",
+      "title": "Chia người làm"
+    },
+    {
+      "image": "/lessons/t1-23/3.webp",
+      "body": "Dùng bàn chải, găng và xô riêng cho nhà tiêu.",
+      "alt": "Chuẩn bị dụng cụ riêng",
+      "id": "step-3",
+      "title": "Chuẩn bị dụng cụ riêng"
+    },
+    {
+      "image": "/lessons/t1-23/4.webp",
+      "body": "Theo hướng dẫn sản phẩm, không trộn hóa chất tẩy rửa.",
+      "alt": "Làm sạch có kiểm soát",
+      "id": "step-4",
+      "title": "Làm sạch có kiểm soát"
+    },
+    {
+      "image": "/lessons/t1-23/5.webp",
+      "body": "Đánh dấu ngày và bổ sung xà phòng, nước rửa tay.",
+      "alt": "Ghi hoàn tất",
+      "id": "step-5",
+      "title": "Ghi hoàn tất"
+    }
+  ],
+  "status": "published",
+  "key": "t1-23",
+  "alternative": "Treo lịch giấy và đánh dấu sau mỗi lần làm.",
+  "source": "https://www.who.int/publications/i/item/9789241546853",
+  "slug": "t1-23",
+  "why": "Dùng riêng giúp hạn chế mang chất bẩn sang khu nấu ăn.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Chổi dùng cho nhà tiêu nên cất ở đâu?",
+    "answer": "b",
+    "reason": "Dùng riêng giúp hạn chế mang chất bẩn sang khu nấu ăn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Cùng dụng cụ bếp",
+        "image": "/lessons/t1-23/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Khu riêng có đánh dấu",
+        "image": "/lessons/t1-23/3.webp"
+      }
+    ]
+  },
+  "needs": ["Nhà tiêu và lịch phân công"],
+  "limit": "Không trộn chất tẩy rửa. Giữ hóa chất trong bao gốc, xa trẻ em.",
+  "publisher": "WHO",
+  "reviewed": "2026-12-23"
+}

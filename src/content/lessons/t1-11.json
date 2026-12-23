@@ -1,0 +1,69 @@
+{
+  "keywords": ["Kiểm tra nước sau lũ", "Thông báo chất lượng nước địa phương"],
+  "steps": [
+    {
+      "image": "/lessons/t1-11/1.webp",
+      "body": "Sau lũ, coi nước giếng hoặc bồn bị ngập là chưa an toàn.",
+      "alt": "Tạm dừng dùng",
+      "id": "step-1",
+      "title": "Tạm dừng dùng",
+      "warning": "Đun sôi không loại được ô nhiễm hóa chất."
+    },
+    {
+      "image": "/lessons/t1-11/2.webp",
+      "body": "Dùng nguồn đóng chai hoặc nguồn được địa phương xác nhận.",
+      "alt": "Tách nước sạch",
+      "id": "step-2",
+      "title": "Tách nước sạch"
+    },
+    {
+      "image": "/lessons/t1-11/3.webp",
+      "body": "Kiểm tra khuyến cáo của cơ quan y tế hoặc cấp nước địa phương.",
+      "alt": "Đọc thông báo",
+      "id": "step-3",
+      "title": "Đọc thông báo"
+    },
+    {
+      "image": "/lessons/t1-11/4.webp",
+      "body": "Gọi trạm y tế/cơ quan nước để biết cần xét nghiệm hay xử lý.",
+      "alt": "Hỏi hướng dẫn",
+      "id": "step-4",
+      "title": "Hỏi hướng dẫn"
+    },
+    {
+      "image": "/lessons/t1-11/5.webp",
+      "body": "Làm đúng hướng dẫn địa phương; đun sôi không loại được hóa chất.",
+      "alt": "Chỉ dùng lại khi xác nhận",
+      "id": "step-5",
+      "title": "Chỉ dùng lại khi xác nhận"
+    }
+  ],
+  "status": "draft",
+  "key": "t1-11",
+  "alternative": "Lấy nước uống đóng chai còn nguyên hoặc dùng điểm cấp nước chính thức.",
+  "source": "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html",
+  "slug": "t1-11",
+  "why": "Không thể nhìn bằng mắt để loại trừ mầm bệnh hoặc hóa chất.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Khi nào dùng lại nước giếng bị ngập?",
+    "answer": "a",
+    "reason": "Không thể nhìn bằng mắt để loại trừ mầm bệnh hoặc hóa chất.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Sau khi có xác nhận an toàn",
+        "image": "/lessons/t1-11/5.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Khi thấy nước đã trong",
+        "image": "/lessons/t1-11/1.webp"
+      }
+    ]
+  },
+  "needs": ["Thông báo chất lượng nước địa phương"],
+  "limit": "Đun sôi không loại được ô nhiễm hóa chất.",
+  "publisher": "cdc.gov",
+  "reviewed": "2026-12-23"
+}

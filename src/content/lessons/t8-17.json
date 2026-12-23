@@ -1,0 +1,68 @@
+{
+  "key": "t8-17",
+  "slug": "t8-17",
+  "status": "published",
+  "keywords": ["Chọn hộp đựng thực phẩm khô", "Thông tin chất liệu hộp"],
+  "needs": ["Thông tin chất liệu hộp"],
+  "without": ["Internet"],
+  "alternative": "Dùng bao thực phẩm gốc còn nguyên, đóng theo hướng dẫn.",
+  "limit": "Không dùng lại hộp từng chứa hóa chất dù đã rửa.",
+  "why": "Khe nứt khó làm sạch và có thể cho ẩm lọt vào.",
+  "source": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xác định món định cất",
+      "body": "Xác định hộp dùng cho ngũ cốc, đậu hay món cần giữ lạnh.",
+      "alt": "Xác định món định cất",
+      "image": "/lessons/t8-17/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đọc ký hiệu vật liệu",
+      "body": "Tìm nhãn hoặc ký hiệu cho biết hộp phù hợp tiếp xúc thực phẩm.",
+      "alt": "Đọc ký hiệu vật liệu",
+      "image": "/lessons/t8-17/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kiểm tra nắp khít",
+      "body": "Đóng nắp thử; nắp phải giữ kín và hộp đứng vững.",
+      "alt": "Kiểm tra nắp khít",
+      "image": "/lessons/t8-17/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Loại hộp nứt bẩn",
+      "body": "Không dùng hộp nứt, có mùi lạ hoặc từng đựng hóa chất.",
+      "alt": "Loại hộp nứt bẩn",
+      "image": "/lessons/t8-17/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi món và ngày",
+      "body": "Dán tên thực phẩm và ngày cho vào để dùng món cũ trước.",
+      "alt": "Ghi món và ngày",
+      "image": "/lessons/t8-17/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Hộp nứt nhưng nắp còn kín có nên dùng?",
+    "answer": "b",
+    "reason": "Khe nứt khó làm sạch và có thể cho ẩm lọt vào.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Dùng vì nắp kín",
+        "image": "/lessons/t8-17/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Loại khỏi nhóm đựng thực phẩm",
+        "image": "/lessons/t8-17/4.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "keywords": ["Đặt kệ cách tường ẩm", "Kệ chắc", "thước đo"],
+  "steps": [
+    {
+      "image": "/lessons/t3-8/1.webp",
+      "body": "Đo khe giữa kệ và phần tường ẩm.",
+      "alt": "Đo khoảng cách",
+      "id": "step-1",
+      "title": "Đo khoảng cách"
+    },
+    {
+      "image": "/lessons/t3-8/2.webp",
+      "body": "Siết vít, thử độ vững trước khi dịch chuyển.",
+      "alt": "Kiểm tra kệ",
+      "id": "step-2",
+      "title": "Kiểm tra kệ"
+    },
+    {
+      "image": "/lessons/t3-8/3.webp",
+      "body": "Để khoảng hở giúp không khí lưu thông.",
+      "alt": "Dời đồ khỏi tường",
+      "id": "step-3",
+      "title": "Dời đồ khỏi tường"
+    },
+    {
+      "image": "/lessons/t3-8/4.webp",
+      "body": "Không ép quần áo hoặc bao hàng kín vào tường.",
+      "alt": "Cất đồ khô",
+      "id": "step-4",
+      "title": "Cất đồ khô"
+    },
+    {
+      "image": "/lessons/t3-8/5.webp",
+      "body": "Kiểm tra vết ẩm; sửa nguồn thấm thay vì chỉ che.",
+      "alt": "Theo dõi ẩm",
+      "id": "step-5",
+      "title": "Theo dõi ẩm"
+    }
+  ],
+  "status": "published",
+  "key": "t3-8",
+  "alternative": "Dời riêng đồ nhẹ sang nơi khô trước khi nhờ hỗ trợ.",
+  "source": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+  "slug": "t3-8",
+  "why": "Khoảng hở giúp quan sát chứ không sửa được điểm thấm.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Kệ đã dời nhưng tường vẫn ướt, nên làm gì?",
+    "answer": "a",
+    "reason": "Khoảng hở giúp quan sát chứ không sửa được điểm thấm.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tìm người xử lý nguồn ẩm",
+        "image": "/lessons/t3-8/5.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đẩy kệ sát lại",
+        "image": "/lessons/t3-8/3.webp"
+      }
+    ]
+  },
+  "needs": ["Kệ chắc", "thước đo"],
+  "limit": "Không tự dịch kệ nặng hoặc tháo neo chống đổ.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

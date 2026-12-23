@@ -1,0 +1,68 @@
+{
+  "key": "t5-11",
+  "slug": "t5-11",
+  "status": "draft",
+  "keywords": ["So", "sánh", "tiền"],
+  "needs": ["Hai hóa đơn liên tiếp"],
+  "without": [],
+  "alternative": "Dùng ảnh hóa đơn cũ và mới, che mã khách hàng trước khi chia sẻ.",
+  "limit": "Giá tiền còn phụ thuộc biểu giá và kỳ ghi số. Không so riêng tổng tiền.",
+  "why": "So kWh mỗi ngày giúp loại ảnh hưởng của kỳ hóa đơn dài ngắn khác nhau.",
+  "source": "https://energysavingtrust.org.uk/how-to-understand-your-energy-bill/",
+  "publisher": "energysavingtrust.org.uk",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn kỳ",
+      "body": "Lấy hai hóa đơn liên tiếp có số ngày ghi rõ.",
+      "alt": "Chọn kỳ",
+      "image": "/lessons/t5-11/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi kWh",
+      "body": "Chép điện năng kWh của từng kỳ, không chỉ số tiền.",
+      "alt": "Ghi kWh",
+      "image": "/lessons/t5-11/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "So số ngày",
+      "body": "Ghi số ngày mỗi kỳ để tránh so tháng dài ngắn khác nhau.",
+      "alt": "So số ngày",
+      "image": "/lessons/t5-11/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tính chênh",
+      "body": "Ví dụ kỳ này 120 kWh trong 30 ngày là 4 kWh/ngày. So cùng đơn vị với kỳ trước.",
+      "alt": "Tính chênh",
+      "image": "/lessons/t5-11/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tìm nguyên nhân",
+      "body": "Đối chiếu thời tiết, người ở nhà và thiết bị dùng nhiều.",
+      "alt": "Tìm nguyên nhân",
+      "image": "/lessons/t5-11/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Chỉ số nào phản ánh lượng điện đã dùng?",
+    "answer": "a",
+    "reason": "So kWh mỗi ngày giúp loại ảnh hưởng của kỳ hóa đơn dài ngắn khác nhau.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "kWh trên hai hóa đơn",
+        "image": "/lessons/t5-11/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Tổng tiền thanh toán",
+        "image": "/lessons/t5-11/4.webp"
+      }
+    ]
+  }
+}

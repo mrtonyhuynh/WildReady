@@ -1,0 +1,68 @@
+{
+  "keywords": ["Dẫn nước tưới theo độ dốc", "Nguồn tưới ở cao", "ống dẫn"],
+  "steps": [
+    {
+      "image": "/lessons/t1-18/1.webp",
+      "body": "Chọn đường dẫn từ điểm cao tới luống thấp hơn.",
+      "alt": "Quan sát độ dốc",
+      "id": "step-1",
+      "title": "Quan sát độ dốc"
+    },
+    {
+      "image": "/lessons/t1-18/2.webp",
+      "body": "Dùng ống kín hoặc rãnh nông theo đường đã chọn.",
+      "alt": "Đặt ống",
+      "id": "step-2",
+      "title": "Đặt ống"
+    },
+    {
+      "image": "/lessons/t1-18/3.webp",
+      "body": "Chèn điểm đổi hướng để ống không trôi.",
+      "alt": "Cố định đoạn dốc",
+      "id": "step-3",
+      "title": "Cố định đoạn dốc"
+    },
+    {
+      "image": "/lessons/t1-18/4.webp",
+      "body": "Mở dòng nhẹ và đi dọc đường xem chỗ rò.",
+      "alt": "Mở nước nhỏ",
+      "id": "step-4",
+      "title": "Mở nước nhỏ"
+    },
+    {
+      "image": "/lessons/t1-18/5.webp",
+      "body": "Chặn dòng chảy gây xói và dẫn phần tràn về rãnh an toàn.",
+      "alt": "Điều chỉnh cuối",
+      "id": "step-5",
+      "title": "Điều chỉnh cuối"
+    }
+  ],
+  "status": "published",
+  "key": "t1-18",
+  "alternative": "Chia tưới từng đoạn ngắn bằng ca nếu dòng chảy quá mạnh.",
+  "source": "https://www.fao.org/3/i2800e/i2800e.pdf",
+  "slug": "t1-18",
+  "why": "Dòng nhỏ giúp hạn chế xói đất.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Nước cuốn đất ở cuối ống, nên làm gì?",
+    "answer": "b",
+    "reason": "Dòng nhỏ giúp hạn chế xói đất.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tăng độ dốc thêm",
+        "image": "/lessons/t1-18/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Giảm dòng rồi quan sát",
+        "image": "/lessons/t1-18/4.webp"
+      }
+    ]
+  },
+  "needs": ["Nguồn tưới ở cao", "ống dẫn"],
+  "limit": "Không dẫn dòng về móng nhà hay sang đất bên cạnh.",
+  "publisher": "FAO",
+  "reviewed": "2026-12-23"
+}

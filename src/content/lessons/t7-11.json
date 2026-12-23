@@ -1,0 +1,68 @@
+{
+  "key": "t7-11",
+  "slug": "t7-11",
+  "status": "published",
+  "keywords": ["Theo dõi lượng nước đàn gà uống", "Máng có vạch hoặc ca đong"],
+  "needs": ["Máng có vạch hoặc ca đong"],
+  "without": ["Internet"],
+  "alternative": "Dùng một ca biết dung tích, ghi cả những lần châm thêm.",
+  "limit": "Không hạn chế nước để đo. Bổ sung đủ nước sạch liên tục.",
+  "why": "Chênh lệch gồm cả nước rơi vãi hoặc rò, chưa chắc gà đã uống hết.",
+  "source": "https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs",
+  "publisher": "UMN Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rửa máng",
+      "body": "Rửa máng rồi tráng sạch trước khi đong.",
+      "alt": "Rửa máng",
+      "image": "/lessons/t7-11/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đong nước ban đầu",
+      "body": "Dùng ca có vạch đo và ghi lượng nước mới đổ.",
+      "alt": "Đong nước ban đầu",
+      "image": "/lessons/t7-11/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt máng đúng chỗ",
+      "body": "Đặt máng ở chỗ râm, nền phẳng, tránh phân và đất bắn.",
+      "alt": "Đặt máng đúng chỗ",
+      "image": "/lessons/t7-11/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo nước còn lại",
+      "body": "Lượng giảm = lượng ban đầu + nước châm thêm − lượng còn. Ghi riêng nếu máng bị đổ.",
+      "alt": "Đo nước còn lại",
+      "image": "/lessons/t7-11/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi số theo ngày",
+      "body": "So sánh các ngày; nếu đàn giảm uống hoặc nước bẩn bất thường, hỏi thú y.",
+      "alt": "Ghi số theo ngày",
+      "image": "/lessons/t7-11/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Đổ 5 lít, còn 2 lít và không đổ thêm. Lượng giảm là bao nhiêu?",
+    "answer": "a",
+    "reason": "Chênh lệch gồm cả nước rơi vãi hoặc rò, chưa chắc gà đã uống hết.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "3 lít",
+        "image": "/lessons/t7-11/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "5 lít",
+        "image": "/lessons/t7-11/2.webp"
+      }
+    ]
+  }
+}

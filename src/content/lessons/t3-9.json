@@ -1,0 +1,69 @@
+{
+  "keywords": ["Kiểm tra mái từ mặt đất", "Tầm nhìn rõ mái từ sân"],
+  "steps": [
+    {
+      "image": "/lessons/t3-9/1.webp",
+      "body": "Đứng nơi nền chắc, nhìn từng mặt mái.",
+      "alt": "Quan sát từ đất",
+      "id": "step-1",
+      "title": "Quan sát từ đất",
+      "warning": "Không lên mái hoặc đứng dưới chỗ có thể rơi vỡ."
+    },
+    {
+      "image": "/lessons/t3-9/2.webp",
+      "body": "Phóng to ngói, tôn và máng mà không trèo lên.",
+      "alt": "Dùng ống nhòm",
+      "id": "step-2",
+      "title": "Dùng ống nhòm"
+    },
+    {
+      "image": "/lessons/t3-9/3.webp",
+      "body": "Chụp/ghi vị trí ngói lệch, võng hoặc vết thấm.",
+      "alt": "Ghi dấu bất thường",
+      "id": "step-3",
+      "title": "Ghi dấu bất thường"
+    },
+    {
+      "image": "/lessons/t3-9/4.webp",
+      "body": "Từ phòng an toàn, xem trần có vết ẩm mới.",
+      "alt": "Kiểm tra bên trong",
+      "id": "step-4",
+      "title": "Kiểm tra bên trong"
+    },
+    {
+      "image": "/lessons/t3-9/5.webp",
+      "body": "Không tự leo; nhờ thợ kiểm tra điểm nghi hỏng.",
+      "alt": "Gọi người sửa mái",
+      "id": "step-5",
+      "title": "Gọi người sửa mái"
+    }
+  ],
+  "status": "published",
+  "key": "t3-9",
+  "alternative": "Chụp ảnh phóng to từ chỗ an toàn.",
+  "source": "https://sumtercountyfl.gov/756/Protecting-Your-Roof",
+  "slug": "t3-9",
+  "why": "Có thể ghi vị trí từ xa mà không phải bước lên mái yếu.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Muốn nhìn rõ ngói lệch nên làm gì?",
+    "answer": "b",
+    "reason": "Có thể ghi vị trí từ xa mà không phải bước lên mái yếu.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Leo lên mái để xem",
+        "image": "/lessons/t3-9/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Dùng ống nhòm từ mặt đất",
+        "image": "/lessons/t3-9/2.webp"
+      }
+    ]
+  },
+  "needs": ["Tầm nhìn rõ mái từ sân"],
+  "limit": "Không lên mái hoặc đứng dưới chỗ có thể rơi vỡ.",
+  "publisher": "sumtercountyfl.gov",
+  "reviewed": "2026-12-23"
+}

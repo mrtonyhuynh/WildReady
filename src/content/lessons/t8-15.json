@@ -1,0 +1,71 @@
+{
+  "key": "t8-15",
+  "slug": "t8-15",
+  "status": "published",
+  "keywords": [
+    "Tính số ngày còn đủ lương thực",
+    "Lượng dự trữ và mức dùng một ngày"
+  ],
+  "needs": ["Lượng dự trữ và mức dùng một ngày"],
+  "without": ["Internet"],
+  "alternative": "Đếm bằng cùng một ca gạo cho cả lượng còn và lượng dùng.",
+  "limit": "Không tính hàng đã hỏng hoặc không thể chế biến vào dự trữ.",
+  "why": "Lấy lượng còn dùng được chia mức tiêu thụ mỗi ngày.",
+  "source": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm kê đồ ăn",
+      "body": "Ghi từng món dự trữ và lượng còn dùng được.",
+      "alt": "Kiểm kê đồ ăn",
+      "image": "/lessons/t8-15/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghi lượng dùng ngày",
+      "body": "Theo dõi lượng gia đình dùng trong một ngày điển hình.",
+      "alt": "Ghi lượng dùng ngày",
+      "image": "/lessons/t8-15/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn đơn vị chung",
+      "body": "Đổi về cùng đơn vị, như bát, gói hoặc kg.",
+      "alt": "Chọn đơn vị chung",
+      "image": "/lessons/t8-15/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chia lượng còn cho mức dùng",
+      "body": "Ví dụ còn 4 kg gạo và dùng 0,5 kg mỗi ngày thì còn đủ 8 ngày ở mức đó.",
+      "alt": "Chia lượng còn cho mức dùng",
+      "image": "/lessons/t8-15/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cập nhật sau mỗi bữa",
+      "body": "Trừ phần đã dùng sau mỗi bữa; không tính món hỏng hoặc không an toàn.",
+      "alt": "Cập nhật sau mỗi bữa",
+      "image": "/lessons/t8-15/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Có 6 kg gạo, dùng 0,5 kg mỗi ngày, đủ khoảng bao lâu?",
+    "answer": "b",
+    "reason": "Lấy lượng còn dùng được chia mức tiêu thụ mỗi ngày.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "3 ngày",
+        "image": "/lessons/t8-15/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "12 ngày",
+        "image": "/lessons/t8-15/4.webp"
+      }
+    ]
+  }
+}

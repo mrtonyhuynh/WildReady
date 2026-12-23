@@ -1,0 +1,68 @@
+{
+  "keywords": ["Bố trí khu thay đồ sau làm vườn", "Góc thay đồ", "móc treo"],
+  "steps": [
+    {
+      "image": "/lessons/t3-17/1.webp",
+      "body": "Dành góc có ánh sáng, nền khô và riêng tư.",
+      "alt": "Chọn góc kín đáo",
+      "id": "step-1",
+      "title": "Chọn góc kín đáo"
+    },
+    {
+      "image": "/lessons/t3-17/2.webp",
+      "body": "Đặt hai giỏ riêng, dán nhãn dễ nhận.",
+      "alt": "Tách đồ sạch bẩn",
+      "id": "step-2",
+      "title": "Tách đồ sạch bẩn"
+    },
+    {
+      "image": "/lessons/t3-17/3.webp",
+      "body": "Bắt móc vào điểm vững để treo đồ ướt.",
+      "alt": "Gắn móc chắc",
+      "id": "step-3",
+      "title": "Gắn móc chắc"
+    },
+    {
+      "image": "/lessons/t3-17/4.webp",
+      "body": "Để khăn và quần áo sạch trong túi/hộp kín.",
+      "alt": "Chuẩn bị khăn khô",
+      "id": "step-4",
+      "title": "Chuẩn bị khăn khô"
+    },
+    {
+      "image": "/lessons/t3-17/5.webp",
+      "body": "Không đặt đồ chắn cửa hoặc lối đi.",
+      "alt": "Giữ lối thông",
+      "id": "step-5",
+      "title": "Giữ lối thông"
+    }
+  ],
+  "status": "published",
+  "key": "t3-17",
+  "alternative": "Dùng hai giỏ có dấu riêng nếu thiếu kệ.",
+  "source": "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+  "slug": "t3-17",
+  "why": "Tách giỏ giúp đất bẩn không dính sang quần áo sạch.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Đồ đi vườn nên đặt ở đâu?",
+    "answer": "a",
+    "reason": "Tách giỏ giúp đất bẩn không dính sang quần áo sạch.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Giỏ riêng cho đồ bẩn",
+        "image": "/lessons/t3-17/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Cùng khăn sạch",
+        "image": "/lessons/t3-17/4.webp"
+      }
+    ]
+  },
+  "needs": ["Góc thay đồ", "móc treo"],
+  "limit": "Đồ nghi dính thuốc bảo vệ thực vật phải xử lý theo nhãn, không giặt chung.",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23"
+}

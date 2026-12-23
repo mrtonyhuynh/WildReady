@@ -1,0 +1,68 @@
+{
+  "key": "t8-31",
+  "slug": "t8-31",
+  "status": "published",
+  "keywords": ["Lên danh sách mua chung", "Nhóm hộ và danh sách mua"],
+  "needs": ["Nhóm hộ và danh sách mua"],
+  "without": ["Internet"],
+  "alternative": "Ghi đơn giấy có xác nhận của từng nhà.",
+  "limit": "Không ứng tiền hoặc chia sẻ số liên lạc khi chưa được đồng ý.",
+  "why": "Chốt trước giúp tránh thừa hàng và tranh cãi khi chia.",
+  "source": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "publisher": "U.S. EPA",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Hỏi nhu cầu nhóm",
+      "body": "Hỏi từng hộ cần món nào, lượng bao nhiêu và có dị ứng gì.",
+      "alt": "Hỏi nhu cầu nhóm",
+      "image": "/lessons/t8-31/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Liệt kê món và lượng",
+      "body": "Gộp danh sách nhưng giữ rõ số lượng từng nhà.",
+      "alt": "Liệt kê món và lượng",
+      "image": "/lessons/t8-31/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn người ghi đơn",
+      "body": "Chọn một người ghi giá, nguồn hàng và hạn nhận.",
+      "alt": "Chọn người ghi đơn",
+      "image": "/lessons/t8-31/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So giá và ngày giao",
+      "body": "Đối chiếu giá, chất lượng và khả năng giao trước khi chốt.",
+      "alt": "So giá và ngày giao",
+      "image": "/lessons/t8-31/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chia phần minh bạch",
+      "body": "Ghi cách chia tiền và hàng công khai để mọi người kiểm tra.",
+      "alt": "Chia phần minh bạch",
+      "image": "/lessons/t8-31/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Trước khi đặt hàng chung cần chốt gì?",
+    "answer": "a",
+    "reason": "Chốt trước giúp tránh thừa hàng và tranh cãi khi chia.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Lượng từng nhà, giá và cách chia phí",
+        "image": "/lessons/t8-31/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đợi hàng đến mới thống nhất",
+        "image": "/lessons/t8-31/5.webp"
+      }
+    ]
+  }
+}

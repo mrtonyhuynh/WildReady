@@ -1,0 +1,69 @@
+{
+  "slug": "t12-10",
+  "key": "t12-10",
+  "status": "published",
+  "keywords": ["Lịch", "Sổ"],
+  "needs": ["Lịch", "Sổ"],
+  "without": ["điện", "Internet"],
+  "alternative": "Nếu khó so theo giờ, thống nhất trước một đầu việc cụ thể để đổi.",
+  "limit": "Chỉ nhận việc tự nguyện và vừa sức. Giờ công bằng nhau chưa chắc có giá trị như nhau.",
+  "why": "Cộng thời gian của từng người theo đơn vị đã thỏa thuận.",
+  "source": "https://extension.umn.edu/community/family-and-wellness/managing-money/bartering",
+  "publisher": "extension.umn.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Trao đổi",
+      "body": "Nêu việc cụ thể hai nhà cần giúp, ví dụ thu rau và phân loại hạt.",
+      "alt": "Trao đổi",
+      "image": "/lessons/t12-10/1.webp",
+      "warning": "Chỉ nhận việc tự nguyện và vừa sức. Giờ công bằng nhau chưa chắc có giá trị như nhau."
+    },
+    {
+      "id": "step-2",
+      "title": "Khối lượng",
+      "body": "Chọn cách tính, như số giờ mỗi người. Ghi cả dụng cụ bên nào chuẩn bị.",
+      "alt": "Khối lượng",
+      "image": "/lessons/t12-10/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ngày hẹn",
+      "body": "Hẹn ngày trả công và phương án đổi lịch nếu mưa.",
+      "alt": "Ngày hẹn",
+      "image": "/lessons/t12-10/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cùng làm",
+      "body": "Sau buổi làm, hai bên xác nhận số người và giờ thực tế.",
+      "alt": "Cùng làm",
+      "image": "/lessons/t12-10/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Sổ công",
+      "body": "Ví dụ 2 người cùng làm 3 giờ là 6 giờ công. Ghi số đã đổi và còn lại.",
+      "alt": "Sổ công",
+      "image": "/lessons/t12-10/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Hai người làm 3 giờ mỗi người, ghi bao nhiêu?",
+    "answer": "b",
+    "reason": "Cộng thời gian của từng người theo đơn vị đã thỏa thuận.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t12-10/3.webp",
+        "alt": "3 giờ công"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t12-10/5.webp",
+        "alt": "6 giờ công"
+      }
+    ]
+  }
+}

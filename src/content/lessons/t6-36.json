@@ -1,0 +1,68 @@
+{
+  "key": "t6-36",
+  "slug": "t6-36",
+  "status": "published",
+  "keywords": ["Tính", "diện", "tích"],
+  "needs": ["Nhu cầu rau và năng suất đã ghi"],
+  "without": ["điện lưới"],
+  "alternative": "Ví dụ cần 6 kg mỗi vụ và thu 2 kg mỗi mét vuông thì thử trồng 3 m².",
+  "limit": "Năng suất tùy mùa, đất và giống. Ước lượng không bảo đảm đủ rau.",
+  "why": "Diện tích bằng lượng cần chia cho năng suất trên cùng một kỳ.",
+  "source": "https://extension.usu.edu/yardandgarden/research/planting-a-home-vegetable-garden",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ghi khẩu phần",
+      "body": "Ghi số người ăn và số bữa muốn có rau vườn.",
+      "alt": "Ghi khẩu phần",
+      "image": "/lessons/t6-36/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn loại rau",
+      "body": "Chọn rau gia đình thường dùng và phù hợp mùa.",
+      "alt": "Chọn loại rau",
+      "image": "/lessons/t6-36/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xem năng suất",
+      "body": "Dùng ghi chép vụ trước hoặc hướng dẫn địa phương để ước tính năng suất.",
+      "alt": "Xem năng suất",
+      "image": "/lessons/t6-36/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tính diện tích",
+      "body": "Cần 6 kg mỗi vụ, thu khoảng 2 kg/m² mỗi vụ thì tính 6 ÷ 2 = 3 m².",
+      "alt": "Tính diện tích",
+      "image": "/lessons/t6-36/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Theo dõi vụ",
+      "body": "Ghi thu hoạch thực tế để chỉnh diện tích lần sau.",
+      "alt": "Theo dõi vụ",
+      "image": "/lessons/t6-36/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Dữ liệu nào giúp ước tính diện tích trồng?",
+    "answer": "a",
+    "reason": "Diện tích bằng lượng cần chia cho năng suất trên cùng một kỳ.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nhu cầu ăn và năng suất ghi được",
+        "image": "/lessons/t6-36/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ đếm số gói hạt giống",
+        "image": "/lessons/t6-36/4.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "key": "t6-20",
+  "slug": "t6-20",
+  "status": "published",
+  "keywords": ["Kiểm", "tra", "độ"],
+  "needs": ["Đống ủ và găng tay"],
+  "without": ["điện lưới"],
+  "alternative": "Che mưa và kiểm tra lại trước khi bổ sung nước.",
+  "limit": "Đeo găng, rửa tay sau khi kiểm tra. Không hít sát đống ủ.",
+  "why": "Vật liệu khô giúp hút bớt ẩm và giữ khe không khí.",
+  "source": "https://extension.usu.edu/yardandgarden/research/backyard-composting-in-utah",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Mang găng",
+      "body": "Mang găng làm vườn trước khi chạm vật liệu ủ.",
+      "alt": "Mang găng",
+      "image": "/lessons/t6-20/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lấy mẫu trong",
+      "body": "Lấy nắm vật liệu từ giữa đống, tránh vật sắc.",
+      "alt": "Lấy mẫu trong",
+      "image": "/lessons/t6-20/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bóp thử",
+      "body": "Bóp nhẹ một nắm để xem có ẩm như bọt biển vắt ráo không.",
+      "alt": "Bóp thử",
+      "image": "/lessons/t6-20/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chỉnh độ ẩm",
+      "body": "Quá khô thì thêm ít nước; quá ướt thì thêm lá khô và đảo.",
+      "alt": "Chỉnh độ ẩm",
+      "image": "/lessons/t6-20/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Rửa tay",
+      "body": "Rửa tay sau khi kiểm tra và rửa dụng cụ nếu cần.",
+      "alt": "Rửa tay",
+      "image": "/lessons/t6-20/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Nắm ủ quá ướt thì nên thêm gì?",
+    "answer": "a",
+    "reason": "Vật liệu khô giúp hút bớt ẩm và giữ khe không khí.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Vật liệu khô như lá vụn",
+        "image": "/lessons/t6-20/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Thêm nhiều nước",
+        "image": "/lessons/t6-20/4.webp"
+      }
+    ]
+  }
+}

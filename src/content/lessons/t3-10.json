@@ -1,0 +1,68 @@
+{
+  "keywords": ["Chọn chỗ phơi quần áo mùa mưa", "Dây phơi và khu vực có mái"],
+  "steps": [
+    {
+      "image": "/lessons/t3-10/1.webp",
+      "body": "Chọn nơi che mưa nhưng có luồng gió.",
+      "alt": "Chọn khu có mái",
+      "id": "step-1",
+      "title": "Chọn khu có mái"
+    },
+    {
+      "image": "/lessons/t3-10/2.webp",
+      "body": "Xem dây phơi và điểm neo có chắc, sạch.",
+      "alt": "Kiểm tra dây",
+      "id": "step-2",
+      "title": "Kiểm tra dây"
+    },
+    {
+      "image": "/lessons/t3-10/3.webp",
+      "body": "Treo từng món có khoảng cách để gió lưu thông.",
+      "alt": "Chia khoảng treo",
+      "id": "step-3",
+      "title": "Chia khoảng treo"
+    },
+    {
+      "image": "/lessons/t3-10/4.webp",
+      "body": "Đảo mặt quần áo dày khi mặt ngoài khô.",
+      "alt": "Lật đồ dày",
+      "id": "step-4",
+      "title": "Lật đồ dày"
+    },
+    {
+      "image": "/lessons/t3-10/5.webp",
+      "body": "Mang đồ vào chỗ sạch, tránh khói bếp và ẩm.",
+      "alt": "Cất khi khô",
+      "id": "step-5",
+      "title": "Cất khi khô"
+    }
+  ],
+  "status": "published",
+  "key": "t3-10",
+  "alternative": "Dùng móc rời, chia thành nhiều đợt nhỏ.",
+  "source": "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+  "slug": "t3-10",
+  "why": "Vải chồng lên nhau làm hơi nước khó thoát.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Đồ phơi có mái vẫn lâu khô, thử cách nào?",
+    "answer": "a",
+    "reason": "Vải chồng lên nhau làm hơi nước khó thoát.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tách các món để gió đi qua",
+        "image": "/lessons/t3-10/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Cất khi còn ẩm",
+        "image": "/lessons/t3-10/5.webp"
+      }
+    ]
+  },
+  "needs": ["Dây phơi và khu vực có mái"],
+  "limit": "Không phơi trên bếp hoặc cạnh thiết bị sưởi.",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23"
+}

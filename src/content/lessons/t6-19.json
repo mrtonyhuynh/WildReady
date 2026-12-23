@@ -1,0 +1,68 @@
+{
+  "key": "t6-19",
+  "slug": "t6-19",
+  "status": "published",
+  "keywords": ["Gom", "vật", "liệu"],
+  "needs": ["Lá khô và phụ phẩm thực vật phù hợp"],
+  "without": ["điện lưới"],
+  "alternative": "Nhặt riêng lá khô sạch để dùng khi có thêm vật liệu xanh.",
+  "limit": "Không cho vào đống ủ gia đình phân chó mèo, thịt cá, dầu mỡ hay cây bệnh.",
+  "why": "Vật liệu hữu cơ phù hợp sẽ phân hủy, nhựa thường còn lẫn trong thành phẩm.",
+  "source": "https://extension.usu.edu/yardandgarden/research/backyard-composting-in-utah",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chỗ",
+      "body": "Chọn vị trí thoát nước, dễ tiếp cận và không cản lối đi.",
+      "alt": "Chọn chỗ",
+      "image": "/lessons/t6-19/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gom vật liệu khô",
+      "body": "Gom lá khô, cành nhỏ hoặc giấy nâu không phủ nhựa.",
+      "alt": "Gom vật liệu khô",
+      "image": "/lessons/t6-19/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gom vật liệu xanh",
+      "body": "Thêm rau quả vụn và cỏ xanh vừa phải.",
+      "alt": "Gom vật liệu xanh",
+      "image": "/lessons/t6-19/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xen lớp",
+      "body": "Xen vật liệu xanh với lớp khô để có độ thoáng.",
+      "alt": "Xen lớp",
+      "image": "/lessons/t6-19/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ sạch",
+      "body": "Tránh thịt, dầu và rác nhựa; che đống ủ để hạn chế vật nuôi.",
+      "alt": "Giữ sạch",
+      "image": "/lessons/t6-19/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Vật liệu nào phù hợp làm lớp khô?",
+    "answer": "a",
+    "reason": "Vật liệu hữu cơ phù hợp sẽ phân hủy, nhựa thường còn lẫn trong thành phẩm.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Lá khô sạch",
+        "image": "/lessons/t6-19/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Túi nylon",
+        "image": "/lessons/t6-19/4.webp"
+      }
+    ]
+  }
+}

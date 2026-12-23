@@ -1,0 +1,68 @@
+{
+  "keywords": ["Đo độ ẩm củi", "Máy đo độ ẩm gỗ và hướng dẫn hãng"],
+  "steps": [
+    {
+      "image": "/lessons/t2-5/1.webp",
+      "body": "Chọn chế độ đo đúng loại gỗ theo hãng.",
+      "alt": "Đọc hướng dẫn máy",
+      "id": "step-1",
+      "title": "Đọc hướng dẫn máy"
+    },
+    {
+      "image": "/lessons/t2-5/2.webp",
+      "body": "Đo vài thanh đại diện, không chỉ một thanh.",
+      "alt": "Chọn miếng củi",
+      "id": "step-2",
+      "title": "Chọn miếng củi"
+    },
+    {
+      "image": "/lessons/t2-5/3.webp",
+      "body": "Đặt đầu đo lên mặt trong vừa chẻ theo hướng dẫn của hãng.",
+      "alt": "Đặt đầu đo",
+      "id": "step-3",
+      "title": "Đặt đầu đo"
+    },
+    {
+      "image": "/lessons/t2-5/4.webp",
+      "body": "Ghi số đo và vị trí từng thanh.",
+      "alt": "Ghi kết quả",
+      "id": "step-4",
+      "title": "Ghi kết quả"
+    },
+    {
+      "image": "/lessons/t2-5/5.webp",
+      "body": "Nếu chưa đạt mức hãng khuyến nghị, hong nơi thoáng có mái rồi đo lại.",
+      "alt": "Để củi khô thêm",
+      "id": "step-5",
+      "title": "Để củi khô thêm"
+    }
+  ],
+  "status": "published",
+  "key": "t2-5",
+  "alternative": "Hỏi nơi bán củi đo mẫu nếu chưa có máy.",
+  "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1010E3L.TXT",
+  "slug": "t2-5",
+  "why": "Mặt ngoài có thể khô trong khi lõi còn ẩm.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Nên đặt máy đo ẩm lên đâu?",
+    "answer": "b",
+    "reason": "Mặt ngoài có thể khô trong khi lõi còn ẩm.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ vỏ ngoài",
+        "image": "/lessons/t2-5/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Mặt trong mới chẻ theo hướng dẫn máy",
+        "image": "/lessons/t2-5/3.webp"
+      }
+    ]
+  },
+  "needs": ["Máy đo độ ẩm gỗ và hướng dẫn hãng"],
+  "limit": "Dùng máy trên thanh đã chẻ sẵn, tránh để đầu nhọn đâm vào tay.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

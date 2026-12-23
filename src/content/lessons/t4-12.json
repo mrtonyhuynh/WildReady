@@ -1,0 +1,69 @@
+{
+  "key": "t4-12",
+  "slug": "t4-12",
+  "status": "draft",
+  "keywords": ["Sơ", "cứu", "khi"],
+  "needs": ["Tài liệu sơ cứu được chuyên gia duyệt"],
+  "without": [],
+  "alternative": "Không có vòi thì rót liên tục nước sạch mát từ bình.",
+  "limit": "Không dùng đá, kem bôi hay chọc vỡ bóng nước. Tìm trợ giúp y tế nếu không chắc mức độ.",
+  "why": "Nước mát giúp giảm nhiệt tích trong da, đá lạnh có thể gây tổn thương thêm.",
+  "source": "https://www.nhs.uk/conditions/Burns-and-scalds/",
+  "publisher": "nhs.uk",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đảm bảo an toàn",
+      "body": "Đưa người bị bỏng khỏi nguồn nhiệt nếu làm được an toàn.",
+      "alt": "Đảm bảo an toàn",
+      "image": "/lessons/t4-12/1.webp",
+      "warning": "Không dùng đá, kem bôi hay chọc vỡ bóng nước. Tìm trợ giúp y tế nếu không chắc mức độ."
+    },
+    {
+      "id": "step-2",
+      "title": "Làm mát",
+      "body": "Xả nước mát sạch lên vùng bỏng nhỏ trong 20 phút.",
+      "alt": "Làm mát",
+      "image": "/lessons/t4-12/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tháo vật chật",
+      "body": "Tháo nhẫn hoặc đồ gần vùng bỏng; không kéo vật dính da.",
+      "alt": "Tháo vật chật",
+      "image": "/lessons/t4-12/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Che nhẹ",
+      "body": "Sau khi mát, phủ lỏng bằng màng sạch hoặc gạc không xơ.",
+      "alt": "Che nhẹ",
+      "image": "/lessons/t4-12/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đánh giá",
+      "body": "Bỏng lớn, sâu, hóa chất, điện hoặc ở mặt cần trợ giúp y tế khẩn.",
+      "alt": "Đánh giá",
+      "image": "/lessons/t4-12/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Bước đầu nào giúp làm mát bỏng nhỏ?",
+    "answer": "a",
+    "reason": "Nước mát giúp giảm nhiệt tích trong da, đá lạnh có thể gây tổn thương thêm.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Vùng bỏng được xả dưới vòi nước mát",
+        "image": "/lessons/t4-12/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Bôi kem đặc lên vùng bỏng",
+        "image": "/lessons/t4-12/4.webp"
+      }
+    ]
+  }
+}

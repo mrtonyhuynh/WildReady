@@ -1,0 +1,69 @@
+{
+  "key": "t8-18",
+  "slug": "t8-18",
+  "status": "draft",
+  "keywords": ["Vệ sinh kệ bếp", "Kệ trống và vật tư vệ sinh"],
+  "needs": ["Kệ trống và vật tư vệ sinh"],
+  "without": ["Internet"],
+  "alternative": "Chia kệ thành từng ngăn nhỏ để làm lần lượt.",
+  "limit": "Không trộn hóa chất. Giữ chất tẩy xa thức ăn.",
+  "why": "Đặt quá sớm có thể làm ẩm bao và đáy hộp.",
+  "source": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+  "publisher": "FoodSafety.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rút đồ khỏi kệ",
+      "body": "Chuyển thực phẩm sang bàn sạch, không để gần hóa chất.",
+      "alt": "Rút đồ khỏi kệ",
+      "image": "/lessons/t8-18/1.webp",
+      "warning": "Không trộn hóa chất. Giữ chất tẩy xa thức ăn."
+    },
+    {
+      "id": "step-2",
+      "title": "Để riêng đồ hỏng",
+      "body": "Bỏ riêng thực phẩm hỏng; không nếm để kiểm tra.",
+      "alt": "Để riêng đồ hỏng",
+      "image": "/lessons/t8-18/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lau bằng khăn sạch",
+      "body": "Lau bụi và vụn bằng khăn ẩm với xà phòng phù hợp.",
+      "alt": "Lau bằng khăn sạch",
+      "image": "/lessons/t8-18/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Làm khô bề mặt",
+      "body": "Dùng khăn sạch làm khô kệ trước khi đặt lại đồ.",
+      "alt": "Làm khô bề mặt",
+      "image": "/lessons/t8-18/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xếp đồ lên kệ khô",
+      "body": "Xếp kín nắp, nhãn quay ra trước; tách thực phẩm khỏi chất tẩy rửa.",
+      "alt": "Xếp đồ lên kệ khô",
+      "image": "/lessons/t8-18/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi nào đặt đồ khô trở lại kệ?",
+    "answer": "a",
+    "reason": "Đặt quá sớm có thể làm ẩm bao và đáy hộp.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Khi kệ khô hẳn",
+        "image": "/lessons/t8-18/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ngay lúc vừa lau ướt",
+        "image": "/lessons/t8-18/3.webp"
+      }
+    ]
+  }
+}

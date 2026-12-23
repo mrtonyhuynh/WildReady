@@ -1,0 +1,68 @@
+{
+  "keywords": ["Dọn lối đi tránh vấp ngã", "Lối đi và nơi cất đồ"],
+  "steps": [
+    {
+      "image": "/lessons/t3-18/1.webp",
+      "body": "Đi chậm dọc lối, tìm dây, dụng cụ và chỗ trơn.",
+      "alt": "Rà soát lối đi",
+      "id": "step-1",
+      "title": "Rà soát lối đi"
+    },
+    {
+      "image": "/lessons/t3-18/2.webp",
+      "body": "Cất đồ rời vào giỏ, không để giữa lối.",
+      "alt": "Nhặt vật nhỏ",
+      "id": "step-2",
+      "title": "Nhặt vật nhỏ"
+    },
+    {
+      "image": "/lessons/t3-18/3.webp",
+      "body": "Cuộn dây và treo lên móc chắc.",
+      "alt": "Cuộn dây gọn",
+      "id": "step-3",
+      "title": "Cuộn dây gọn"
+    },
+    {
+      "image": "/lessons/t3-18/4.webp",
+      "body": "Đặt dụng cụ sắc trong khu lưu trữ riêng.",
+      "alt": "Cất dụng cụ",
+      "id": "step-4",
+      "title": "Cất dụng cụ"
+    },
+    {
+      "image": "/lessons/t3-18/5.webp",
+      "body": "Bật đèn thử và đảm bảo lối vẫn rộng, không trơn.",
+      "alt": "Kiểm tra ban đêm",
+      "id": "step-5",
+      "title": "Kiểm tra ban đêm"
+    }
+  ],
+  "status": "published",
+  "key": "t3-18",
+  "alternative": "Đánh dấu chỗ thiếu sáng rồi bố trí đèn sẵn có.",
+  "source": "https://www.cdc.gov/falls/prevention/index.html",
+  "slug": "t3-18",
+  "why": "Ban đêm dây và bậc thấp có thể khó nhìn hơn ban ngày.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Kiểm tra cuối ngày giúp phát hiện gì?",
+    "answer": "b",
+    "reason": "Ban đêm dây và bậc thấp có thể khó nhìn hơn ban ngày.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ đồ vật lớn",
+        "image": "/lessons/t3-18/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỗ tối dễ vấp",
+        "image": "/lessons/t3-18/5.webp"
+      }
+    ]
+  },
+  "needs": ["Lối đi và nơi cất đồ"],
+  "limit": "Giữ dây điện tránh đường đi, không cuộn kín dây đang cấp điện.",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23"
+}

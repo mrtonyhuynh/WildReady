@@ -1,0 +1,69 @@
+{
+  "keywords": ["Kiểm tra nắp bồn nước", "Bồn có nắp tiếp cận được từ mặt đất"],
+  "steps": [
+    {
+      "image": "/lessons/t1-8/1.webp",
+      "body": "Kiểm tra từ mặt đất, không bước lên bồn.",
+      "alt": "Quan sát nắp",
+      "id": "step-1",
+      "title": "Quan sát nắp",
+      "warning": "Không leo lên bồn hoặc chui vào trong."
+    },
+    {
+      "image": "/lessons/t1-8/2.webp",
+      "body": "Nhìn mép nắp và chỗ khóa xem có khe hoặc nứt.",
+      "alt": "Tìm hở nắp",
+      "id": "step-2",
+      "title": "Tìm hở nắp"
+    },
+    {
+      "image": "/lessons/t1-8/3.webp",
+      "body": "Xem lỗ thông có lưới nguyên vẹn, không bị bít.",
+      "alt": "Kiểm tra lỗ thông",
+      "id": "step-3",
+      "title": "Kiểm tra lỗ thông"
+    },
+    {
+      "image": "/lessons/t1-8/4.webp",
+      "body": "Đặt nắp đúng khớp để bụi và côn trùng không lọt vào.",
+      "alt": "Đậy kín",
+      "id": "step-4",
+      "title": "Đậy kín"
+    },
+    {
+      "image": "/lessons/t1-8/5.webp",
+      "body": "Đánh dấu nắp hỏng và nhờ người có dụng cụ xử lý.",
+      "alt": "Ghi việc cần sửa",
+      "id": "step-5",
+      "title": "Ghi việc cần sửa"
+    }
+  ],
+  "status": "published",
+  "key": "t1-8",
+  "alternative": "Dùng điện thoại phóng to từ vị trí đứng vững.",
+  "source": "https://www.epa.gov/system/files/documents/2022-04/green-infrastructure-toolbox_rainwater-harvesting.pdf",
+  "slug": "t1-8",
+  "why": "Khe hở cho phép bụi và côn trùng lọt vào.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Nắp không khớp vành, cần làm gì?",
+    "answer": "b",
+    "reason": "Khe hở cho phép bụi và côn trùng lọt vào.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Đặt hờ lên miệng bồn",
+        "image": "/lessons/t1-8/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ghi vị trí và nhờ sửa",
+        "image": "/lessons/t1-8/5.webp"
+      }
+    ]
+  },
+  "needs": ["Bồn có nắp tiếp cận được từ mặt đất"],
+  "limit": "Không leo lên bồn hoặc chui vào trong.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

@@ -1,0 +1,68 @@
+{
+  "key": "t6-35",
+  "slug": "t6-35",
+  "status": "published",
+  "keywords": ["Tạo", "bóng", "râm"],
+  "needs": ["Khung thấp và lưới che"],
+  "without": ["điện lưới"],
+  "alternative": "Đưa khay tới nơi có bóng râm nhẹ trong giờ nắng gắt.",
+  "limit": "Chỉ làm giàn thấp, không dùng vật nặng dễ rơi hoặc che kín cả ngày.",
+  "why": "Khoảng cách với lưới giúp lá không bị đè và không khí còn lưu thông.",
+  "source": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+  "publisher": "University of Minnesota Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chỗ",
+      "body": "Đặt khay nơi có sáng nhưng tránh nắng trưa gắt.",
+      "alt": "Chọn chỗ",
+      "image": "/lessons/t6-35/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dựng khung",
+      "body": "Dùng khung thấp chắc, không chạm cây con.",
+      "alt": "Dựng khung",
+      "image": "/lessons/t6-35/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Phủ lưới",
+      "body": "Phủ lưới che nắng phù hợp, cố định để gió không cuốn.",
+      "alt": "Phủ lưới",
+      "image": "/lessons/t6-35/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giữ thông thoáng",
+      "body": "Chừa luồng khí và lối nâng lưới kiểm tra cây.",
+      "alt": "Giữ thông thoáng",
+      "image": "/lessons/t6-35/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Quan sát cây",
+      "body": "Nếu cây vươn yếu hoặc quá nóng, đổi mức che và vị trí.",
+      "alt": "Quan sát cây",
+      "image": "/lessons/t6-35/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Lưới nên được đỡ bằng gì?",
+    "answer": "a",
+    "reason": "Khoảng cách với lưới giúp lá không bị đè và không khí còn lưu thông.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Khung thấp chắc",
+        "image": "/lessons/t6-35/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Đặt trực tiếp lên lá",
+        "image": "/lessons/t6-35/4.webp"
+      }
+    ]
+  }
+}

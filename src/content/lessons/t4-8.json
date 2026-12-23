@@ -1,0 +1,68 @@
+{
+  "keywords": ["Rửa tay với xà phòng", "Nước sạch", "xà phòng"],
+  "steps": [
+    {
+      "image": "/lessons/t4-8/1.webp",
+      "body": "Mở vòi nước sạch và làm ướt hai bàn tay.",
+      "alt": "Làm ướt tay",
+      "id": "step-1",
+      "title": "Làm ướt tay"
+    },
+    {
+      "image": "/lessons/t4-8/2.webp",
+      "body": "Dùng lượng đủ phủ lòng và mu bàn tay.",
+      "alt": "Lấy xà phòng",
+      "id": "step-2",
+      "title": "Lấy xà phòng"
+    },
+    {
+      "image": "/lessons/t4-8/3.webp",
+      "body": "Chà ít nhất 20 giây, gồm lòng, mu, kẽ ngón, ngón cái và quanh móng.",
+      "alt": "Chà kỹ",
+      "id": "step-3",
+      "title": "Chà kỹ"
+    },
+    {
+      "image": "/lessons/t4-8/4.webp",
+      "body": "Rửa dưới dòng nước sạch đang chảy.",
+      "alt": "Xả sạch",
+      "id": "step-4",
+      "title": "Xả sạch"
+    },
+    {
+      "image": "/lessons/t4-8/5.webp",
+      "body": "Dùng khăn sạch hoặc để khô; khóa vòi bằng khăn nếu cần.",
+      "alt": "Lau khô",
+      "id": "step-5",
+      "title": "Lau khô"
+    }
+  ],
+  "status": "published",
+  "key": "t4-8",
+  "alternative": "Để tay khô tự nhiên nếu thiếu khăn sạch.",
+  "source": "https://www.cdc.gov/clean-hands/faq/index.html",
+  "slug": "t4-8",
+  "why": "Chà đủ lâu để làm sạch cả kẽ ngón và quanh móng.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Cần chà tay với xà phòng trong bao lâu?",
+    "answer": "b",
+    "reason": "Chà đủ lâu để làm sạch cả kẽ ngón và quanh móng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Xả nước ngay sau khi xoa",
+        "image": "/lessons/t4-8/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ít nhất 20 giây",
+        "image": "/lessons/t4-8/3.webp"
+      }
+    ]
+  },
+  "needs": ["Nước sạch", "xà phòng"],
+  "limit": "Nước phải sạch. Không dùng chung khăn bẩn.",
+  "publisher": "cdc.gov",
+  "reviewed": "2026-12-23"
+}

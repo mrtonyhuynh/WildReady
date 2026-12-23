@@ -1,0 +1,68 @@
+{
+  "keywords": ["Làm nơi cất giày dép khô ráo", "Kệ thoáng và khay hứng"],
+  "steps": [
+    {
+      "image": "/lessons/t3-16/1.webp",
+      "body": "Đặt kệ giày dưới mái, không chắn lối đi.",
+      "alt": "Chọn chỗ có gió",
+      "id": "step-1",
+      "title": "Chọn chỗ có gió"
+    },
+    {
+      "image": "/lessons/t3-16/2.webp",
+      "body": "Dùng chân kệ chắc và khay hứng nước bên dưới.",
+      "alt": "Kê khỏi nền",
+      "id": "step-2",
+      "title": "Kê khỏi nền"
+    },
+    {
+      "image": "/lessons/t3-16/3.webp",
+      "body": "Để giày cách nhau, không nhét kín.",
+      "alt": "Xếp giày thoáng",
+      "id": "step-3",
+      "title": "Xếp giày thoáng"
+    },
+    {
+      "image": "/lessons/t3-16/4.webp",
+      "body": "Gạt bùn ở chỗ dễ lau, giữ khu vực khô.",
+      "alt": "Lau bùn trước",
+      "id": "step-4",
+      "title": "Lau bùn trước"
+    },
+    {
+      "image": "/lessons/t3-16/5.webp",
+      "body": "Đổ nước khay thường xuyên và làm khô trước khi dùng lại.",
+      "alt": "Rửa khay",
+      "id": "step-5",
+      "title": "Rửa khay"
+    }
+  ],
+  "status": "published",
+  "key": "t3-16",
+  "alternative": "Dùng khay cũ sạch ở góc có gió.",
+  "source": "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+  "slug": "t3-16",
+  "why": "Bùn giữ ẩm và làm bẩn giày bên cạnh.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Giày còn bùn, trước khi phơi nên làm gì?",
+    "answer": "a",
+    "reason": "Bùn giữ ẩm và làm bẩn giày bên cạnh.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Gạt bùn và lau sạch",
+        "image": "/lessons/t3-16/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Xếp sát các đôi khác",
+        "image": "/lessons/t3-16/3.webp"
+      }
+    ]
+  },
+  "needs": ["Kệ thoáng và khay hứng"],
+  "limit": "Không dùng lửa hoặc nguồn nhiệt mạnh để hong giày.",
+  "publisher": "CDC",
+  "reviewed": "2026-12-23"
+}

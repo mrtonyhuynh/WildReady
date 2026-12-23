@@ -1,0 +1,69 @@
+{
+  "keywords": ["Kiểm tra độ căng bạt sau mưa", "Bạt đã dựng", "trời đã tạnh"],
+  "steps": [
+    {
+      "image": "/lessons/t3-15/1.webp",
+      "body": "Không chỉnh bạt khi sấm sét hoặc gió nguy hiểm.",
+      "alt": "Chờ mưa dứt",
+      "id": "step-1",
+      "title": "Chờ mưa dứt",
+      "warning": "Không đứng dưới túi nước hay dây đang căng. Rời chỗ nếu bạt có thể sập."
+    },
+    {
+      "image": "/lessons/t3-15/2.webp",
+      "body": "Kiểm tra cọc neo và dây chùng từ nền vững.",
+      "alt": "Nhìn từ ngoài",
+      "id": "step-2",
+      "title": "Nhìn từ ngoài"
+    },
+    {
+      "image": "/lessons/t3-15/3.webp",
+      "body": "Nhìn mặt bạt xem có hõm giữ nước.",
+      "alt": "Tìm túi nước",
+      "id": "step-3",
+      "title": "Tìm túi nước"
+    },
+    {
+      "image": "/lessons/t3-15/4.webp",
+      "body": "Chỉ chỉnh dây từ nền vững khi bạt không còn đọng nước và hết nguy cơ gió giật.",
+      "alt": "Căng lại từng dây",
+      "id": "step-4",
+      "title": "Căng lại từng dây"
+    },
+    {
+      "image": "/lessons/t3-15/5.webp",
+      "body": "Đảm bảo nước chảy khỏi lều, không chảy vào nền ngủ.",
+      "alt": "Kiểm tra thoát nước",
+      "id": "step-5",
+      "title": "Kiểm tra thoát nước"
+    }
+  ],
+  "status": "published",
+  "key": "t3-15",
+  "alternative": "Đợi bạt khô và nhờ người hỗ trợ nếu neo khó tiếp cận.",
+  "source": "https://www.ready.gov/thunderstorms",
+  "slug": "t3-15",
+  "why": "Cọc và dây có thể đợi đến khi thời tiết an toàn.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Khi còn sấm sét nên làm gì?",
+    "answer": "b",
+    "reason": "Cọc và dây có thể đợi đến khi thời tiết an toàn.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Ra ngoài chỉnh dây",
+        "image": "/lessons/t3-15/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Trú an toàn và chờ",
+        "image": "/lessons/t3-15/1.webp"
+      }
+    ]
+  },
+  "needs": ["Bạt đã dựng", "trời đã tạnh"],
+  "limit": "Không đứng dưới túi nước hay dây đang căng. Rời chỗ nếu bạt có thể sập.",
+  "publisher": "ready.gov",
+  "reviewed": "2026-12-23"
+}

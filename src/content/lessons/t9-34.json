@@ -1,0 +1,69 @@
+{
+  "slug": "t9-34",
+  "key": "t9-34",
+  "status": "published",
+  "keywords": ["Báo giá", "Sổ", "Bút"],
+  "needs": ["Báo giá", "Sổ", "Bút"],
+  "without": ["điện", "Internet"],
+  "alternative": "Khi chưa biết độ bền, so thêm trường hợp chỉ dùng được nửa thời gian.",
+  "limit": "Chỉ so giá sau khi xác nhận có thể dùng an toàn. Tuổi thọ dự kiến có thể sai.",
+  "why": "Chi phí theo năm có tính cả tuổi thọ ước tính của mỗi lựa chọn.",
+  "source": "https://consumeraffairs.nt.gov.au/__data/assets/pdf_file/0007/667951/quotes-and-estimates.pdf#page=1",
+  "publisher": "consumeraffairs.nt.gov.au",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đồ hỏng",
+      "body": "Ghi đồ bị hỏng và yêu cầu sau sửa, như ghế phải chắc và không lung lay.",
+      "alt": "Đồ hỏng",
+      "image": "/lessons/t9-34/1.webp",
+      "warning": "Chỉ so giá sau khi xác nhận có thể dùng an toàn. Tuổi thọ dự kiến có thể sai."
+    },
+    {
+      "id": "step-2",
+      "title": "Vật tư",
+      "body": "Cộng vật tư, công, vận chuyển và khoản kiểm tra.",
+      "alt": "Vật tư",
+      "image": "/lessons/t9-34/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Báo giá",
+      "body": "Xin báo giá ghi rõ phần được sửa và bảo hành.",
+      "alt": "Báo giá",
+      "image": "/lessons/t9-34/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đồ thay thế",
+      "body": "So với giá món mới cùng công dụng, kể cả giao hàng.",
+      "alt": "Đồ thay thế",
+      "image": "/lessons/t9-34/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Bảng so sánh",
+      "body": "Ví dụ sửa 120.000 đồng dùng thêm 2 năm là 60.000 đồng/năm. Tính tương tự cho đồ mới.",
+      "alt": "Bảng so sánh",
+      "image": "/lessons/t9-34/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "So hai phương án dùng được trong thời gian khác nhau bằng gì?",
+    "answer": "b",
+    "reason": "Chi phí theo năm có tính cả tuổi thọ ước tính của mỗi lựa chọn.",
+    "options": [
+      {
+        "id": "a",
+        "image": "/lessons/t9-34/2.webp",
+        "alt": "Riêng tiền vật tư"
+      },
+      {
+        "id": "b",
+        "image": "/lessons/t9-34/5.webp",
+        "alt": "Tổng chi chia số năm dùng dự kiến"
+      }
+    ]
+  }
+}

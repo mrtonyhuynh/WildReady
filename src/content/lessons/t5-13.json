@@ -1,0 +1,68 @@
+{
+  "key": "t5-13",
+  "slug": "t5-13",
+  "status": "published",
+  "keywords": ["Chọn", "chỗ", "đặt"],
+  "needs": ["Radio có pin", "vị trí khô"],
+  "without": [],
+  "alternative": "Thử vài vị trí trong nhà ở cùng tần số để tìm nơi ít nhiễu.",
+  "limit": "Không trộn pin cũ với mới, không để cực pin chạm kim loại.",
+  "why": "Radio dễ tìm khi cúp điện nếu cả nhà biết chỗ cất và pin còn dùng được.",
+  "source": "https://www.ready.gov/kit",
+  "publisher": "Ready.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn nơi khô",
+      "body": "Đặt radio cao khỏi sàn ẩm và tránh sát bếp.",
+      "alt": "Chọn nơi khô",
+      "image": "/lessons/t5-13/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kiểm tra pin",
+      "body": "Xem pin đúng cỡ, đúng cực và còn hạn nếu có.",
+      "alt": "Kiểm tra pin",
+      "image": "/lessons/t5-13/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thử thu sóng",
+      "body": "Bật thử kênh thông tin địa phương rồi chỉnh ăng-ten.",
+      "alt": "Thử thu sóng",
+      "image": "/lessons/t5-13/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cất pin dự phòng",
+      "body": "Để pin dự phòng khô, riêng lẻ và dễ tìm.",
+      "alt": "Cất pin dự phòng",
+      "image": "/lessons/t5-13/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi nơi cất",
+      "body": "Báo cả nhà vị trí radio và pin.",
+      "alt": "Ghi nơi cất",
+      "image": "/lessons/t5-13/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Đâu là nơi cất radio phù hợp?",
+    "answer": "b",
+    "reason": "Radio dễ tìm khi cúp điện nếu cả nhà biết chỗ cất và pin còn dùng được.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Góc sàn ẩm cạnh bếp",
+        "image": "/lessons/t5-13/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Kệ cao, khô và dễ tìm",
+        "image": "/lessons/t5-13/2.webp"
+      }
+    ]
+  }
+}

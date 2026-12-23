@@ -1,0 +1,71 @@
+{
+  "keywords": [
+    "Ước lượng lượng củi cho mùa mưa",
+    "Lịch mùa mưa và mức dùng củi"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t2-6/1.webp",
+      "body": "Ước lượng số bó hoặc khối củi dùng mỗi tuần.",
+      "alt": "Ghi mức dùng",
+      "id": "step-1",
+      "title": "Ghi mức dùng"
+    },
+    {
+      "image": "/lessons/t2-6/2.webp",
+      "body": "Đánh dấu tháng mưa và thời gian khó phơi củi.",
+      "alt": "Xem mùa mưa",
+      "id": "step-2",
+      "title": "Xem mùa mưa"
+    },
+    {
+      "image": "/lessons/t2-6/3.webp",
+      "body": "Ví dụ 2 bó mỗi tuần trong 8 tuần cần 16 bó cùng cỡ, chưa tính dự phòng.",
+      "alt": "Tính dự trữ",
+      "id": "step-3",
+      "title": "Tính dự trữ"
+    },
+    {
+      "image": "/lessons/t2-6/4.webp",
+      "body": "Để củi trên giá, có mái che phần trên và thoáng hai bên.",
+      "alt": "Chọn chỗ cao ráo",
+      "id": "step-4",
+      "title": "Chọn chỗ cao ráo"
+    },
+    {
+      "image": "/lessons/t2-6/5.webp",
+      "body": "Rà soát hàng tháng và bổ sung nguồn hợp pháp khi cần.",
+      "alt": "Kiểm tra tồn kho",
+      "id": "step-5",
+      "title": "Kiểm tra tồn kho"
+    }
+  ],
+  "status": "published",
+  "key": "t2-6",
+  "alternative": "Đếm rổ cùng cỡ thay cho cân từng thanh.",
+  "source": "https://www.epa.gov/burnwise/best-wood-burning-practices",
+  "slug": "t2-6",
+  "why": "Nhân số bó mỗi tuần với số tuần cần dự trữ.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Một tuần dùng 3 bó cùng cỡ, 8 tuần cần bao nhiêu?",
+    "answer": "a",
+    "reason": "Nhân số bó mỗi tuần với số tuần cần dự trữ.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "24 bó",
+        "image": "/lessons/t2-6/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "11 bó",
+        "image": "/lessons/t2-6/1.webp"
+      }
+    ]
+  },
+  "needs": ["Lịch mùa mưa và mức dùng củi"],
+  "limit": "Không để lượng củi dự trữ cản lối thoát.",
+  "publisher": "EPA",
+  "reviewed": "2026-12-23"
+}

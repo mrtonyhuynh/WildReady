@@ -1,0 +1,68 @@
+{
+  "key": "t9-10",
+  "slug": "t9-10",
+  "status": "published",
+  "keywords": ["Cất dụng cụ tránh gỉ", "Giẻ lau và nơi khô"],
+  "needs": ["Giẻ lau và nơi khô"],
+  "without": ["Internet"],
+  "alternative": "Dùng giá thấp khô thoáng thay cho móc treo yếu.",
+  "limit": "Che lưỡi sắc trước khi cất. Không để đồ nặng treo trên đầu người.",
+  "why": "Đất ẩm giữ nước sát kim loại và dễ gây gỉ.",
+  "source": "https://blogs.ifas.ufl.edu/hillsboroughco/2025/12/02/garden-tool-care-take-care-of-your-tools-and-theyll-take-care-of-you/",
+  "publisher": "blogs.ifas.ufl.edu",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Gạt đất khỏi dụng cụ",
+      "body": "Dùng bàn chải hoặc khăn gạt đất bám khi dụng cụ đã đặt chắc.",
+      "alt": "Gạt đất khỏi dụng cụ",
+      "image": "/lessons/t9-10/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lau khô kim loại",
+      "body": "Lau phần kim loại cho khô để giảm ẩm đọng.",
+      "alt": "Lau khô kim loại",
+      "image": "/lessons/t9-10/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lau cán riêng",
+      "body": "Lau cán, tránh để nước ngấm vào gỗ.",
+      "alt": "Lau cán riêng",
+      "image": "/lessons/t9-10/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Treo nơi có mái",
+      "body": "Treo dụng cụ nơi khô, có mái và không chắn lối đi.",
+      "alt": "Treo nơi có mái",
+      "image": "/lessons/t9-10/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra trước cất",
+      "body": "Trước khi cất, kiểm tra không còn bùn ướt hoặc cạnh sắc hướng ra ngoài.",
+      "alt": "Kiểm tra trước cất",
+      "image": "/lessons/t9-10/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Trước khi cất dụng cụ còn dính đất ướt, làm gì?",
+    "answer": "a",
+    "reason": "Đất ẩm giữ nước sát kim loại và dễ gây gỉ.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Làm sạch và lau khô",
+        "image": "/lessons/t9-10/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Treo ngay khi còn bùn",
+        "image": "/lessons/t9-10/4.webp"
+      }
+    ]
+  }
+}

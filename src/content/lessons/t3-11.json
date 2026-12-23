@@ -1,0 +1,68 @@
+{
+  "keywords": ["Ngăn nước hắt ở ngưỡng cửa", "Cửa và mái hiên hiện có"],
+  "steps": [
+    {
+      "image": "/lessons/t3-11/1.webp",
+      "body": "Tìm hướng nước bắn vào ngưỡng khi đứng trong nhà.",
+      "alt": "Quan sát sau mưa",
+      "id": "step-1",
+      "title": "Quan sát sau mưa"
+    },
+    {
+      "image": "/lessons/t3-11/2.webp",
+      "body": "Gỡ lá, bùn khỏi rãnh cửa.",
+      "alt": "Làm sạch ngưỡng",
+      "id": "step-2",
+      "title": "Làm sạch ngưỡng"
+    },
+    {
+      "image": "/lessons/t3-11/3.webp",
+      "body": "Xem máng/hiên có dẫn nước khỏi cửa hay không.",
+      "alt": "Kiểm tra mái hiên",
+      "id": "step-3",
+      "title": "Kiểm tra mái hiên"
+    },
+    {
+      "image": "/lessons/t3-11/4.webp",
+      "body": "Dùng thanh chắn phù hợp, không tạo vấp hoặc khóa lối ra.",
+      "alt": "Đặt chắn tháo được",
+      "id": "step-4",
+      "title": "Đặt chắn tháo được"
+    },
+    {
+      "image": "/lessons/t3-11/5.webp",
+      "body": "Xả ít nước; đảm bảo cửa mở thoát nhanh được.",
+      "alt": "Kiểm tra thoát",
+      "id": "step-5",
+      "title": "Kiểm tra thoát"
+    }
+  ],
+  "status": "published",
+  "key": "t3-11",
+  "alternative": "Đặt khay hứng tạm ngoài lối đi khi chỉ có vài giọt hắt.",
+  "source": "https://www.ready.gov/floods",
+  "slug": "t3-11",
+  "why": "Nước cần đường thoát và người trong nhà phải ra ngoài được.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Sau khi đặt chắn mưa cần chừa gì?",
+    "answer": "b",
+    "reason": "Nước cần đường thoát và người trong nhà phải ra ngoài được.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chặn kín cả cửa ra",
+        "image": "/lessons/t3-11/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Lối thoát nước và lối đi",
+        "image": "/lessons/t3-11/5.webp"
+      }
+    ]
+  },
+  "needs": ["Cửa và mái hiên hiện có"],
+  "limit": "Không chặn lối thoát và không đối đầu dòng lũ.",
+  "publisher": "Ready.gov",
+  "reviewed": "2026-12-23"
+}

@@ -72,6 +72,12 @@ export const getStaticPaths = (async () => {
   ].map((route) => ({ params: { route }, props: { lessons } }));
 }) satisfies GetStaticPaths;
 const { lessons } = Astro.props;
+const chapters = stages
+  .map((stage) => ({
+    ...stage,
+    first: stage.ids.find((id) => lessons.some((item) => item.key === id)),
+  }))
+  .filter((stage) => stage.first);
 const route = Astro.params.route;
 const lesson = lessons.find((l) => route === "bai-hoc/" + l.slug);
 const nextLesson = lesson ? lessons[lessons.indexOf(lesson) + 1] : undefined;
@@ -208,15 +214,19 @@ const isGuide = route === "cam-nang",
             </select>
             <select id="missing" aria-label="Nguồn lực còn thiếu">
               <option value="">Điều kiện sử dụng</option>
-              {[...new Set(lessons.flatMap((l) => l.without))].map((x) => (
-                <option value={x}>Không có {x}</option>
-              ))}
+              {[...new Set(lessons.flatMap((l) => l.without))]
+                .sort((a, b) => a.localeCompare(b, "vi"))
+                .map((x) => (
+                  <option value={x}>Không có {x}</option>
+                ))}
             </select>
             <select id="material" aria-label="Vật liệu">
               <option value="">Vật liệu sẵn có</option>
-              {[...new Set(lessons.flatMap((l) => l.needs))].map((x) => (
-                <option>{x}</option>
-              ))}
+              {[...new Set(lessons.flatMap((l) => l.needs))]
+                .sort((a, b) => a.localeCompare(b, "vi"))
+                .map((x) => (
+                  <option>{x}</option>
+                ))}
             </select>
           </div>
         </>
@@ -228,6 +238,14 @@ const isGuide = route === "cam-nang",
             <h2 id="score">Tiến độ học</h2>
             <progress max={lessons.length} value="0" />
             <p>Đọc từng bước rồi trả lời đúng câu hỏi để hoàn thành bài.</p>
+            <select id="chapter" aria-label="Chuyển đến chặng">
+              <option value="">Chuyển đến chặng…</option>
+              {chapters.map((stage, i) => (
+                <option value={"chang-" + (i + 1)}>
+                  {i + 1}. {stage.title}
+                </option>
+              ))}
+            </select>
           </section>
         </>
       )}
@@ -237,8 +255,9 @@ const isGuide = route === "cam-nang",
           <section class="panel">
             <h2>Đọc khi mất mạng</h2>
             <p>
-              Tải trước cả hình và câu hỏi khi có Wi-Fi. Dữ liệu chỉ lưu trong
-              trình duyệt này.
+              Tải trước hình và câu hỏi khi có Wi-Fi. Nếu mất mạng giữa chừng,
+              chọn “Tải tiếp” khi kết nối lại. Dữ liệu chỉ lưu trong trình duyệt
+              này.
             </p>
             <div class="actions">
               <button class="primary" disabled data-download="all">
@@ -268,12 +287,14 @@ const isGuide = route === "cam-nang",
           {lessons.map((l, i) => (
             <>
               {path &&
-                stages.map(
+                chapters.map(
                   (stage, index) =>
-                    stage.ids.find((id) =>
-                      lessons.some((item) => item.key === id),
-                    ) === l.key && (
-                      <h2 class="stage">
+                    stage.first === l.key && (
+                      <h2
+                        id={"chang-" + (index + 1)}
+                        class="stage"
+                        tabindex="-1"
+                      >
                         <span>{index + 1}</span>
                         {stage.title}
                       </h2>
@@ -299,6 +320,7 @@ const isGuide = route === "cam-nang",
                 <a href={l.url}>
                   <img
                     class="thumb"
+                    loading="lazy"
                     src={"/covers/" + l.slug + ".webp"}
                     alt=""
                   />
@@ -437,13 +459,20 @@ const isGuide = route === "cam-nang",
           <section id="quiz" class="panel" hidden>
             <small>Kiểm tra nhanh</small>
             <h2>{lesson.quiz.question}</h2>
-            <div class="choices">
+            {lesson.phase === 3 && (
+              <div class="choices recap" aria-hidden="true">
+                {lesson.quiz.options.map((o) => (
+                  <img src={o.image} alt="" />
+                ))}
+              </div>
+            )}
+            <div class:list={["choices", { responses: lesson.phase === 3 }]}>
               {lesson.quiz.options.map((o) => (
                 <button
                   data-answer={o.id}
                   data-correct={String(o.id === lesson.quiz.answer)}
                 >
-                  <img src={o.image} alt="" />
+                  {lesson.phase !== 3 && <img src={o.image} alt="" />}
                   <span>
                     {o.id.toUpperCase()}. {o.alt}
                   </span>

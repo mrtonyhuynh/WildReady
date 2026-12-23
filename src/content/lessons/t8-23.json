@@ -1,0 +1,72 @@
+{
+  "key": "t8-23",
+  "slug": "t8-23",
+  "status": "draft",
+  "keywords": [
+    "Kiểm tra dấu hiệu mốc ở hạt",
+    "Hạt có nguồn gốc rõ và ánh sáng"
+  ],
+  "needs": ["Hạt có nguồn gốc rõ và ánh sáng"],
+  "without": ["Internet"],
+  "alternative": "Cách ly và xin hướng dẫn xử lý cả lô nếu chưa rõ mức ảnh hưởng.",
+  "limit": "Không ngửi sát, nếm thử hay trộn hạt nghi mốc với hạt lành.",
+  "why": "Mắt thường không xác định được phạm vi nhiễm hoặc độc tố.",
+  "source": "https://www.who.int/news-room/fact-Sheets/detail/mycotoxins",
+  "publisher": "who.int",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem qua bao",
+      "body": "Quan sát qua bao nếu có thể. Không lắc, đổ hoặc ngửi sát lô hạt nghi mốc.",
+      "alt": "Xem qua bao",
+      "image": "/lessons/t8-23/1.webp",
+      "warning": "Không ngửi sát, nếm thử hay trộn hạt nghi mốc với hạt lành."
+    },
+    {
+      "id": "step-2",
+      "title": "Nhìn dấu bất thường",
+      "body": "Nếu thấy mảng mốc, ẩm hoặc đổi màu bất thường, dừng sử dụng.",
+      "alt": "Nhìn dấu bất thường",
+      "image": "/lessons/t8-23/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cách ly cả lô",
+      "body": "Tách cả lô nghi ngờ khỏi thực phẩm khác, không nhặt bỏ vài hạt rồi ăn phần còn lại.",
+      "alt": "Cách ly cả lô",
+      "image": "/lessons/t8-23/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Không nếm hạt nghi ngờ",
+      "body": "Không nếm hoặc dùng hạt nghi mốc; cất xa thức ăn khác.",
+      "alt": "Không nếm hạt nghi ngờ",
+      "image": "/lessons/t8-23/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Hỏi khuyến cáo địa phương",
+      "body": "Hỏi cán bộ nông nghiệp hoặc cơ quan an toàn thực phẩm cách xử lý lô lớn.",
+      "alt": "Hỏi khuyến cáo địa phương",
+      "image": "/lessons/t8-23/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Gặp lô hạt nghi mốc, có nên ăn thử?",
+    "answer": "a",
+    "reason": "Mắt thường không xác định được phạm vi nhiễm hoặc độc tố.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Không, để riêng cả lô nghi ngờ",
+        "image": "/lessons/t8-23/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Nhặt vài hạt xấu rồi ăn thử",
+        "image": "/lessons/t8-23/3.webp"
+      }
+    ]
+  }
+}

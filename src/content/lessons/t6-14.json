@@ -1,0 +1,68 @@
+{
+  "key": "t6-14",
+  "slug": "t6-14",
+  "status": "published",
+  "keywords": ["Làm", "nhãn", "cây"],
+  "needs": ["Que tre nhẵn và bút"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng thẻ nhựa sạch bo tròn nếu không có que tre.",
+  "limit": "Chọn que đầu tù, không nứt dằm, không chĩa cạnh sắc lên trên.",
+  "why": "Tên giống và ngày gieo giúp phân biệt các khay có mầm giống nhau.",
+  "source": "https://extension.usu.edu/yardandgarden/research/planting-a-home-vegetable-garden",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn que",
+      "body": "Chọn que sạch, khô, đầu nhẵn không dằm.",
+      "alt": "Chọn que",
+      "image": "/lessons/t6-14/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm nhẵn mép",
+      "body": "Chà nhẹ mép que bằng giấy nhám, bỏ que nứt hoặc có dằm.",
+      "alt": "Que nhãn có mép nhẵn",
+      "image": "/lessons/t6-14/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi thông tin",
+      "body": "Viết tên cây và ngày gieo bằng bút chống nhòe.",
+      "alt": "Ghi thông tin",
+      "image": "/lessons/t6-14/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt nhãn",
+      "body": "Cắm nhãn ở mép chậu, tránh làm tổn thương rễ.",
+      "alt": "Đặt nhãn",
+      "image": "/lessons/t6-14/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Soát lại",
+      "body": "Đối chiếu nhãn với sơ đồ gieo và thay nhãn mờ.",
+      "alt": "Soát lại",
+      "image": "/lessons/t6-14/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Thông tin nào cần có trên nhãn?",
+    "answer": "a",
+    "reason": "Tên giống và ngày gieo giúp phân biệt các khay có mầm giống nhau.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Tên cây và ngày gieo",
+        "image": "/lessons/t6-14/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ màu của chậu",
+        "image": "/lessons/t6-14/4.webp"
+      }
+    ]
+  }
+}

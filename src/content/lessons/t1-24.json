@@ -1,0 +1,72 @@
+{
+  "keywords": [
+    "Chuẩn bị nước khi có thông báo cắt nước",
+    "Lịch cắt nước",
+    "bình sạch có nắp"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t1-24/1.webp",
+      "body": "Xác nhận giờ cắt nước từ đơn vị cấp nước.",
+      "alt": "Xem thông báo",
+      "id": "step-1",
+      "title": "Xem thông báo"
+    },
+    {
+      "image": "/lessons/t1-24/2.webp",
+      "body": "Ưu tiên uống, nấu và vệ sinh cơ bản cho thời gian cắt.",
+      "alt": "Tính nhu cầu thiết yếu",
+      "id": "step-2",
+      "title": "Tính nhu cầu thiết yếu"
+    },
+    {
+      "image": "/lessons/t1-24/3.webp",
+      "body": "Dùng bình dành cho nước uống, rửa sạch trước khi đổ.",
+      "alt": "Rửa bình sạch",
+      "id": "step-3",
+      "title": "Rửa bình sạch"
+    },
+    {
+      "image": "/lessons/t1-24/4.webp",
+      "body": "Lấy nước an toàn, đậy kín và ghi ngày giờ.",
+      "alt": "Đổ và đậy nắp",
+      "id": "step-4",
+      "title": "Đổ và đậy nắp"
+    },
+    {
+      "image": "/lessons/t1-24/5.webp",
+      "body": "Rót qua vòi hoặc ca sạch, không nhúng tay/cốc bẩn.",
+      "alt": "Dùng bình có vòi",
+      "id": "step-5",
+      "title": "Dùng bình có vòi"
+    }
+  ],
+  "status": "published",
+  "key": "t1-24",
+  "alternative": "Dùng nhiều bình nhỏ sạch thay cho một can lớn khó nhấc.",
+  "source": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html",
+  "slug": "t1-24",
+  "why": "Nước trong vẫn có thể cần xử lý theo thông báo.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Lúc có nước trở lại, dựa vào đâu để biết có thể uống?",
+    "answer": "a",
+    "reason": "Nước trong vẫn có thể cần xử lý theo thông báo.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Thông báo của đơn vị cấp nước",
+        "image": "/lessons/t1-24/1.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ nhìn màu nước",
+        "image": "/lessons/t1-24/5.webp"
+      }
+    ]
+  },
+  "needs": ["Lịch cắt nước", "bình sạch có nắp"],
+  "limit": "Chỉ dự trữ nước uống đã an toàn trong bình phù hợp thực phẩm.",
+  "publisher": "cdc.gov",
+  "reviewed": "2026-12-23"
+}

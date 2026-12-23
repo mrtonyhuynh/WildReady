@@ -1,0 +1,68 @@
+{
+  "key": "t8-16",
+  "slug": "t8-16",
+  "status": "published",
+  "keywords": ["Ước lượng đậu khô theo bữa", "Đậu khô và cân"],
+  "needs": ["Đậu khô và cân"],
+  "without": ["Internet"],
+  "alternative": "Ghi một cốc quen dùng tương ứng bao nhiêu phần sau khi nấu.",
+  "limit": "Đậu khô cần nấu chín đúng hướng dẫn từng loại. Không ăn thử hạt sống.",
+  "why": "Đậu hút nước nên khối lượng thay đổi khi nấu.",
+  "source": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+  "publisher": "FoodSafety.gov",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem số người ăn",
+      "body": "Đếm số người và phần dự định nấu.",
+      "alt": "Xem số người ăn",
+      "image": "/lessons/t8-16/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dùng cân đặt phẳng",
+      "body": "Đặt cân trên mặt phẳng, kiểm tra kim hoặc màn hình về số không.",
+      "alt": "Dùng cân đặt phẳng",
+      "image": "/lessons/t8-16/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cân đậu khô",
+      "body": "Cho đậu khô vào bát sạch rồi cân lượng dự định.",
+      "alt": "Cân đậu khô",
+      "image": "/lessons/t8-16/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ghi khối lượng",
+      "body": "Ghi khối lượng cùng số khẩu phần vào sổ.",
+      "alt": "Ghi khối lượng",
+      "image": "/lessons/t8-16/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nấu theo hướng dẫn",
+      "body": "Ngâm và nấu theo hướng dẫn an toàn cho đúng loại đậu; không ăn sống.",
+      "alt": "Nấu theo hướng dẫn",
+      "image": "/lessons/t8-16/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Khi tính đậu khô cho bữa sau, dùng số nào?",
+    "answer": "a",
+    "reason": "Đậu hút nước nên khối lượng thay đổi khi nấu.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Khối lượng trước khi ngâm",
+        "image": "/lessons/t8-16/3.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Khối lượng sau khi nấu",
+        "image": "/lessons/t8-16/5.webp"
+      }
+    ]
+  }
+}

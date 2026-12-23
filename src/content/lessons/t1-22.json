@@ -1,0 +1,69 @@
+{
+  "keywords": ["Kiểm tra thoát nước sân", "Sơ đồ sân và rãnh thoát"],
+  "steps": [
+    {
+      "image": "/lessons/t1-22/1.webp",
+      "body": "Quan sát sân sau mưa để tìm chỗ nước đọng.",
+      "alt": "Xem hướng dòng",
+      "id": "step-1",
+      "title": "Xem hướng dòng",
+      "warning": "Không mở nắp cống, xuống hố hoặc chạm nước nghi nhiễm điện."
+    },
+    {
+      "image": "/lessons/t1-22/2.webp",
+      "body": "Kiểm tra lá, bùn và rác trong rãnh từ mặt đất.",
+      "alt": "Tìm vật cản",
+      "id": "step-2",
+      "title": "Tìm vật cản"
+    },
+    {
+      "image": "/lessons/t1-22/3.webp",
+      "body": "Đeo găng và gạt rác ở đoạn nông, không xuống hố.",
+      "alt": "Dọn đoạn an toàn",
+      "id": "step-3",
+      "title": "Dọn đoạn an toàn"
+    },
+    {
+      "image": "/lessons/t1-22/4.webp",
+      "body": "Đổ nước kiểm tra dòng chảy về cửa thoát.",
+      "alt": "Thử bằng ít nước",
+      "id": "step-4",
+      "title": "Thử bằng ít nước"
+    },
+    {
+      "image": "/lessons/t1-22/5.webp",
+      "body": "Ghi vị trí tắc sâu hoặc cống hỏng để nhờ đơn vị xử lý.",
+      "alt": "Báo điểm tắc",
+      "id": "step-5",
+      "title": "Báo điểm tắc"
+    }
+  ],
+  "status": "published",
+  "key": "t1-22",
+  "alternative": "Vẽ mũi tên hướng thoát nước để báo thợ.",
+  "source": "https://www.cambridgema.gov/-/media/files/publicworksdepartment/stormwatermanagement/storm_stewards_guide.pdf#page=4",
+  "slug": "t1-22",
+  "why": "Rác sắc hoặc nước bẩn có thể nằm khuất trong ống.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Rãnh vẫn tắc sau khi dọn lá, nên làm gì?",
+    "answer": "a",
+    "reason": "Rác sắc hoặc nước bẩn có thể nằm khuất trong ống.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Báo vị trí tắc",
+        "image": "/lessons/t1-22/5.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Thò tay sâu vào ống",
+        "image": "/lessons/t1-22/3.webp"
+      }
+    ]
+  },
+  "needs": ["Sơ đồ sân và rãnh thoát"],
+  "limit": "Không mở nắp cống, xuống hố hoặc chạm nước nghi nhiễm điện.",
+  "publisher": "cambridgema.gov",
+  "reviewed": "2026-12-23"
+}

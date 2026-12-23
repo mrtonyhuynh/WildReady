@@ -1,0 +1,68 @@
+{
+  "key": "t6-11",
+  "slug": "t6-11",
+  "status": "published",
+  "keywords": ["Đọc", "lịch", "gieo"],
+  "needs": ["Bao giống còn nhãn"],
+  "without": ["điện lưới"],
+  "alternative": "Hỏi khuyến nông tại địa phương nếu bao chỉ ghi mùa ở vùng khác.",
+  "limit": "Lịch gieo ở vùng khác có thể không phù hợp với nơi bạn sống.",
+  "why": "Lịch trên bao phụ thuộc vùng khí hậu và giống.",
+  "source": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-i-preparing-to-plant",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm tra gói",
+      "body": "Đọc tên giống và ngày đóng gói trên bao.",
+      "alt": "Kiểm tra gói",
+      "image": "/lessons/t6-11/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm lịch gieo",
+      "body": "Tìm khoảng tháng hoặc điều kiện gieo do nhà cung cấp ghi.",
+      "alt": "Tìm lịch gieo",
+      "image": "/lessons/t6-11/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "So mùa địa phương",
+      "body": "Đối chiếu với mùa mưa, nắng và nhiệt tại địa phương.",
+      "alt": "So mùa địa phương",
+      "image": "/lessons/t6-11/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đọc độ sâu",
+      "body": "Ghi độ sâu, khoảng cách và thời gian nảy mầm nếu có.",
+      "alt": "Đọc độ sâu",
+      "image": "/lessons/t6-11/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lập lịch nhỏ",
+      "body": "Chọn ngày gieo phù hợp; hỏi khuyến nông nếu lịch vùng khác nhãn.",
+      "alt": "Lập lịch nhỏ",
+      "image": "/lessons/t6-11/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Thông tin nào nên xem trước khi gieo?",
+    "answer": "a",
+    "reason": "Lịch trên bao phụ thuộc vùng khí hậu và giống.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Khoảng mùa và hướng dẫn trên bao",
+        "image": "/lessons/t6-11/2.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Chỉ số hạt trong gói",
+        "image": "/lessons/t6-11/4.webp"
+      }
+    ]
+  }
+}

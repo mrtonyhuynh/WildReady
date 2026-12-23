@@ -1,0 +1,68 @@
+{
+  "key": "t6-23",
+  "slug": "t6-23",
+  "status": "published",
+  "keywords": ["Ghi", "nhật", "ký"],
+  "needs": ["Sổ và mẫu quan sát"],
+  "without": ["điện lưới"],
+  "alternative": "Vẽ nhanh vị trí lá bị hại nếu không có máy ảnh.",
+  "limit": "Không tự phun thuốc khi chưa nhận diện được tác nhân và hướng dẫn phù hợp.",
+  "why": "Ghi cùng cây qua nhiều ngày giúp nhận ra mức độ lan rộng.",
+  "source": "https://extension.umn.edu/about-our-stories/news/yard-and-garden-news/how-to-spot-and-stop-late-summer-garden-pests",
+  "publisher": "University of Minnesota Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn ngày",
+      "body": "Ghi ngày và thời tiết gần đây khi bắt đầu quan sát.",
+      "alt": "Chọn ngày",
+      "image": "/lessons/t6-23/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xem hai mặt lá",
+      "body": "Quan sát mặt trên, mặt dưới và thân non.",
+      "alt": "Xem hai mặt lá",
+      "image": "/lessons/t6-23/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi dấu hiệu",
+      "body": "Ghi vị trí, số lá bị ảnh hưởng và ảnh chụp nếu có.",
+      "alt": "Ghi dấu hiệu",
+      "image": "/lessons/t6-23/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So lần trước",
+      "body": "Kiểm tra cùng cây sau vài ngày để biết dấu hiệu tăng hay giảm.",
+      "alt": "So lần trước",
+      "image": "/lessons/t6-23/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chọn phản ứng nhẹ",
+      "body": "Thử rửa côn trùng bằng nước; hỏi khuyến nông trước khi dùng thuốc.",
+      "alt": "Chọn phản ứng nhẹ",
+      "image": "/lessons/t6-23/5.webp"
+    }
+  ],
+  "quiz": {
+    "question": "Thông tin nào giúp so sánh lần kiểm tra?",
+    "answer": "b",
+    "reason": "Ghi cùng cây qua nhiều ngày giúp nhận ra mức độ lan rộng.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Chỉ ghi tên giống cây",
+        "image": "/lessons/t6-23/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Ngày và số lá bị ảnh hưởng",
+        "image": "/lessons/t6-23/2.webp"
+      }
+    ]
+  }
+}

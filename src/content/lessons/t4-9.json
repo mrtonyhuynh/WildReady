@@ -1,0 +1,71 @@
+{
+  "keywords": [
+    "Lập lịch nghỉ khi làm ngoài nắng",
+    "Dự báo thời tiết và lịch lao động"
+  ],
+  "steps": [
+    {
+      "image": "/lessons/t4-9/1.webp",
+      "body": "Kiểm tra nhiệt độ/cảnh báo nóng trước ngày làm.",
+      "alt": "Xem dự báo",
+      "id": "step-1",
+      "title": "Xem dự báo"
+    },
+    {
+      "image": "/lessons/t4-9/2.webp",
+      "body": "Xếp việc nặng vào sáng sớm hoặc chiều mát nếu khả thi.",
+      "alt": "Đẩy việc nặng",
+      "id": "step-2",
+      "title": "Đẩy việc nặng"
+    },
+    {
+      "image": "/lessons/t4-9/3.webp",
+      "body": "Đánh dấu chỗ râm, thoáng và có nước uống an toàn.",
+      "alt": "Chọn điểm nghỉ",
+      "id": "step-3",
+      "title": "Chọn điểm nghỉ"
+    },
+    {
+      "image": "/lessons/t4-9/4.webp",
+      "body": "Lên nhịp nghỉ linh hoạt theo nóng, độ nặng việc và hướng dẫn địa phương.",
+      "alt": "Đặt giờ nhắc",
+      "id": "step-4",
+      "title": "Đặt giờ nhắc"
+    },
+    {
+      "image": "/lessons/t4-9/5.webp",
+      "body": "Kiểm tra triệu chứng ở nhau; dừng việc và tìm trợ giúp khi có dấu hiệu bệnh nóng.",
+      "alt": "Theo dõi bạn làm",
+      "id": "step-5",
+      "title": "Theo dõi bạn làm"
+    }
+  ],
+  "status": "published",
+  "key": "t4-9",
+  "alternative": "Dùng chuông báo trên điện thoại hoặc nhờ bạn làm cùng nhắc nghỉ.",
+  "source": "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html",
+  "slug": "t4-9",
+  "why": "Nóng và gắng sức làm cơ thể khó tản nhiệt.",
+  "without": ["Internet"],
+  "quiz": {
+    "question": "Khi trời nóng hơn dự kiến, nên đổi lịch thế nào?",
+    "answer": "a",
+    "reason": "Nóng và gắng sức làm cơ thể khó tản nhiệt.",
+    "options": [
+      {
+        "id": "a",
+        "alt": "Nghỉ thường xuyên hơn ở chỗ mát",
+        "image": "/lessons/t4-9/4.webp"
+      },
+      {
+        "id": "b",
+        "alt": "Dồn việc nặng vào giữa trưa",
+        "image": "/lessons/t4-9/2.webp"
+      }
+    ]
+  },
+  "needs": ["Dự báo thời tiết và lịch lao động"],
+  "limit": "Dừng làm và tìm hỗ trợ khi thấy chóng mặt, buồn nôn hoặc mệt bất thường.",
+  "publisher": "CDC/NIOSH",
+  "reviewed": "2026-12-23"
+}
