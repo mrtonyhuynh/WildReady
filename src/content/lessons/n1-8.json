@@ -1,0 +1,61 @@
+{
+  "key": "n1-8",
+  "slug": "n1-8",
+  "status": "published",
+  "keywords": ["lỗ dẫn", "mũi khoan", "gỗ nứt"],
+  "needs": [
+    "Kính bảo hộ",
+    "Gỗ và kẹp bàn",
+    "Vít",
+    "Khoan và mũi phù hợp",
+    "Thước",
+    "Băng keo giấy"
+  ],
+  "without": ["điện nếu chỉ xem và đánh dấu"],
+  "alternative": "Dùng cữ chặn độ sâu đúng cỡ nếu có. Băng keo chỉ là dấu nhìn, không phải chặn cơ khí.",
+  "limit": "Chỉ người lớn thao tác, trẻ đứng xa. Ngắt điện hoặc tháo pin khi thay mũi. Đeo kính bảo hộ và kẹp chặt gỗ.",
+  "why": "Lỗ nhỏ mở đường cho vít để gỗ ít bị tách. Mép băng báo cho người lớn biết khi nào cần dừng.",
+  "source": "https://www.finewoodworking.com/FWNFREEPDF/011170024.pdf#page=3",
+  "publisher": "Fine Woodworking · Best Practices for Drilling, trang 3",
+  "reviewed": "2026-12-23",
+  "title": "Đánh dấu độ sâu trên mũi khoan",
+  "use": "Canh lỗ dẫn cho vít ở nắp hộp, tấm gỗ mỏng hay mặt sau khung ảnh.",
+  "benefit": "Dễ canh độ sâu khi làm nhiều lỗ giống nhau.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn mũi khoan",
+      "body": "Người lớn chọn mũi khoan lỗ dẫn phù hợp với vít và loại gỗ. Để mũi rời khỏi máy khi đo.",
+      "alt": "Mũi khoan đặt song song với vít",
+      "image": "/lessons/n1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đo từ đầu mũi",
+      "body": "Đo từ đầu nhọn đến độ sâu cần khoan. Nếu muốn đáy lỗ còn kín, độ sâu phải nhỏ hơn bề dày gỗ.",
+      "alt": "Đo phần mũi sẽ ăn vào gỗ",
+      "image": "/lessons/n1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Quấn băng làm mốc",
+      "body": "Quấn băng giấy sao cho mép gần đầu nhọn nằm đúng chỗ vừa đo. Đo lại trước khi lắp mũi.",
+      "alt": "Băng vàng làm mốc trên mũi khoan",
+      "image": "/lessons/n1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giữ gỗ cố định",
+      "body": "Chỉ quan sát người lớn từ xa. Trước khi khoan, người lớn đeo kính và kẹp gỗ lên bàn. Tìm mép băng gần mặt gỗ nhất.",
+      "alt": "Máy khoan thẳng trên tấm gỗ đã kẹp",
+      "image": "/lessons/n1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dừng ở mép băng",
+      "body": "Khi mép băng chạm mặt gỗ, lỗ đã tới độ sâu đánh dấu. Băng chỉ giúp nhìn, không tự chặn mũi khoan.",
+      "alt": "Mép băng vàng tới mặt gỗ",
+      "image": "/lessons/n1-8/5.webp"
+    }
+  ]
+}

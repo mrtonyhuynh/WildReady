@@ -1,0 +1,54 @@
+{
+  "key": "n2-5",
+  "slug": "n2-5",
+  "status": "published",
+  "keywords": ["cây con", "tỉa cây", "kéo"],
+  "needs": ["Kéo nhỏ sạch", "Khay cây con mọc chen"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu cây còn rất nhỏ và rễ chưa vướng nhau, người lớn có thể hướng dẫn tách nhẹ.",
+  "limit": "Người lớn quan sát và cất kéo sau khi dùng. Không giật cây chen sát vì có thể làm bật rễ cây giữ lại.",
+  "why": "Cắt cây yếu ngang mặt đất giữ nguyên rễ của cây khỏe bên cạnh.",
+  "source": "https://farmtoschool.osu.edu/module-8-thinning-of-indoor-and-outdoor-plants-module-8-thinning-of-indoor-and-outdoor-plants/",
+  "publisher": "Ohio State University Farm to School · Thinning of Indoor and Outdoor Plants",
+  "reviewed": "2026-12-23",
+  "title": "Tỉa cây chen nhau mà không bật rễ",
+  "use": "Tạo khoảng trống cho rau gieo dày như xà lách, củ cải hoặc cải non.",
+  "benefit": "Cây được giữ lại có thêm chỗ nhận sáng, nước và chất dinh dưỡng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn lá mới",
+      "body": "Đợi cây có lá thật đầu tiên. Lá này mọc sau cặp lá mầm và thường có hình khác.",
+      "alt": "Luống cây con mọc dày",
+      "image": "/lessons/n2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn cây để lại",
+      "body": "Chọn cây khỏe, đứng thẳng. Xem khoảng cách cần chừa trên gói hạt.",
+      "alt": "Cây có lá thật khỏe",
+      "image": "/lessons/n2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tách lá ra hai bên",
+      "body": "Vén lá thật nhẹ để thấy rõ gốc từng cây. Lần từ lá xuống gốc để tránh cắt nhầm.",
+      "alt": "Tay tách lá để lộ gốc",
+      "image": "/lessons/n2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cắt sát mặt đất",
+      "body": "Người lớn dùng kéo sạch cắt cây yếu sát đất. Không nhổ vì rễ có thể quấn vào cây bên cạnh.",
+      "alt": "Kéo cắt cây nhỏ sát đất",
+      "image": "/lessons/n2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra khoảng trống",
+      "body": "Nhặt lá và thân vừa cắt ra. Nhìn từ trên xuống để xem cây giữ lại còn bị chen không.",
+      "alt": "Khoảng trống giữa các cây còn lại",
+      "image": "/lessons/n2-5/5.webp"
+    }
+  ]
+}

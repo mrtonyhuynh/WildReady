@@ -1,0 +1,54 @@
+{
+  "key": "n3-5",
+  "slug": "n3-5",
+  "status": "published",
+  "keywords": ["làm", "bản", "lề", "bìa", "bằng", "vải"],
+  "needs": ["Hai miếng bìa phẳng", "Băng keo vải", "Thước"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu bìa cọ vào nhau, nới khe giữa hai miếng một chút.",
+  "limit": "Chỉ dùng cho mô hình nhẹ. Dán băng keo lên mặt phẳng sạch. Tránh kéo mạnh làm rách bìa.",
+  "why": "Khe nhỏ giúp hai miếng bìa xoay. Băng keo vải giữ mối nối ở cả hai mặt.",
+  "source": "https://kartonlab.com/en/manual.html",
+  "publisher": "KartonLab",
+  "reviewed": "2026-12-23",
+  "title": "Làm bản lề mềm bằng băng keo vải",
+  "use": "Làm nắp hộp, bìa sổ hay tấm chắn gập được.",
+  "benefit": "Làm nắp hộp hoặc mô hình có cánh gập.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai cạnh thẳng",
+      "body": "Lấy hai tấm bìa cứng. Phủi bụi để băng keo bám chắc.",
+      "alt": "Hai tấm bìa phẳng",
+      "image": "/lessons/n3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chừa khe",
+      "body": "Đặt hai cạnh thẳng song song, cách nhau khoảng 2 mm. Bìa dày có thể cần khe rộng hơn.",
+      "alt": "Khe hẹp giữa hai tấm",
+      "image": "/lessons/n3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Dán mặt trước",
+      "body": "Đặt giữa dải băng keo đúng trên khe. Miết hai bên để băng dính đều lên cả hai tấm.",
+      "alt": "Băng keo xanh nối mặt trước",
+      "image": "/lessons/n3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Dán mặt sau",
+      "body": "Lật cả hai tấm cùng lúc. Dán một dải nữa dọc khe bên dưới. Miết nhẹ hai lớp băng vào nhau ở khe.",
+      "alt": "Băng keo dọc mặt sau",
+      "image": "/lessons/n3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Gập thử",
+      "body": "Gập rồi mở như bìa sách. Nếu hai mép cấn nhau, nới khe ra một chút rồi dán lại.",
+      "alt": "Hai tấm mở như bìa sách",
+      "image": "/lessons/n3-5/5.webp"
+    }
+  ]
+}

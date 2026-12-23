@@ -1,0 +1,54 @@
+{
+  "key": "n1-1",
+  "slug": "n1-1",
+  "status": "published",
+  "keywords": ["thước vuông", "góc vuông", "kiểm tra"],
+  "needs": ["Thước vuông", "Tấm gỗ có cạnh thẳng", "Bút chì"],
+  "without": ["điện"],
+  "alternative": "Dùng mép thước kim loại thẳng làm cạnh chuẩn.",
+  "limit": "Phép thử chỉ phát hiện sai lệch tương đối. Cạnh chuẩn cong hoặc bẩn làm kết quả sai.",
+  "why": "Lật thước rồi vẽ đường thứ hai giúp thấy sai lệch của góc vuông.",
+  "source": "https://www.popularwoodworking.com/app/uploads/2011/03/Handmade-Try-Square.pdf#page=7",
+  "publisher": "Popular Woodworking",
+  "reviewed": "2026-12-23",
+  "title": "Thử độ vuông của thước bằng cách lật",
+  "use": "Kiểm tra thước trước khi làm khung, đóng hộp hoặc kẻ góc trên bìa.",
+  "benefit": "Hai đường kẻ cho biết thước có thể đang lệch góc vuông.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cạnh chuẩn",
+      "body": "Tìm cạnh gỗ thẳng, sạch. Một vụn gỗ nhỏ cũng có thể làm thước nghiêng.",
+      "alt": "Tấm gỗ thẳng cạnh thước và bút",
+      "image": "/lessons/n1-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tì sát cán thước",
+      "body": "Áp phần cán dày vào cạnh gỗ. Để phần thước mỏng nằm phẳng trên mặt gỗ.",
+      "alt": "Cán dày áp sát cạnh dưới",
+      "image": "/lessons/n1-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kẻ nét thứ nhất",
+      "body": "Kẻ một nét mảnh từ cạnh gỗ dọc theo thước. Đánh dấu điểm bắt đầu.",
+      "alt": "Bút chì kẻ theo mép thước",
+      "image": "/lessons/n1-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lật như lật trang sách",
+      "body": "Lật thước sang phía bên kia nét chì. Tì cán vào chính cạnh cũ và đặt mép thước đúng điểm đầu.",
+      "alt": "Cán thước quay sang phía bên kia",
+      "image": "/lessons/n1-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So hai nét",
+      "body": "Kẻ lại từ điểm đầu. Hai nét trùng nhau là dấu hiệu tốt. Nếu chúng xòe ra, kiểm tra lại cạnh gỗ và thước.",
+      "alt": "Đường chì đối chiếu với cạnh thước đã lật",
+      "image": "/lessons/n1-1/5.webp"
+    }
+  ]
+}

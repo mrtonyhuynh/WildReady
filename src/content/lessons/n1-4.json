@@ -1,0 +1,58 @@
+{
+  "key": "n1-4",
+  "slug": "n1-4",
+  "status": "published",
+  "keywords": ["tâm lỗ", "chốt định tâm", "ghép gỗ"],
+  "needs": [
+    "Hai tấm gỗ, một tấm có lỗ sẵn",
+    "Chốt kim loại lấy dấu vừa lỗ",
+    "Bút chì"
+  ],
+  "without": ["điện"],
+  "alternative": "Kẻ dấu ghép đôi trên cạnh hai tấm để không vô tình lật ngược khi ráp.",
+  "limit": "Chốt kim loại nhọn. Chỉ người lớn lắp vào lỗ đã khoan và ép hai miếng gỗ.",
+  "why": "Đầu nhọn của chốt chạm vào miếng gỗ kia và để lại dấu đúng vị trí lỗ.",
+  "source": "https://baileylineroadlearning.com/courses/woodworking-for-beginners-1/lectures/33296888",
+  "publisher": "Bailey Line Road Learning · Dowel Joints",
+  "reviewed": "2026-12-23",
+  "title": "In vị trí lỗ chốt lên tấm gỗ thứ hai",
+  "use": "Đánh dấu vị trí lỗ tương ứng khi ghép hai miếng gỗ bằng chốt.",
+  "benefit": "Dấu được chuyển từ lỗ có sẵn nên hai miếng gỗ dễ căn khớp.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chốt lấy dấu",
+      "body": "Chọn chốt kim loại vừa lỗ có sẵn. Đầu nhọn nhỏ ở giữa dùng để in dấu.",
+      "alt": "Hai chốt kim loại cạnh hai lỗ",
+      "image": "/lessons/n1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lắp vào lỗ",
+      "body": "Người lớn đặt phần tròn của chốt vào lỗ, để đầu nhọn hướng ra ngoài.",
+      "alt": "Chốt được đặt vào lỗ có sẵn",
+      "image": "/lessons/n1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "So hai đầu chốt",
+      "body": "Kiểm tra từng chốt đã nằm sát gỗ, không bị nghiêng. Đánh dấu hai cạnh cần đặt trùng nhau.",
+      "alt": "Hai đầu lấy dấu nhô khỏi mặt gỗ",
+      "image": "/lessons/n1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Căn rồi ép",
+      "body": "Người lớn căn hai cạnh đã chọn cho khớp rồi ép thẳng hai tấm vào nhau. Đừng kéo trượt.",
+      "alt": "Hai tấm gỗ áp vào nhau",
+      "image": "/lessons/n1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tìm hai vết lõm",
+      "body": "Nhấc tấm trên lên. Hai vết lõm nhỏ là tâm hai lỗ cần khoan. Người lớn tháo và cất chốt.",
+      "alt": "Hai dấu lõm đối diện hai chốt",
+      "image": "/lessons/n1-4/5.webp"
+    }
+  ]
+}

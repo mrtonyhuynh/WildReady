@@ -3972,5 +3972,341 @@
     "risk": "screen",
     "requires": "Kim đầu tù có lỗ rộng, Len, Dây kim loại mảnh, Băng dính, Người lớn làm vòng dây",
     "need": "Luồn len dày qua kim đầu tù để khâu đồ thủ công."
+  },
+  {
+    "id": "n1-1",
+    "title": "Thử độ vuông của thước bằng cách lật",
+    "topic": 8,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thước vuông, Tấm gỗ có cạnh thẳng, Bút chì",
+    "need": "Kiểm tra thước trước khi làm khung, đóng hộp hoặc kẻ góc trên bìa."
+  },
+  {
+    "id": "n1-2",
+    "title": "Kẻ đường giữa bằng hai chốt",
+    "topic": 8,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thanh có hai cạnh song song, Cữ hai chốt có lỗ giữa, Bút chì",
+    "need": "Đánh dấu đường giữa trên thanh gỗ hẹp để căn lỗ hoặc ghép mộng."
+  },
+  {
+    "id": "n1-3",
+    "title": "Đánh dấu cùng chiều dài bằng cữ chặn",
+    "topic": 8,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Các thanh gỗ, Miếng chặn, Kẹp bàn, Thước dây, Thước vuông, Bút chì",
+    "need": "Lấy cùng chiều dài cho nhiều nan kệ, chân mô hình hoặc thanh làm khung."
+  },
+  {
+    "id": "n1-4",
+    "title": "In vị trí lỗ chốt lên tấm gỗ thứ hai",
+    "topic": 8,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai tấm gỗ, một tấm có lỗ sẵn, Chốt kim loại lấy dấu vừa lỗ, Bút chì",
+    "need": "Đánh dấu vị trí lỗ tương ứng khi ghép hai miếng gỗ bằng chốt."
+  },
+  {
+    "id": "n1-5",
+    "title": "Nhổ đinh bằng búa có miếng kê",
+    "topic": 8,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Búa nhổ đinh, Miếng gỗ kê, Tấm gỗ có đinh, Kính bảo hộ, Hộp đựng đinh",
+    "need": "Tháo nẹp, dỡ hộp gỗ hoặc lấy đinh khỏi tấm ván muốn dùng lại."
+  },
+  {
+    "id": "n1-6",
+    "title": "Làm chặt lỗ vít bị rộng bằng tăm gỗ",
+    "topic": 8,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tăm gỗ, Keo dán gỗ, Khăn ẩm, Vít, Tua vít, Dụng cụ người lớn dùng để cắt và khoan",
+    "need": "Làm chặt núm hộp bút, tay nắm hộp nhỏ hoặc miếng trang trí bị lỏng."
+  },
+  {
+    "id": "n1-7",
+    "title": "Giữ khít khung nhỏ bằng dây xoắn",
+    "topic": 8,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bốn thanh làm khung nhỏ, Dây mềm không co giãn, Que gỗ ngắn, nhẵn",
+    "need": "Ráp thử khung ảnh, khung bìa hoặc khay gỗ nhỏ trước khi ghép cố định."
+  },
+  {
+    "id": "n1-8",
+    "title": "Đánh dấu độ sâu trên mũi khoan",
+    "topic": 8,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kính bảo hộ, Gỗ và kẹp bàn, Vít, Khoan và mũi phù hợp, Thước, Băng keo giấy",
+    "need": "Canh lỗ dẫn cho vít ở nắp hộp, tấm gỗ mỏng hay mặt sau khung ảnh."
+  },
+  {
+    "id": "n2-1",
+    "title": "Miết đất thành dải để nhận biết đất sét",
+    "topic": 5,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Một nắm đất, Một ít nước",
+    "need": "So sánh đất ở luống rau, chậu cây và bãi cỏ để chọn cách tưới và cây phù hợp."
+  },
+  {
+    "id": "n2-2",
+    "title": "Thử phân ủ bằng hai chậu cây",
+    "topic": 5,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai chậu thoát nước giống nhau, Hai nhãn, 20 hạt củ cải cùng gói, Đất sạch, Phân ủ đã nguội",
+    "need": "Thử mẻ phân ủ trước khi trộn đất cho bầu ươm, thùng trồng rau hay luống mới."
+  },
+  {
+    "id": "n2-3",
+    "title": "Sảy hạt bằng luồng gió nhẹ",
+    "topic": 5,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hạt khô lẫn vỏ vụn, Hai mẹt hoặc khay, Chỗ thoáng có gió nhẹ",
+    "need": "Làm sạch hạt đậu, hạt cỏ hoặc hạt hoa đã tách khỏi cây khô."
+  },
+  {
+    "id": "n2-4",
+    "title": "Thu và cất hạt đậu để gieo lại",
+    "topic": 5,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Quả đậu đã khô, Đĩa hoặc khay sạch, Túi giấy hoặc lọ kín, Nhãn và bút",
+    "need": "Giữ hạt đậu già cho vụ sau hoặc chia hạt cho người trồng cùng giống."
+  },
+  {
+    "id": "n2-5",
+    "title": "Tỉa cây chen nhau mà không bật rễ",
+    "topic": 5,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kéo nhỏ sạch, Khay cây con mọc chen",
+    "need": "Tạo khoảng trống cho rau gieo dày như xà lách, củ cải hoặc cải non."
+  },
+  {
+    "id": "n2-6",
+    "title": "Gỡ rễ mọc vòng khi đổi chậu",
+    "topic": 5,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cây nhỏ có rễ mọc vòng, Chậu lớn hơn có lỗ đáy, Đất trồng, Nước",
+    "need": "Trồng cây con trong chậu đã đầy rễ ra luống hoặc sang chậu lớn hơn."
+  },
+  {
+    "id": "n2-7",
+    "title": "Tập cho cây con quen nắng và gió",
+    "topic": 5,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cây con trồng trong nhà, Chỗ râm có mái, Nước",
+    "need": "Chuẩn bị cây gieo trong nhà trước khi chuyển ra luống hoặc ban công."
+  },
+  {
+    "id": "n2-8",
+    "title": "Dựng vòm lưới ngăn côn trùng",
+    "topic": 5,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vòm mềm đủ cao, Lưới chống côn trùng, Kẹp hoặc vật nặng đặt ngoài mép",
+    "need": "Che hàng rau non khỏi sâu bướm, bọ và côn trùng trong giai đoạn cây chưa ra hoa."
+  },
+  {
+    "id": "n3-1",
+    "title": "Làm hồ dán giấy bằng bột bắp",
+    "topic": 13,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bột bắp, Nước lạnh, Thìa đong, Cốc đong, Nồi nhỏ, Cọ và giấy",
+    "need": "Dán giấy màu, làm nhãn giấy hoặc bồi nhiều lớp giấy thành mô hình."
+  },
+  {
+    "id": "n3-2",
+    "title": "Ép bột giấy thành chậu ươm",
+    "topic": 13,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy không phủ bóng, Nước, Rây lưới, Cốc nhỏ làm khuôn, Khay",
+    "need": "Dùng bột giấy làm chậu ươm, khay nhỏ hoặc khuôn đựng đồ khô."
+  },
+  {
+    "id": "n3-3",
+    "title": "Cuộn giấy thành ống cứng, nhẹ",
+    "topic": 13,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dải giấy báo, Que tròn đầu tù, Hồ hoặc keo giấy",
+    "need": "Cuộn giấy báo thành các thanh nhẹ để ghép mô hình."
+  },
+  {
+    "id": "n3-4",
+    "title": "Ghép vách ngăn bằng hai rãnh đối nhau",
+    "topic": 13,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai dải bìa cứng cùng chiều cao, Thước, Bút chì, Kéo",
+    "need": "Chia hộp đựng hạt giống, đồ khâu hoặc phụ kiện thành các ô tháo lắp được."
+  },
+  {
+    "id": "n3-5",
+    "title": "Làm bản lề mềm bằng băng keo vải",
+    "topic": 13,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai miếng bìa phẳng, Băng keo vải, Thước",
+    "need": "Làm nắp hộp, bìa sổ hay tấm chắn gập được."
+  },
+  {
+    "id": "n3-6",
+    "title": "Cắt áo thun thành một sợi dài",
+    "topic": 13,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Áo thun cũ sạch, Kéo cắt vải, Bàn phẳng",
+    "need": "Cắt thân áo cũ thành một sợi vải dài liền nhau."
+  },
+  {
+    "id": "n3-7",
+    "title": "Nối hai dải vải bằng khe luồn",
+    "topic": 13,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai dải vải, Kéo",
+    "need": "Nối vải để đan thảm, tết quai túi nhỏ hoặc làm dây buộc gọn đồ."
+  },
+  {
+    "id": "n3-8",
+    "title": "Gói hai chai bằng một khăn vuông",
+    "topic": 13,
+    "phase": 6,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khăn vuông chắc, không trơn, Hai chai nhựa rỗng có nắp",
+    "need": "Gói hai chai nhẹ, hai hộp hình trụ hoặc hai ống đựng bút khi không có túi."
   }
 ]

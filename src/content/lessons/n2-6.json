@@ -1,0 +1,59 @@
+{
+  "key": "n2-6",
+  "slug": "n2-6",
+  "status": "published",
+  "keywords": ["cây con", "rễ vòng", "sang chậu"],
+  "needs": [
+    "Cây nhỏ có rễ mọc vòng",
+    "Chậu lớn hơn có lỗ đáy",
+    "Đất trồng",
+    "Nước"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Nếu rễ chỉ vừa chạm thành chậu, nhẹ nhàng xòe vài rễ ngoài bằng ngón tay.",
+  "limit": "Làm nhẹ tay, không giật thân hoặc xé mạnh rễ. Người lớn giúp nếu rễ quá chặt. Cây yếu có thể không chịu được.",
+  "why": "Nới rễ quấn vòng giúp rễ mọc ra đất xung quanh thay vì tiếp tục cuộn trong bầu.",
+  "source": "https://extension.psu.edu/repotting-houseplants",
+  "publisher": "Penn State Extension",
+  "reviewed": "2026-12-23",
+  "title": "Gỡ rễ mọc vòng khi đổi chậu",
+  "use": "Trồng cây con trong chậu đã đầy rễ ra luống hoặc sang chậu lớn hơn.",
+  "benefit": "Rễ có cơ hội lan ra đất mới và hút nước tốt hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chuẩn bị chậu mới",
+      "body": "Chọn chậu lớn hơn một cỡ, đáy có lỗ. Thêm ít đất. Làm ẩm nhẹ đất trong chậu cũ.",
+      "alt": "Cây trong chậu nhỏ cạnh chậu lớn",
+      "image": "/lessons/n2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đỡ cả bầu đất",
+      "body": "Nghiêng chậu, đỡ phần đất ôm rễ rồi nhẹ nhàng lấy cây ra. Không kéo thân cây.",
+      "alt": "Bàn tay đỡ bầu đất khi nghiêng chậu",
+      "image": "/lessons/n2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nới rễ ngoài",
+      "body": "Tìm các rễ chạy vòng quanh đáy. Dùng ngón tay gỡ nhẹ vài rễ ngoài cho xòe ra. Đừng giật.",
+      "alt": "Đầu ngón tay nới rễ cuộn",
+      "image": "/lessons/n2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giữ độ cao cũ",
+      "body": "Đặt cây vào giữa. Thêm hoặc bớt đất dưới bầu để mặt đất cũ ngang mặt đất mới.",
+      "alt": "Bầu cây được đặt giữa chậu",
+      "image": "/lessons/n2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lấp khe và tưới",
+      "body": "Lấp đất vào khoảng trống quanh bầu, ấn nhẹ rồi tưới. Để nước thừa chảy khỏi đáy.",
+      "alt": "Nước tưới quanh gốc",
+      "image": "/lessons/n2-6/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "n3-4",
+  "slug": "n3-4",
+  "status": "published",
+  "keywords": ["ghép", "vách", "ngăn", "bằng", "rãnh"],
+  "needs": ["Hai dải bìa cứng cùng chiều cao", "Thước", "Bút chì", "Kéo"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu rãnh rộng quá, dùng một mẩu băng dính giấy giữ mối ghép.",
+  "limit": "Người lớn cắt rãnh bằng dao thủ công nếu bìa dày. Không dùng vách cho đồ nặng hoặc hộp chịu lực.",
+  "why": "Hai rãnh đối nhau giữ hai tấm bìa vuông góc mà không cần keo.",
+  "source": "https://kartonlab.com/en/manual.html",
+  "publisher": "KartonLab",
+  "reviewed": "2026-12-23",
+  "title": "Ghép vách ngăn bằng hai rãnh đối nhau",
+  "use": "Chia hộp đựng hạt giống, đồ khâu hoặc phụ kiện thành các ô tháo lắp được.",
+  "benefit": "Chia hộp nhẹ thành các ô để đựng đồ nhỏ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Cắt bìa theo hộp",
+      "body": "Nhờ người lớn chuẩn bị hai dải cao bằng nhau. Một dải vừa chiều dài hộp, dải kia vừa chiều rộng.",
+      "alt": "Hai dải bìa cao bằng nhau",
+      "image": "/lessons/n3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm chỗ giao",
+      "body": "Muốn bốn ô bằng nhau, đánh dấu giữa cạnh dài mỗi dải. Kẻ từ dấu đến nửa chiều cao.",
+      "alt": "Bút đánh dấu giữa dải",
+      "image": "/lessons/n3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tạo hai rãnh",
+      "body": "Người lớn cắt rãnh theo vạch. Mỗi rãnh rộng vừa bằng độ dày miếng bìa kia.",
+      "alt": "Hai rãnh sâu nửa chiều cao",
+      "image": "/lessons/n3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Quay hai rãnh vào nhau",
+      "body": "Dựng hai dải vuông góc. Một rãnh mở lên, rãnh kia úp xuống. Trượt chúng vào nhau.",
+      "alt": "Hai dải lồng vuông góc",
+      "image": "/lessons/n3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử trong hộp",
+      "body": "Hai mép trên phải ngang nhau và cả hai đáy chạm hộp. Nếu vách kênh, kiểm tra độ sâu của rãnh.",
+      "alt": "Hộp được chia thành bốn ô",
+      "image": "/lessons/n3-4/5.webp"
+    }
+  ]
+}

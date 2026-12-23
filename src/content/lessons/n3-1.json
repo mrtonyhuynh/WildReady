@@ -1,0 +1,61 @@
+{
+  "key": "n3-1",
+  "slug": "n3-1",
+  "status": "published",
+  "keywords": ["dán", "giấy", "bằng", "hồ", "bột", "bắp"],
+  "needs": [
+    "Bột bắp",
+    "Nước lạnh",
+    "Thìa đong",
+    "Cốc đong",
+    "Nồi nhỏ",
+    "Cọ và giấy"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Nếu hồ vón cục, người lớn khuấy thêm khi còn ấm.",
+  "limit": "Người lớn phụ trách bếp và nồi nóng. Đợi nguội hẳn. Không ăn hồ, bỏ phần dư sau buổi làm.",
+  "why": "Bột bắp đặc lại khi được khuấy trong nước nóng, tạo hồ có thể dính các mảnh giấy.",
+  "source": "https://carlemuseum.org/museum-at-home/making-art/homemade-liquid-starch-glue",
+  "publisher": "The Eric Carle Museum of Picture Book Art",
+  "reviewed": "2026-12-23",
+  "title": "Làm hồ dán giấy bằng bột bắp",
+  "use": "Dán giấy màu, làm nhãn giấy hoặc bồi nhiều lớp giấy thành mô hình.",
+  "benefit": "Dễ phết lên giấy mỏng, chỉ cần hai nguyên liệu.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đong hai nguyên liệu",
+      "body": "Lấy một thìa canh gạt ngang bột bắp và khoảng 240 ml nước lạnh cho một mẻ nhỏ.",
+      "alt": "Bột bắp, thìa và nước",
+      "image": "/lessons/n3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Hòa lúc nước còn lạnh",
+      "body": "Khuấy bột với ít nước lạnh đến khi hết cục trắng. Thêm phần nước còn lại và khuấy đều.",
+      "alt": "Thìa khuấy bột trong bát",
+      "image": "/lessons/n3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Khuấy khi đun",
+      "body": "Trẻ rời xa bếp. Người lớn đun và khuấy liên tục đến khi hồ sánh, trong hơn rồi tắt bếp.",
+      "alt": "Hồ đặc dần trong nồi",
+      "image": "/lessons/n3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đợi nguội hẳn",
+      "body": "Người lớn đặt hồ ở nơi an toàn. Chỉ đưa cho trẻ khi hồ đã nguội hoàn toàn.",
+      "alt": "Bát hồ sánh để nguội",
+      "image": "/lessons/n3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Phết lớp mỏng",
+      "body": "Dùng cọ phết ít hồ lên giấy, áp vào bìa rồi miết nhẹ từ giữa ra mép. Để khô phẳng.",
+      "alt": "Cọ phết hồ lên giấy màu",
+      "image": "/lessons/n3-1/5.webp"
+    }
+  ]
+}

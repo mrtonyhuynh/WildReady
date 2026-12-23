@@ -1,0 +1,58 @@
+{
+  "key": "n2-8",
+  "slug": "n2-8",
+  "status": "published",
+  "keywords": ["luống rau", "lưới côn trùng", "vòm thấp"],
+  "needs": [
+    "Vòm mềm đủ cao",
+    "Lưới chống côn trùng",
+    "Kẹp hoặc vật nặng đặt ngoài mép"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Dùng vòm bán sẵn hoặc nhờ người lớn uốn vật liệu mềm, không sắc cạnh.",
+  "limit": "Người lớn lắp vòm và kiểm tra đầu nhọn, độ chắc. Không dùng lưới lỗ lớn dễ vướng chim. Mở lưới khi cây cần côn trùng thụ phấn.",
+  "why": "Vòm đỡ lưới khỏi lá cây. Mép kín giúp hạn chế côn trùng bò vào luống.",
+  "source": "https://extension.usu.edu/planthealth/research/row-covers",
+  "publisher": "Utah State University Extension · Row Covers",
+  "reviewed": "2026-12-23",
+  "title": "Dựng vòm lưới ngăn côn trùng",
+  "use": "Che hàng rau non khỏi sâu bướm, bọ và côn trùng trong giai đoạn cây chưa ra hoa.",
+  "benefit": "Lưới giữ côn trùng ở ngoài mà vẫn cho ánh sáng và nước đi qua.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem kỹ dưới lá",
+      "body": "Chọn luống rau thấp. Kiểm tra và loại bỏ sâu có sẵn để không nhốt chúng dưới lưới.",
+      "alt": "Luống rau non chưa phủ",
+      "image": "/lessons/n2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dựng vòm đầu tiên",
+      "body": "Người lớn cắm hai đầu thanh mềm vào đất hai bên luống. Chừa khoảng trên lá cho cây lớn.",
+      "alt": "Tay uốn thanh mềm thành vòm",
+      "image": "/lessons/n2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thêm vòm đỡ",
+      "body": "Dựng các vòm còn lại cao ngang nhau. Đặt đủ gần để lưới không võng xuống lá.",
+      "alt": "Các vòm cùng chiều cao dọc luống",
+      "image": "/lessons/n2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Phủ kín luống",
+      "body": "Trải lưới mịn qua vòm. Chừa đủ lưới hai bên và hai đầu để mép chạm đất.",
+      "alt": "Lưới trắng phủ lên các vòm",
+      "image": "/lessons/n2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chặn cả bốn phía",
+      "body": "Chèn mép lưới bằng vật nặng, kiểm tra khe hở. Mở khi cây cần ong đến thụ phấn.",
+      "alt": "Đá chèn mép lưới sát đất",
+      "image": "/lessons/n2-8/5.webp"
+    }
+  ]
+}

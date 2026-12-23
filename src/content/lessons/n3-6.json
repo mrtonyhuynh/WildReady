@@ -1,0 +1,54 @@
+{
+  "key": "n3-6",
+  "slug": "n3-6",
+  "status": "published",
+  "keywords": ["cắt", "áo", "thun", "thành", "sợi", "liên", "tục"],
+  "needs": ["Áo thun cũ sạch", "Kéo cắt vải", "Bàn phẳng"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu sợi bị đứt, nối hai đầu bằng cách thắt nút nhỏ.",
+  "limit": "Người lớn dùng kéo trên mặt bàn. Không luồn tay dưới vải khi cắt. Sợi vải chỉ dùng cho đồ nhẹ.",
+  "why": "Các đường cắt chéo nối những vòng vải thành một dải dài.",
+  "source": "https://youmakeitsimple.com/wp-content/uploads/2021/05/t-shirt-yarn-infographic2.pdf#page=1",
+  "publisher": "You Make It Simple",
+  "reviewed": "2026-12-23",
+  "title": "Cắt áo thun thành một sợi dài",
+  "use": "Cắt thân áo cũ thành một sợi vải dài liền nhau.",
+  "benefit": "Tạo sợi để bện, đan hoặc buộc đồ thủ công.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn áo",
+      "body": "Dùng áo thun cũ đã giặt, tốt nhất là thân áo không có đường may hai bên. Trải phẳng.",
+      "alt": "Áo thun màu cam trải phẳng",
+      "image": "/lessons/n3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lấy ống vải",
+      "body": "Người lớn cắt ngang dưới nách và bỏ gấu áo. Phần còn lại phải là một ống vải kín.",
+      "alt": "Thân áo sau khi bỏ gấu và vai",
+      "image": "/lessons/n3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chừa một mép liền",
+      "body": "Người lớn cắt qua cả hai lớp từ một mép gấp, thành các dải rộng bằng nhau. Dừng cách mép kia khoảng 3 cm.",
+      "alt": "Các dải song song còn nối ở một bên",
+      "image": "/lessons/n3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cắt chéo để nối vòng",
+      "body": "Mở mép liền trên bàn. Người lớn cắt từ mép ngoài đến khe đầu, rồi nối chéo mỗi khe với khe kế bên ở phía đối diện.",
+      "alt": "Kéo nối chéo hai khe trên tấm vải trải phẳng",
+      "image": "/lessons/n3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kéo thử sợi",
+      "body": "Cắt nốt từ khe cuối ra mép ngoài. Kéo nhẹ từng đoạn cho mép vải cuộn vào, rồi cuốn thành cuộn.",
+      "alt": "Cuộn sợi vải màu cam",
+      "image": "/lessons/n3-6/5.webp"
+    }
+  ]
+}

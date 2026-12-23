@@ -1,0 +1,61 @@
+{
+  "key": "n1-3",
+  "slug": "n1-3",
+  "status": "published",
+  "keywords": ["cữ chặn", "đo lặp", "dấu chì"],
+  "needs": [
+    "Các thanh gỗ",
+    "Miếng chặn",
+    "Kẹp bàn",
+    "Thước dây",
+    "Thước vuông",
+    "Bút chì"
+  ],
+  "without": ["cưa", "điện"],
+  "alternative": "Nếu không có cữ, dùng thước đo từng thanh và kiểm tra lại từ cùng một đầu.",
+  "limit": "Cữ phải đứng yên và thanh gỗ phải tì sát. Bài này chỉ đánh dấu, không cắt.",
+  "why": "Cữ cố định tạo cùng một điểm dừng nên các dấu có cùng khoảng cách từ đầu gỗ.",
+  "source": "https://www.finewoodworking.com/assets/downloads/powertool-techniques.pdf#page=24",
+  "publisher": "Fine Woodworking",
+  "reviewed": "2026-12-23",
+  "title": "Đánh dấu cùng chiều dài bằng cữ chặn",
+  "use": "Lấy cùng chiều dài cho nhiều nan kệ, chân mô hình hoặc thanh làm khung.",
+  "benefit": "Các dấu được đặt cùng khoảng cách mà không phải đọc thước lặp lại.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn miếng chặn",
+      "body": "Lấy một mẩu gỗ có cạnh phẳng làm chỗ tựa cho đầu các thanh.",
+      "alt": "Mẩu gỗ và những thanh dài",
+      "image": "/lessons/n1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kẹp cố định",
+      "body": "Nhờ người lớn kẹp mẩu gỗ vào bàn. Thử đẩy nhẹ, mẩu gỗ phải đứng yên.",
+      "alt": "Kẹp bàn giữ miếng chặn",
+      "image": "/lessons/n1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chỉ đo thanh đầu",
+      "body": "Tì đầu thanh sát miếng chặn. Đo từ đầu đó đến chiều dài cần lấy rồi chấm một dấu.",
+      "alt": "Đầu thước dây đặt sát cữ",
+      "image": "/lessons/n1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kẻ qua cả hàng",
+      "body": "Đặt các thanh song song, cùng chạm miếng chặn. Dùng thước vuông kẻ qua dấu đầu trên cả hàng.",
+      "alt": "Thước đặt ngang các thanh để kẻ",
+      "image": "/lessons/n1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra trước khi cắt",
+      "body": "Xếp các đầu thanh bằng nhau. Các vạch phải nối thành một đường thẳng. Chỗ lệch cần đo lại.",
+      "alt": "Vạch chì thẳng hàng trên ba thanh",
+      "image": "/lessons/n1-3/5.webp"
+    }
+  ]
+}

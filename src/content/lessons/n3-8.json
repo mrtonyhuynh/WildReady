@@ -1,0 +1,54 @@
+{
+  "key": "n3-8",
+  "slug": "n3-8",
+  "status": "published",
+  "keywords": ["gói", "hai", "chai", "bằng", "khăn", "vuông"],
+  "needs": ["Khăn vuông chắc, không trơn", "Hai chai nhựa rỗng có nắp"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu đuôi khăn quá ngắn để buộc hai lượt, đổi khăn lớn hơn.",
+  "limit": "Chỉ dùng chai nhựa rỗng, nhẹ, có nắp. Không dùng chai thủy tinh hay chất lỏng. Thử trên mặt bàn trước khi xách.",
+  "why": "Khăn quấn quanh hai chai và nút thắt tạo tay cầm dùng lại được.",
+  "source": "https://www.tjf.or.jp/clicknippon/en/henblo/uploads/2020/08/pdf_202008junior.pdf#page=3",
+  "publisher": "The Japan Forum",
+  "reviewed": "2026-12-23",
+  "title": "Gói hai chai bằng một khăn vuông",
+  "use": "Gói hai chai nhẹ, hai hộp hình trụ hoặc hai ống đựng bút khi không có túi.",
+  "benefit": "Mang hai chai nhựa rỗng khi đi dã ngoại hoặc thu gom chai.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Trải khăn hình thoi",
+      "body": "Đặt một góc khăn hướng về mình. Dùng hai chai nhựa nhẹ có nắp để tập.",
+      "alt": "Khăn vuông và hai chai nhựa",
+      "image": "/lessons/n3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Quay hai đáy vào nhau",
+      "body": "Đặt hai chai nằm ngang giữa khăn. Hai nắp quay ra ngoài, hai đáy cách nhau khoảng một bề ngang chai.",
+      "alt": "Hai đáy chai quay vào nhau",
+      "image": "/lessons/n3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cuộn cùng một lượt",
+      "body": "Phủ góc khăn gần mình lên hai chai. Lăn cả hai về góc xa đến khi khăn ôm kín.",
+      "alt": "Khăn cuộn quanh cả hai chai",
+      "image": "/lessons/n3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Dựng chai",
+      "body": "Gập ở khoảng trống giữa hai đáy để dựng chai đứng cạnh nhau. Kéo hai đuôi khăn lên trên.",
+      "alt": "Hai chai dựng cạnh nhau",
+      "image": "/lessons/n3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Buộc quai",
+      "body": "Vắt đầu phải qua trái rồi luồn xuống. Lần sau vắt trái qua phải rồi luồn xuống. Siết đều, nhấc thử sát bàn.",
+      "alt": "Khăn buộc thành quai phía trên",
+      "image": "/lessons/n3-8/5.webp"
+    }
+  ]
+}

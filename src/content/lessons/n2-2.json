@@ -1,0 +1,60 @@
+{
+  "key": "n2-2",
+  "slug": "n2-2",
+  "status": "published",
+  "keywords": ["compost", "hạt giống", "so sánh"],
+  "needs": [
+    "Hai chậu thoát nước giống nhau",
+    "Hai nhãn",
+    "20 hạt củ cải cùng gói",
+    "Đất sạch",
+    "Phân ủ đã nguội"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Nếu cả hai chậu đều mọc kém, kiểm tra hạt và cách tưới trước khi kết luận.",
+  "limit": "Người lớn xử lý phân ủ. Không dùng phân còn nóng hoặc hôi. Cây mọc tốt chưa chứng minh phân sạch mầm bệnh.",
+  "why": "Hai chậu dùng cùng hạt, nước và ánh sáng. Khi chỉ thay phần phân ủ, ta dễ nhận ra cây có bị chậm lớn không.",
+  "source": "https://sfyl.ifas.ufl.edu/sarasota/natural-resources/waste-reduction/composting/what-is-composting/when-is-compost-ready/compost-maturity-test/",
+  "publisher": "University of Florida IFAS Extension",
+  "reviewed": "2026-12-23",
+  "title": "Thử phân ủ bằng hai chậu cây",
+  "use": "Thử mẻ phân ủ trước khi trộn đất cho bầu ươm, thùng trồng rau hay luống mới.",
+  "benefit": "Thử một ít trước khi trộn phân cho cả vườn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đánh dấu hai chậu",
+      "body": "Chọn hai chậu giống nhau, đáy có lỗ. Đánh dấu một chậu chỉ có đất, một chậu sẽ thêm phân ủ.",
+      "alt": "Hai chậu có dấu khác màu",
+      "image": "/lessons/n2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chỉ đổi một thứ",
+      "body": "Người lớn trộn phân ủ đã nguội với đất theo tỉ lệ định dùng. Cho đất không trộn vào chậu còn lại.",
+      "alt": "Đất được trộn với phân ủ",
+      "image": "/lessons/n2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gieo cùng một loại hạt",
+      "body": "Lấy từ cùng gói, gieo 10 hạt củ cải mỗi chậu ở cùng độ sâu.",
+      "alt": "Hạt được gieo vào hai chậu",
+      "image": "/lessons/n2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chăm giống nhau",
+      "body": "Đặt hai chậu cạnh nhau, giữ cùng độ ẩm. Đếm số cây ở mỗi chậu khi hạt đã mọc.",
+      "alt": "Cây con ở hai chậu cùng điều kiện",
+      "image": "/lessons/n2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So cả lá và rễ",
+      "body": "Sau khoảng ba tuần, so cây hai bên. Nếu bên có phân mọc kém hoặc rễ ngắn, khoan dùng mẻ phân đó.",
+      "alt": "Hai bộ rễ đặt cạnh nhau",
+      "image": "/lessons/n2-2/5.webp"
+    }
+  ]
+}

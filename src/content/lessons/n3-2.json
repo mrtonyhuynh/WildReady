@@ -1,0 +1,60 @@
+{
+  "key": "n3-2",
+  "slug": "n3-2",
+  "status": "published",
+  "keywords": ["ép", "giấy", "vụn", "thành", "chậu", "ươm"],
+  "needs": [
+    "Giấy không phủ bóng",
+    "Nước",
+    "Rây lưới",
+    "Cốc nhỏ làm khuôn",
+    "Khay"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Nếu chậu còn nhão, ép bớt nước và thêm một lớp giấy vụn.",
+  "limit": "Không dùng giấy bóng hoặc giấy có lớp nhựa. Chậu giấy yếu khi quá ướt. Đặt trong khay và chỉ gieo ít đất.",
+  "why": "Giấy ướt ép sát khuôn sẽ giữ hình khi khô.",
+  "source": "https://extension.oregonstate.edu/imported-publication/paper-pot-garden-activity",
+  "publisher": "Oregon State University Extension",
+  "reviewed": "2026-12-23",
+  "title": "Ép bột giấy thành chậu ươm",
+  "use": "Dùng bột giấy làm chậu ươm, khay nhỏ hoặc khuôn đựng đồ khô.",
+  "benefit": "Tận dụng được cả mẩu giấy quá nhỏ để gấp thành chậu.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xé vụn giấy",
+      "body": "Chọn giấy thô sạch, không bóng, không phủ nhựa. Xé thành mảnh nhỏ bằng móng tay.",
+      "alt": "Tay xé bìa giấy thô",
+      "image": "/lessons/n3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ngâm cho mềm",
+      "body": "Phủ ngập nước, chờ vài giờ. Bóp thử, giấy phải dễ tan thành xơ.",
+      "alt": "Mảnh giấy ngâm trong nước",
+      "image": "/lessons/n3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bóp rồi để ráo",
+      "body": "Vò giấy trong nước cho tơi. Đổ qua rây, ép nhẹ để còn một nắm giấy ẩm dễ nặn.",
+      "alt": "Hai tay ép giấy trên rây",
+      "image": "/lessons/n3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ép quanh khuôn",
+      "body": "Úp cốc nhựa, ép giấy thành lớp đều quanh cốc. Chừa lỗ nhỏ ở giữa đáy để nước thoát.",
+      "alt": "Bột giấy phủ cốc nhựa úp ngược",
+      "image": "/lessons/n3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tháo khuôn",
+      "body": "Hong ở chỗ thoáng đến khi khô cứng. Xoay cốc nhẹ để rút ra. Đặt chậu lên khay trước khi cho đất vào.",
+      "alt": "Chậu giấy khô tách khỏi cốc",
+      "image": "/lessons/n3-2/5.webp"
+    }
+  ]
+}

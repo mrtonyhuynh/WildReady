@@ -1,0 +1,54 @@
+{
+  "key": "n3-7",
+  "slug": "n3-7",
+  "status": "published",
+  "keywords": ["nối", "hai", "dải", "vải", "không", "cần", "khâu"],
+  "needs": ["Hai dải vải", "Kéo"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu khe bị giãn, làm khe nhỏ hơn hoặc dùng vải dày hơn.",
+  "limit": "Dùng dải vải rộng, mềm và sạch. Mối nối có thể tuột khi kéo mạnh. Không dùng để treo hoặc chịu tải.",
+  "why": "Hai đầu vải luồn qua khe và siết lại sẽ giữ nhau bằng ma sát.",
+  "source": "https://www.craftingcommunities.net/knotted-rugs",
+  "publisher": "Crafting Communities",
+  "reviewed": "2026-12-23",
+  "title": "Nối hai dải vải bằng khe luồn",
+  "use": "Nối vải để đan thảm, tết quai túi nhỏ hoặc làm dây buộc gọn đồ.",
+  "benefit": "Làm dây buộc ngắn hoặc nối dải vải thủ công.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai dải",
+      "body": "Tập bằng hai dải khác màu, chẳng hạn đỏ và xanh. Dùng vải mềm, ít tưa.",
+      "alt": "Hai dải đỏ và xanh",
+      "image": "/lessons/n3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tạo hai khe",
+      "body": "Người lớn cắt một khe dọc nhỏ gần đầu mỗi dải. Giữ nguyên phần vải giữa khe và đầu dải.",
+      "alt": "Khe dọc ở hai đầu vải",
+      "image": "/lessons/n3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Luồn đầu xanh",
+      "body": "Đẩy đầu có khe của dải xanh qua khe đỏ. Kéo vừa đủ cho cả khe xanh ló ra.",
+      "alt": "Đầu xanh qua khe đỏ",
+      "image": "/lessons/n3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xỏ đuôi qua chính nó",
+      "body": "Cầm đầu dài còn lại của dải xanh. Luồn hết đầu dài ấy qua khe xanh vừa ló ra.",
+      "alt": "Đuôi xanh qua chính khe xanh",
+      "image": "/lessons/n3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Siết nhẹ",
+      "body": "Kéo hai dải về hai phía. Vuốt cho vải nằm phẳng. Nếu khe rách dài thêm thì bỏ đoạn đó và làm lại.",
+      "alt": "Hai dải vải đã nối",
+      "image": "/lessons/n3-7/5.webp"
+    }
+  ]
+}

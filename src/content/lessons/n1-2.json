@@ -1,0 +1,54 @@
+{
+  "key": "n1-2",
+  "slug": "n1-2",
+  "status": "published",
+  "keywords": ["tìm tâm", "gỗ", "dấu chì"],
+  "needs": ["Thanh có hai cạnh song song", "Cữ hai chốt có lỗ giữa", "Bút chì"],
+  "without": ["điện"],
+  "alternative": "Dùng thước đo bề rộng rồi đánh dấu nửa bề rộng ở vài điểm.",
+  "limit": "Chỉ dùng trên thanh có hai cạnh thẳng song song. Nhờ người lớn chuẩn bị cữ có hai chốt cân nhau.",
+  "why": "Hai chốt tì vào hai mép giữ bút ở giữa khi cữ trượt dọc thanh gỗ.",
+  "source": "https://www.homebuiltworkshop.com/2019/05/11/make-a-center-finder/",
+  "publisher": "Home Built Workshop",
+  "reviewed": "2026-12-23",
+  "title": "Kẻ đường giữa bằng hai chốt",
+  "use": "Đánh dấu đường giữa trên thanh gỗ hẹp để căn lỗ hoặc ghép mộng.",
+  "benefit": "Có thể kẻ đường giữa dọc thanh mà không phải đo lại ở từng điểm.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem mặt dưới của cữ",
+      "body": "Cữ là thanh nhỏ giúp dẫn bút. Hai chốt tròn phải cùng cỡ, cách đều lỗ bút ở giữa.",
+      "alt": "Cữ gỗ có hai chốt và lỗ giữa",
+      "image": "/lessons/n1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lắp bút",
+      "body": "Luồn bút qua lỗ giữa. Để đầu chì vừa chạm mặt gỗ khi cữ nằm phẳng.",
+      "alt": "Bút đặt ở lỗ chính giữa",
+      "image": "/lessons/n1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt cữ ngang thanh gỗ",
+      "body": "Cho hai chốt thò xuống hai bên thanh gỗ. Mỗi chốt ở ngoài một mép.",
+      "alt": "Hai chốt nằm ngoài hai mép thanh",
+      "image": "/lessons/n1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xoay đến khi chạm",
+      "body": "Xoay nhẹ cữ để hai chốt cùng chạm hai mép. Giữ bút thẳng.",
+      "alt": "Cữ xoay chéo trên thanh gỗ",
+      "image": "/lessons/n1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Trượt dọc một đường",
+      "body": "Trượt cữ dọc thanh gỗ. Giữ cả hai chốt chạm mép suốt đường đi để nét chì nằm giữa.",
+      "alt": "Bút ở giữa cữ kẻ đường dọc thanh gỗ",
+      "image": "/lessons/n1-2/5.webp"
+    }
+  ]
+}

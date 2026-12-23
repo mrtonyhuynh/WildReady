@@ -1,0 +1,60 @@
+{
+  "key": "n1-5",
+  "slug": "n1-5",
+  "status": "published",
+  "keywords": ["búa nhổ đinh", "mặt gỗ", "miếng kê"],
+  "needs": [
+    "Búa nhổ đinh",
+    "Miếng gỗ kê",
+    "Tấm gỗ có đinh",
+    "Kính bảo hộ",
+    "Hộp đựng đinh"
+  ],
+  "without": ["điện"],
+  "alternative": "Người lớn dùng kìm nhổ đinh phù hợp nếu móc búa không bám chắc.",
+  "limit": "Chỉ người lớn thực hiện. Đeo kính bảo hộ và cho trẻ đứng xa. Dừng nếu đinh bị kẹt hoặc đầu búa lỏng.",
+  "why": "Miếng gỗ kê dưới đầu búa bảo vệ mặt gỗ và giúp móc búa có điểm tựa.",
+  "source": "https://www.4hab.com/wp-content/uploads/2020/10/Woodworking-Project-Guide-Level-1.pdf#page=28",
+  "publisher": "4-H Alberta · Woodworking Project Guide Level 1, trang 28",
+  "reviewed": "2026-12-23",
+  "title": "Nhổ đinh bằng búa có miếng kê",
+  "use": "Tháo nẹp, dỡ hộp gỗ hoặc lấy đinh khỏi tấm ván muốn dùng lại.",
+  "benefit": "Miếng kê bảo vệ bề mặt và tạo điểm tựa khi kéo đinh.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm tra đinh",
+      "body": "Người lớn đeo kính bảo hộ, cố định tấm gỗ. Chỉ thử với đinh thẳng có đầu nhô lên.",
+      "alt": "Đinh nhô lên trên mặt gỗ",
+      "image": "/lessons/n1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt miếng kê",
+      "body": "Đặt mẩu gỗ phẳng bên cạnh đinh để đầu búa tì vào đó, tránh làm lõm mặt gỗ.",
+      "alt": "Mẩu gỗ kê cạnh đinh",
+      "image": "/lessons/n1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Móc dưới đầu đinh",
+      "body": "Người lớn trượt khe móc búa vào dưới mũ đinh. Kiểm tra đầu búa tựa chắc lên miếng kê.",
+      "alt": "Khe móc búa ở dưới mũ đinh",
+      "image": "/lessons/n1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kéo từ từ",
+      "body": "Người lớn kéo cán búa chậm để nâng đinh. Nếu cần kê cao hơn, ngừng kéo rồi mới đổi miếng kê.",
+      "alt": "Đầu búa tì miếng kê để kéo đinh lên",
+      "image": "/lessons/n1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thu đinh ngay",
+      "body": "Người lớn cất đinh vào hộp cứng có nắp. Kiểm tra trên bàn và dưới đất xem còn đinh rơi không.",
+      "alt": "Đinh đã rời khỏi tấm gỗ",
+      "image": "/lessons/n1-5/5.webp"
+    }
+  ]
+}

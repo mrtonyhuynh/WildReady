@@ -1,0 +1,58 @@
+{
+  "key": "n1-7",
+  "slug": "n1-7",
+  "status": "published",
+  "keywords": ["ghép khung", "dây vòng", "thanh xoắn"],
+  "needs": [
+    "Bốn thanh làm khung nhỏ",
+    "Dây mềm không co giãn",
+    "Que gỗ ngắn, nhẵn"
+  ],
+  "without": ["kẹp chuyên dụng", "điện"],
+  "alternative": "Dùng kẹp khung phù hợp nếu có. Người lớn chọn lực vừa đủ.",
+  "limit": "Chỉ người lớn làm. Que có thể bật ngược nên luôn giữ chặt và tránh để mặt gần que. Không dùng để nâng đồ.",
+  "why": "Vặn thanh làm vòng dây ngắn lại và ép các góc khung vào nhau.",
+  "source": "https://www.finewoodworking.com/2025/06/26/throwback-build-an-inexpensive-diy-picture-frame-clamp",
+  "publisher": "Fine Woodworking",
+  "reviewed": "2026-12-23",
+  "title": "Giữ khít khung nhỏ bằng dây xoắn",
+  "use": "Ráp thử khung ảnh, khung bìa hoặc khay gỗ nhỏ trước khi ghép cố định.",
+  "benefit": "Một vòng dây giữ cùng lúc bốn cạnh, giúp nhìn ra chỗ hở.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ráp thử khung",
+      "body": "Đặt bốn thanh đã làm sẵn lên bàn phẳng. Chỉnh cho các đầu chạm khít trước khi buộc.",
+      "alt": "Bốn thanh tạo khung chữ nhật",
+      "image": "/lessons/n1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Quàng dây quanh khung",
+      "body": "Người lớn quàng dây mềm quanh cả bốn cạnh của khung nhẹ đặt trên bàn. Buộc thành vòng, chừa chỗ vừa luồn một que ngắn.",
+      "alt": "Dây mềm bao quanh khung",
+      "image": "/lessons/n1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Luồn que",
+      "body": "Luồn que nhẵn dưới dây ở giữa cạnh dài. Giữ chắc cả hai đầu que.",
+      "alt": "Que gỗ ngắn luồn dưới dây",
+      "image": "/lessons/n1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xoay một chút",
+      "body": "Người lớn chỉ xoay vừa đủ để dây hết chùng. Không cố siết để kéo các thanh lệch vào nhau.",
+      "alt": "Tay xoay que để thu vòng dây",
+      "image": "/lessons/n1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra rồi tháo",
+      "body": "Giữ chắc que, xem khung có bị lệch hay cong không. Xoay ngược thật chậm để nhả dây trước khi rút que.",
+      "alt": "Khung nhỏ được giữ khít bằng dây",
+      "image": "/lessons/n1-7/5.webp"
+    }
+  ]
+}

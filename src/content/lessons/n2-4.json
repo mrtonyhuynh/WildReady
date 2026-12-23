@@ -1,0 +1,59 @@
+{
+  "key": "n2-4",
+  "slug": "n2-4",
+  "status": "published",
+  "keywords": ["đậu", "hạt giống", "bảo quản"],
+  "needs": [
+    "Quả đậu đã khô",
+    "Đĩa hoặc khay sạch",
+    "Túi giấy hoặc lọ kín",
+    "Nhãn và bút"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Nếu quả còn mềm, để nguyên quả ở nơi khô, thoáng rồi kiểm tra lại sau.",
+  "limit": "Chỉ cất hạt từ cây khỏe, đúng giống và quả khô hoàn toàn. Người lớn xử lý kéo nếu cần cắt quả.",
+  "why": "Hạt già, khô và được ghi nhãn giúp giữ giống và dễ nhận ra lúc gieo.",
+  "source": "https://extension.psu.edu/seed-saving-basics",
+  "publisher": "Penn State Extension",
+  "reviewed": "2026-12-23",
+  "title": "Thu và cất hạt đậu để gieo lại",
+  "use": "Giữ hạt đậu già cho vụ sau hoặc chia hạt cho người trồng cùng giống.",
+  "benefit": "Có hạt giống tự thu và biết rõ tên cây, ngày thu.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đợi vỏ khô trên cây",
+      "body": "Chọn cây khỏe, quả đã nâu và giòn. Ưu tiên giống đậu đã biết tên, không phải giống lai F1.",
+      "alt": "Quả đậu nâu khô trên cây",
+      "image": "/lessons/n2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tách vỏ",
+      "body": "Bẻ nhẹ dọc đường nối của hai nửa vỏ. Trút hạt vào khay sạch.",
+      "alt": "Hai tay tách vỏ đậu",
+      "image": "/lessons/n2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn hạt lành",
+      "body": "Giữ hạt chắc, đúng màu của giống. Bỏ hạt lép, nứt, mốc hoặc có lỗ sâu.",
+      "alt": "Hạt đậu lành được chọn",
+      "image": "/lessons/n2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hong một lớp mỏng",
+      "body": "Dàn hạt một lớp trên giấy ở nơi khô, thoáng, tránh nắng gắt. Chỉ cất khi hạt đã khô hẳn.",
+      "alt": "Hạt hong một lớp trên khay",
+      "image": "/lessons/n2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi tên và ngày",
+      "body": "Ghi giống và ngày thu lên túi giấy. Cho hạt vào túi, cất nơi mát, khô và tối.",
+      "alt": "Hạt khô cho vào túi giấy có nhãn",
+      "image": "/lessons/n2-4/5.webp"
+    }
+  ]
+}

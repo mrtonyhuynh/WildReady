@@ -1,0 +1,54 @@
+{
+  "key": "n2-7",
+  "slug": "n2-7",
+  "status": "published",
+  "keywords": ["cây con", "làm quen", "nắng"],
+  "needs": ["Cây con trồng trong nhà", "Chỗ râm có mái", "Nước"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu trời quá nóng, lạnh hoặc gió mạnh, đưa cây vào chỗ có mái và thử lại hôm sau.",
+  "limit": "Không để cây non ngoài nắng gắt ngay từ đầu. Kiểm tra ẩm đất. Cây héo thì đưa vào râm và tưới vừa đủ.",
+  "why": "Tăng dần thời gian ngoài trời giúp cây quen nắng, gió và nhiệt độ trước khi trồng.",
+  "source": "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/sowingandplantingseeds.pdf#page=40",
+  "publisher": "University of Arizona Extension",
+  "reviewed": "2026-12-23",
+  "title": "Tập cho cây con quen nắng và gió",
+  "use": "Chuẩn bị cây gieo trong nhà trước khi chuyển ra luống hoặc ban công.",
+  "benefit": "Giảm sốc nắng và gió khi cây chuyển ra ngoài.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn ngày dịu trời",
+      "body": "Chọn ngày mát, ít gió. Kiểm tra đất còn hơi ẩm trước khi mang khay ra.",
+      "alt": "Khay cây bên cửa sổ",
+      "image": "/lessons/n2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Bắt đầu thật ngắn",
+      "body": "Ngày đầu, đưa cây ra hiên râm, kín gió một đến hai giờ rồi mang vào.",
+      "alt": "Người làm vườn mang khay ra hiên",
+      "image": "/lessons/n2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tăng từng ngày",
+      "body": "Mỗi ngày để cây ngoài râm lâu hơn một chút. Mang vào nếu gió mạnh hoặc quá lạnh.",
+      "alt": "Khay cây ở chỗ râm sát tường",
+      "image": "/lessons/n2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thử nắng sớm",
+      "body": "Sau vài ngày, cho cây đón nắng sáng một lúc. Tăng dần nếu lá vẫn tươi.",
+      "alt": "Ánh nắng nhẹ trên lá",
+      "image": "/lessons/n2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nhìn lá để điều chỉnh",
+      "body": "Thường cần một đến hai tuần. Nếu lá rũ, đưa cây về râm, kiểm tra đất và giảm thời gian buổi sau.",
+      "alt": "Bàn tay kiểm tra cây ngoài trời",
+      "image": "/lessons/n2-7/5.webp"
+    }
+  ]
+}

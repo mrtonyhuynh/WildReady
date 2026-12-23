@@ -1,0 +1,61 @@
+{
+  "key": "n1-6",
+  "slug": "n1-6",
+  "status": "published",
+  "keywords": ["lỗ vít trờn", "tăm gỗ", "keo PVA"],
+  "needs": [
+    "Tăm gỗ",
+    "Keo dán gỗ",
+    "Khăn ẩm",
+    "Vít",
+    "Tua vít",
+    "Dụng cụ người lớn dùng để cắt và khoan"
+  ],
+  "without": ["máy khoan"],
+  "alternative": "Lỗ lớn hoặc chỗ chịu lực cần người lớn chọn nút gỗ hoặc cách sửa khác.",
+  "limit": "Người lớn làm trên gỗ đặc, chỉ với đồ nhẹ. Không dùng cho ghế, tay vịn, bản lề cửa hay vật treo cao.",
+  "why": "Tăm gỗ và keo lấp bớt khoảng trống để ren vít bám vào thớ gỗ mới.",
+  "source": "https://www.frets.com/pages/x7oxqhn8/Fixing-Stripped-Wood-Screws",
+  "publisher": "Frets.com",
+  "reviewed": "2026-12-23",
+  "title": "Làm chặt lỗ vít bị rộng bằng tăm gỗ",
+  "use": "Làm chặt núm hộp bút, tay nắm hộp nhỏ hoặc miếng trang trí bị lỏng.",
+  "benefit": "Cách sửa dùng vật liệu đơn giản cho lỗ nhỏ không chịu lực lớn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm tra lỗ",
+      "body": "Người lớn tháo vít. Chỉ thử với lỗ nhỏ trên gỗ đặc còn chắc, như núm hộp bút bị lỏng.",
+      "alt": "Vít và lỗ đã rộng",
+      "image": "/lessons/n1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Phết keo",
+      "body": "Người lớn bôi lớp keo dán gỗ mỏng lên đầu tăm gỗ sạch.",
+      "alt": "Keo trắng trên tăm gỗ",
+      "image": "/lessons/n1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lấp chỗ rỗng",
+      "body": "Đưa tăm vào vừa khít. Không đóng mạnh vì gỗ có thể nứt. Lau keo thừa.",
+      "alt": "Tăm gỗ lấp vào lỗ",
+      "image": "/lessons/n1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chờ khô hẳn",
+      "body": "Chờ đủ thời gian ghi trên chai keo. Người lớn cắt phần tăm nhô ra cho bằng mặt gỗ.",
+      "alt": "Đầu tăm đã cắt bằng mặt gỗ",
+      "image": "/lessons/n1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lắp lại vít",
+      "body": "Người lớn tạo lỗ dẫn nhỏ rồi dùng tua vít vặn từ từ. Dừng khi vừa chắc. Nếu vít vẫn quay trơn, không dùng tiếp.",
+      "alt": "Tua vít vặn vít vào vị trí cũ",
+      "image": "/lessons/n1-6/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "n3-3",
+  "slug": "n3-3",
+  "status": "published",
+  "keywords": ["cuộn", "ống", "báo", "làm", "khung"],
+  "needs": ["Dải giấy báo", "Que tròn đầu tù", "Hồ hoặc keo giấy"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu ống bung, giữ đầu giấy bằng băng dính giấy rồi cuộn chặt hơn.",
+  "limit": "Chỉ dùng que nhẵn, đầu tù. Ống giấy chỉ đỡ vật nhẹ và dễ mềm khi ướt.",
+  "why": "Cuộn giấy chéo quanh que tạo thanh dài và chắc hơn giấy phẳng.",
+  "source": "https://www.cmosc.org/diy-newspaper-dowels/",
+  "publisher": "Children’s Museum of Sonoma County",
+  "reviewed": "2026-12-23",
+  "title": "Cuộn giấy thành ống cứng, nhẹ",
+  "use": "Cuộn giấy báo thành các thanh nhẹ để ghép mô hình.",
+  "benefit": "Làm khung hình nhỏ hoặc đồ trang trí nhẹ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn que làm lõi",
+      "body": "Dùng dải báo dài và que tròn nhẵn, đầu tù. Que phải nhô ra để lát nữa rút được.",
+      "alt": "Dải báo và que tròn",
+      "image": "/lessons/n3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt que chéo",
+      "body": "Đặt que xéo qua một góc giấy. Gập góc đó ôm sát que.",
+      "alt": "Que đặt xiên một góc giấy",
+      "image": "/lessons/n3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lăn đều tay",
+      "body": "Dùng hai tay lăn que về góc đối diện. Giữ giấy ôm sát lõi để ống không bị bẹp.",
+      "alt": "Tay cuộn tờ báo sát que",
+      "image": "/lessons/n3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Dán góc cuối",
+      "body": "Chấm ít hồ lên tam giác giấy còn lại. Cuộn nốt rồi miết cho dính, đừng để hồ chạm que.",
+      "alt": "Keo chấm lên góc cuối",
+      "image": "/lessons/n3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Rút lõi",
+      "body": "Giữ thân ống, xoay nhẹ và kéo que ra. Đợi khô rồi ghép các ống thành khung nhẹ.",
+      "alt": "Que được rút khỏi ống",
+      "image": "/lessons/n3-3/5.webp"
+    }
+  ]
+}

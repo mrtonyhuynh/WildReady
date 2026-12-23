@@ -1,0 +1,54 @@
+{
+  "key": "n2-3",
+  "slug": "n2-3",
+  "status": "published",
+  "keywords": ["hạt giống", "vỏ trấu", "sảy hạt"],
+  "needs": ["Hạt khô lẫn vỏ vụn", "Hai mẹt hoặc khay", "Chỗ thoáng có gió nhẹ"],
+  "without": ["quạt điện"],
+  "alternative": "Nếu gió đổi chiều, dừng và chờ lúc gió nhẹ ổn định.",
+  "limit": "Chỉ làm ít hạt khô, không bụi mốc. Tránh gió mạnh và tránh hít bụi. Người lớn giúp trẻ nhỏ.",
+  "why": "Vỏ khô nhẹ bay xa hơn hạt nặng khi đổ chậm qua luồng gió nhẹ.",
+  "source": "https://pacificbulbsociety.org/pbswiki/index.php/CleaningSeeds",
+  "publisher": "Pacific Bulb Society",
+  "reviewed": "2026-12-23",
+  "title": "Sảy hạt bằng luồng gió nhẹ",
+  "use": "Làm sạch hạt đậu, hạt cỏ hoặc hạt hoa đã tách khỏi cây khô.",
+  "benefit": "Tách phần vỏ nhẹ mà không cần máy.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hạt khô",
+      "body": "Trải ít hạt khô lẫn vỏ vụn lên mẹt. Chọn chỗ ngoài trời có gió nhẹ.",
+      "alt": "Hạt khô lẫn vỏ trong mẹt",
+      "image": "/lessons/n2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tách vỏ còn dính",
+      "body": "Vò nhẹ vỏ khô bằng tay. Nhặt cọng dài và những mảnh to ra trước.",
+      "alt": "Hai tay vò nhẹ vỏ",
+      "image": "/lessons/n2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt mẹt hứng",
+      "body": "Đứng quay lưng về phía gió. Giữ mẹt đựng hạt ngay phía trên mẹt hứng rộng hơn.",
+      "alt": "Mẹt nhỏ phía trên mẹt lớn",
+      "image": "/lessons/n2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rót thành dòng mỏng",
+      "body": "Nghiêng nhẹ để hạt rơi từ từ. Gió thổi vỏ nhẹ ra xa. Hạ thấp mẹt nếu hạt cũng bay đi.",
+      "alt": "Dòng hạt rơi xuống, vỏ nhẹ bay ngang",
+      "image": "/lessons/n2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xem phần bị thổi đi",
+      "body": "Kiểm tra xem vỏ có lẫn hạt tốt không. Nếu có, nhặt lại và thử với gió nhẹ hơn.",
+      "alt": "Hai phần hạt và vỏ đã tách",
+      "image": "/lessons/n2-3/5.webp"
+    }
+  ]
+}
