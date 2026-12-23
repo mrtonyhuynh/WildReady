@@ -1,0 +1,54 @@
+{
+  "key": "u3-1",
+  "slug": "u3-1",
+  "status": "published",
+  "keywords": ["Chép nhiều độ cao bằng thước dấu"],
+  "needs": ["Thanh gỗ thẳng dài hơn kệ", "Bút chì", "Kệ mẫu và ván mới"],
+  "without": ["thước dây"],
+  "alternative": "Ghi dấu kèm tên từng tầng để khỏi nhầm.",
+  "limit": "Các dấu chỉ khớp khi hai tấm dùng cùng điểm gốc và cùng chiều. Người lớn kiểm tra trước khi cắt hoặc khoan.",
+  "why": "Một thanh dấu giữ các vị trí thật để chuyển đồng loạt sang tấm khác.",
+  "source": "https://www.aconcordcarpenter.com/how-to-build-a-bookcase-2.html",
+  "publisher": "A Concord Carpenter · How to Build a Bookcase",
+  "reviewed": "2026-12-23",
+  "title": "Chép nhiều độ cao lên một thanh dấu",
+  "use": "Chép các độ cao kệ lên hai vách bên của hộp sách hoặc tủ mô hình.",
+  "benefit": "Một lần đánh dấu giúp các vách có cùng vị trí kệ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn thanh dài",
+      "body": "Lấy một thanh thẳng cao hơn kệ mẫu. Chấm một chấm ở đầu sẽ đặt xuống bàn.",
+      "alt": "Thanh gỗ dựng cạnh kệ nhỏ",
+      "image": "/lessons/u3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt chung một mốc",
+      "body": "Dựng thanh sát cạnh kệ. Để đầu có chấm và chân kệ cùng chạm mặt bàn.",
+      "alt": "Đầu thanh ngang chân kệ",
+      "image": "/lessons/u3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi từng tầng",
+      "body": "Đánh một vạch ngang thanh ở mặt trên mỗi tầng kệ. Luôn chọn cùng một phía của mỗi tầng.",
+      "alt": "Bút chì vạch dấu lên thanh cạnh kệ",
+      "image": "/lessons/u3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt lên ván mới",
+      "body": "Áp thanh dọc theo ván mới. Canh đầu có chấm đúng bằng mép đáy ván.",
+      "alt": "Thanh dấu nằm trên tấm ván mới",
+      "image": "/lessons/u3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chép hết các vạch",
+      "body": "Giữ thanh nằm yên. Kéo dài mỗi vạch sang ván. Lặp lại với vách bên kia để các tầng bằng nhau.",
+      "alt": "Bút chì kéo dấu từ thanh sang ván",
+      "image": "/lessons/u3-1/5.webp"
+    }
+  ]
+}

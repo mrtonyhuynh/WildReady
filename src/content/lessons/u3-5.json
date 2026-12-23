@@ -1,0 +1,54 @@
+{
+  "key": "u3-5",
+  "slug": "u3-5",
+  "status": "published",
+  "keywords": ["Chia đôi góc bằng compa và thước"],
+  "needs": ["Compa", "Thước thẳng", "Bút chì"],
+  "without": ["thước đo góc"],
+  "alternative": "Giữ nguyên bán kính khi vẽ hai cung nhỏ bên trong góc.",
+  "limit": "Người lớn thao tác compa nhọn. Cung phải cắt cả hai cạnh góc. Vẽ quá ngắn sẽ không dựng được.",
+  "why": "Hai nét cong bằng nhau giúp tìm một điểm nằm chính giữa hai cạnh góc.",
+  "source": "https://www.mathopenref.com/constbisectangle.html",
+  "publisher": "Math Open Reference · Bisect an Angle",
+  "reviewed": "2026-12-23",
+  "title": "Chia góc thành hai phần bằng nhau",
+  "use": "Tìm đường giữa góc trên hình vẽ, biển trang trí hoặc mô hình giấy.",
+  "benefit": "Chia góc đều mà không cần đọc số độ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm đỉnh góc",
+      "body": "Vẽ hai đường thẳng cùng xuất phát từ một điểm. Điểm chung là đỉnh góc.",
+      "alt": "Hai nét chì chung một đỉnh phía trái",
+      "image": "/lessons/u3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đánh dấu hai cạnh",
+      "body": "Người lớn đặt mũi compa ở đỉnh. Vẽ một nét cong cắt cả hai cạnh. Chấm đậm hai chỗ cắt.",
+      "alt": "Compa vẽ nét cong qua hai cạnh",
+      "image": "/lessons/u3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Vẽ từ chấm trên",
+      "body": "Đặt mũi nhọn vào chấm trên. Mở compa rộng hơn nửa khoảng giữa hai chấm. Vẽ nét cong trong góc, phía xa đỉnh.",
+      "alt": "Mũi compa đặt trên cạnh trên, đầu chì vẽ một cung ngắn",
+      "image": "/lessons/u3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Vẽ từ chấm dưới",
+      "body": "Giữ nguyên độ mở vừa dùng. Đặt mũi nhọn vào chấm dưới. Vẽ nét cong cắt nét trước ở phía xa đỉnh.",
+      "alt": "Dấu chéo ở trong góc, bên phải nét cong đầu tiên",
+      "image": "/lessons/u3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kẻ từ đỉnh",
+      "body": "Đặt thước qua đỉnh và chỗ hai nét cong gặp nhau ở xa đỉnh. Kẻ theo thước để có hai góc bằng nhau.",
+      "alt": "Nét đỏ từ đỉnh đi qua dấu chéo",
+      "image": "/lessons/u3-5/5.webp"
+    }
+  ]
+}

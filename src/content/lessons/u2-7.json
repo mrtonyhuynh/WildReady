@@ -1,0 +1,54 @@
+{
+  "key": "u2-7",
+  "slug": "u2-7",
+  "status": "published",
+  "keywords": ["Làm phẳng áp phích cuộn bằng ống rộng"],
+  "needs": ["Ống bìa cứng rộng và sạch", "Giấy bảo vệ sạch", "Dải giấy lỏng"],
+  "without": ["bàn là"],
+  "alternative": "Nếu áp phích cũ, dễ rách hoặc có giá trị, không cuộn ngược. Nhờ người lớn tìm cách bảo quản.",
+  "limit": "Chỉ dùng với áp phích hiện đại còn nguyên. Cuộn lỏng quanh ống rộng, không bẻ nếp hoặc siết chặt.",
+  "why": "Cuộn nhẹ theo chiều ngược giúp giảm độ cong của giấy.",
+  "source": "https://www.instantprint.co.uk/printspiration/be-inspired/how-to-flatten-a-poster",
+  "publisher": "instantprint · How to Flatten a Poster",
+  "reviewed": "2026-12-23",
+  "title": "Làm phẳng giấy cuộn bằng cách cuộn ngược",
+  "use": "Giảm độ cong của áp phích mới sau khi lấy khỏi ống vận chuyển.",
+  "benefit": "Ống rộng đỡ tờ giấy khi đổi chiều cuộn, giúp tránh gập gãy.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem giấy cong về đâu",
+      "body": "Đặt cuộn giấy cạnh một ống bìa to. Mở nhẹ một góc để xem mép giấy tự cong về bên nào.",
+      "alt": "Cuộn giấy xanh và ống bìa",
+      "image": "/lessons/u2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lót giấy sạch",
+      "body": "Áp một tờ giấy sạch, không in vào mặt tranh. Đặt ống ở phía ngược với hướng mép giấy tự cuộn.",
+      "alt": "Tờ giấy trắng lót cạnh giấy xanh",
+      "image": "/lessons/u2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cuộn theo chiều ngược",
+      "body": "Giữ giấy bảo vệ ở ngoài. Cuộn áp phích lỏng quanh ống theo chiều ngược với cuộn ban đầu.",
+      "alt": "Áp phích có giấy bảo vệ cuộn quanh ống",
+      "image": "/lessons/u2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giữ cuộn lỏng",
+      "body": "Quấn dải giấy quanh cuộn để giữ. Không siết dây hay dán băng lên áp phích.",
+      "alt": "Cuộn áp phích lỏng có dải giấy giữ bên ngoài",
+      "image": "/lessons/u2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Mở ra và để phẳng",
+      "body": "Sau một lúc, tháo dải giấy và mở áp phích trên mặt phẳng sạch.",
+      "alt": "Áp phích đã mở phẳng trên bàn",
+      "image": "/lessons/u2-7/5.webp"
+    }
+  ]
+}

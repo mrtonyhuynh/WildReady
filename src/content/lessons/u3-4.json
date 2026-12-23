@@ -1,0 +1,54 @@
+{
+  "key": "u3-4",
+  "slug": "u3-4",
+  "status": "published",
+  "keywords": ["Chia đôi đoạn thẳng và kẻ đường vuông góc"],
+  "needs": ["Compa", "Thước thẳng", "Bút chì"],
+  "without": ["thước đo độ dài"],
+  "alternative": "Mở compa rộng hơn nửa đoạn để hai cặp cung gặp nhau.",
+  "limit": "Người lớn thao tác compa nhọn. Giữ nguyên độ mở compa khi vẽ cả hai cặp cung.",
+  "why": "Mỗi dấu chéo đều cách hai đầu đoạn thẳng một khoảng bằng nhau. Vì thế đường qua hai dấu đi đúng giữa đoạn.",
+  "source": "https://www.mathopenref.com/constbisectline.html",
+  "publisher": "Math Open Reference · Perpendicular Bisector Construction",
+  "reviewed": "2026-12-23",
+  "title": "Chia đôi đoạn thẳng và kẻ đường vuông góc",
+  "use": "Tìm chính giữa cạnh thẳng hoặc dựng đường vuông góc trên bản vẽ hình học.",
+  "benefit": "Một phép dựng tìm được cả trung điểm lẫn góc vuông.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chấm hai đầu",
+      "body": "Kẻ một đoạn thẳng. Chấm rõ đầu trái và đầu phải.",
+      "alt": "Đoạn thẳng nằm ngang có hai chấm ở hai đầu",
+      "image": "/lessons/u3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Mở compa",
+      "body": "Người lớn mở compa rộng hơn nửa đoạn thẳng. Nếu mở hẹp hơn, hai nét cong sẽ không gặp nhau.",
+      "alt": "Compa mở rộng hơn nửa chiều dài đoạn thẳng",
+      "image": "/lessons/u3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Vẽ từ đầu trái",
+      "body": "Đặt mũi nhọn ở chấm trái. Vẽ một nét cong phía trên và một nét cong phía dưới đoạn thẳng.",
+      "alt": "Đầu nhọn compa đặt tại chấm trái",
+      "image": "/lessons/u3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Vẽ từ đầu phải",
+      "body": "Giữ nguyên độ mở. Chuyển mũi nhọn sang chấm phải. Vẽ thêm hai nét cong cắt hai nét cũ.",
+      "alt": "Hai nét cong cắt nhau ở dưới đoạn thẳng",
+      "image": "/lessons/u3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nối hai dấu chéo",
+      "body": "Dùng thước nối hai chỗ các nét cong giao nhau. Đường vừa kẻ đi qua chính giữa đoạn thẳng và tạo góc vuông.",
+      "alt": "Thước nối hai dấu chéo theo chiều dọc",
+      "image": "/lessons/u3-4/5.webp"
+    }
+  ]
+}

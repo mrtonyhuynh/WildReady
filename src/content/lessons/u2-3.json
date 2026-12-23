@@ -1,0 +1,58 @@
+{
+  "key": "u2-3",
+  "slug": "u2-3",
+  "status": "published",
+  "keywords": ["Dán vá mép trang sổ bị rách"],
+  "needs": [
+    "Băng vá sách mỏng không axit",
+    "Que miết đầu tròn",
+    "Kéo cho người lớn"
+  ],
+  "without": ["keo lỏng"],
+  "alternative": "Nếu trang thuộc sách cũ hoặc có giá trị, nhờ người lớn hỏi chuyên viên bảo quản.",
+  "limit": "Chỉ áp dụng cho sổ hoặc sách hiện đại dùng hằng ngày. Không dán sách quý, giấy cũ hoặc tài liệu lưu trữ.",
+  "why": "Băng sửa tài liệu giữ hai mép rách gần nhau để trang ít rách rộng thêm.",
+  "source": "https://library.alaska.gov/documents/hist/convservation-manual.pdf#page=28",
+  "publisher": "Alaska State Library · Conservation Book Repair",
+  "reviewed": "2026-12-23",
+  "title": "Dán vá mép trang sổ bị rách",
+  "use": "Giữ một vết rách nhỏ ở trang sổ học tập không bị bung thêm.",
+  "benefit": "Canh mép trước khi dán giúp trang dễ lật hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt trang phẳng",
+      "body": "Mở sổ trên bàn sạch. Đỡ trang rách để không kéo vết rách dài thêm.",
+      "alt": "Trang vở bị rách được đặt phẳng",
+      "image": "/lessons/u2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ghép khít mép giấy",
+      "body": "Đưa hai mép rách về đúng vị trí. So các dòng kẻ hai bên để chúng nối liền nhau.",
+      "alt": "Hai mép giấy rách được xếp khớp",
+      "image": "/lessons/u2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cắt băng vừa đủ",
+      "body": "Nhờ người lớn cắt băng vá sách mỏng theo chiều dài vết rách. Đừng để băng thò ra khỏi trang.",
+      "alt": "Đoạn băng sửa tài liệu mỏng đặt cạnh trang",
+      "image": "/lessons/u2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt băng lên vết rách",
+      "body": "Đặt băng phủ qua hai mép đã khớp. Bắt đầu từ giữa rồi vuốt ra ngoài.",
+      "alt": "Băng trong phủ qua đường rách đã canh",
+      "image": "/lessons/u2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Miết nhẹ",
+      "body": "Dùng que miết đầu tròn vuốt dọc băng. Lật thử trang để chắc hai tờ không dính vào nhau.",
+      "alt": "Que miết làm phẳng chỗ vừa dán",
+      "image": "/lessons/u2-3/5.webp"
+    }
+  ]
+}

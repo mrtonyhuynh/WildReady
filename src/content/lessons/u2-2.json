@@ -1,0 +1,54 @@
+{
+  "key": "u2-2",
+  "slug": "u2-2",
+  "status": "published",
+  "keywords": ["Miết rãnh bìa dày để gấp thẳng"],
+  "needs": ["Bìa dày", "Thước thẳng", "Dụng cụ miết giấy đầu tù"],
+  "without": ["máy tạo nếp"],
+  "alternative": "Không có que miết thì thử dùng lưng thìa sạch có cạnh tròn.",
+  "limit": "Chỉ dùng đầu tù, tròn. Thử trên bìa thừa trước. Nếu thấy xơ giấy bật lên, hãy ấn nhẹ hơn.",
+  "why": "Rãnh nông báo đúng đường gấp và giúp bìa dày uốn gọn.",
+  "source": "https://static1.squarespace.com/static/617715b7bea4fb247202bb92/t/6993678af0bf2b19a8ce48e2/1771267983141/Paper%2BCase-basics-extras_CPB_Hanmer_2026.pdf#page=2",
+  "publisher": "Center for the Book · Paper Case Basics",
+  "reviewed": "2026-12-23",
+  "title": "Miết rãnh bìa dày để gấp thẳng",
+  "use": "Tạo đường gấp gọn cho bìa sổ hoặc thiệp bằng bìa cứng.",
+  "benefit": "Rãnh nông giúp đường gấp thẳng và giảm nứt mặt bìa.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đánh dấu đường gấp",
+      "body": "Đặt bìa lên bàn. Đánh dấu hai đầu đường gấp cần làm.",
+      "alt": "Tấm bìa cạnh que miết đầu tròn",
+      "image": "/lessons/u2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt thước thẳng",
+      "body": "Nối hai dấu bằng thước. Giữ thước nằm yên trên bìa.",
+      "alt": "Thước đặt ngang tấm bìa",
+      "image": "/lessons/u2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Miết tạo rãnh",
+      "body": "Tì dụng cụ đầu tù vào mép thước. Kéo nhẹ một đường, không cắt bìa.",
+      "alt": "Đầu que miết tì sát cạnh thước",
+      "image": "/lessons/u2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gập theo rãnh",
+      "body": "Nhấc thước ra. Uốn bìa theo đúng đường rãnh vừa tạo.",
+      "alt": "Bìa gập theo đường rãnh",
+      "image": "/lessons/u2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ép nếp gấp",
+      "body": "Dùng dụng cụ miết nhẹ dọc nếp gấp để làm phẳng.",
+      "alt": "Que miết ép phẳng sống bìa",
+      "image": "/lessons/u2-2/5.webp"
+    }
+  ]
+}

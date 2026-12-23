@@ -1,0 +1,59 @@
+{
+  "key": "u2-5",
+  "slug": "u2-5",
+  "status": "published",
+  "keywords": ["Khâu sách mỏng bằng mũi pamphlet ba lỗ"],
+  "needs": [
+    "Vài tờ giấy đã gấp đôi",
+    "Bìa giấy",
+    "Kim cùn và chỉ",
+    "Dùi nhọn do người lớn dùng"
+  ],
+  "without": ["kim bấm"],
+  "alternative": "Dùng chỉ khác màu giấy để nhìn rõ đường đi của sợi chỉ.",
+  "limit": "Người lớn dùng dùi và kéo trên tấm lót dày. Trẻ dùng kim đầu tù khi có người lớn bên cạnh.",
+  "why": "Đường chỉ dài ôm cả nếp gấp. Nút buộc ở giữa giữ các tờ không trượt ra.",
+  "source": "https://wwws.loc.gov/preservation/resources/educational/bookarts/pamphlet.pdf#page=2",
+  "publisher": "Library of Congress · Pamphlet Stitch",
+  "reviewed": "2026-12-23",
+  "title": "Khâu sổ bằng ba lỗ dọc gáy",
+  "use": "Đóng quyển sách nhỏ, tập vẽ hoặc tập ghi chú từ giấy gấp đôi.",
+  "benefit": "Ba lỗ và một sợi chỉ giữ trang gọn ở giữa gáy.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xếp các tờ giấy",
+      "body": "Lồng các tờ giấy gấp đôi vào nhau rồi đặt bìa ở ngoài. Canh gáy thẳng.",
+      "alt": "Tập giấy gấp và bìa xếp thẳng hàng",
+      "image": "/lessons/u2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tạo ba lỗ trên nếp",
+      "body": "Mở sổ ở trang giữa. Người lớn đục một lỗ giữa nếp và hai lỗ cách hai đầu gáy khoảng hai ngón tay.",
+      "alt": "Dùi tạo ba lỗ dọc nếp gấp",
+      "image": "/lessons/u2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đi từ trong ra ngoài",
+      "body": "Xỏ sợi chỉ dài gấp ba lần gáy. Luồn qua lỗ giữa từ trong ra, chừa đuôi chỉ dài bằng bàn tay.",
+      "alt": "Kim và chỉ đi từ mặt trong qua lỗ giữa",
+      "image": "/lessons/u2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đi qua hai lỗ ngoài",
+      "body": "Từ ngoài, luồn vào lỗ trên. Bỏ qua lỗ giữa, đi ra lỗ dưới. Từ ngoài, trở vào lỗ giữa.",
+      "alt": "Chỉ nối hai lỗ đầu và trở về giữa gáy",
+      "image": "/lessons/u2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Buộc quanh đường chỉ dài",
+      "body": "Để hai đuôi chỉ ở hai bên đường chỉ dài trong gáy. Kéo vừa khít, buộc hai lần rồi nhờ người lớn cắt chỉ thừa.",
+      "alt": "Nút chỉ gọn nằm giữa gáy sách",
+      "image": "/lessons/u2-5/5.webp"
+    }
+  ]
+}

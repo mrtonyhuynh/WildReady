@@ -1,0 +1,54 @@
+{
+  "key": "u3-8",
+  "slug": "u3-8",
+  "status": "published",
+  "keywords": ["Đo lòng hộp bằng hai que trượt"],
+  "needs": ["Hai que gỗ thẳng", "Bút chì", "Thước"],
+  "without": ["thước dây"],
+  "alternative": "Nếu hộp hẹp, dùng hai dải bìa cứng có đầu cắt vuông.",
+  "limit": "Giữ hai que vuông góc với thành hộp. Que nghiêng sẽ cho số lớn hơn. Đọc số trên thước thật của bạn.",
+  "why": "Hai que lưu lại khoảng cách giữa hai thành để đem ra đo bên ngoài.",
+  "source": "https://www.woodworkersjournal.com/making-tongue-and-groove-pinch-sticks/",
+  "publisher": "Woodworker's Journal · Making Tongue-and-Groove Pinch Sticks",
+  "reviewed": "2026-12-23",
+  "title": "Đo lòng hộp bằng hai que trượt",
+  "use": "Đo chiều ngang bên trong hộp nhỏ, khay hoặc ngăn kéo mô hình.",
+  "benefit": "Hai que chạm thành hộp rồi mang kích thước ra ngoài để đọc bằng thước.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai que",
+      "body": "Mỗi que ngắn hơn lòng hộp nhưng dài hơn một nửa bề ngang hộp. Chọn que đầu phẳng.",
+      "alt": "Hộp nhỏ mở cạnh hai que gỗ thẳng",
+      "image": "/lessons/u3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Áp hai que cạnh nhau",
+      "body": "Đặt hai que sát cạnh nhau dưới đáy hộp. Để phần giữa hai que nằm cạnh nhau như hai làn đường.",
+      "alt": "Hai que gỗ chồng lên nhau",
+      "image": "/lessons/u3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Trượt chạm hai thành",
+      "body": "Trượt hai que xa nhau đến khi mỗi đầu chạm nhẹ một thành trong của hộp.",
+      "alt": "Hai đầu que chạm hai thành trong đối diện",
+      "image": "/lessons/u3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kẻ một vạch qua cả hai",
+      "body": "Giữ chặt hai que. Kẻ một nét ngang đi từ que này sang que kia để ghi nhớ vị trí.",
+      "alt": "Một vạch chì đi ngang qua cả hai que",
+      "image": "/lessons/u3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đo từ đầu đến đầu",
+      "body": "Nhấc que ra và xếp lại sao cho hai nét chì nối liền nhau. Đo từ đầu ngoài bên trái tới đầu ngoài bên phải.",
+      "alt": "Hai que được đo ngoài hộp khi vạch trùng nhau",
+      "image": "/lessons/u3-8/5.webp"
+    }
+  ]
+}

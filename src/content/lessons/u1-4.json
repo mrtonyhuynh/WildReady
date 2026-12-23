@@ -1,0 +1,54 @@
+{
+  "key": "u1-4",
+  "slug": "u1-4",
+  "status": "published",
+  "keywords": ["Làm ráo rau xà lách bằng khăn"],
+  "needs": ["Rau xà lách đã rửa", "Khăn bếp sạch dùng cho thực phẩm"],
+  "without": ["rổ quay rau"],
+  "alternative": "Thấm từng lá bằng khăn giấy sạch nếu không có chỗ trống an toàn ngoài trời.",
+  "limit": "Dùng khăn sạch chỉ dành cho rau. Để người lớn quay khăn ở chỗ trống, xa người, vật nuôi và đồ dễ vỡ.",
+  "why": "Chuyển động nhẹ làm giọt nước rời khỏi lá và thấm vào khăn.",
+  "source": "https://www.foodrepublic.com/1512873/ina-garten-dry-lettuce-without-salad-spinner/",
+  "publisher": "Food Republic · Dry Lettuce Without a Salad Spinner",
+  "reviewed": "2026-12-23",
+  "title": "Làm ráo rau xà lách bằng khăn",
+  "use": "Làm ráo lá xà lách đã rửa trước khi trộn salad hoặc kẹp bánh mì.",
+  "benefit": "Khăn sạch hút nước trên lá mà không cần máy quay rau.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Để rau ráo sơ",
+      "body": "Đặt rau xà lách đã rửa vào rổ sạch. Đợi nước chảy bớt xuống bồn.",
+      "alt": "Rau xà lách ướt nằm trong rổ sạch",
+      "image": "/lessons/u1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt rau giữa khăn",
+      "body": "Trải khăn sạch trên bàn. Rải một lớp lá mỏng ở giữa để còn chỗ túm mép khăn.",
+      "alt": "Lá xà lách ướt trải trên khăn bếp sạch",
+      "image": "/lessons/u1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gom thành túi",
+      "body": "Gấp khăn lại và gom các góc để bọc rau kín, không ép nát lá.",
+      "alt": "Khăn được gấp và gom quanh lá xà lách",
+      "image": "/lessons/u1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Quay túi khăn",
+      "body": "Người lớn ra chỗ trống ngoài trời, nắm chặt cả bốn góc rồi quay nhẹ vài vòng. Giữ khăn cách xa mặt.",
+      "alt": "Túi khăn được vung nhẹ ở khoảng sân trống",
+      "image": "/lessons/u1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Mở và kiểm tra",
+      "body": "Mở khăn, kiểm tra lá đã ráo chưa. Dùng khăn sạch khác nếu khăn đầu đã quá ướt.",
+      "alt": "Lá xà lách ráo hơn sau khi mở khăn",
+      "image": "/lessons/u1-4/5.webp"
+    }
+  ]
+}

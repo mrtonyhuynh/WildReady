@@ -1,0 +1,54 @@
+{
+  "key": "u2-8",
+  "slug": "u2-8",
+  "status": "published",
+  "keywords": ["Làm khô sách chỉ hơi ẩm"],
+  "needs": ["Khăn khô", "Giấy thấm trắng không in", "Bàn sạch, thoáng"],
+  "without": ["máy sấy"],
+  "alternative": "Đổi giấy lót ngay khi thấy ẩm. Không dùng máy sấy nóng.",
+  "limit": "Chỉ thử với sách giấy thường hơi ẩm do nước sạch. Gặp nước bẩn, mốc, giấy bóng hay trang dính chặt, dừng và báo người lớn.",
+  "why": "Giấy thấm hút ẩm, còn luồng khí nhẹ giúp trang khô đều.",
+  "source": "https://www.seattle.gov/Documents/Departments/Fire/Safety/AftertheFire.pdf#page=12",
+  "publisher": "Seattle Fire Department · After the Fire · trang 12",
+  "reviewed": "2026-12-23",
+  "title": "Hong sách ẩm bằng giấy thấm và cách xòe trang",
+  "use": "Giúp quyển sách giấy hơi ẩm khô thoáng sau khi bị nước sạch bắn nhẹ.",
+  "benefit": "Giấy thấm lấy bớt ẩm giữa các trang, giảm nguy cơ trang dính vào nhau.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm tra sách",
+      "body": "Đặt sách lên khăn khô. Chỉ mở nếu các trang tự tách ra dễ dàng.",
+      "alt": "Sách mở trên khăn khô",
+      "image": "/lessons/u2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Thấm nhẹ từng chỗ",
+      "body": "Áp khăn giấy trắng lên vùng ẩm rồi nhấc thẳng lên. Đừng chà vì giấy ẩm rất dễ rách.",
+      "alt": "Khăn giấy được ép nhẹ lên trang ẩm",
+      "image": "/lessons/u2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lót giấy thấm",
+      "body": "Đặt vài tờ khăn giấy trắng giữa các nhóm trang hơi ẩm. Đừng nhét quá nhiều.",
+      "alt": "Giấy trắng lót giữa các nhóm trang",
+      "image": "/lessons/u2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thay giấy đã ẩm",
+      "body": "Khi giấy lót ẩm, lấy ra và thay giấy khô. Không kéo nếu trang đang dính.",
+      "alt": "Tay nhấc giấy lót đã ẩm",
+      "image": "/lessons/u2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xòe trang như cánh quạt",
+      "body": "Khi sách gần khô, lấy hết giấy lót ra. Dựng sách lên, xòe các trang cho gió đi qua đến khi khô hẳn.",
+      "alt": "Sách đứng trên bàn, các trang xòe rộng",
+      "image": "/lessons/u2-8/5.webp"
+    }
+  ]
+}

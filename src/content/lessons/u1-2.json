@@ -1,0 +1,60 @@
+{
+  "key": "u1-2",
+  "slug": "u1-2",
+  "status": "published",
+  "keywords": ["Lọc sữa chua cho đặc hơn"],
+  "needs": [
+    "Sữa chua trắng từ sữa đã tiệt trùng hoặc thanh trùng",
+    "Rây",
+    "Vải lọc thực phẩm sạch",
+    "Tô sâu",
+    "Tủ lạnh"
+  ],
+  "without": ["máy lọc"],
+  "alternative": "Nếu nước chạm đáy rây, đổi sang tô sâu hơn.",
+  "limit": "Giữ tô và sữa chua trong tủ lạnh khi lọc. Chỉ dùng vải sạch dành cho thực phẩm. Không dùng khăn lau bếp đã qua sử dụng.",
+  "why": "Vải giữ phần đặc ở trên và để phần nước chảy xuống tô.",
+  "source": "https://www.uog.edu/_resources/files/extension/publications/Making_Yogurt_at_Home.pdf#page=4",
+  "publisher": "University of Guam Cooperative Extension · Making Yogurt at Home",
+  "reviewed": "2026-12-23",
+  "title": "Lọc sữa chua cho đặc hơn",
+  "use": "Làm sữa chua trắng đặc hơn để phết bánh, làm món chấm hoặc trộn trái cây.",
+  "benefit": "Có thể chọn độ đặc bằng cách kiểm tra sữa chua trong lúc lọc.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt rây lên tô",
+      "body": "Đặt rây sạch lên một chiếc tô sâu. Rây phải đứng vững và còn chỗ hứng nước.",
+      "alt": "Rây có khoảng trống bên dưới đáy",
+      "image": "/lessons/u1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lót vải",
+      "body": "Trải vải lọc sạch vào lòng rây. Để mép vải thừa ra hai bên cho dễ nhấc.",
+      "alt": "Vải trắng phủ kín lòng rây",
+      "image": "/lessons/u1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cho sữa chua vào",
+      "body": "Dùng thìa sạch múc sữa chua trắng vào giữa lớp vải. Không đổ quá đầy.",
+      "alt": "Thìa múc sữa chua lên vải",
+      "image": "/lessons/u1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lọc trong tủ lạnh",
+      "body": "Che kín rồi đặt cả rây và tô vào ngăn mát ở 4°C trở xuống. Sau một giờ, mở ra xem độ đặc.",
+      "alt": "Bộ lọc sữa chua đặt trong ngăn mát",
+      "image": "/lessons/u1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tách phần đặc",
+      "body": "Phần nước vàng nhạt chảy xuống tô. Múc phần sữa chua đặc bên trên vào hộp sạch, đậy kín và cất lạnh.",
+      "alt": "Phần sữa chua đặc nằm trên lớp nước vàng nhạt",
+      "image": "/lessons/u1-2/5.webp"
+    }
+  ]
+}

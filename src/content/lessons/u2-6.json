@@ -1,0 +1,59 @@
+{
+  "key": "u2-6",
+  "slug": "u2-6",
+  "status": "published",
+  "keywords": ["Dán gáy tập giấy rời thành sổ xé"],
+  "needs": [
+    "Giấy nháp sạch và bìa đế",
+    "Hai tấm phẳng và kẹp",
+    "Keo làm sổ xé",
+    "Cọ nhỏ"
+  ],
+  "without": ["máy đóng sách"],
+  "alternative": "Dùng kẹp giấy lớn với hai tấm bìa phẳng để ép cạnh giấy.",
+  "limit": "Người lớn giúp dùng kẹp cứng. Bôi lớp keo mỏng và để khô hẳn trước khi nhấc tập giấy.",
+  "why": "Keo khô thành một lớp mỏng nối các cạnh giấy thành tập xé được.",
+  "source": "https://www.creativeramblingsblog.com/diy-notepad/",
+  "publisher": "Creative Ramblings · DIY Notepad",
+  "reviewed": "2026-12-23",
+  "title": "Dán gáy tập giấy rời thành sổ xé",
+  "use": "Gom giấy nháp một mặt thành tập ghi chú có thể xé từng tờ.",
+  "benefit": "Cạnh giấy được dán thẳng, dễ rút từng tờ khi cần.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn giấy cùng cỡ",
+      "body": "Xếp giấy sạch cùng cỡ thành chồng mỏng. Đặt một miếng bìa cứng dưới cùng làm đế.",
+      "alt": "Chồng giấy trắng cùng cỡ",
+      "image": "/lessons/u2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gõ cạnh cho bằng",
+      "body": "Dựng chồng giấy lên bàn. Gõ nhẹ cạnh định dán để tất cả các tờ chạm bàn.",
+      "alt": "Cạnh chồng giấy chạm mặt bàn",
+      "image": "/lessons/u2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kẹp sát mép",
+      "body": "Nhờ người lớn kẹp chồng giấy giữa hai tấm phẳng. Chừa cạnh vừa gõ nhô ra một chút.",
+      "alt": "Hai kẹp giữ chặt chồng giấy",
+      "image": "/lessons/u2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Quét keo lên cạnh",
+      "body": "Quét keo làm sổ xé dọc theo cạnh nhô ra. Phủ kín mép mọi tờ và chờ khô theo nhãn keo.",
+      "alt": "Cọ quét keo dọc cạnh giấy",
+      "image": "/lessons/u2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử tách một tờ",
+      "body": "Khi keo khô, nhờ người lớn tháo kẹp. Nhấc tờ trên cùng từ cạnh tự do rồi kéo nhẹ về phía gáy.",
+      "alt": "Tờ đầu được nhấc lên khỏi tập giấy",
+      "image": "/lessons/u2-6/5.webp"
+    }
+  ]
+}

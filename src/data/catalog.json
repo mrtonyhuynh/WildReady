@@ -5316,5 +5316,341 @@
     "risk": "screen",
     "requires": "Keo PVA dùng cho gỗ, Tấm kê phẳng, Giấy nến, Kẹp nhẹ",
     "need": "Dán lớp gỗ mỏng bị bong trên hộp, khay hoặc khung ảnh."
+  },
+  {
+    "id": "u1-1",
+    "title": "Gỡ lớp mỡ đông trên nước dùng",
+    "topic": 7,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nước dùng đã nấu, Hộp nông chịu lạnh có nắp, Thìa sạch, Tủ lạnh",
+    "need": "Bớt mỡ trong nước luộc gà, nước hầm xương trước khi nấu canh, súp hoặc cháo."
+  },
+  {
+    "id": "u1-2",
+    "title": "Lọc sữa chua cho đặc hơn",
+    "topic": 7,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sữa chua trắng từ sữa đã tiệt trùng hoặc thanh trùng, Rây, Vải lọc thực phẩm sạch, Tô sâu, Tủ lạnh",
+    "need": "Làm sữa chua trắng đặc hơn để phết bánh, làm món chấm hoặc trộn trái cây."
+  },
+  {
+    "id": "u1-3",
+    "title": "Vắt bớt nước trong bí ngòi bào",
+    "topic": 7,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bí ngòi đã rửa và bào, Khăn bếp cotton sạch, Tô",
+    "need": "Chuẩn bị bí ngòi cho bánh nướng, chả rau hoặc món xào cần ít nước."
+  },
+  {
+    "id": "u1-4",
+    "title": "Làm ráo rau xà lách bằng khăn",
+    "topic": 7,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Rau xà lách đã rửa, Khăn bếp sạch dùng cho thực phẩm",
+    "need": "Làm ráo lá xà lách đã rửa trước khi trộn salad hoặc kẹp bánh mì."
+  },
+  {
+    "id": "u1-5",
+    "title": "Cạo vỏ gừng bằng thìa",
+    "topic": 7,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Củ gừng tươi đã rửa, Thìa kim loại",
+    "need": "Chuẩn bị gừng cho trà, món xào, nước sốt hoặc bánh."
+  },
+  {
+    "id": "u1-6",
+    "title": "Bóc vỏ tỏi bằng cách lắc hộp",
+    "topic": 7,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Các tép tỏi khô, Hộp nhựa nhẹ sạch có nắp",
+    "need": "Bóc nhiều tép tỏi cùng lúc để làm sốt, món xào hoặc nước chấm."
+  },
+  {
+    "id": "u1-7",
+    "title": "Bóc vỏ cà chua bằng nước nóng",
+    "topic": 7,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cà chua đã rửa, Dao nhỏ cho người lớn, Nồi nước sôi, Tô nước đá, Muỗng có lỗ",
+    "need": "Bóc vỏ cà chua cho sốt, súp hoặc món hầm."
+  },
+  {
+    "id": "u1-8",
+    "title": "Chà vỏ lụa đậu phộng rang bằng khăn",
+    "topic": 7,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đậu phộng đã rang và nguội, Khăn bếp sạch",
+    "need": "Tách lớp vỏ đỏ mỏng của đậu phộng rang để làm bơ đậu phộng hoặc giã nhỏ trộn gỏi."
+  },
+  {
+    "id": "u2-1",
+    "title": "Tìm chiều thớ giấy bằng cách uốn nhẹ",
+    "topic": 13,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tờ giấy vuông, Bút chì",
+    "need": "Tìm hướng dễ uốn trước khi gấp giấy làm sách hoặc đồ thủ công."
+  },
+  {
+    "id": "u2-2",
+    "title": "Miết rãnh bìa dày để gấp thẳng",
+    "topic": 13,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bìa dày, Thước thẳng, Dụng cụ miết giấy đầu tù",
+    "need": "Tạo đường gấp gọn cho bìa sổ hoặc thiệp bằng bìa cứng."
+  },
+  {
+    "id": "u2-3",
+    "title": "Dán vá mép trang sổ bị rách",
+    "topic": 13,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Băng vá sách mỏng không axit, Que miết đầu tròn, Kéo cho người lớn",
+    "need": "Giữ một vết rách nhỏ ở trang sổ học tập không bị bung thêm."
+  },
+  {
+    "id": "u2-4",
+    "title": "Bọc sách bằng giấy nâu có túi gài",
+    "topic": 13,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy nâu lớn hơn quyển sách, Quyển sách",
+    "need": "Bọc tạm sách giáo khoa hoặc sổ để giữ bìa sạch."
+  },
+  {
+    "id": "u2-5",
+    "title": "Khâu sổ bằng ba lỗ dọc gáy",
+    "topic": 13,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vài tờ giấy đã gấp đôi, Bìa giấy, Kim cùn và chỉ, Dùi nhọn do người lớn dùng",
+    "need": "Đóng quyển sách nhỏ, tập vẽ hoặc tập ghi chú từ giấy gấp đôi."
+  },
+  {
+    "id": "u2-6",
+    "title": "Dán gáy tập giấy rời thành sổ xé",
+    "topic": 13,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy nháp sạch và bìa đế, Hai tấm phẳng và kẹp, Keo làm sổ xé, Cọ nhỏ",
+    "need": "Gom giấy nháp một mặt thành tập ghi chú có thể xé từng tờ."
+  },
+  {
+    "id": "u2-7",
+    "title": "Làm phẳng giấy cuộn bằng cách cuộn ngược",
+    "topic": 13,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống bìa cứng rộng và sạch, Giấy bảo vệ sạch, Dải giấy lỏng",
+    "need": "Giảm độ cong của áp phích mới sau khi lấy khỏi ống vận chuyển."
+  },
+  {
+    "id": "u2-8",
+    "title": "Hong sách ẩm bằng giấy thấm và cách xòe trang",
+    "topic": 13,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khăn khô, Giấy thấm trắng không in, Bàn sạch, thoáng",
+    "need": "Giúp quyển sách giấy hơi ẩm khô thoáng sau khi bị nước sạch bắn nhẹ."
+  },
+  {
+    "id": "u3-1",
+    "title": "Chép nhiều độ cao lên một thanh dấu",
+    "topic": 12,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thanh gỗ thẳng dài hơn kệ, Bút chì, Kệ mẫu và ván mới",
+    "need": "Chép các độ cao kệ lên hai vách bên của hộp sách hoặc tủ mô hình."
+  },
+  {
+    "id": "u3-2",
+    "title": "Thử xem cạnh thước có bị cong",
+    "topic": 12,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thước cạnh thẳng, Bút chì, Giấy phẳng",
+    "need": "Kiểm tra nhanh cạnh thước hoặc thanh gỗ trước khi kẻ đường dài."
+  },
+  {
+    "id": "u3-3",
+    "title": "Vẽ hình bầu dục bằng hai ghim và vòng dây",
+    "topic": 15,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai ghim có đầu tròn, Dây không co giãn, Bút chì, Giấy và tấm lót dày",
+    "need": "Vẽ miệng khay bầu dục, nhãn trang trí hoặc đường cong trên mô hình."
+  },
+  {
+    "id": "u3-4",
+    "title": "Chia đôi đoạn thẳng và kẻ đường vuông góc",
+    "topic": 12,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Compa, Thước thẳng, Bút chì",
+    "need": "Tìm chính giữa cạnh thẳng hoặc dựng đường vuông góc trên bản vẽ hình học."
+  },
+  {
+    "id": "u3-5",
+    "title": "Chia góc thành hai phần bằng nhau",
+    "topic": 12,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Compa, Thước thẳng, Bút chì",
+    "need": "Tìm đường giữa góc trên hình vẽ, biển trang trí hoặc mô hình giấy."
+  },
+  {
+    "id": "u3-6",
+    "title": "Vẽ hình sáu cạnh đều bằng compa",
+    "topic": 15,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Compa, Thước thẳng, Bút chì, Giấy",
+    "need": "Vẽ ô tổ ong, mặt ốc trang trí hoặc hình lục giác trên bìa."
+  },
+  {
+    "id": "u3-7",
+    "title": "Đo đường kính lon bằng hai khối gỗ",
+    "topic": 12,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai khối gỗ vuông, Thước, Vật tròn nhỏ",
+    "need": "Đo bề ngang lớn nhất của lon, cuộn băng dính hoặc đoạn ống tròn."
+  },
+  {
+    "id": "u3-8",
+    "title": "Đo lòng hộp bằng hai que trượt",
+    "topic": 12,
+    "phase": 10,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai que gỗ thẳng, Bút chì, Thước",
+    "need": "Đo chiều ngang bên trong hộp nhỏ, khay hoặc ngăn kéo mô hình."
   }
 ]

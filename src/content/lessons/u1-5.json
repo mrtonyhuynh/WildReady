@@ -1,0 +1,54 @@
+{
+  "key": "u1-5",
+  "slug": "u1-5",
+  "status": "published",
+  "keywords": ["Cạo vỏ gừng bằng thìa"],
+  "needs": ["Củ gừng tươi đã rửa", "Thìa kim loại"],
+  "without": ["dao gọt"],
+  "alternative": "Bỏ qua bước gọt nếu công thức cho phép dùng gừng đã rửa còn vỏ.",
+  "limit": "Người lớn hỗ trợ nếu gừng nhỏ hoặc trơn. Cạo chậm và hướng cạnh thìa ra xa tay giữ.",
+  "why": "Cạnh cong của thìa cạo lớp vỏ mỏng theo các chỗ lồi lõm của củ gừng.",
+  "source": "https://www.thekitchn.com/how-to-peel-and-mince-fresh-ginger-cooking-lessons-from-the-kitchn-182774",
+  "publisher": "The Kitchn · How To Peel and Mince Fresh Ginger",
+  "reviewed": "2026-12-23",
+  "title": "Cạo vỏ gừng bằng thìa",
+  "use": "Chuẩn bị gừng cho trà, món xào, nước sốt hoặc bánh.",
+  "benefit": "Thìa cạo lớp vỏ mỏng mà giữ lại phần thịt gừng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rửa củ gừng",
+      "body": "Rửa gừng dưới vòi nước và lau khô. Chọn một nhánh đủ lớn để cầm chắc.",
+      "alt": "Củ gừng tươi đã rửa và lau khô",
+      "image": "/lessons/u1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cầm thìa chắc",
+      "body": "Cầm cán thìa gần lòng thìa. Dùng cạnh cong của thìa để cạo.",
+      "alt": "Bàn tay cầm thìa gần phần lòng thìa",
+      "image": "/lessons/u1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cạo lớp vỏ",
+      "body": "Đặt cạnh thìa lên gừng rồi cạo những đường ngắn ra xa bàn tay đang giữ.",
+      "alt": "Cạnh thìa cạo lớp vỏ mỏng khỏi củ gừng",
+      "image": "/lessons/u1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cạo chỗ lõm",
+      "body": "Xoay củ gừng và dùng đầu cạnh thìa cạo nhẹ quanh các chỗ lõm, không chọc mạnh.",
+      "alt": "Đầu cạnh thìa làm sạch vỏ ở chỗ lõm của gừng",
+      "image": "/lessons/u1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra củ gừng",
+      "body": "Nhìn quanh củ và cạo nốt mảng vỏ còn sót. Rửa nhanh rồi dùng hoặc cất lạnh.",
+      "alt": "Củ gừng đã gọt sạch phần vỏ cần dùng",
+      "image": "/lessons/u1-5/5.webp"
+    }
+  ]
+}

@@ -174,5 +174,29 @@
   {
     "title": "Kê, ép và dán đồ gỗ nhỏ",
     "ids": ["s3-5", "s3-6", "s3-7", "s3-8"]
+  },
+  {
+    "title": "Tách mỡ và làm ráo thực phẩm",
+    "ids": ["u1-1", "u1-2", "u1-3", "u1-4"]
+  },
+  {
+    "title": "Bóc vỏ bằng dụng cụ sẵn có",
+    "ids": ["u1-5", "u1-6", "u1-7", "u1-8"]
+  },
+  {
+    "title": "Gấp bìa, vá trang và bọc sách",
+    "ids": ["u2-1", "u2-2", "u2-3", "u2-4"]
+  },
+  {
+    "title": "Đóng sổ và làm phẳng giấy",
+    "ids": ["u2-5", "u2-6", "u2-7", "u2-8"]
+  },
+  {
+    "title": "Chép dấu, thử thước và vẽ đường cong",
+    "ids": ["u3-1", "u3-2", "u3-3", "u3-4"]
+  },
+  {
+    "title": "Chia góc và đo khoảng cách khó đặt thước",
+    "ids": ["u3-5", "u3-6", "u3-7", "u3-8"]
   }
 ]

@@ -1,0 +1,59 @@
+{
+  "key": "u1-1",
+  "slug": "u1-1",
+  "status": "published",
+  "keywords": ["Gỡ lớp mỡ đông trên nước dùng"],
+  "needs": [
+    "Nước dùng đã nấu",
+    "Hộp nông chịu lạnh có nắp",
+    "Thìa sạch",
+    "Tủ lạnh"
+  ],
+  "without": ["muôi tách mỡ"],
+  "alternative": "Nếu lớp mỡ còn mềm, để hộp trong tủ lạnh lâu hơn rồi thử lại.",
+  "limit": "Người lớn chia nước dùng vào hộp nông và cất lạnh ngay. Không để ngoài quá 2 giờ, hoặc quá 1 giờ nếu trời trên 32°C.",
+  "why": "Khi lạnh, phần lớn mỡ nổi sẽ đông thành lớp riêng trên mặt nước dùng.",
+  "source": "https://www.k-state.edu/lafene/services/general-health/nutrition/cooking/Cooking_MYO%20stock.pdf#page=2",
+  "publisher": "Academy of Nutrition and Dietetics · Cooking for Beginners: Make Your Own Stock",
+  "reviewed": "2026-12-23",
+  "title": "Gỡ lớp mỡ đông trên nước dùng",
+  "use": "Bớt mỡ trong nước luộc gà, nước hầm xương trước khi nấu canh, súp hoặc cháo.",
+  "benefit": "Lớp mỡ đông có thể được nhấc ra gọn bằng thìa.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chia thành phần nhỏ",
+      "body": "Người lớn múc nước dùng mới nấu vào vài hộp nông sạch chịu nhiệt. Không để nguyên nồi lớn chờ nguội.",
+      "alt": "Bát nước dùng có nhiều váng mỡ vàng",
+      "image": "/lessons/u1-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cất lạnh ngay",
+      "body": "Đậy nắp và cho vào ngăn mát ở 4°C trở xuống. Để trong tủ đến khi lớp mỡ đông lại.",
+      "alt": "Bát đã đậy nắp trên kệ tủ lạnh",
+      "image": "/lessons/u1-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm lớp mỡ",
+      "body": "Mở hộp khi nước dùng đã lạnh. Lớp mỡ trên mặt thường đông lại thành một mảng.",
+      "alt": "Lớp mỡ vàng nhạt phủ mặt nước dùng",
+      "image": "/lessons/u1-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhấc mỡ ra",
+      "body": "Dùng thìa sạch luồn nhẹ dưới mép lớp mỡ rồi nhấc lên. Tránh khuấy lớp nước dùng bên dưới.",
+      "alt": "Thìa nâng một mảng mỡ đông",
+      "image": "/lessons/u1-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra nước dùng",
+      "body": "Nhìn lại mặt nước dùng. Đậy nắp và giữ lạnh nếu chưa dùng ngay.",
+      "alt": "Bát nước dùng đã bớt váng mỡ",
+      "image": "/lessons/u1-1/5.webp"
+    }
+  ]
+}

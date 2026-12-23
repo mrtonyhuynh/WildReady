@@ -1,0 +1,54 @@
+{
+  "key": "u1-3",
+  "slug": "u1-3",
+  "status": "published",
+  "keywords": ["Vắt bớt nước trong bí ngòi bào"],
+  "needs": ["Bí ngòi đã rửa và bào", "Khăn bếp cotton sạch", "Tô"],
+  "without": ["máy ép"],
+  "alternative": "Vắt từng nắm nhỏ nếu khăn lớn hoặc bí ngòi nhiều.",
+  "limit": "Người lớn bào bí đã rửa sạch. Dùng khăn sạch dành riêng cho thực phẩm. Nấu ngay sau khi vắt.",
+  "why": "Vặn khăn ép phần nước dư ra ngoài, giúp bí ngòi bớt ướt.",
+  "source": "https://www.thekitchn.com/how-to-drain-zucchini-showdown-23395437",
+  "publisher": "The Kitchn · How to Drain Zucchini",
+  "reviewed": "2026-12-23",
+  "title": "Vắt bớt nước trong bí ngòi bào",
+  "use": "Chuẩn bị bí ngòi cho bánh nướng, chả rau hoặc món xào cần ít nước.",
+  "benefit": "Bí ngòi bớt nước nên món ăn dễ giữ được độ đặc.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt bí lên khăn",
+      "body": "Trải khăn cotton sạch lên mặt bàn. Đặt bí ngòi đã bào vào giữa khăn.",
+      "alt": "Bí ngòi bào đặt giữa chiếc khăn cotton sạch",
+      "image": "/lessons/u1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gom mép khăn",
+      "body": "Nâng các mép khăn lên để bọc bí ngòi thành một túi nhỏ.",
+      "alt": "Các mép khăn được gom quanh bí ngòi bào",
+      "image": "/lessons/u1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Vặn khăn",
+      "body": "Xoắn phần khăn phía trên vừa đủ chặt để giữ bí ngòi bên trong.",
+      "alt": "Phần đầu khăn được xoắn thành nút giữ",
+      "image": "/lessons/u1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ép nước ra tô",
+      "body": "Giữ túi khăn trên tô rồi bóp nhẹ. Nước dư sẽ chảy xuống tô.",
+      "alt": "Nước bí ngòi chảy từ khăn xuống chiếc tô",
+      "image": "/lessons/u1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Mở khăn",
+      "body": "Nới phần xoắn và mở khăn. Lấy bí ngòi ra để dùng ngay.",
+      "alt": "Khăn được mở ra để lộ bí ngòi bào đã ráo hơn",
+      "image": "/lessons/u1-3/5.webp"
+    }
+  ]
+}

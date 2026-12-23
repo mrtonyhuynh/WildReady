@@ -1,0 +1,54 @@
+{
+  "key": "u3-6",
+  "slug": "u3-6",
+  "status": "published",
+  "keywords": ["hình lục giác", "tổ ong", "sáu cạnh"],
+  "needs": ["Compa", "Thước thẳng", "Bút chì", "Giấy"],
+  "without": ["thước đo góc"],
+  "alternative": "Dùng compa có đầu chì và kiểm tra lại điểm cuối trùng điểm đầu.",
+  "limit": "Người lớn dùng compa nhọn. Độ mở compa không được đổi trong lúc bước quanh đường tròn.",
+  "why": "Mỗi cạnh của hình sáu cạnh đều này dài đúng bằng khoảng từ tâm ra vành tròn.",
+  "source": "https://www.mathopenref.com/constinhexagon.html",
+  "publisher": "Math Open Reference · Inscribed Hexagon",
+  "reviewed": "2026-12-23",
+  "title": "Vẽ hình sáu cạnh đều bằng compa",
+  "use": "Vẽ ô tổ ong, mặt ốc trang trí hoặc hình lục giác trên bìa.",
+  "benefit": "Dùng một độ mở compa để lấy sáu cạnh bằng nhau.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Vẽ một vòng tròn",
+      "body": "Người lớn đặt mũi nhọn tại tâm, xoay đầu chì một vòng. Giữ nguyên độ mở từ đây đến hết bài.",
+      "alt": "Compa quay một vòng trên giấy",
+      "image": "/lessons/u3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Giữ đúng độ mở",
+      "body": "Một chân ở tâm, một chân ở vành. Khoảng này là độ dài mỗi cạnh. Nhấc compa lên nhưng đừng đổi độ mở.",
+      "alt": "Một chân compa ở tâm, chân kia ở vành tròn",
+      "image": "/lessons/u3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đánh sáu điểm",
+      "body": "Đặt mũi nhọn lên vành. Đánh dấu chỗ đầu chì gặp vành rồi chuyển mũi nhọn đến đó. Đi cùng chiều đến khi đủ sáu điểm.",
+      "alt": "Sáu dấu nhỏ trên vành tròn",
+      "image": "/lessons/u3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nối hai chấm gần nhau",
+      "body": "Đặt thước qua hai dấu liền nhau. Kẻ một đoạn nối chúng. Đừng nối tắt qua dấu khác.",
+      "alt": "Thước nối hai điểm liền nhau",
+      "image": "/lessons/u3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khép sáu cạnh",
+      "body": "Nối tiếp từng cặp, kể cả chấm cuối với chấm đầu. Nếu cạnh cuối dài ngắn khác hẳn, kiểm tra lại độ mở compa.",
+      "alt": "Sáu cạnh thẳng khép kín trong vòng tròn",
+      "image": "/lessons/u3-6/5.webp"
+    }
+  ]
+}

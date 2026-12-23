@@ -1,0 +1,59 @@
+{
+  "key": "u3-3",
+  "slug": "u3-3",
+  "status": "published",
+  "keywords": ["elip", "hình bầu dục", "khuôn tròn dài"],
+  "needs": [
+    "Hai ghim có đầu tròn",
+    "Dây không co giãn",
+    "Bút chì",
+    "Giấy và tấm lót dày"
+  ],
+  "without": ["khuôn"],
+  "alternative": "Giữ nguyên vòng dây và đưa hai ghim lại gần nhau để hình tròn hơn.",
+  "limit": "Người lớn cắm và nhổ ghim. Giữ ghim xa mắt và ngón tay. Nét vẽ đổi hình nếu dây chùng.",
+  "why": "Dây căng quanh hai ghim giữ tổng khoảng cách tới hai ghim không đổi.",
+  "source": "https://www.mathopenref.com/constellipse1.html",
+  "publisher": "Math Open Reference · Draw an Ellipse",
+  "reviewed": "2026-12-23",
+  "title": "Vẽ hình bầu dục bằng hai ghim và vòng dây",
+  "use": "Vẽ miệng khay bầu dục, nhãn trang trí hoặc đường cong trên mô hình.",
+  "benefit": "Bút đi theo đường cong liên tục có hai đầu tròn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Cắm hai ghim",
+      "body": "Đặt giấy lên tấm lót dày. Người lớn cắm hai ghim cách nhau vài đốt ngón tay, không để đầu nhọn xuyên đáy.",
+      "alt": "Hai ghim đỏ nằm ngang trên giấy",
+      "image": "/lessons/u3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tròng vòng dây",
+      "body": "Buộc dây thành vòng kín rồi tròng qua cả hai ghim. Để dây chùng đủ cho đầu bút kéo lên.",
+      "alt": "Vòng dây xanh bao quanh hai ghim",
+      "image": "/lessons/u3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kéo thành tam giác",
+      "body": "Đặt đầu bút trong vòng dây. Kéo lên phía trên trang giấy đến khi ba cạnh dây đều căng.",
+      "alt": "Đầu bút kéo dây thành tam giác",
+      "image": "/lessons/u3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rê bút, giữ dây căng",
+      "body": "Giữ bút thẳng đứng. Rê đầu chì chậm quanh hai ghim để vẽ đường cong. Đừng để dây tuột qua đầu ghim.",
+      "alt": "Đầu bút vẽ một phần đường cong",
+      "image": "/lessons/u3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khép vòng",
+      "body": "Đi tiếp đến khi nét chạm điểm bắt đầu. Nhờ người lớn tháo và cất cả hai ghim.",
+      "alt": "Hình bầu dục khép kín quanh hai ghim",
+      "image": "/lessons/u3-3/5.webp"
+    }
+  ]
+}

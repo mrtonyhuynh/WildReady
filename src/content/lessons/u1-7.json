@@ -1,0 +1,60 @@
+{
+  "key": "u1-7",
+  "slug": "u1-7",
+  "status": "published",
+  "keywords": ["Bóc vỏ cà chua bằng nước nóng"],
+  "needs": [
+    "Cà chua đã rửa",
+    "Dao nhỏ cho người lớn",
+    "Nồi nước sôi",
+    "Tô nước đá",
+    "Muỗng có lỗ"
+  ],
+  "without": ["dao gọt chuyên dụng"],
+  "alternative": "Nếu không muốn dùng nước sôi, người lớn có thể dùng dụng cụ gọt rau phù hợp.",
+  "limit": "Người lớn làm toàn bộ phần nước sôi và vớt cà chua. Tránh nước bắn. Để cà chua nguội trước khi bóc.",
+  "why": "Nước nóng làm lớp vỏ lỏng ra. Nước đá làm cà chua nguội nhanh để dễ cầm.",
+  "source": "https://extension.illinois.edu/gardening/preparing-tomatoes",
+  "publisher": "University of Illinois Extension · Preparing Tomatoes",
+  "reviewed": "2026-12-23",
+  "title": "Bóc vỏ cà chua bằng nước nóng",
+  "use": "Bóc vỏ cà chua cho sốt, súp hoặc món hầm.",
+  "benefit": "Vỏ mềm bong ra dễ hơn mà không phải gọt quanh quả bằng dao.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rạch chữ X",
+      "body": "Người lớn dùng dao nhỏ rạch nông hình chữ X ở đáy mỗi quả cà chua.",
+      "alt": "Vết rạch chữ X nông ở đáy quả cà chua",
+      "image": "/lessons/u1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Nhúng vào nước sôi",
+      "body": "Người lớn đặt quả lên muỗng có lỗ, hạ từ từ vào nước sôi. Quan sát vỏ sau khoảng 30 giây.",
+      "alt": "Cà chua được nhúng trong nồi nước sôi",
+      "image": "/lessons/u1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Vớt khi vỏ nứt",
+      "body": "Khi vỏ quanh vết X bắt đầu tách, người lớn vớt quả bằng muỗng có khe.",
+      "alt": "Vỏ cà chua bắt đầu tách gần vết rạch",
+      "image": "/lessons/u1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Làm nguội trong đá",
+      "body": "Người lớn chuyển cà chua vào tô nước đá cho đến khi nguội đủ để cầm.",
+      "alt": "Cà chua nằm trong tô nước đá",
+      "image": "/lessons/u1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Bóc lớp vỏ",
+      "body": "Khi cà chua đã nguội, kéo nhẹ phần vỏ từ vết X để bóc ra.",
+      "alt": "Tay bóc lớp vỏ cà chua từ vết chữ X",
+      "image": "/lessons/u1-7/5.webp"
+    }
+  ]
+}

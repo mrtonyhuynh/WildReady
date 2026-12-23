@@ -1,0 +1,54 @@
+{
+  "key": "u3-7",
+  "slug": "u3-7",
+  "status": "published",
+  "keywords": ["Đo đường kính ngoài bằng hai khối kê"],
+  "needs": ["Hai khối gỗ vuông", "Thước", "Vật tròn nhỏ"],
+  "without": ["thước kẹp"],
+  "alternative": "Chọn hai khối có mặt cạnh thẳng và đặt song song.",
+  "limit": "Chọn lon có miệng nhẵn. Nhìn thẳng từ trên xuống. Đọc số trên thước thật của bạn vì vạch trong ảnh chỉ để minh họa.",
+  "why": "Khoảng cách giữa hai mặt khối kê chạm vật bằng đường kính ngoài.",
+  "source": "https://cdn1.byjus.com/wp-content/uploads/2019/11/Chattisgarh-Board-Class-7-Science-Technology-Textbook.pdf#page=47",
+  "publisher": "Chhattisgarh Board Class 7 · Science and Technology",
+  "reviewed": "2026-12-23",
+  "title": "Đo đường kính lon bằng hai khối gỗ",
+  "use": "Đo bề ngang lớn nhất của lon, cuộn băng dính hoặc đoạn ống tròn.",
+  "benefit": "Hai khối tạo hai đầu mốc rõ để đọc khoảng cách bằng thước.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai khối vuông",
+      "body": "Dùng lon không có cạnh sắc và hai khối gỗ có mặt bên phẳng, vuông góc với bàn.",
+      "alt": "Lon rỗng và hai khối gỗ đặt cạnh nhau",
+      "image": "/lessons/u3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt thước",
+      "body": "Đặt thước nằm ngang, vạch số hướng lên trên.",
+      "alt": "Thước nằm ngang trên mặt bàn",
+      "image": "/lessons/u3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt lon giữa hai khối",
+      "body": "Dựng lon trên bàn, đặt hai khối hai bên. Để cạnh trước của cả hai khối áp sát mép thước.",
+      "alt": "Lon đứng giữa hai khối gỗ",
+      "image": "/lessons/u3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chạm vừa đủ",
+      "body": "Đẩy khối lại đến khi cả hai mặt vừa chạm vật. Không ép làm vật hoặc khối xê dịch.",
+      "alt": "Hai mặt khối vừa chạm hai bên vật tròn",
+      "image": "/lessons/u3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lấy số lớn trừ số nhỏ",
+      "body": "Nhấc lon lên mà không xê dịch khối gỗ. Đọc số ở hai mép trong. Ví dụ, nếu ở 3 cm và 10 cm thì lon rộng 7 cm.",
+      "alt": "Khoảng cách giữa hai khối được đọc trên thước",
+      "image": "/lessons/u3-7/5.webp"
+    }
+  ]
+}

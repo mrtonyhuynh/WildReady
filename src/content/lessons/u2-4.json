@@ -1,0 +1,54 @@
+{
+  "key": "u2-4",
+  "slug": "u2-4",
+  "status": "published",
+  "keywords": ["Bọc sách bằng giấy nâu có túi gài"],
+  "needs": ["Giấy nâu lớn hơn quyển sách", "Quyển sách"],
+  "without": ["keo"],
+  "alternative": "Dùng giấy gói sạch, dai và đủ rộng để gấp thành hai túi.",
+  "limit": "Đừng kéo bìa sách quá mạnh khi lồng vào túi giấy. Bọc vừa khít, không siết gáy.",
+  "why": "Hai nếp gấp tạo túi giữ bìa sách mà không cần dán.",
+  "source": "https://melaniemowinski.com/non-adhesive-covers/",
+  "publisher": "Melanie Mowinski · Non-Adhesive Covers",
+  "reviewed": "2026-12-23",
+  "title": "Bọc sách bằng giấy nâu có túi gài",
+  "use": "Bọc tạm sách giáo khoa hoặc sổ để giữ bìa sạch.",
+  "benefit": "Có thể tháo giấy bọc ra mà không để keo trên bìa.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn giấy đủ rộng",
+      "body": "Trải giấy nâu ra. Ướm cho giấy ôm được cả hai bìa và gáy, còn thừa mỗi bên một bàn tay.",
+      "alt": "Quyển sách đóng nằm giữa tờ giấy nâu",
+      "image": "/lessons/u2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gấp hai mép dài",
+      "body": "Đánh dấu mép trên và dưới của sách. Nhấc sách ra, gấp giấy vào theo hai dấu để dải giấy cao vừa bằng sách.",
+      "alt": "Giấy nâu gấp qua hai cạnh sách",
+      "image": "/lessons/u2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tạo hai túi gài",
+      "body": "Bọc giấy quanh cuốn sách đang đóng. Gập phần giấy thừa ở hai đầu vào trong bìa để tạo hai túi.",
+      "alt": "Giấy nâu quấn quanh bìa trước và sau",
+      "image": "/lessons/u2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Luồn bìa vào túi",
+      "body": "Trượt bìa trước vào một túi. Khép hờ sách rồi luồn bìa sau vào túi còn lại.",
+      "alt": "Bìa sách được luồn vào túi gấp bên hông",
+      "image": "/lessons/u2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Vuốt cho vừa",
+      "body": "Đóng sách lại. Vuốt nhẹ các nếp để giấy ôm vừa, không kéo căng gáy.",
+      "alt": "Quyển sách đã được bọc bằng giấy nâu",
+      "image": "/lessons/u2-4/5.webp"
+    }
+  ]
+}

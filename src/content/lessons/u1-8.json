@@ -1,0 +1,54 @@
+{
+  "key": "u1-8",
+  "slug": "u1-8",
+  "status": "published",
+  "keywords": ["Chà vỏ lụa đậu phộng rang bằng khăn"],
+  "needs": ["Đậu phộng đã rang và nguội", "Khăn bếp sạch"],
+  "without": ["máy bóc vỏ"],
+  "alternative": "Chà một nắm nhỏ trong khăn nếu lượng đậu nhiều.",
+  "limit": "Người lớn thực hiện. Đậu phộng gây dị ứng nặng ở một số người và hạt nguyên có thể làm trẻ nhỏ bị hóc. Không dùng nếu có người dị ứng.",
+  "why": "Nhiệt từ lúc rang làm vỏ lụa khô và giòn. Chà nhẹ giúp vỏ rời khỏi hạt.",
+  "source": "https://www.thaisoonrestaurant.com/articles/roasted-peanuts-for-thai-cooking-preparation-and-uses/",
+  "publisher": "Thai Soon · Roasted Peanuts for Thai Cooking",
+  "reviewed": "2026-12-23",
+  "title": "Chà vỏ lụa đậu phộng rang bằng khăn",
+  "use": "Tách lớp vỏ đỏ mỏng của đậu phộng rang để làm bơ đậu phộng hoặc giã nhỏ trộn gỏi.",
+  "benefit": "Khăn gom phần lớn vỏ lụa rời để dễ tách khỏi hạt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Để đậu nguội",
+      "body": "Người lớn đặt đậu phộng rang lên đĩa sạch và chờ nguội hẳn.",
+      "alt": "Đậu phộng rang đã nguội trên đĩa sạch",
+      "image": "/lessons/u1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Trải khăn",
+      "body": "Trải khăn bếp sạch trên mặt bàn. Đổ đậu thành một lớp ở giữa khăn.",
+      "alt": "Đậu phộng rang nằm giữa khăn bếp sạch",
+      "image": "/lessons/u1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gấp khăn lại",
+      "body": "Gấp khăn phủ lên đậu. Chừa đủ chỗ để hạt lăn bên trong.",
+      "alt": "Khăn được gấp phủ kín đậu phộng",
+      "image": "/lessons/u1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chà nhẹ",
+      "body": "Người lớn dùng lòng bàn tay chà khăn qua lại nhẹ nhàng để vỏ lụa bong ra.",
+      "alt": "Bàn tay chà nhẹ khăn có đậu bên trong",
+      "image": "/lessons/u1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tách vỏ và hạt",
+      "body": "Mở khăn. Nhặt hạt ra và bỏ vỏ lụa rời; tránh để vỏ bay vào thức ăn khác.",
+      "alt": "Đậu phộng đã bóc tách khỏi vỏ lụa trong khăn",
+      "image": "/lessons/u1-8/5.webp"
+    }
+  ]
+}

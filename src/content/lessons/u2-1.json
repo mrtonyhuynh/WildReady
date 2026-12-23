@@ -1,0 +1,54 @@
+{
+  "key": "u2-1",
+  "slug": "u2-1",
+  "status": "published",
+  "keywords": ["Tìm chiều thớ giấy bằng cách uốn nhẹ"],
+  "needs": ["Tờ giấy vuông", "Bút chì"],
+  "without": ["dụng cụ đo"],
+  "alternative": "Thử lại gần giữa tờ giấy nếu mép giấy bị cong sẵn.",
+  "limit": "Chỉ uốn nhẹ, không miết thành nếp. Giấy thủ công có thể không thấy rõ khác biệt.",
+  "why": "Giấy thường dễ uốn hơn theo chiều thớ của sợi giấy.",
+  "source": "https://library.alaska.gov/documents/hist/convservation-manual.pdf#page=24",
+  "publisher": "Alaska State Library · Conservation Book Repair",
+  "reviewed": "2026-12-23",
+  "title": "Tìm chiều thớ giấy bằng cách uốn nhẹ",
+  "use": "Tìm hướng dễ uốn trước khi gấp giấy làm sách hoặc đồ thủ công.",
+  "benefit": "Gấp theo thớ giúp gáy sổ dễ mở và mép thiệp ít nứt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy giấy vuông",
+      "body": "Đặt giấy trên mặt bàn sạch. Hai chiều dài bằng nhau sẽ dễ so hơn.",
+      "alt": "Tờ giấy nâu hình vuông trên bàn",
+      "image": "/lessons/u2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Uốn theo chiều thứ nhất",
+      "body": "Cầm hai mép đối diện và đưa chúng lại gần nhau thành vòng cung. Đừng miết nếp.",
+      "alt": "Giấy được uốn thành vòng cung chữ U",
+      "image": "/lessons/u2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xoay tờ giấy",
+      "body": "Xoay tờ giấy một phần tư vòng để thử hướng kia.",
+      "alt": "Tờ giấy được xoay trên mặt bàn",
+      "image": "/lessons/u2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thử uốn lại",
+      "body": "Đưa hai mép bên lại gần nhau như lần đầu. Lần nào giấy ít đẩy tay ra hơn thì chiều đó dễ gấp hơn.",
+      "alt": "Giấy uốn tròn mà chưa tạo nếp",
+      "image": "/lessons/u2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Vạch dấu dọc nếp",
+      "body": "Ở lần uốn dễ hơn, nhìn dọc sống cong như nhìn gáy sách. Trải phẳng giấy và vạch một nét cùng hướng đó.",
+      "alt": "Bút chì đánh dấu dọc cạnh tờ giấy",
+      "image": "/lessons/u2-1/5.webp"
+    }
+  ]
+}

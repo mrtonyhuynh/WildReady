@@ -1,0 +1,54 @@
+{
+  "key": "u3-2",
+  "slug": "u3-2",
+  "status": "published",
+  "keywords": ["Thử cạnh thẳng bằng cách lật thước"],
+  "needs": ["Thước cạnh thẳng", "Bút chì", "Giấy phẳng"],
+  "without": ["thước chuẩn thứ hai"],
+  "alternative": "Dùng bút mảnh để hai nét dễ so hơn.",
+  "limit": "Cách này giúp nhìn ra thước cong rõ. Nét bút quá dày hoặc tay trượt có thể làm kết quả sai.",
+  "why": "Khi lật sang phía kia của đường kẻ, phần cong sẽ lệch về phía ngược lại nên dễ thấy hơn.",
+  "source": "https://investigationsblog.wordpress.com/2010/05/16/a-homemade-straightedge/",
+  "publisher": "Investigations · A Homemade Straightedge",
+  "reviewed": "2026-12-23",
+  "title": "Thử xem cạnh thước có bị cong",
+  "use": "Kiểm tra nhanh cạnh thước hoặc thanh gỗ trước khi kẻ đường dài.",
+  "benefit": "Có thể so cạnh với chính nét vừa kẻ, không cần thêm thước chuẩn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt thước lên giấy",
+      "body": "Đặt cạnh thước sát giấy phẳng. Giữ thước nằm yên.",
+      "alt": "Cạnh thước áp sát tờ giấy trắng",
+      "image": "/lessons/u3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kẻ một đường",
+      "body": "Kẻ nét mảnh dọc theo cạnh thước từ đầu này đến đầu kia.",
+      "alt": "Nét chì dài vừa kẻ sát cạnh thước",
+      "image": "/lessons/u3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lật sang phía kia",
+      "body": "Lật úp thước sang phía bên kia nét vẽ như lật trang sách. Vẫn dùng chính cạnh vừa kẻ, giữ đầu trái ở bên trái.",
+      "alt": "Thước được lật qua bên kia nét chì",
+      "image": "/lessons/u3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Canh đúng hai đầu",
+      "body": "Đặt hai đầu của cạnh vừa lật vào đúng hai đầu đường chì. Giữ thước nằm phẳng.",
+      "alt": "Hai đầu thước được canh với hai đầu nét",
+      "image": "/lessons/u3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nhìn đoạn giữa",
+      "body": "Nếu ở giữa có khe hoặc thước che mất nét, thử lại trên giấy mới. Lệch cùng chỗ hai lần thì cạnh có thể cong.",
+      "alt": "Khe nhỏ giữa cạnh thước và nét chì",
+      "image": "/lessons/u3-2/5.webp"
+    }
+  ]
+}

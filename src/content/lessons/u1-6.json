@@ -1,0 +1,54 @@
+{
+  "key": "u1-6",
+  "slug": "u1-6",
+  "status": "published",
+  "keywords": ["Bóc vỏ tỏi bằng cách lắc hộp"],
+  "needs": ["Các tép tỏi khô", "Hộp nhựa nhẹ sạch có nắp"],
+  "without": ["dao"],
+  "alternative": "Lắc một nhóm nhỏ tép trong hộp để chúng có chỗ va vào nhau.",
+  "limit": "Dùng hộp sạch, nhẹ và đóng nắp chắc. Chỉ lắc lượng vừa tay, tránh làm hộp đập vào mặt hoặc đồ dễ vỡ.",
+  "why": "Tép tỏi va nhẹ vào thành hộp và nhau, làm lớp vỏ giấy lỏng ra.",
+  "source": "https://uwyoextension.org/uwnutrition/wp-content/uploads/2023/04/4-13-23-Cooking-With-Garlic-podcast-transcript.pdf#page=2",
+  "publisher": "University of Wyoming Extension · Cooking With Garlic",
+  "reviewed": "2026-12-23",
+  "title": "Bóc vỏ tỏi bằng cách lắc hộp",
+  "use": "Bóc nhiều tép tỏi cùng lúc để làm sốt, món xào hoặc nước chấm.",
+  "benefit": "Một chiếc hộp có nắp giúp vỏ tỏi tách ra mà không phải bóc từng tép bằng tay.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tách tép tỏi",
+      "body": "Tách các tép khỏi củ tỏi. Bỏ tép bị hỏng hoặc mốc.",
+      "alt": "Các tép tỏi đã tách khỏi củ",
+      "image": "/lessons/u1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chừa chỗ cho tỏi lăn",
+      "body": "Cho một nắm nhỏ vào hộp nhựa sạch, khô. Chừa phần lớn hộp trống để các tép va vào nhau.",
+      "alt": "Tép tỏi nằm trong hộp nhựa sạch",
+      "image": "/lessons/u1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đóng nắp",
+      "body": "Đặt nắp lên hộp rồi ấn quanh mép để nắp khớp kín.",
+      "alt": "Nắp hộp nhựa được đóng kín",
+      "image": "/lessons/u1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lắc hộp",
+      "body": "Giữ chắc hộp bằng hai tay. Lắc qua lại trên mặt bàn trống vài lần.",
+      "alt": "Hai tay lắc hộp tỏi trên mặt bàn trống",
+      "image": "/lessons/u1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lấy tép đã bóc",
+      "body": "Mở nắp, nhặt tép tỏi ra và gỡ những mảnh vỏ còn dính.",
+      "alt": "Tép tỏi đã rời vỏ nằm cạnh những mảnh vỏ giấy",
+      "image": "/lessons/u1-6/5.webp"
+    }
+  ]
+}
