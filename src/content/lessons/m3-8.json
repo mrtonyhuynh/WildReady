@@ -1,0 +1,60 @@
+{
+  "key": "m3-8",
+  "slug": "m3-8",
+  "status": "published",
+  "keywords": ["luồn len", "kim đầu tù", "vòng dây"],
+  "needs": [
+    "Kim đầu tù có lỗ rộng",
+    "Len",
+    "Dây kim loại mảnh",
+    "Băng dính",
+    "Người lớn làm vòng dây"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Có thể dùng dụng cụ xỏ kim bán sẵn. Nếu bị kẹt, chọn kim có lỗ rộng hơn.",
+  "limit": "Người lớn uốn và cắt dây kim loại, kiểm tra đầu dây không nhọn. Không dùng kim nhọn.",
+  "why": "Vòng dây nhỏ kéo len qua lỗ kim rộng mà không cần đẩy sợi bằng tay.",
+  "source": "https://www.instructables.com/DIY-Needle-Threader/",
+  "publisher": "Instructables · DIY Needle Threader",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn kim lỗ rộng",
+      "body": "Dùng kim đầu tù. Lỗ kim phải đủ rộng cho sợi len gập đôi và vòng dây.",
+      "alt": "Kim lỗ lớn cạnh len",
+      "image": "/lessons/m3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tạo vòng nhỏ",
+      "body": "Nhờ người lớn gập dây kim loại mảnh thành vòng thuôn, bọc kín hai đầu cắt làm chỗ cầm.",
+      "alt": "Vòng dây mảnh hình thoi",
+      "image": "/lessons/m3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đưa vòng qua lỗ",
+      "body": "Bóp nhẹ đầu vòng, đẩy qua lỗ kim. Thả tay cho vòng mở ở phía bên kia.",
+      "alt": "Vòng xuyên qua lỗ kim",
+      "image": "/lessons/m3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Luồn len vào vòng",
+      "body": "Đưa đầu len qua vòng dây, chừa một đuôi ngắn để len không tuột.",
+      "alt": "Len luồn qua vòng",
+      "image": "/lessons/m3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kéo vòng trở lại",
+      "body": "Giữ kim, kéo vòng dây ngược qua lỗ. Gỡ len khỏi vòng và kéo dài đuôi len.",
+      "alt": "Len nằm trong lỗ kim",
+      "image": "/lessons/m3-8/5.webp"
+    }
+  ],
+  "title": "Xỏ sợi qua kim bằng vòng dây mảnh",
+  "use": "Luồn len dày qua kim đầu tù để khâu đồ thủ công.",
+  "benefit": "Giúp đưa sợi len qua lỗ kim dễ hơn."
+}

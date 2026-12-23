@@ -48,5 +48,5 @@ test("offline guide contains exactly the selected skills and every step image", 
     ).toEqual(d.steps.map((s) => s.image));
   }
   await page.goto("/lo-trinh/");
-  await expect(page.locator("#score")).toHaveText("48/48 bài đã xem");
+  await expect(page.locator("#score")).toHaveText("72/72 bài đã xem");
 });

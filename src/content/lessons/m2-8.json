@@ -1,0 +1,59 @@
+{
+  "key": "m2-8",
+  "slug": "m2-8",
+  "status": "published",
+  "keywords": ["Khoảng cách đều", "Gấp zíc zắc", "Lỗ giấy"],
+  "needs": [
+    "Dải bìa",
+    "Giấy thừa",
+    "Bút chì",
+    "Dụng cụ bấm lỗ dùng dưới giám sát"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Chưa bấm lỗ? Chấm dấu bằng bút rồi nhờ người lớn kiểm tra.",
+  "limit": "Dụng cụ bấm lỗ có thể kẹp tay. Người lớn bấm lỗ, trẻ chỉ đánh dấu.",
+  "why": "Nếp gấp chia giấy thành các đoạn gần bằng nhau để làm cữ đánh dấu.",
+  "source": "https://www.greenchairpress.com/blog/?page_id=2663",
+  "publisher": "Green Chair Press",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đo bằng dải giấy",
+      "body": "Lấy dải giấy dài bằng đoạn cần chia. Gấp đôi cho hai đầu trùng nhau.",
+      "alt": "Dải giấy dài gấp đôi",
+      "image": "/lessons/m2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gấp đôi thêm",
+      "body": "Gấp đôi thêm một hoặc hai lần để chia thành bốn hoặc tám đoạn. Miết kỹ từng nếp.",
+      "alt": "Giấy xếp thành các nếp đều",
+      "image": "/lessons/m2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Trải ra cạnh bìa",
+      "body": "Mở giấy và áp sát cạnh bìa, canh hai đầu. Kiểm tra các khoảng có đều nhau không.",
+      "alt": "Giấy trải dọc mép bìa",
+      "image": "/lessons/m2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chấm theo nếp",
+      "body": "Chấm lên bìa tại mỗi nếp bên trong. Ví dụ, tám khoảng sẽ cho bảy dấu ở giữa.",
+      "alt": "Hàng chấm bút chì trên bìa",
+      "image": "/lessons/m2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dùng các dấu",
+      "body": "Nhờ người lớn bấm lỗ ở từng dấu. Cách này cũng dùng để chia chỗ đính cúc.",
+      "alt": "Kìm bấm các lỗ cách đều",
+      "image": "/lessons/m2-8/5.webp"
+    }
+  ],
+  "title": "Lấy dấu cách đều bằng giấy gấp",
+  "use": "Chia vị trí bấm lỗ, đính cúc hoặc gieo hạt mà không cần thước chia vạch.",
+  "benefit": "Tập chia chiều dài thành các phần lặp lại."
+}

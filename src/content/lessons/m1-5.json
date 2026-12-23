@@ -1,0 +1,54 @@
+{
+  "key": "m1-5",
+  "slug": "m1-5",
+  "status": "published",
+  "keywords": ["ánh sáng", "thấu kính nước", "quan sát"],
+  "needs": ["Túi nhựa trong có khóa kéo", "Một ít nước", "Lá to, phẳng"],
+  "without": ["điện lưới"],
+  "alternative": "Nhờ người lớn giữ túi kín nếu khóa kéo khó đóng.",
+  "limit": "Ảnh chỉ phóng to nhẹ và méo ở mép. Không hướng túi nước về phía Mặt Trời. Tránh làm ướt thiết bị.",
+  "why": "Nước làm cong đường đi của ánh sáng và có thể khiến chi tiết trông lớn hơn.",
+  "source": "https://extension.oregonstate.edu/sites/extd8/files/documents/11171/water-world-spark-kit-march-2021_0.pdf#page=4",
+  "publisher": "Oregon State University Extension",
+  "reviewed": "2026-12-23",
+  "title": "Làm kính lúp bằng túi nước",
+  "use": "Soi gân lá, vân giấy hoặc mũi khâu nhỏ khi chưa có kính lúp.",
+  "benefit": "Nhìn rõ hơn một số chi tiết trên lá.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chi tiết nhỏ",
+      "body": "Đặt một chiếc lá rõ gân trên bàn trong bóng râm. Lấy túi trong không thủng.",
+      "alt": "Lá xanh cạnh túi trong",
+      "image": "/lessons/m1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Rót một ít nước",
+      "body": "Đổ ít nước vào túi. Chừa chỗ để bóp nhẹ mà nước không tràn.",
+      "alt": "Một ít nước được rót vào túi",
+      "image": "/lessons/m1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đóng kín túi",
+      "body": "Đẩy bớt khí ra, miết khóa túi kín từ bên này sang bên kia.",
+      "alt": "Hai tay miết khóa túi",
+      "image": "/lessons/m1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tạo phần phồng",
+      "body": "Gom nước về một góc để túi phồng tròn. Giữ phần này ngay trên lá.",
+      "alt": "Túi phồng che một phần lá",
+      "image": "/lessons/m1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chỉnh cho rõ",
+      "body": "Nhìn qua chỗ phồng. Nâng hạ túi một chút đến khi thấy gân lá lớn và rõ hơn.",
+      "alt": "Gân lá nhìn qua nước",
+      "image": "/lessons/m1-5/5.webp"
+    }
+  ]
+}

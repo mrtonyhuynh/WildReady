@@ -1,0 +1,60 @@
+{
+  "key": "m1-3",
+  "slug": "m1-3",
+  "status": "published",
+  "keywords": ["cân", "so sánh khối lượng", "đối trọng"],
+  "needs": [
+    "Móc áo",
+    "Hai cốc giấy giống nhau",
+    "Dây",
+    "Quả nhỏ",
+    "Người lớn giúp đục lỗ"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Dùng hai túi giấy nhỏ giống nhau thay cho cốc.",
+  "limit": "Cân tự làm chỉ so sánh gần đúng, không cho số gam. Người lớn buộc dây và treo móc chắc chắn.",
+  "why": "Hai cốc ở hai đầu cho thấy bên nào nặng hơn qua độ nghiêng của móc.",
+  "source": "https://asi.fullerton.edu/wp-content/uploads/2020/11/Balance-Scale.pdf#page=1",
+  "publisher": "California State University, Fullerton",
+  "reviewed": "2026-12-23",
+  "title": "Làm cân so sánh bằng móc áo",
+  "use": "So sánh tương đối đồ vật nhỏ, như cục tẩy và viên sỏi.",
+  "benefit": "Nhận biết nặng hơn, nhẹ hơn hoặc gần bằng nhau.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ghép thành cặp",
+      "body": "Chọn hai cốc giống nhau. Nhờ người lớn đục lỗ quanh miệng mỗi cốc ở các vị trí giống nhau.",
+      "alt": "Móc áo, dây và hai cốc giấy",
+      "image": "/lessons/m1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Buộc dây bằng nhau",
+      "body": "Luồn dây qua từng lỗ rồi buộc nút. Làm hai bộ dây dài bằng nhau.",
+      "alt": "Dây luồn qua lỗ ở thành cốc",
+      "image": "/lessons/m1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Treo hai cốc",
+      "body": "Gom dây mỗi cốc thành một quai. Treo hai quai cách đều giữa móc áo.",
+      "alt": "Hai cốc treo ở hai đầu móc",
+      "image": "/lessons/m1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cân thử khi cốc rỗng",
+      "body": "Treo móc lên thanh chắc. Chỉnh hai quai đến khi móc nằm ngang.",
+      "alt": "Móc treo cân bằng khi cốc rỗng",
+      "image": "/lessons/m1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nhìn bên hạ xuống",
+      "body": "Thử cho quả nhỏ vào một cốc. Cốc nặng hơn sẽ hạ xuống. Đặt thêm vật vào cốc kia để so sánh.",
+      "alt": "Cốc đựng quả thấp hơn cốc rỗng",
+      "image": "/lessons/m1-3/5.webp"
+    }
+  ]
+}

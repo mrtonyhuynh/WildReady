@@ -1,0 +1,54 @@
+{
+  "key": "m2-4",
+  "slug": "m2-4",
+  "status": "published",
+  "keywords": ["Đối xứng", "Gấp giấy", "Trái tim"],
+  "needs": ["Giấy", "Bút chì mềm"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu nét in quá nhạt, tô đậm nửa đầu rồi gấp và miết lần nữa.",
+  "limit": "Nếp gấp phải thẳng để hai bên cân nhau. Người lớn hỗ trợ nếu cần cắt giấy.",
+  "why": "Nếp gấp là trục giữa, giúp hai nửa trái tim soi gương nhau.",
+  "source": "https://www.insideoutartteacher.com/neurographic-insect-collage-art-project/",
+  "publisher": "Inside Out Art Teacher",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Gấp đôi giấy",
+      "body": "Chập hai mép tờ giấy cho khít rồi miết nếp ở giữa.",
+      "alt": "Tờ giấy gấp đôi",
+      "image": "/lessons/m2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Vẽ một nửa",
+      "body": "Mở giấy. Vẽ nửa trái tim có cả hai đầu chạm nếp giữa.",
+      "alt": "Nửa trái tim sát đường giữa",
+      "image": "/lessons/m2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tô đậm nét chì",
+      "body": "Dùng bút chì mềm đồ đậm lại đường cong vừa vẽ.",
+      "alt": "Bút chì tô đậm đường cong",
+      "image": "/lessons/m2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gấp và miết",
+      "body": "Gấp cho hình nằm bên trong. Dùng ngón tay miết kỹ dọc đường cong ở mặt ngoài.",
+      "alt": "Tay miết mặt giấy đã gấp",
+      "image": "/lessons/m2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Mở ra kiểm tra",
+      "body": "Nửa hình mờ hiện ở phía đối diện. Tô lại nét mờ để hoàn thành hình cân hai bên.",
+      "alt": "Hai nửa trái tim qua nếp gấp",
+      "image": "/lessons/m2-4/5.webp"
+    }
+  ],
+  "title": "In hai nửa đối xứng bằng nếp gấp",
+  "use": "Tạo mẫu hai bên giống nhau để cắt lá, trái tim hoặc hình cánh bướm.",
+  "benefit": "Hiểu hai bên hình có thể giống nhau qua đường giữa."
+}

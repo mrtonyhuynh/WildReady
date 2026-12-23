@@ -3636,5 +3636,341 @@
     "risk": "screen",
     "requires": "Vải mềm, Chỉ khác màu vải, Kim và kéo do người lớn dùng",
     "need": "Thu gọn mép vải để làm túi nhỏ, diềm rèm hoặc nếp váy búp bê."
+  },
+  {
+    "id": "m1-1",
+    "title": "Nâng mép vật bằng đòn bẩy",
+    "topic": 14,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thước gỗ chắc, Bút chì tròn, Sách mỏng",
+    "need": "Nhấc nhẹ mép sách hoặc vật nhỏ khỏi mặt bàn."
+  },
+  {
+    "id": "m1-2",
+    "title": "Di chuyển hộp bằng con lăn",
+    "topic": 14,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hộp nhỏ, nhẹ, Ba thanh gỗ tròn cùng cỡ, Bàn thấp",
+    "need": "Di chuyển hộp nhỏ trên bàn mà không kéo rê đáy."
+  },
+  {
+    "id": "m1-3",
+    "title": "Làm cân so sánh bằng móc áo",
+    "topic": 14,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Móc áo, Hai cốc giấy giống nhau, Dây, Quả nhỏ, Người lớn giúp đục lỗ",
+    "need": "So sánh tương đối đồ vật nhỏ, như cục tẩy và viên sỏi."
+  },
+  {
+    "id": "m1-4",
+    "title": "Đo thể tích vật bằng nước",
+    "topic": 14,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ca đong có vạch mL, Viên đá nhẵn, Nước, Băng dính",
+    "need": "Ước lượng thể tích vật nhỏ có hình dạng không đều."
+  },
+  {
+    "id": "m1-5",
+    "title": "Làm kính lúp bằng túi nước",
+    "topic": 14,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi nhựa trong có khóa kéo, Một ít nước, Lá to, phẳng",
+    "need": "Soi gân lá, vân giấy hoặc mũi khâu nhỏ khi chưa có kính lúp."
+  },
+  {
+    "id": "m1-6",
+    "title": "Dùng ống hút để nhỏ giọt",
+    "topic": 14,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống hút thẳng, Hai cốc, Nước sạch",
+    "need": "Tưới hạt nhỏ, làm ẩm góc giấy hoặc chuyển từng giọt nước pha màu."
+  },
+  {
+    "id": "m1-7",
+    "title": "Chuyển nước qua ống không cần bơm",
+    "topic": 14,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống nhựa trong mềm, Hai chậu nhỏ, Nước sạch",
+    "need": "Chia nước tưới từ chậu cao xuống chậu thấp mà không cần bê cả chậu."
+  },
+  {
+    "id": "m1-8",
+    "title": "Tách đồ sắt bằng nam châm bọc vải",
+    "topic": 14,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khay gạo mẫu không dùng ăn, Kẹp giấy thép lớn, Nam châm thanh lớn, Túi vải mỏng, Bát",
+    "need": "Thu gom kẹp sắt lẫn trong hạt khô, mùn cưa hoặc vụn giấy."
+  },
+  {
+    "id": "m2-1",
+    "title": "In nét chì lên gỗ hoặc bìa",
+    "topic": 15,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy, Bút chì, Miếng gỗ nhẵn, Băng dính giấy",
+    "need": "Chép mẫu hoa văn, đường cắt hoặc vị trí cần khoan lên gỗ và bìa."
+  },
+  {
+    "id": "m2-2",
+    "title": "Chà sáp để lấy dấu vân nổi",
+    "topic": 15,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lá gân nổi, Giấy mỏng, Sáp màu",
+    "need": "Sao lại vân lá, hoa văn dập nổi hoặc mặt đồng xu mà không phải vẽ tay."
+  },
+  {
+    "id": "m2-3",
+    "title": "Phóng to hình bằng ô vuông",
+    "topic": 15,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy có ô vuông nhỏ, Giấy có ô vuông lớn, Bút chì, Thước",
+    "need": "Phóng lớn mẫu thêu, hình trang trí hoặc bản vẽ đồ vật."
+  },
+  {
+    "id": "m2-4",
+    "title": "In hai nửa đối xứng bằng nếp gấp",
+    "topic": 15,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy, Bút chì mềm",
+    "need": "Tạo mẫu hai bên giống nhau để cắt lá, trái tim hoặc hình cánh bướm."
+  },
+  {
+    "id": "m2-5",
+    "title": "Tìm tâm nắp tròn bằng nếp giấy",
+    "topic": 12,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nắp tròn, Giấy, Bút chì, Người lớn dùng kéo",
+    "need": "Tìm giữa nắp, đĩa tròn hoặc đáy hộp để đặt họa tiết hay làm mặt đồng hồ."
+  },
+  {
+    "id": "m2-6",
+    "title": "Chép góc bằng hai thanh bìa",
+    "topic": 12,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai thanh bìa cứng, Đinh tán giấy, Bút chì, Hai tấm gỗ đặt sẵn",
+    "need": "Chép góc nghiêng của khung, góc kệ hay hai tấm gỗ để làm mẫu cắt."
+  },
+  {
+    "id": "m2-7",
+    "title": "Chép mép cong bằng vòng đệm",
+    "topic": 12,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Miếng gỗ có cạnh cong nhẵn, Bìa mỏng, Vòng đệm phẳng, Bút chì, Người lớn dùng kéo",
+    "need": "Làm mẫu bìa vừa cạnh gỗ cong, mép tường lệch hoặc thành hộp."
+  },
+  {
+    "id": "m2-8",
+    "title": "Lấy dấu cách đều bằng giấy gấp",
+    "topic": 12,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dải bìa, Giấy thừa, Bút chì, Dụng cụ bấm lỗ dùng dưới giám sát",
+    "need": "Chia vị trí bấm lỗ, đính cúc hoặc gieo hạt mà không cần thước chia vạch."
+  },
+  {
+    "id": "m3-1",
+    "title": "Đan sợi vá lỗ tất không cần miếng đắp",
+    "topic": 16,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tất có lỗ nhỏ, Trứng gỗ hoặc vật tròn nhẵn, Kim khâu len đầu tù, Sợi len",
+    "need": "Đan bù chỗ sờn trên tất, găng tay hoặc áo len mỏng."
+  },
+  {
+    "id": "m3-2",
+    "title": "Khép khe vải bằng mũi giấu chỉ",
+    "topic": 16,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Gối bị hở đường may, Kim khâu tay, Chỉ, Người lớn hỗ trợ",
+    "need": "Khép khe hở nhỏ ở vỏ gối hoặc thú bông."
+  },
+  {
+    "id": "m3-3",
+    "title": "Khâu viền bằng mũi thùa khuy",
+    "topic": 16,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Miếng nỉ nhỏ, Kim khâu tay, Chỉ thêu hoặc len mảnh, Bút chì",
+    "need": "Viền miếng lót, mép chăn hoặc ghép hai lớp nỉ để làm túi."
+  },
+  {
+    "id": "m3-4",
+    "title": "Làm vòng dây gài cúc",
+    "topic": 16,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây mềm, Cúc dài, Kẹp, Kim chỉ, Túi vải",
+    "need": "Làm khóa cho túi vải, bìa sổ hoặc vỏ gối."
+  },
+  {
+    "id": "m3-5",
+    "title": "Quấn quả bông bằng nĩa",
+    "topic": 13,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Len, Nĩa nhẵn, Sợi len ngắn để buộc, Kéo đầu tròn",
+    "need": "Làm dấu nhận ra túi đồ, đầu dây kéo hoặc dụng cụ chấm màu lên giấy."
+  },
+  {
+    "id": "m3-6",
+    "title": "Làm tua dây bằng một miếng bìa",
+    "topic": 13,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Len, Bìa cứng hình chữ nhật, Kéo, Sợi len ngắn",
+    "need": "Làm dây kéo khóa túi, đánh dấu chìa khóa hoặc làm dây kẹp sách."
+  },
+  {
+    "id": "m3-7",
+    "title": "Cuộn len từ bó lớn để khỏi rối",
+    "topic": 13,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bó len dạng vòng, Ghế có lưng tựa",
+    "need": "Thu gọn bó len, dây bông hoặc dây đay mềm để dùng dần."
+  },
+  {
+    "id": "m3-8",
+    "title": "Xỏ sợi qua kim bằng vòng dây mảnh",
+    "topic": 13,
+    "phase": 5,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kim đầu tù có lỗ rộng, Len, Dây kim loại mảnh, Băng dính, Người lớn làm vòng dây",
+    "need": "Luồn len dày qua kim đầu tù để khâu đồ thủ công."
   }
 ]

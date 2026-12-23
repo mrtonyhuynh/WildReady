@@ -1,0 +1,54 @@
+{
+  "key": "m3-4",
+  "slug": "m3-4",
+  "status": "published",
+  "keywords": ["Quai cúc", "Vòng gài", "Khuy áo"],
+  "needs": ["Dây mềm", "Cúc dài", "Kẹp", "Kim chỉ", "Túi vải"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng nút to trên miếng vải tập. Không gắn vào quần áo đang mặc.",
+  "limit": "Chỉ dùng để đóng đồ nhẹ. Người lớn giúp cắt vải và trông chừng kim.",
+  "why": "Quai gấp thành vòng giữ nút, giúp mở và đóng túi nhỏ.",
+  "source": "https://www.sewing.org/files/guidelines/12_201_button_loops.pdf#page=1",
+  "publisher": "Sewing & Craft Alliance",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn dây và cúc",
+      "body": "Lấy dây mềm không co giãn và một cúc dài đã đính chắc vào túi.",
+      "alt": "Cúc gỗ dài và dây sáng màu",
+      "image": "/lessons/m3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ướm vòng",
+      "body": "Gập dây thành chữ U. Luồn thử qua cúc. Vòng phải vừa lọt khi nghiêng cúc.",
+      "alt": "Vòng chữ U quanh cúc",
+      "image": "/lessons/m3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kẹp hai đuôi dây",
+      "body": "Đặt hai đầu dây lên mặt trong nắp túi. Kẹp giữ, để phần vòng nhô ra ngoài mép.",
+      "alt": "Kẹp giữ quai trên nắp túi",
+      "image": "/lessons/m3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Khâu giữ hai đầu",
+      "body": "Nhờ người lớn khâu nhiều mũi qua cả dây và vải. Kéo nhẹ để thử xem dây có tuột không.",
+      "alt": "Mũi khâu giữ hai đuôi dây",
+      "image": "/lessons/m3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử gài",
+      "body": "Nghiêng cúc, luồn qua vòng rồi xoay ngang. Lắc nhẹ nắp, cúc phải giữ được vòng.",
+      "alt": "Cúc gỗ gài qua quai",
+      "image": "/lessons/m3-4/5.webp"
+    }
+  ],
+  "title": "Làm vòng dây gài cúc",
+  "use": "Làm khóa cho túi vải, bìa sổ hoặc vỏ gối.",
+  "benefit": "Gài được cúc mà không cần rạch lỗ trên vải."
+}

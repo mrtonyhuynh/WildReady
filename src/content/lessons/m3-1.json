@@ -1,0 +1,59 @@
+{
+  "key": "m3-1",
+  "slug": "m3-1",
+  "status": "published",
+  "keywords": ["vá tất", "đan sợi", "trứng gỗ"],
+  "needs": [
+    "Tất có lỗ nhỏ",
+    "Trứng gỗ hoặc vật tròn nhẵn",
+    "Kim khâu len đầu tù",
+    "Sợi len"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Không có trứng gỗ? Nhờ người lớn giữ một quả bóng nhỏ dưới lỗ.",
+  "limit": "Chỉ vá lỗ nhỏ, mép vải còn chắc. Dùng kim đầu tù. Người lớn cất kim sau khi khâu.",
+  "why": "Sợi mới đan ngang dọc che lỗ và giữ mép tất lại.",
+  "source": "https://tischlibrary.tufts.edu/node/3950",
+  "publisher": "Tufts University Tisch Library",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm mép còn chắc",
+      "body": "Giặt và phơi khô tất. Chọn lỗ nhỏ, xung quanh còn chắc để giữ sợi mới.",
+      "alt": "Lỗ nhỏ trên tất",
+      "image": "/lessons/m3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đỡ phía dưới",
+      "body": "Luồn quả trứng gỗ vào tất, kê ngay dưới lỗ. Vuốt cho phẳng, không kéo căng.",
+      "alt": "Vật tròn đỡ dưới chỗ rách",
+      "image": "/lessons/m3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bắc cầu bằng sợi dọc",
+      "body": "Nhờ người lớn luồn kim qua phần tất lành ở hai bên lỗ. Làm nhiều đường song song sát nhau.",
+      "alt": "Sợi dọc bắc qua lỗ",
+      "image": "/lessons/m3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đan ngang qua cầu",
+      "body": "Luồn sợi ngang trên một sợi, dưới một sợi. Sang hàng kế, đổi trên thành dưới và ngược lại.",
+      "alt": "Kim đưa sợi ngang qua hàng dọc",
+      "image": "/lessons/m3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giấu đầu sợi",
+      "body": "Luồn đuôi len dưới vài mũi ở mép, nhờ người lớn cắt phần thừa. Lấy vật đỡ ra, kiểm tra chỗ cộm.",
+      "alt": "Mảng đan kín chỗ thủng",
+      "image": "/lessons/m3-1/5.webp"
+    }
+  ],
+  "title": "Đan sợi vá lỗ tất không cần miếng đắp",
+  "use": "Đan bù chỗ sờn trên tất, găng tay hoặc áo len mỏng.",
+  "benefit": "Giúp tất bền hơn và giảm đồ phải bỏ."
+}

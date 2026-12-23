@@ -1,0 +1,54 @@
+{
+  "key": "m3-7",
+  "slug": "m3-7",
+  "status": "published",
+  "keywords": ["cuộn len", "skein", "gỡ rối"],
+  "needs": ["Bó len dạng vòng", "Ghế có lưng tựa"],
+  "without": ["điện lưới"],
+  "alternative": "Có thể nhờ một người dang hai tay đỡ vòng len thay cho lưng ghế.",
+  "limit": "Không kéo mạnh hoặc quấn quanh cổ tay. Dừng nếu len thắt nút.",
+  "why": "Giữ sợi chạy trơn rồi cuộn lỏng giúp len dễ lấy và ít rối.",
+  "source": "https://www.craftyarncouncil.com/files/CIP/CYC_CIP_Knit_Program.pdf#page=8",
+  "publisher": "Craft Yarn Council",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Mở bó thành vòng",
+      "body": "Trải bó len thành vòng rộng. Giữ nguyên dây buộc bó cho đến khi có chỗ đỡ.",
+      "alt": "Bó len mở thành vòng",
+      "image": "/lessons/m3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dùng ghế làm giá",
+      "body": "Cho vòng len ôm quanh lưng ghế chắc. Nhờ người lớn tháo dây buộc mà không cắt vào sợi len.",
+      "alt": "Len ôm lưng ghế",
+      "image": "/lessons/m3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm đầu sợi chạy trơn",
+      "body": "Rút thử một đoạn ngắn. Nếu mắc, dừng lại và gỡ vòng đang vắt ngang.",
+      "alt": "Đầu sợi được kéo khỏi bó",
+      "image": "/lessons/m3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cuộn lõi mềm",
+      "body": "Quấn lỏng vài vòng quanh hai ngón tay rồi rút ngón ra ngay. Gấp bó nhỏ lại làm lõi.",
+      "alt": "Lõi len nhỏ trên tay",
+      "image": "/lessons/m3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xoay cuộn khi quấn",
+      "body": "Quấn quanh lõi, xoay một chút sau vài vòng. Cuối cùng giắt đuôi len dưới một vòng ngoài.",
+      "alt": "Cuộn len tròn",
+      "image": "/lessons/m3-7/5.webp"
+    }
+  ],
+  "title": "Cuộn len từ bó lớn để khỏi rối",
+  "use": "Thu gọn bó len, dây bông hoặc dây đay mềm để dùng dần.",
+  "benefit": "Giữ len dễ rút và giảm rối khi làm thủ công."
+}

@@ -1,0 +1,54 @@
+{
+  "key": "m3-5",
+  "slug": "m3-5",
+  "status": "published",
+  "keywords": ["quả bông", "len", "nĩa"],
+  "needs": ["Len", "Nĩa nhẵn", "Sợi len ngắn để buộc", "Kéo đầu tròn"],
+  "without": ["điện lưới"],
+  "alternative": "Giữ lại sợi buộc dài để gắn quả bông vào đồ dùng.",
+  "limit": "Nĩa có thể nhọn. Kéo do người lớn dùng. Quả bông nhỏ, không cho vào miệng.",
+  "why": "Len quấn thành bó, buộc giữa rồi cắt vòng sẽ bung thành quả bông.",
+  "source": "https://www.winchcombe.w-berks.sch.uk/_site/data/files/learning%20groups/foundation/F97EB359BA60909DC779892BE63AA414.pdf#page=2",
+  "publisher": "Winchcombe Church of England Primary School",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Để sẵn dây buộc",
+      "body": "Luồn một sợi len ngắn qua khe giữa nĩa. Để hai đầu đủ dài để thắt nút.",
+      "alt": "Dây buộc giữa răng nĩa",
+      "image": "/lessons/m3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Quấn ngang răng nĩa",
+      "body": "Dùng sợi khác quấn quanh cả bốn răng thành một bó dày. Chừa hai đầu dây buộc ra ngoài.",
+      "alt": "Len đỏ quấn ngang nĩa",
+      "image": "/lessons/m3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Buộc thật chặt ở giữa",
+      "body": "Đưa hai đầu dây ngắn ôm quanh giữa bó len. Thắt hai lần để bó len không bung.",
+      "alt": "Sợi buộc siết giữa bó",
+      "image": "/lessons/m3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cắt hai bên",
+      "body": "Trượt bó len ra. Nhờ người lớn cắt các vòng ở hai bên, tránh sợi buộc giữa.",
+      "alt": "Kéo cắt vòng len ở bên",
+      "image": "/lessons/m3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Làm bông tròn",
+      "body": "Xòe các sợi. Nhờ người lớn tỉa chỗ dài. Giữ dây buộc làm quai nếu muốn treo.",
+      "alt": "Quả bông đỏ xòe tròn",
+      "image": "/lessons/m3-5/5.webp"
+    }
+  ],
+  "title": "Quấn quả bông bằng nĩa",
+  "use": "Làm dấu nhận ra túi đồ, đầu dây kéo hoặc dụng cụ chấm màu lên giấy.",
+  "benefit": "Tận dụng len thừa thành món trang trí mềm."
+}

@@ -1,0 +1,54 @@
+{
+  "key": "m1-7",
+  "slug": "m1-7",
+  "status": "published",
+  "keywords": ["xi-phông", "trọng lực", "mực nước"],
+  "needs": ["Ống nhựa trong mềm", "Hai chậu nhỏ", "Nước sạch"],
+  "without": ["điện lưới"],
+  "alternative": "Nhúng cả ống dưới nước để đuổi hết bọt khí nếu ống không giữ nước.",
+  "limit": "Chỉ dùng ít nước sạch ở nơi dễ lau. Không hút ống bằng miệng. Người lớn giám sát để tránh tràn và vấp.",
+  "why": "Ống phải đầy nước. Khi đầu ra thấp hơn mặt nước bên trên, nước có thể chảy qua cả đoạn ống vòng lên cao.",
+  "source": "https://nbmg.unr.edu/scienceeducation/ScienceOfTheComstock/Physics-Siphons.html",
+  "publisher": "Nevada Bureau of Mines and Geology",
+  "reviewed": "2026-12-23",
+  "title": "Chuyển nước qua ống không cần bơm",
+  "use": "Chia nước tưới từ chậu cao xuống chậu thấp mà không cần bê cả chậu.",
+  "benefit": "Có thể dừng dòng nước bằng cách nhấc đầu lấy nước ra ngoài.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt một chậu thấp hơn",
+      "body": "Đặt chậu có nước trên bậc chắc, chậu trống bên dưới.",
+      "alt": "Chậu nước đặt cao hơn chậu hứng",
+      "image": "/lessons/m1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm đầy ống",
+      "body": "Nhấn cả ống xuống nước. Nghiêng ống cho đến khi không còn bọt khí thoát ra.",
+      "alt": "Hai tay dìm ống xuống nước",
+      "image": "/lessons/m1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bịt đầu sẽ đưa ra",
+      "body": "Giữ một đầu ngập trong chậu trên. Dùng ngón tay bịt đầu kia ngay dưới nước.",
+      "alt": "Ngón tay bịt đầu ống dưới nước",
+      "image": "/lessons/m1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hạ đầu đã bịt",
+      "body": "Đưa đầu đang bịt xuống chậu dưới, thấp hơn mặt nước chậu trên. Đừng để ống bị gập.",
+      "alt": "Một đầu ống hạ xuống chậu thấp",
+      "image": "/lessons/m1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Mở cho nước chảy",
+      "body": "Bỏ ngón tay ra. Muốn dừng, nhấc đầu ống ở chậu trên ra khỏi nước.",
+      "alt": "Nước chảy từ ống xuống chậu",
+      "image": "/lessons/m1-7/5.webp"
+    }
+  ]
+}

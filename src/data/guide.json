@@ -54,5 +54,29 @@
   {
     "title": "Làm khung, tạo khuôn và xếp nếp",
     "ids": ["k3-5", "k3-6", "k3-7", "k3-8"]
+  },
+  {
+    "title": "Dùng sức nhẹ và đo vật nhỏ",
+    "ids": ["m1-1", "m1-2", "m1-3", "m1-4"]
+  },
+  {
+    "title": "Dùng nước và nam châm",
+    "ids": ["m1-5", "m1-6", "m1-7", "m1-8"]
+  },
+  {
+    "title": "Sao hình và phóng mẫu",
+    "ids": ["m2-1", "m2-2", "m2-3", "m2-4"]
+  },
+  {
+    "title": "Lấy dấu để làm đồ vừa khít",
+    "ids": ["m2-5", "m2-6", "m2-7", "m2-8"]
+  },
+  {
+    "title": "Vá, viền và gài vải",
+    "ids": ["m3-1", "m3-2", "m3-3", "m3-4"]
+  },
+  {
+    "title": "Quấn len và xỏ sợi",
+    "ids": ["m3-5", "m3-6", "m3-7", "m3-8"]
   }
 ]

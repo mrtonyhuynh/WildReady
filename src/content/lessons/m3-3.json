@@ -1,0 +1,59 @@
+{
+  "key": "m3-3",
+  "slug": "m3-3",
+  "status": "published",
+  "keywords": ["nỉ", "mũi chăn", "viền"],
+  "needs": [
+    "Miếng nỉ nhỏ",
+    "Kim khâu tay",
+    "Chỉ thêu hoặc len mảnh",
+    "Bút chì"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Tập trước trên hai miếng giấy đục lỗ, không cần kim.",
+  "limit": "Kim nhọn và kéo chỉ dùng cùng người lớn. Mũi đều, không kéo làm nhăn nỉ.",
+  "why": "Vòng chỉ ôm mép nỉ, tạo đường viền đều và giúp trang trí.",
+  "source": "https://extension.oregonstate.edu/sites/extd8/files/documents/4-h320-13.pdf#page=4",
+  "publisher": "Oregon State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chấm một hàng dấu",
+      "body": "Đặt miếng nỉ phẳng. Chấm các điểm cách đều nhau và cách mép bằng nhau.",
+      "alt": "Dấu chấm dọc mép nỉ xanh",
+      "image": "/lessons/m3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xỏ chỉ nổi màu",
+      "body": "Nhờ người lớn xỏ chỉ qua kim và thắt nút. Chọn màu khác với nỉ để nhìn rõ đường chỉ.",
+      "alt": "Chỉ vàng luồn qua kim",
+      "image": "/lessons/m3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Giữ vòng chỉ",
+      "body": "Cố định chỉ ở mép. Đâm kim qua dấu đầu, để vòng chỉ còn lỏng và đưa đầu kim qua vòng.",
+      "alt": "Kim đi qua vòng chỉ",
+      "image": "/lessons/m3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kéo về phía mép",
+      "body": "Kéo nhẹ cho vòng ôm mép nỉ. Lặp ở dấu tiếp theo, luôn luồn kim qua vòng trước khi kéo.",
+      "alt": "Mũi vàng ôm mép nỉ",
+      "image": "/lessons/m3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khóa mũi cuối",
+      "body": "Luồn kim qua mũi cuối, tạo vòng rồi luồn qua vòng và kéo chặt. Nhờ người lớn cắt chỉ.",
+      "alt": "Đường viền đều ở góc",
+      "image": "/lessons/m3-3/5.webp"
+    }
+  ],
+  "title": "Khâu viền bằng mũi thùa khuy",
+  "use": "Viền miếng lót, mép chăn hoặc ghép hai lớp nỉ để làm túi.",
+  "benefit": "Vòng chỉ giữ mép vải, các mũi ngang nối nhau thành đường viền."
+}

@@ -1,0 +1,54 @@
+{
+  "key": "m3-6",
+  "slug": "m3-6",
+  "status": "published",
+  "keywords": ["tua rua", "len", "bìa cứng"],
+  "needs": ["Len", "Bìa cứng hình chữ nhật", "Kéo", "Sợi len ngắn"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng bìa hộp sạch. Chọn chiều dài bìa bằng chiều dài tua muốn làm.",
+  "limit": "Người lớn cắt bìa và dùng kéo. Tua rua chỉ để trang trí, không chịu lực.",
+  "why": "Quấn len quanh bìa tạo nhiều sợi bằng nhau. Buộc đầu và cắt vòng thành tua.",
+  "source": "https://www.lionbrand.com/community/blog/make-tassels-6-easy-steps/",
+  "publisher": "Lion Brand Yarn",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chiều dài",
+      "body": "Cạnh dài của bìa bằng chiều dài tua mong muốn. Dùng bìa hộp sạch.",
+      "alt": "Miếng bìa cạnh cuộn len vàng",
+      "image": "/lessons/m3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Quấn quanh bìa",
+      "body": "Quấn len từ trên xuống dưới nhiều vòng. Xếp sợi sát nhau, đừng siết cong bìa.",
+      "alt": "Sợi len chạy dọc tấm bìa",
+      "image": "/lessons/m3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Buộc giữ bó len",
+      "body": "Luồn dây qua đầu trên của các vòng để làm quai. Trượt bó ra và buộc ngang gần đầu trên để tạo cổ tua.",
+      "alt": "Sợi ngang siết cổ tua",
+      "image": "/lessons/m3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cắt đầu dưới",
+      "body": "Nhờ người lớn cắt tất cả vòng ở đầu dưới. Giữ nguyên phần đầu đã buộc.",
+      "alt": "Kéo cắt đầu dưới bó len",
+      "image": "/lessons/m3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chỉnh tua",
+      "body": "Vuốt các sợi thẳng xuống, tỉa đều. Buộc quai vào khóa kéo để dễ cầm.",
+      "alt": "Tua vàng có quai",
+      "image": "/lessons/m3-6/5.webp"
+    }
+  ],
+  "title": "Làm tua dây bằng một miếng bìa",
+  "use": "Làm dây kéo khóa túi, đánh dấu chìa khóa hoặc làm dây kẹp sách.",
+  "benefit": "Tạo tua rua đều từ len thừa."
+}

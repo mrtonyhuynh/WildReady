@@ -1,0 +1,54 @@
+{
+  "key": "m2-5",
+  "slug": "m2-5",
+  "status": "published",
+  "keywords": ["Hình tròn", "Tâm", "Gấp giấy"],
+  "needs": ["Nắp tròn", "Giấy", "Bút chì", "Người lớn dùng kéo"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu khó gấp đúng mép, người lớn có thể giúp căn hai nửa hình.",
+  "limit": "Nắp tròn phải được vẽ rõ. Gấp lệch sẽ làm dấu tâm sai.",
+  "why": "Hai nếp gấp qua đường kính gặp nhau ở giữa hình tròn.",
+  "source": "https://www.cut-the-knot.org/pythagoras/PaperFolding/CircleCenterByPaperfolding.shtml",
+  "publisher": "Cut the Knot",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy hình nắp",
+      "body": "Úp nắp lên giấy, vẽ sát vành. Nhờ người lớn cắt đúng đường tròn.",
+      "alt": "Bút chì vẽ quanh nắp",
+      "image": "/lessons/m2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gấp khít hai nửa",
+      "body": "Gấp đôi miếng tròn sao cho hai mép cong trùng nhau. Miết nếp.",
+      "alt": "Miếng giấy tròn gấp đôi",
+      "image": "/lessons/m2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Mở ra",
+      "body": "Trải phẳng. Nếp thứ nhất là một đường đi qua tâm.",
+      "alt": "Đường gấp đi qua giữa hình",
+      "image": "/lessons/m2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gấp theo hướng khác",
+      "body": "Xoay miếng giấy một chút rồi gấp đôi lần nữa. Vẫn phải khớp hai mép cong.",
+      "alt": "Hai mép cong khớp nhau",
+      "image": "/lessons/m2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chấm điểm giao",
+      "body": "Mở giấy và chấm nơi hai nếp gặp nhau. Đặt giấy khít lên nắp để xác định điểm giữa.",
+      "alt": "Dấu chéo ở giao điểm hai nếp",
+      "image": "/lessons/m2-5/5.webp"
+    }
+  ],
+  "title": "Tìm tâm nắp tròn bằng nếp giấy",
+  "use": "Tìm giữa nắp, đĩa tròn hoặc đáy hộp để đặt họa tiết hay làm mặt đồng hồ.",
+  "benefit": "Nhìn thấy tâm nằm nơi hai đường giữa gặp nhau."
+}

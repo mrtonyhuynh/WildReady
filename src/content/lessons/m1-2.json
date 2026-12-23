@@ -1,0 +1,54 @@
+{
+  "key": "m1-2",
+  "slug": "m1-2",
+  "status": "published",
+  "keywords": ["con lăn", "ma sát", "chuyển động"],
+  "needs": ["Hộp nhỏ, nhẹ", "Ba thanh gỗ tròn cùng cỡ", "Bàn thấp"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng ba đoạn ống tròn ngắn, nhẵn và cùng cỡ.",
+  "limit": "Chỉ dùng hộp nhẹ trên bàn thấp. Con lăn có thể văng ra. Người lớn giám sát.",
+  "why": "Con lăn đổi trượt thành lăn, thường làm hộp dễ di chuyển hơn.",
+  "source": "https://getintoenergy.org/wp-content/uploads/Educators/CEWD-Physics-Experiments.pdf#page=3",
+  "publisher": "Center for Energy Workforce Development",
+  "reviewed": "2026-12-23",
+  "title": "Di chuyển hộp bằng con lăn",
+  "use": "Di chuyển hộp nhỏ trên bàn mà không kéo rê đáy.",
+  "benefit": "Thấy con lăn giúp giảm lực cần để dịch vật.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn ba thanh tròn",
+      "body": "Lấy ba thanh cùng đường kính, dài hơn bề ngang hộp.",
+      "alt": "Hộp nhỏ và ba thanh gỗ tròn",
+      "image": "/lessons/m1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xếp song song",
+      "body": "Đặt các thanh nằm ngang đường đi của hộp. Chừa khoảng đều giữa các thanh.",
+      "alt": "Ba thanh gỗ xếp song song",
+      "image": "/lessons/m1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt hộp lên",
+      "body": "Để cả ba thanh đỡ đáy hộp. Giữ hộp cách xa mép bàn.",
+      "alt": "Đáy hộp nằm trên ba con lăn",
+      "image": "/lessons/m1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đẩy thật chậm",
+      "body": "Đẩy hộp tới. Dừng khi thanh sau cùng vừa lăn ra khỏi đáy.",
+      "alt": "Bàn tay đẩy hộp qua các thanh",
+      "image": "/lessons/m1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đưa thanh sau ra trước",
+      "body": "Đặt thanh vừa rời hộp vào phía trước. Đẩy tiếp và lặp lại.",
+      "alt": "Một thanh được đưa về trước hộp",
+      "image": "/lessons/m1-2/5.webp"
+    }
+  ]
+}

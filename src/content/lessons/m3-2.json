@@ -1,0 +1,54 @@
+{
+  "key": "m3-2",
+  "slug": "m3-2",
+  "status": "published",
+  "keywords": ["mũi giấu", "khép đường may", "gối"],
+  "needs": ["Gối bị hở đường may", "Kim khâu tay", "Chỉ", "Người lớn hỗ trợ"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu mép vải tưa hoặc ruột gối lòi ra, nhờ người lớn sửa trước.",
+  "limit": "Nhờ người lớn cầm kim nhọn. Tránh kéo mạnh làm vải nhăn hoặc rách.",
+  "why": "Mũi kim nhỏ luân phiên hai mép gấp, rồi biến mất khi kéo chỉ vừa tay.",
+  "source": "https://blog.treasurie.com/invisible-stitch-ladder/",
+  "publisher": "Treasurie",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt hai mép đối nhau",
+      "body": "Nhét bông vào trong gối. Gấp hai mép vải vào trong sao cho hai nếp chạm nhau.",
+      "alt": "Khe ở mép gối",
+      "image": "/lessons/m3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chuẩn bị kim chỉ",
+      "body": "Nhờ người lớn xỏ kim và thắt nút cuối chỉ. Dùng chỉ khác màu khi tập để dễ nhìn.",
+      "alt": "Kim và chỉ",
+      "image": "/lessons/m3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Giấu nút bên trong",
+      "body": "Đưa kim từ trong ra ở một nếp gấp. Luồn kim dọc nếp đối diện một đoạn bằng hạt gạo.",
+      "alt": "Mũi kim nằm trong nếp gấp",
+      "image": "/lessons/m3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Khâu như bậc thang",
+      "body": "Sang nếp bên kia, bắt đầu ngay đối diện chỗ kim vừa ra. Lặp lại để chỉ bắc ngang như bậc thang.",
+      "alt": "Các bậc chỉ nối hai bên",
+      "image": "/lessons/m3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kéo cho khe khép",
+      "body": "Kéo chỉ từ từ sau vài mũi. Khi hai mép vừa khít, nhờ người lớn khóa chỉ và giấu nút.",
+      "alt": "Khe vải đã khép",
+      "image": "/lessons/m3-2/5.webp"
+    }
+  ],
+  "title": "Khép khe vải bằng mũi giấu chỉ",
+  "use": "Khép khe hở nhỏ ở vỏ gối hoặc thú bông.",
+  "benefit": "Đường khâu kín đáo, giữ ruột gối bên trong."
+}

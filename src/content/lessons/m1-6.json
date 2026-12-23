@@ -1,0 +1,54 @@
+{
+  "key": "m1-6",
+  "slug": "m1-6",
+  "status": "published",
+  "keywords": ["ống hút", "áp suất", "giọt nước"],
+  "needs": ["Ống hút thẳng", "Hai cốc", "Nước sạch"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng ống hút giấy còn cứng để nhỏ vài giọt.",
+  "limit": "Chỉ dùng nước sạch, không hút bằng miệng và không dùng chung ống hút. Tránh nước nóng.",
+  "why": "Ngón tay chặn đầu ống giữ nước bên trong. Mở đầu ống thì nước chảy ra.",
+  "source": "https://www.sciencefun.org/kidszone/experiments/understanding-air-pressure-weather-science-experiment/",
+  "publisher": "Science Fun for Everyone",
+  "reviewed": "2026-12-23",
+  "title": "Dùng ống hút để nhỏ giọt",
+  "use": "Tưới hạt nhỏ, làm ẩm góc giấy hoặc chuyển từng giọt nước pha màu.",
+  "benefit": "Lấy và thả lượng nước nhỏ mà không bóp chai.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt hai cốc cạnh nhau",
+      "body": "Cho nước vào một cốc, để cốc kia rỗng. Có thể pha chút màu thực phẩm cho dễ nhìn.",
+      "alt": "Ống hút cạnh hai cốc",
+      "image": "/lessons/m1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Nhúng đầu ống",
+      "body": "Cắm một đầu ống vào nước. Để hở đầu trên cho nước vào ống.",
+      "alt": "Đầu ống ngập trong nước màu",
+      "image": "/lessons/m1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bịt kín đầu trên",
+      "body": "Khi ống còn trong nước, dùng đầu ngón tay bịt kín miệng ống phía trên.",
+      "alt": "Ngón tay bịt miệng ống",
+      "image": "/lessons/m1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giữ tay khi nhấc",
+      "body": "Nhấc ống thẳng lên rồi chuyển sang cốc trống. Giữ ngón tay ở nguyên chỗ.",
+      "alt": "Nước nằm trong ống trên cốc rỗng",
+      "image": "/lessons/m1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Hé tay rồi bịt lại",
+      "body": "Hé ngón tay cho nước nhỏ xuống. Bịt lại để ngừng. Thử trên từng ô của khay ươm.",
+      "alt": "Giọt nước rơi từ đầu ống",
+      "image": "/lessons/m1-6/5.webp"
+    }
+  ]
+}

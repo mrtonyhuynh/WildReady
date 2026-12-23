@@ -1,0 +1,59 @@
+{
+  "key": "m2-6",
+  "slug": "m2-6",
+  "status": "published",
+  "keywords": ["Góc", "Bản lề", "Bìa cứng"],
+  "needs": [
+    "Hai thanh bìa cứng",
+    "Đinh tán giấy",
+    "Bút chì",
+    "Hai tấm gỗ đặt sẵn"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Nếu không có đinh tán giấy, người lớn có thể giữ hai thanh tại điểm xoay.",
+  "limit": "Chỉ đo góc giữa hai tấm đã đặt yên. Không tự di chuyển hoặc cưa gỗ.",
+  "why": "Hai thanh xoay theo hai cạnh, giữ lại độ mở của góc.",
+  "source": "https://www.woodworkersjournal.com/adding-angles-miter-gauge/",
+  "publisher": "Woodworkers Journal",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai thanh",
+      "body": "Lấy hai dải bìa thẳng, cứng và một chốt giấy hai chân.",
+      "alt": "Hai thanh bìa và chốt",
+      "image": "/lessons/m2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm khớp xoay",
+      "body": "Nhờ người lớn đục lỗ gần đầu hai thanh rồi gắn chốt. Chỉnh để xoay được nhưng không lỏng.",
+      "alt": "Chốt nối đầu hai thanh",
+      "image": "/lessons/m2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Áp vào góc mẫu",
+      "body": "Xoay hai thanh cho mỗi thanh nằm sát một cạnh gỗ.",
+      "alt": "Bìa áp vào hai cạnh gỗ",
+      "image": "/lessons/m2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giữ độ mở",
+      "body": "Kẹp chặt chỗ chốt và nhấc cả hai thanh lên cùng lúc. Đừng để hai thanh xê dịch.",
+      "alt": "Hai thanh giữ nguyên góc mở",
+      "image": "/lessons/m2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chép lại góc",
+      "body": "Đặt lên giấy, kẻ sát hai cạnh đã áp vào gỗ. Kéo dài hai nét cho tới khi gặp nhau.",
+      "alt": "Góc được vẽ theo cạnh bìa",
+      "image": "/lessons/m2-6/5.webp"
+    }
+  ],
+  "title": "Chép góc bằng hai thanh bìa",
+  "use": "Chép góc nghiêng của khung, góc kệ hay hai tấm gỗ để làm mẫu cắt.",
+  "benefit": "Giúp ghi lại góc mà không cần đọc độ."
+}

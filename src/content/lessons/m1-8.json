@@ -1,0 +1,60 @@
+{
+  "key": "m1-8",
+  "slug": "m1-8",
+  "status": "published",
+  "keywords": ["nam châm", "sắt", "tách vật liệu"],
+  "needs": [
+    "Khay gạo mẫu không dùng ăn",
+    "Kẹp giấy thép lớn",
+    "Nam châm thanh lớn",
+    "Túi vải mỏng",
+    "Bát"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Có thể dùng giấy vụn thay cho gạo.",
+  "limit": "Chỉ làm cùng người lớn. Không dùng nam châm nhỏ, nam châm quá mạnh hay vật sắc. Cất xa trẻ nhỏ.",
+  "why": "Nam châm hút kẹp bằng sắt hoặc thép qua lớp vải, còn gạo không bị hút.",
+  "source": "https://demolab.chem.wisc.edu/general-chemistry-demonstrations-topic-page/matter-and-mixtures-separating-sugar-and-iron-fillings-2/",
+  "publisher": "University of Wisconsin–Madison Demonstration Lab",
+  "reviewed": "2026-12-23",
+  "title": "Tách đồ sắt bằng nam châm bọc vải",
+  "use": "Thu gom kẹp sắt lẫn trong hạt khô, mùn cưa hoặc vụn giấy.",
+  "benefit": "Biết nam châm giúp tách một số vật liệu có sắt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Thử xem có hút không",
+      "body": "Đưa nam châm lại gần một kẹp giấy. Chỉ dùng kẹp bị hút để thử trên khay gạo mẫu.",
+      "alt": "Kẹp giấy trên khay gạo cạnh nam châm",
+      "image": "/lessons/m1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Bọc nam châm",
+      "body": "Cho thanh nam châm lớn vào túi vải mỏng. Nắm chắc miệng túi.",
+      "alt": "Thanh nam châm luồn vào túi vàng",
+      "image": "/lessons/m1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Rê sát mặt khay",
+      "body": "Rê đáy túi chậm qua chỗ có kẹp. Dàn gạo mỏng để kẹp dễ bám.",
+      "alt": "Túi lướt sát mặt gạo",
+      "image": "/lessons/m1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhấc cả túi",
+      "body": "Đưa túi cùng những chiếc kẹp bám bên ngoài sang bát trống.",
+      "alt": "Các kẹp bám dưới túi",
+      "image": "/lessons/m1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Rút nam châm ra",
+      "body": "Giữ đáy túi trên bát rồi kéo nam châm ra khỏi túi. Kẹp sẽ rơi vào bát.",
+      "alt": "Kẹp rơi vào bát khi nam châm tách khỏi túi",
+      "image": "/lessons/m1-8/5.webp"
+    }
+  ]
+}

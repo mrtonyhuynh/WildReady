@@ -1,0 +1,54 @@
+{
+  "key": "m2-3",
+  "slug": "m2-3",
+  "status": "published",
+  "keywords": ["Lưới ô vuông", "Phóng to", "Tỉ lệ"],
+  "needs": ["Giấy có ô vuông nhỏ", "Giấy có ô vuông lớn", "Bút chì", "Thước"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu khó vẽ cong, đánh dấu vài điểm trong mỗi ô rồi nối nhẹ.",
+  "limit": "Đếm ô lệch sẽ làm hình méo. Chỉ phóng to hình đơn giản.",
+  "why": "Chép từng phần vào ô lớn giúp hình lớn lên mà vẫn giữ dáng.",
+  "source": "https://extension.oregonstate.edu/sites/extd8/files/2023-07/Learning%20to%20Use%20Wood.pdf#page=4",
+  "publisher": "Oregon State University Extension",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kẻ ô trên mẫu",
+      "body": "Chia hình nhỏ thành các ô vuông bằng nhau. Đếm số hàng và số cột.",
+      "alt": "Hình lá trên ô nhỏ",
+      "image": "/lessons/m2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kẻ ô lớn hơn",
+      "body": "Kẻ đúng số hàng và cột ấy trên tờ mới. Muốn hình lớn gấp đôi, tăng cạnh ô từ 1 lên 2 cm.",
+      "alt": "Hai lưới có ô lớn nhỏ khác nhau",
+      "image": "/lessons/m2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm cùng một ô",
+      "body": "Đếm từ góc trên bên trái trên cả hai tờ. Chấm nơi đường viền cắt cạnh ô.",
+      "alt": "Nét đầu tiên trên lưới lớn",
+      "image": "/lessons/m2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chép từng đoạn",
+      "body": "Nối các chấm trong một ô. Làm xong ô này mới chuyển sang ô cạnh nó.",
+      "alt": "Đường cong được nối qua nhiều ô",
+      "image": "/lessons/m2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra đường nối",
+      "body": "Nhìn dọc theo đường viền. Sửa chỗ bị lệch rồi tẩy nét lưới nếu cần.",
+      "alt": "Hai lá cùng dáng khác kích thước",
+      "image": "/lessons/m2-3/5.webp"
+    }
+  ],
+  "title": "Phóng to hình bằng ô vuông",
+  "use": "Phóng lớn mẫu thêu, hình trang trí hoặc bản vẽ đồ vật.",
+  "benefit": "Tập quan sát vị trí và giữ hình cân đối."
+}

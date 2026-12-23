@@ -1,0 +1,54 @@
+{
+  "key": "m2-1",
+  "slug": "m2-1",
+  "status": "published",
+  "keywords": ["Chuyển hình", "Than chì", "Lá"],
+  "needs": ["Giấy", "Bút chì", "Miếng gỗ nhẵn", "Băng dính giấy"],
+  "without": ["điện lưới"],
+  "alternative": "Không có gỗ? Thử trên bìa cứng.",
+  "limit": "Nét chì mờ có thể khó thấy. Người lớn chọn gỗ nhẵn, không dằm. Không dùng dao hay máy.",
+  "why": "Lớp chì phía sau giấy in lại đường nét lên mặt gỗ.",
+  "source": "https://www.rapidresizer.com/home/2018/10/26/updated-design-transfer-methods",
+  "publisher": "Rapid Resizer",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Vẽ mẫu",
+      "body": "Vẽ nét đơn giản trên giấy mỏng. Thử với một chiếc lá.",
+      "alt": "Mẫu chiếc lá trên giấy",
+      "image": "/lessons/m2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tô mặt sau",
+      "body": "Lật giấy. Dùng cạnh ruột bút chì mềm tô kín vùng nằm sau hình lá.",
+      "alt": "Mặt sau giấy phủ chì",
+      "image": "/lessons/m2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Giữ giấy đứng yên",
+      "body": "Úp mặt vừa tô xuống gỗ. Dán một cạnh giấy để giấy không trượt.",
+      "alt": "Giấy dán trên miếng gỗ",
+      "image": "/lessons/m2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đồ lại hình",
+      "body": "Dùng bút chì đi theo từng nét ở mặt trên. Ấn vừa đủ để nét chì in xuống.",
+      "alt": "Đầu chì đi theo nét lá",
+      "image": "/lessons/m2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nhấc một góc",
+      "body": "Giữ nguyên phần dán, nhấc giấy lên xem. Nếu thiếu nét, hạ giấy và đồ lại đúng chỗ.",
+      "alt": "Đường nét in trên gỗ",
+      "image": "/lessons/m2-1/5.webp"
+    }
+  ],
+  "title": "In nét chì lên gỗ hoặc bìa",
+  "use": "Chép mẫu hoa văn, đường cắt hoặc vị trí cần khoan lên gỗ và bìa.",
+  "benefit": "Giúp đặt hình đúng vị trí trước khi tô màu hoặc trang trí."
+}

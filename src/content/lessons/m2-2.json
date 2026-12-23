@@ -1,0 +1,54 @@
+{
+  "key": "m2-2",
+  "slug": "m2-2",
+  "status": "published",
+  "keywords": ["Chà màu", "Vân lá", "Sáp màu"],
+  "needs": ["Lá gân nổi", "Giấy mỏng", "Sáp màu"],
+  "without": ["điện lưới"],
+  "alternative": "Nếu lá khô giòn, dùng lá còn mềm và xin phép trước khi hái.",
+  "limit": "Chỉ nhặt lá sạch, không ăn lá lạ. Giữ giấy yên để hình không nhòe.",
+  "why": "Các gân nổi đẩy giấy lên, nên sáp màu làm hiện vân lá.",
+  "source": "https://www.crayola.com/docs/default-source/canada/project-plans/final-fallacrosscanada-compressed-1.pdf#page=33",
+  "publisher": "Crayola Education",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm mặt gồ lên",
+      "body": "Sờ hai mặt lá. Đặt mặt có gân nổi hướng lên trên.",
+      "alt": "Gân nổi trên lá",
+      "image": "/lessons/m2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Phủ giấy mỏng",
+      "body": "Đặt giấy lên lá, giữ chặt một góc để cả hai không trượt.",
+      "alt": "Tờ giấy phủ lá",
+      "image": "/lessons/m2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt sáp nằm ngang",
+      "body": "Bóc bớt giấy bọc sáp. Dùng cạnh dài của viên sáp thay cho đầu nhọn.",
+      "alt": "Cạnh dài của viên sáp áp lên giấy",
+      "image": "/lessons/m2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chà từ trong ra",
+      "body": "Chà nhẹ từ gân giữa ra mép lá. Đừng ấn mạnh làm các khoảng trắng bị lấp.",
+      "alt": "Gân lá dần hiện ra",
+      "image": "/lessons/m2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So với vật thật",
+      "body": "Đặt bản chà cạnh lá. Thử lại trên đồng xu hoặc miếng gỗ có vân nổi.",
+      "alt": "Bản chà sáp đặt cạnh chiếc lá",
+      "image": "/lessons/m2-2/5.webp"
+    }
+  ],
+  "title": "Chà sáp để lấy dấu vân nổi",
+  "use": "Sao lại vân lá, hoa văn dập nổi hoặc mặt đồng xu mà không phải vẽ tay.",
+  "benefit": "Nhìn rõ đường gân và hình dáng chiếc lá."
+}

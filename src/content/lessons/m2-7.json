@@ -1,0 +1,60 @@
+{
+  "key": "m2-7",
+  "slug": "m2-7",
+  "status": "published",
+  "keywords": ["Lấy dấu", "Chép đường cong", "Vòng đệm"],
+  "needs": [
+    "Miếng gỗ có cạnh cong nhẵn",
+    "Bìa mỏng",
+    "Vòng đệm phẳng",
+    "Bút chì",
+    "Người lớn dùng kéo"
+  ],
+  "without": ["điện lưới"],
+  "alternative": "Thử trên bìa thừa trước. Dùng vòng nhỏ hơn nếu mép có nhiều chỗ lượn sát nhau.",
+  "limit": "Dùng với đường cong thoải. Vòng lớn không vào được hốc hẹp. Chỉ người lớn cắt bìa.",
+  "why": "Vòng đệm giữ đầu bút cách mép gỗ gần như một khoảng cố định.",
+  "source": "https://www.popularwoodworking.com/tricks/scribing-with-washers/",
+  "publisher": "Popular Woodworking",
+  "reviewed": "2026-12-23",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt bìa sát mép",
+      "body": "Đẩy tấm bìa sát cạnh gỗ cong. Giữ bìa đứng yên và tìm chỗ hở rộng nhất.",
+      "alt": "Khe giữa bìa và gỗ cong",
+      "image": "/lessons/m2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt bút vào vòng",
+      "body": "Chọn vòng đệm có vành đủ rộng để vượt chỗ hở. Đặt vòng nằm phẳng, luồn đầu bút vào lỗ.",
+      "alt": "Đầu chì lọt vào lỗ vòng đệm",
+      "image": "/lessons/m2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Trượt theo mép",
+      "body": "Giữ bút thẳng, tì vào thành lỗ phía gỗ. Trượt sao cho vành ngoài luôn chạm gỗ.",
+      "alt": "Vòng trượt sát cạnh gỗ",
+      "image": "/lessons/m2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kiểm tra nét cong",
+      "body": "Nét trên bìa phải liền mạch. Nhờ người lớn cắt bìa theo nét vừa vẽ.",
+      "alt": "Đường cong trên bìa",
+      "image": "/lessons/m2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ướm lại",
+      "body": "Đẩy mép vừa cắt về phía gỗ. Đánh dấu chỗ còn vướng để người lớn tỉa từng ít một.",
+      "alt": "Bìa cắt vừa mép gỗ",
+      "image": "/lessons/m2-7/5.webp"
+    }
+  ],
+  "title": "Chép mép cong bằng vòng đệm",
+  "use": "Làm mẫu bìa vừa cạnh gỗ cong, mép tường lệch hoặc thành hộp.",
+  "benefit": "Thấy cách chép hình vật cản lên vật liệu khác."
+}

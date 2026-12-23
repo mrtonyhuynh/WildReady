@@ -1,0 +1,54 @@
+{
+  "key": "m1-4",
+  "slug": "m1-4",
+  "status": "published",
+  "keywords": ["thể tích", "mực nước", "dời chỗ nước"],
+  "needs": ["Ca đong có vạch mL", "Viên đá nhẵn", "Nước", "Băng dính"],
+  "without": ["điện lưới"],
+  "alternative": "Dùng cốc trong có vạch mL và viên sỏi tròn sạch.",
+  "limit": "Đá phải chìm hoàn toàn và vừa ca. Lau nước đổ ngay. Người lớn hỗ trợ với đá sắc hoặc nặng.",
+  "why": "Khi đá chìm hẳn, lượng nước bị đẩy lên bằng phần chỗ viên đá chiếm trong ca.",
+  "source": "https://inquiryproject.terc.edu/curriculum/curriculum4/4_mineralmaterials/inv4_3/index.html",
+  "publisher": "TERC, The Inquiry Project",
+  "reviewed": "2026-12-23",
+  "title": "Đo thể tích vật bằng nước",
+  "use": "Ước lượng thể tích vật nhỏ có hình dạng không đều.",
+  "benefit": "Đo được thể tích viên đá mà không đo từng cạnh.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn vật chìm",
+      "body": "Chọn viên đá nhẵn, vừa miệng ca. Tìm vạch mL trên ca đong.",
+      "alt": "Viên đá đặt cạnh ca có vạch đo",
+      "image": "/lessons/m1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chừa chỗ cho nước dâng",
+      "body": "Đặt ca trên bàn phẳng. Rót đủ nước để ngập đá mà không tràn.",
+      "alt": "Nước được rót vào ca",
+      "image": "/lessons/m1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi số đầu",
+      "body": "Đưa mắt ngang mặt nước. Đọc và ghi số mL khi nước đã yên.",
+      "alt": "Băng đen đánh dấu mặt nước",
+      "image": "/lessons/m1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hạ đá từ từ",
+      "body": "Đặt đá nhẹ vào ca để nước không bắn ra. Rút hẳn tay, chờ hết bọt khí.",
+      "alt": "Viên đá được hạ vào nước",
+      "image": "/lessons/m1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lấy số sau trừ số đầu",
+      "body": "Đọc lại khi đá ngập hẳn. Ví dụ từ 500 lên 700 mL thì đá chiếm 200 mL.",
+      "alt": "Hai dấu đen trước và sau khi đá chìm",
+      "image": "/lessons/m1-4/5.webp"
+    }
+  ]
+}
