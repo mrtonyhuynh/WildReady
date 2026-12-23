@@ -1,0 +1,54 @@
+{
+  "key": "s3-5",
+  "slug": "s3-5",
+  "status": "published",
+  "keywords": ["Chèn hai nêm gỗ đối nhau để hộp nhỏ khỏi cập kênh"],
+  "needs": ["Hai nêm gỗ cùng độ dốc", "Hộp nhẹ"],
+  "without": ["chân tăng chỉnh"],
+  "alternative": "Dùng hai mảnh bìa cứng làm miếng chêm tạm.",
+  "limit": "Chỉ kê hộp nhẹ, không kê đồ dễ vỡ, đồ nóng hay vật chịu tải. Nêm có thể trượt. Không dùng để nâng hoặc sửa chân đồ nội thất.",
+  "why": "Hai mặt dốc đối nhau tạo độ cao chỉnh được bằng cách trượt nêm.",
+  "source": "https://broadfixshim.com/installation-tips/",
+  "publisher": "Broadfix · Installation Tips",
+  "reviewed": "2026-12-23",
+  "title": "Kê hộp khỏi cập kênh bằng hai nêm",
+  "use": "Làm hộp bút hoặc hộp mô hình nhẹ đứng yên trên bàn hơi gồ ghề.",
+  "benefit": "Có thể chỉnh độ kê bằng cách trượt hai nêm ngược chiều.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm góc bị hở",
+      "body": "Ấn nhẹ từng góc hộp rỗng. Góc nào hạ xuống khi ấn thì bên dưới đang có khe hở.",
+      "alt": "Khe nhỏ dưới góc hộp",
+      "image": "/lessons/s3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Quay hai đầu mỏng vào nhau",
+      "body": "Nêm là miếng gỗ có một đầu dày và một đầu mỏng. Lấy hai nêm có độ dốc giống nhau.",
+      "alt": "Hai đầu mỏng chĩa vào nhau",
+      "image": "/lessons/s3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Úp hai mặt dốc",
+      "body": "Chồng hai đầu mỏng lên nhau. Để mặt phẳng của một nêm hướng xuống, mặt phẳng kia hướng lên.",
+      "alt": "Hai nêm úp mặt dốc tạo khối phẳng",
+      "image": "/lessons/s3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Trượt vào khe",
+      "body": "Đặt cặp nêm dưới góc hở. Đẩy hai đầu dày lại gần nhau để lớp kê cao dần.",
+      "alt": "Tay đẩy nêm dưới đáy hộp",
+      "image": "/lessons/s3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử cả bốn góc",
+      "body": "Ấn nhẹ từng góc. Nếu góc khác nhấc lên, kéo hai nêm xa nhau một chút rồi thử lại.",
+      "alt": "Cặp nêm đỡ góc hộp",
+      "image": "/lessons/s3-5/5.webp"
+    }
+  ]
+}

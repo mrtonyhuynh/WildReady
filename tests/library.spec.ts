@@ -5,7 +5,7 @@ test("topic pages keep filters and resume the last lesson", async ({
   await page.goto("/");
   await page.locator('a.topic[href*="topic=8"]').click();
   await expect(page.locator("#topic")).toHaveValue("8");
-  await expect(page.locator("[data-entry]:visible")).toHaveCount(19);
+  await expect(page.locator("[data-entry]:visible")).toHaveCount(27);
   await page.locator("#search").fill("cuc bon lo");
   await expect(page.locator("[data-entry]:visible")).toHaveCount(1);
   await page.locator('[data-entry="t9-2"] a').click();
@@ -17,8 +17,8 @@ test("topic pages keep filters and resume the last lesson", async ({
   await expect(page).toHaveURL(/t9-2/);
   await expect(page.locator('[data-step="2"]')).toBeVisible();
   await page.goto("/lo-trinh/");
-  await expect(page.locator(".stage")).toHaveCount(38);
-  await page.locator("#chapter").selectOption("chang-38");
-  await expect(page.locator("#chang-38")).toBeInViewport();
-  await expect(page.locator("[data-entry]")).toHaveCount(144);
+  await expect(page.locator(".stage")).toHaveCount(44);
+  await page.locator("#chapter").selectOption("chang-44");
+  await expect(page.locator("#chang-44")).toBeInViewport();
+  await expect(page.locator("[data-entry]")).toHaveCount(168);
 });

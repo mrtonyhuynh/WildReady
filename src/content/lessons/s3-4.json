@@ -1,0 +1,54 @@
+{
+  "key": "s3-4",
+  "slug": "s3-4",
+  "status": "published",
+  "keywords": ["So hai đường chéo để kiểm tra khung vuông"],
+  "needs": ["Thước dây", "Khung nhỏ chưa dán", "Giấy và bút"],
+  "without": ["máy đo góc"],
+  "alternative": "Dùng sợi dây không co giãn rồi đánh dấu chiều dài từng đường chéo.",
+  "limit": "Chỉ thử với khung nhẹ trên bàn. Hai đường chéo bằng nhau là dấu hiệu kiểm tra hữu ích, nhưng đo sai vẫn có thể che lệch.",
+  "why": "Khi hai cặp cạnh đối diện bằng nhau, khung nằm phẳng và hai đường chéo bằng nhau thì bốn góc đều vuông.",
+  "source": "https://www.woodworkersjournal.com/wp-content/uploads/ian_kirby_gluing_clamping.pdf#page=4",
+  "publisher": "Woodworker’s Journal · Gluing and Clamping",
+  "reviewed": "2026-12-23",
+  "title": "Chỉnh khung chữ nhật bằng hai đường chéo",
+  "use": "Căn khung ảnh, khung bìa hoặc khung mô hình trước khi dán cố định.",
+  "benefit": "So chiều dài hai đường chéo giúp phát hiện khung bị xô lệch.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm tra từng cặp cạnh",
+      "body": "Xếp khung trên bàn phẳng, chưa dán keo. Hai cạnh dài phải bằng nhau, hai cạnh ngắn cũng vậy.",
+      "alt": "Khung chữ nhật đặt nằm",
+      "image": "/lessons/s3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đo chéo lần đầu",
+      "body": "Đặt đầu thước ở một góc. Kéo đến góc đối diện rồi ghi số đo.",
+      "alt": "Đo từ góc trái dưới đến góc phải trên",
+      "image": "/lessons/s3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đổi sang hai góc còn lại",
+      "body": "Đo đường chéo thứ hai. Nếu lần đầu đo từ góc ngoài, lần này cũng dùng góc ngoài.",
+      "alt": "Đo giữa hai góc còn lại",
+      "image": "/lessons/s3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ép hai góc xa nhau hơn",
+      "body": "Tìm đường chéo dài hơn. Đẩy nhẹ hai góc ở hai đầu đường ấy lại gần nhau một chút.",
+      "alt": "Hai tay giữ cạnh khung để chỉnh",
+      "image": "/lessons/s3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đo lại cả hai",
+      "body": "Chỉnh từng chút đến khi hai số bằng nhau và bốn góc vẫn nằm sát mặt bàn. Lúc đó mới giữ cố định.",
+      "alt": "Hai sợi dây chỉ hai đường chéo",
+      "image": "/lessons/s3-4/5.webp"
+    }
+  ]
+}

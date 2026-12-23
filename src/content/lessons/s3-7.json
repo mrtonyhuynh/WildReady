@@ -1,0 +1,54 @@
+{
+  "key": "s3-7",
+  "slug": "s3-7",
+  "status": "published",
+  "keywords": ["Dán nẹp gỗ bằng băng keo căng làm kẹp"],
+  "needs": ["Nẹp gỗ đặc mỏng", "Tấm ván", "Keo gỗ", "Băng keo giấy"],
+  "without": ["kẹp chuyên dụng"],
+  "alternative": "Dùng băng keo giấy loại bám tốt. Thử trên mẩu gỗ thừa trước.",
+  "limit": "Băng keo chỉ phù hợp nẹp nhẹ, mối ghép thẳng và không chịu tải. Không dùng thay kẹp cho nẹp cong hoặc đồ chịu lực.",
+  "why": "Các dải băng keo kéo căng ép nẹp sát mép ván khi keo khô.",
+  "source": "https://www.rockler.com/learn/apply-plywood-veneer-edge-banding-solid-wood-masking-tape-hold-downs",
+  "publisher": "Rockler · Apply Plywood Veneer Edge Banding to Solid Wood with Masking Tape Hold-Downs",
+  "reviewed": "2026-12-23",
+  "title": "Ép nẹp gỗ bằng nhiều dải băng giấy",
+  "use": "Gắn nẹp gỗ đặc mỏng vào mép kệ mô hình hoặc tấm trang trí nhỏ.",
+  "benefit": "Dải băng keo căng giữ nẹp sát mép mà không cần nhiều kẹp dài.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ướm nẹp vào cạnh ván",
+      "body": "Đặt thanh gỗ mỏng sát cạnh ván. Nếu có khe lớn hoặc nẹp cong bật ra, dừng lại.",
+      "alt": "Nẹp mỏng cạnh ván ép",
+      "image": "/lessons/s3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Trải keo dọc mép",
+      "body": "Người lớn bôi một lớp keo gỗ mỏng suốt cạnh cần dán.",
+      "alt": "Keo dọc cạnh ván",
+      "image": "/lessons/s3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Áp nẹp vào ván",
+      "body": "Canh cho hai đầu nẹp khớp với đầu ván. Giữ nẹp khỏi trượt.",
+      "alt": "Nẹp áp sát mép",
+      "image": "/lessons/s3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kéo băng qua cạnh",
+      "body": "Dán một đầu băng lên mặt ván. Kéo căng vừa phải qua nẹp rồi miết đầu kia xuống mặt dưới.",
+      "alt": "Băng xanh vòng qua nẹp",
+      "image": "/lessons/s3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thêm dải ở chỗ còn hở",
+      "body": "Dán thêm từng dải ngang suốt chiều dài. Kiểm tra nẹp sát đều. Chờ đủ giờ theo nhãn keo rồi bóc băng.",
+      "alt": "Nhiều dải băng giữ nẹp",
+      "image": "/lessons/s3-7/5.webp"
+    }
+  ]
+}

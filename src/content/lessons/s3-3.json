@@ -1,0 +1,54 @@
+{
+  "key": "s3-3",
+  "slug": "s3-3",
+  "status": "published",
+  "keywords": ["Kiểm tra ván xoắn bằng hai thanh ngắm"],
+  "needs": ["Hai thanh thẳng có màu tương phản", "Tấm ván"],
+  "without": ["máy đo điện tử"],
+  "alternative": "Tô một cạnh mỗi thanh màu khác nhau để dễ so khi ngắm.",
+  "limit": "Cách này chỉ giúp nhận ra độ xoắn bằng mắt. Không dùng để đánh giá gỗ chịu lực.",
+  "why": "Hai thanh đặt ngang ván làm độ xoắn hiện rõ khi ngắm dọc theo mép trên.",
+  "source": "https://www.finewoodworking.com/2005/05/01/use-winding-sticks-to-ensure-flat-stock",
+  "publisher": "Fine Woodworking · Use Winding Sticks to Ensure Flat Stock",
+  "reviewed": "2026-12-23",
+  "title": "Nhìn ván bị xoắn bằng hai thanh ngắm",
+  "use": "Kiểm tra nhanh ván nhỏ trước khi làm hộp, khung mô hình hoặc bảng trang trí.",
+  "benefit": "Hai thanh tương phản giúp thấy hai đầu có cùng mặt phẳng hay không.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai thanh thẳng",
+      "body": "Dùng hai thanh cao bằng nhau, mỗi thanh một màu. Chọn thanh dài hơn bề ngang ván.",
+      "alt": "Ván dài cạnh hai thanh đen trắng",
+      "image": "/lessons/s3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt thanh ở đầu xa",
+      "body": "Đặt thanh sẫm ngang đầu xa của tấm ván. Cho hai đầu thanh nhô ra đều nhau.",
+      "alt": "Thanh đen nằm ngang đầu xa",
+      "image": "/lessons/s3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Thêm thanh ở đầu gần",
+      "body": "Đặt thanh sáng ngang đầu gần, song song với thanh sẫm. Kiểm tra bên dưới không kẹt mùn gỗ.",
+      "alt": "Thanh trắng đặt ngang đầu gần",
+      "image": "/lessons/s3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hạ mắt xuống thấp",
+      "body": "Nhắm một mắt. Hạ đầu cho đến khi thanh trắng sắp che khuất thanh đen.",
+      "alt": "Mép đen nghiêng so với mép trắng",
+      "image": "/lessons/s3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So hai đầu trái và phải",
+      "body": "Nếu thanh xa nhô cao hơn hẳn ở một bên, ván có thể bị xoắn. Nếu dải màu lộ đều hai bên, ván ít xoắn.",
+      "alt": "Hai thanh nhìn từ trên ở hai đầu ván",
+      "image": "/lessons/s3-3/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "s1-4",
+  "slug": "s1-4",
+  "status": "published",
+  "keywords": ["Thử thông gió chéo bằng dải giấy"],
+  "needs": ["Dải vải mỏng", "Hai cửa ở hai phía"],
+  "without": ["quạt điện"],
+  "alternative": "Nếu phòng chỉ có một cửa ngoài, thử mở cửa đó và cửa thông sang phòng khác nếu an toàn.",
+  "limit": "Gió đổi theo thời tiết và hướng cửa. Không mở cửa sổ ở nơi trẻ có thể ngã hoặc nơi có khói bụi ngoài trời.",
+  "why": "Hai lối mở ở hai phía có thể tạo đường cho không khí đi qua phòng.",
+  "source": "https://www.presse.uni-wuppertal.de/fileadmin/presse/news/2021/01/Guide_for_ventilation_Indairpollnet.pdf#page=17",
+  "publisher": "IndAirPollNet · Guide for Ventilation",
+  "reviewed": "2026-12-23",
+  "title": "Tạo đường gió qua phòng bằng hai cửa",
+  "use": "So sánh cách mở cửa trong phòng học, phòng khách hoặc phòng ngủ có cửa ở hai phía.",
+  "benefit": "Dải vải cho thấy cách mở cửa nào đưa gió qua phòng tốt hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn đường gió",
+      "body": "Tìm hai cửa ở hai phía phòng. Nhìn xem đồ đạc có chắn lối giữa hai cửa không.",
+      "alt": "Cửa sổ đóng giữa hai rèm",
+      "image": "/lessons/s1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Mở cửa thứ nhất",
+      "body": "Nhờ người lớn mở cửa sổ an toàn và giữ cánh cửa khỏi đập.",
+      "alt": "Hai cánh cửa sổ mở rộng",
+      "image": "/lessons/s1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Mở lối bên kia",
+      "body": "Mở thêm cửa dẫn ra ngoài ở phía đối diện. Đứng tránh đường cửa mở.",
+      "alt": "Cửa ra vườn mở ở phía bên kia phòng",
+      "image": "/lessons/s1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thử bằng dải mỏng",
+      "body": "Giữ một đầu dải vải nhẹ gần cửa. Đầu kia nghiêng về đâu thì gió đi về đó.",
+      "alt": "Dải vải hồng bay ngang",
+      "image": "/lessons/s1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So hai cách mở",
+      "body": "Giữ dải vải ở cùng một chỗ. Thử khép bớt rồi mở rộng cửa bên kia, xem lúc nào gió qua đều hơn.",
+      "alt": "Rèm bay khi hai cửa cùng mở",
+      "image": "/lessons/s1-4/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "s2-3",
+  "slug": "s2-3",
+  "status": "published",
+  "keywords": ["Ươm sen đá từ chiếc lá rụng nguyên vẹn"],
+  "needs": ["Lá sen đá nguyên vẹn", "Khay nông", "Giá thể sen đá thoát nước"],
+  "without": ["hạt giống"],
+  "alternative": "Nếu lá còn ướt ở chỗ gãy, để nơi khô thoáng vài ngày cho se mặt.",
+  "limit": "Không phải loài sen đá nào cũng mọc từ lá. Lá rách hoặc mất phần gốc thường khó ra cây.",
+  "why": "Cây mới có thể mọc từ phần gốc từng nối lá với thân.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/how-propagate-succulents",
+  "publisher": "Iowa State University Extension · How to Propagate Succulents",
+  "reviewed": "2026-12-23",
+  "title": "Ươm sen đá từ lá còn nguyên gốc",
+  "use": "Thử tạo cây sen đá mới từ một chiếc lá rụng còn nguyên gốc.",
+  "benefit": "Một chiếc lá nguyên vẹn có thể mọc rễ và chồi mới ở một số loài.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn đầu lá",
+      "body": "Chọn lá mập vừa rụng. Đầu từng gắn với thân phải còn nguyên, không bị xé ngang.",
+      "alt": "Chiếc lá rời cạnh chậu sen đá",
+      "image": "/lessons/s2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chờ vết tách se lại",
+      "body": "Để lá nơi râm thoáng vài ngày. Chỗ gãy phải khô mặt, không còn rỉ nước.",
+      "alt": "Gốc lá đã khô mặt",
+      "image": "/lessons/s2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt nằm trên đất",
+      "body": "Đặt lá lên đất tơi dành cho sen đá. Cho gốc lá chạm đất, không vùi cả lá.",
+      "alt": "Lá nằm trên đất sỏi tơi",
+      "image": "/lessons/s2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhìn rễ nhỏ",
+      "body": "Đặt nơi sáng dịu. Khi có rễ, làm ẩm nhẹ đất cạnh rễ rồi để đất khô trước khi tưới tiếp.",
+      "alt": "Rễ mảnh mọc ở gốc lá",
+      "image": "/lessons/s2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ lại lá mẹ",
+      "body": "Cây tí hon sẽ mọc cạnh gốc lá. Để lá mẹ tự teo khô vì cây con còn lấy nước từ đó.",
+      "alt": "Cụm lá nhỏ bên cạnh lá mẹ",
+      "image": "/lessons/s2-3/5.webp"
+    }
+  ]
+}

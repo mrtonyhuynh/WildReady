@@ -1,0 +1,54 @@
+{
+  "key": "s1-8",
+  "slug": "s1-8",
+  "status": "published",
+  "keywords": ["Quan sát hơi ẩm bằng kính và miếng nhựa"],
+  "needs": ["Tấm nhựa trong", "Băng giấy", "Tường xi măng trần"],
+  "without": ["máy đo độ ẩm"],
+  "alternative": "Chỉ quan sát giọt nước trên mặt kính nếu không có bề mặt tường sạch, khô và an toàn để dán.",
+  "limit": "Chỉ là dấu hiệu ban đầu. Không thử ở tường mốc, bong tróc hay gần ổ điện. Người lớn dán và gỡ tấm nhựa.",
+  "why": "Hơi nước trong phòng có thể đọng trên mặt ngoài lạnh. Giọt phía sau có thể liên quan đến hơi ẩm từ tường.",
+  "source": "https://iibec.org/publication-post/2012-04-trimber-brown/",
+  "publisher": "IIBEC · Measuring Moisture in Walls",
+  "reviewed": "2026-12-23",
+  "title": "Phân biệt hai mặt đọng nước bằng tấm nhựa",
+  "use": "Quan sát giọt nước đọng trên kính và thử xem mặt nào của miếng nhựa có giọt nước.",
+  "benefit": "So sánh vị trí giọt nước giúp nhận ra khác nhau giữa nước đọng trên mặt và phía sau miếng nhựa.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn giọt trên kính",
+      "body": "Hơi nước trong phòng có thể đọng thành giọt khi gặp mặt kính lạnh.",
+      "alt": "Giọt nước đọng trên kính",
+      "image": "/lessons/s1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn mảng tường",
+      "body": "Nhờ người lớn chọn chỗ tường xi măng trần, sạch, mặt khô, không mốc.",
+      "alt": "Mặt tường trần sạch",
+      "image": "/lessons/s1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Áp tấm nhựa",
+      "body": "Đặt một miếng nhựa trong lên tường. Vuốt cho phẳng để dễ nhìn cả hai mặt.",
+      "alt": "Hai tay căng tấm nhựa trong",
+      "image": "/lessons/s1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Dán kín bốn mép",
+      "body": "Dán băng giấy dọc cả bốn cạnh, không để hở góc. Để yên qua đêm.",
+      "alt": "Băng giấy dán kín bốn cạnh",
+      "image": "/lessons/s1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử lau mặt ngoài",
+      "body": "Giọt lau được nằm phía phòng. Giọt vẫn còn có thể nằm phía tường. Nhờ người lớn kiểm tra thêm.",
+      "alt": "Ngón tay chạm giọt trên tấm nhựa",
+      "image": "/lessons/s1-8/5.webp"
+    }
+  ]
+}

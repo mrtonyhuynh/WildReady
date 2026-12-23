@@ -1,0 +1,60 @@
+{
+  "key": "s1-6",
+  "slug": "s1-6",
+  "status": "published",
+  "keywords": ["Thử làm mát bay hơi bằng hai chậu đất"],
+  "needs": [
+    "Hai chậu đất nung không tráng men vừa lồng nhau",
+    "Cát sạch",
+    "Nước",
+    "Khăn cotton",
+    "Nhiệt kế phòng"
+  ],
+  "without": ["điện"],
+  "alternative": "Nếu không có nhiệt kế, chỉ thử sờ thành chậu. Cảm giác tay không cho biết chính xác nhiệt độ.",
+  "limit": "Người lớn bê chậu. Trời ẩm thì chậu ít mát. Chỉ dùng để thử, không cất đồ ăn, thuốc hay nước uống.",
+  "why": "Nước bay hơi khỏi cát và thành chậu ngoài sẽ lấy nhiệt từ xung quanh.",
+  "source": "https://d-lab.mit.edu/sites/default/files/2021-03/Clay%20pot%20cooler%20guide_English_booklet_March_2021_1.pdf#page=6",
+  "publisher": "MIT D-Lab · Clay Pot Cooler Guide",
+  "reviewed": "2026-12-23",
+  "title": "Thử làm mát bằng hai chậu đất và cát ẩm",
+  "use": "Thử cách làm mát nhờ nước bay hơi ở sân, hiên hoặc vườn khô thoáng.",
+  "benefit": "Thí nghiệm cho thấy nước bay hơi có thể mang nhiệt đi, nhưng kết quả thay đổi theo độ ẩm.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai chậu",
+      "body": "Lồng thử hai chậu đất không tráng men, đáy kín. Giữa hai thành phải có chỗ đổ cát.",
+      "alt": "Hai chậu đất lớn nhỏ và cát",
+      "image": "/lessons/s1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lót cát dưới đáy",
+      "body": "Đặt chậu lớn ở chỗ râm, thoáng gió. Đổ cát vào đáy để nâng miệng chậu nhỏ lên ngang miệng chậu lớn.",
+      "alt": "Cát lót trong chậu lớn",
+      "image": "/lessons/s1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lấp vòng quanh",
+      "body": "Đặt chậu nhỏ vào giữa. Đổ cát đều quanh thành, giữ lòng chậu nhỏ trống.",
+      "alt": "Cát bao quanh chậu nhỏ",
+      "image": "/lessons/s1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Làm ẩm cát",
+      "body": "Rót nước chậm quanh vành cát. Dừng khi cát ẩm đều, chưa đọng vũng.",
+      "alt": "Nước được rót vào vòng cát",
+      "image": "/lessons/s1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đo xem có mát hơn",
+      "body": "Đo nhiệt độ trong chậu nhỏ rồi phủ khăn ẩm. Sau một giờ, đo lại và so với không khí trong bóng râm.",
+      "alt": "Khăn ẩm phủ chậu cạnh nhiệt kế",
+      "image": "/lessons/s1-6/5.webp"
+    }
+  ]
+}

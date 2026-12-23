@@ -1,0 +1,54 @@
+{
+  "key": "s3-8",
+  "slug": "s3-8",
+  "status": "published",
+  "keywords": ["Dán lại mép veneer bong bằng keo PVA"],
+  "needs": ["Keo PVA dùng cho gỗ", "Tấm kê phẳng", "Giấy nến", "Kẹp nhẹ"],
+  "without": ["keo phun"],
+  "alternative": "Dùng giấy nến làm lớp ngăn để keo không dính vào tấm kê.",
+  "limit": "Chỉ sửa chỗ nhỏ còn nguyên, nền chắc. Người lớn dùng keo và kẹp. Nếu lớp gỗ đã giòn hoặc mất mảng, nhờ thợ sửa.",
+  "why": "Keo nối lại mặt tiếp xúc, còn tấm kê phẳng phân phối lực khi keo khô.",
+  "source": "https://www.usmodernist.org/OHJ/OHJ-1987-06.pdf#page=37",
+  "publisher": "Old-House Journal · Damaged Veneer",
+  "reviewed": "2026-12-23",
+  "title": "Dán lại lớp gỗ mỏng bị bong ở góc",
+  "use": "Dán lớp gỗ mỏng bị bong trên hộp, khay hoặc khung ảnh.",
+  "benefit": "Lớp keo và lực ép phẳng giúp mép bong bám lại vào nền.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn dưới mép bong",
+      "body": "Chỉ sửa khi lớp gỗ mỏng còn nguyên và tự hé lên. Không cố bẻ rộng khe.",
+      "alt": "Lớp gỗ mỏng hé ở góc",
+      "image": "/lessons/s3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đưa keo vào dưới",
+      "body": "Người lớn dùng cọ nhỏ đưa một lớp keo gỗ mỏng vào khe đã sạch bụi.",
+      "alt": "Cọ nhỏ đưa keo dưới lớp gỗ",
+      "image": "/lessons/s3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ép từ trong ra",
+      "body": "Miết từ phần còn dính về phía mép ngoài để đẩy keo thừa ra. Lau keo tràn theo hướng dẫn trên chai.",
+      "alt": "Ép mép bong xuống",
+      "image": "/lessons/s3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lót giấy rồi kê gỗ",
+      "body": "Phủ giấy nến lên góc vừa dán để keo không dính vào miếng kê. Đặt miếng gỗ phẳng lên trên.",
+      "alt": "Giấy nến dưới miếng kê",
+      "image": "/lessons/s3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kẹp cho phẳng",
+      "body": "Người lớn kẹp vừa đủ để mép nằm sát mặt ván. Đợi đủ thời gian trên nhãn keo rồi tháo kẹp, gỗ và giấy.",
+      "alt": "Kẹp giữ miếng kê trên góc",
+      "image": "/lessons/s3-8/5.webp"
+    }
+  ]
+}

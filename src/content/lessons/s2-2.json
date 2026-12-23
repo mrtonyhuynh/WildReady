@@ -1,0 +1,58 @@
+{
+  "key": "s2-2",
+  "slug": "s2-2",
+  "status": "published",
+  "keywords": ["Nhân dâu tây từ thân bò vào chậu cạnh"],
+  "needs": [
+    "Chậu nhỏ có lỗ thoát nước",
+    "Đất trồng",
+    "Kẹp chữ U hoặc viên đá nhỏ"
+  ],
+  "without": ["hạt giống"],
+  "alternative": "Đặt chậu sát cây mẹ để thân bò không bị kéo căng.",
+  "limit": "Để tâm cụm lá cao hơn mặt đất. Người lớn cài kẹp và cắt thân nối khi rễ đã bám chắc.",
+  "why": "Đốt thân bò có thể mọc rễ khi chạm đất ẩm.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/gardening-101/growing-strawberries-for-beginners",
+  "publisher": "West Virginia University Extension · Growing Strawberries for Beginners",
+  "reviewed": "2026-12-23",
+  "title": "Ghim thân bò để nhân cây dâu tây",
+  "use": "Ươm cây dâu tây con ngay bên cây mẹ để trồng thêm chậu mới.",
+  "benefit": "Cây con bén rễ ngay cạnh cây mẹ, không cần tách sớm.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm cây con",
+      "body": "Lần theo sợi thân dài bò ra từ gốc. Tìm cụm lá nhỏ mọc trên thân ấy.",
+      "alt": "Thân bò nối cây dâu với cây con",
+      "image": "/lessons/s2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đưa chậu đến gần",
+      "body": "Đặt chậu đất ẩm ngay dưới cụm lá. Để thân nối với cây mẹ hơi chùng.",
+      "alt": "Chậu đất nhỏ cạnh chậu mẹ",
+      "image": "/lessons/s2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghim sát đất",
+      "body": "Cài kẹp chữ U qua đoạn thân sát cây con. Để gốc chạm đất và chừa phần giữa cụm lá ở trên.",
+      "alt": "Kẹp giữ thân bò sát đất",
+      "image": "/lessons/s2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thử xem rễ đã bám",
+      "body": "Giữ đất hơi ẩm. Sau vài tuần, chạm thật nhẹ vào gốc. Nếu cây còn lỏng, chờ thêm.",
+      "alt": "Lá dâu con nằm trên mặt đất",
+      "image": "/lessons/s2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cắt dây nối",
+      "body": "Khi cây con đã bám chắc và ra lá mới, nhờ người lớn cắt đoạn thân nối giữa hai chậu.",
+      "alt": "Kéo cắt thân nối hai chậu",
+      "image": "/lessons/s2-2/5.webp"
+    }
+  ]
+}

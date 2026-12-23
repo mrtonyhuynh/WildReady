@@ -1,0 +1,54 @@
+{
+  "key": "s2-5",
+  "slug": "s2-5",
+  "status": "published",
+  "keywords": ["Bấm ngọn húng quế để cây phân nhánh"],
+  "needs": ["Cây húng quế khỏe", "Ngón tay sạch hoặc kéo nhỏ sạch"],
+  "without": ["kéo"],
+  "alternative": "Nếu thân đã cứng, nhờ người lớn cắt bằng kéo sạch.",
+  "limit": "Chỉ bấm cây khỏe đã có vài cặp lá thật. Đừng lấy quá nhiều lá khiến cây còn ít lá để lớn.",
+  "why": "Khi bỏ đỉnh sinh trưởng, các chồi bên có thể phát triển mạnh hơn.",
+  "source": "https://kidsgardening.org/wp-content/uploads/2018/11/Basil-Growing-Guide.pdf#page=2",
+  "publisher": "KidsGardening · Basil Growing Guide",
+  "reviewed": "2026-12-23",
+  "title": "Bấm ngọn húng quế để cây phân nhánh",
+  "use": "Giúp cây húng quế mọc thêm nhánh và thu được nhiều lá non.",
+  "benefit": "Chồi mới thường phát triển từ cặp lá ngay dưới chỗ bấm.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cây khỏe",
+      "body": "Chờ cây có vài cặp lá lớn. Nhìn dọc thân để tìm ngọn ở giữa.",
+      "alt": "Cây húng quế có nhiều cặp lá",
+      "image": "/lessons/s2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm cặp lá đối nhau",
+      "body": "Ngay dưới ngọn có hai lá mọc cùng một chỗ, mỗi lá chìa sang một bên.",
+      "alt": "Chóp non giữa hai lá lớn",
+      "image": "/lessons/s2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bấm phía trên cặp lá",
+      "body": "Dùng hai ngón tay sạch bấm phần thân mềm ngay trên chỗ hai lá gặp nhau.",
+      "alt": "Ngón tay bấm ngọn ngay trên cặp lá",
+      "image": "/lessons/s2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhìn phần còn lại",
+      "body": "Chỉ lấy chóp non. Giữ nguyên hai lá lớn và hai mầm bé xíu ở chân lá.",
+      "alt": "Ngọn rời bên hai lá còn lại",
+      "image": "/lessons/s2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Theo dõi hai nhánh",
+      "body": "Vài ngày sau, nhìn lại hai nách lá. Mỗi mầm ở đó có thể lớn thành một nhánh.",
+      "alt": "Hai chồi mới mọc hai bên",
+      "image": "/lessons/s2-5/5.webp"
+    }
+  ]
+}

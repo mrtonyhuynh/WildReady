@@ -1,0 +1,60 @@
+{
+  "key": "s2-1",
+  "slug": "s2-1",
+  "status": "published",
+  "keywords": ["Nhân cây bụi bằng cách chiết cành trên không"],
+  "needs": [
+    "Cành ổi khỏe",
+    "Rêu giữ ẩm",
+    "Nhựa trong",
+    "Dây buộc",
+    "Dao và kéo cho người lớn"
+  ],
+  "without": ["chậu ươm"],
+  "alternative": "Chọn cành nhỏ vừa tầm để dễ quấn và kiểm tra.",
+  "limit": "Người lớn rạch vỏ và cắt cành bằng dao/kéo sắc. Chỉ cắt rời khi thấy nhiều rễ. Cách này không hợp mọi loài cây.",
+  "why": "Rêu ẩm giữ nước quanh vết thương, còn màng bọc giúp chỗ đó không khô.",
+  "source": "https://propg.ifas.ufl.edu/08-layering/01-layering-air.html",
+  "publisher": "University of Florida IFAS · Air Layering",
+  "reviewed": "2026-12-23",
+  "title": "Chiết cành bằng bầu rêu ẩm",
+  "use": "Tạo cây con từ một cành gỗ còn gắn trên cây mẹ.",
+  "benefit": "Cành ra rễ ngay trên cây mẹ nên vẫn nhận nước khi bắt đầu bén rễ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cành còn trên cây",
+      "body": "Chọn cành khỏe to hơn chiếc bút chì trên cây dễ chiết như cây ổi. Giữ nguyên lá ở đầu cành.",
+      "alt": "Cành khỏe còn lá",
+      "image": "/lessons/s2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Khoanh vỏ",
+      "body": "Người lớn dùng dao sạch bóc một vòng vỏ và cạo nhẹ lớp trơn bên dưới. Giữ nguyên lõi gỗ.",
+      "alt": "Vòng vỏ đã bóc lộ phần gỗ",
+      "image": "/lessons/s2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ôm rêu quanh cành",
+      "body": "Ngâm rêu rồi vắt đến khi ẩm mà không nhỏ nước. Bọc kín vòng vừa bóc, nhất là mép gần lá.",
+      "alt": "Rêu ẩm ôm quanh chỗ bóc vỏ",
+      "image": "/lessons/s2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Bọc để giữ ẩm",
+      "body": "Quấn nhựa trong quanh bầu rêu. Buộc cả hai đầu để rêu không tuột hay khô.",
+      "alt": "Bầu rêu bọc nhựa buộc hai đầu",
+      "image": "/lessons/s2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chờ thấy nhiều rễ",
+      "body": "Sau vài tuần hoặc lâu hơn, nhìn qua lớp nhựa. Khi rễ ôm kín bầu, người lớn cắt dưới bầu, gỡ nhựa rồi trồng.",
+      "alt": "Rễ trắng mọc trong bầu",
+      "image": "/lessons/s2-1/5.webp"
+    }
+  ]
+}

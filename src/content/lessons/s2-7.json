@@ -1,0 +1,59 @@
+{
+  "key": "s2-7",
+  "slug": "s2-7",
+  "status": "published",
+  "keywords": ["Vun thêm đất cho khoai tây trồng trong chậu"],
+  "needs": [
+    "Túi trồng sâu có lỗ thoát nước",
+    "Củ khoai tây giống",
+    "Đất tơi",
+    "Bay nhỏ"
+  ],
+  "without": ["luống đất"],
+  "alternative": "Thêm đất từng lớp khi thân cao lên, giữ phần lá phía trên lộ sáng.",
+  "limit": "Không phủ kín ngọn. Để củ giống và củ xanh xa trẻ nhỏ. Rửa tay sau khi làm vườn.",
+  "why": "Củ khoai tây cần được giữ dưới lớp phủ, tránh lộ ra ngoài.",
+  "source": "https://extension.oregonstate.edu/imported-publication/potatoes",
+  "publisher": "Oregon State University Extension Service · Potatoes",
+  "reviewed": "2026-12-23",
+  "title": "Vun đất từng đợt để che củ khoai tây",
+  "use": "Giữ củ khoai tây trong túi trồng, chậu sâu hoặc luống đất khỏi lộ ra nắng.",
+  "benefit": "Lớp đất che giúp củ đang phát triển tránh tiếp xúc ánh sáng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chừa chỗ thêm đất",
+      "body": "Gập miệng túi trồng có lỗ thoát nước xuống. Đổ đất tơi vào phần dưới túi.",
+      "alt": "Túi trồng gập miệng có đất ở đáy",
+      "image": "/lessons/s2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt củ giống",
+      "body": "Đặt củ giống với mầm hướng lên. Phủ khoảng 8 cm đất rồi tưới ẩm nhẹ.",
+      "alt": "Tay đặt củ giống lên đất",
+      "image": "/lessons/s2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đợi thân cao",
+      "body": "Chờ cây cao khoảng 15 cm tính từ mặt đất và có nhiều lá xanh.",
+      "alt": "Chồi khoai nhú cao khỏi đất",
+      "image": "/lessons/s2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Vun quanh thân",
+      "body": "Mở dần miệng túi. Thêm đất quanh nửa dưới thân, giữ phần ngọn và lá trên lộ ra.",
+      "alt": "Bay thêm đất quanh thân",
+      "image": "/lessons/s2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra sau khi tưới",
+      "body": "Nếu đất lún làm lộ củ, bù đất ngay. Khi cây cao thêm, vun tiếp cho tới gần miệng túi.",
+      "alt": "Đất vun cao dưới tán lá",
+      "image": "/lessons/s2-7/5.webp"
+    }
+  ]
+}

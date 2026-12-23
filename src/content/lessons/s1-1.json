@@ -1,0 +1,54 @@
+{
+  "key": "s1-1",
+  "slug": "s1-1",
+  "status": "published",
+  "keywords": ["Tìm khe gió lùa ở cửa sổ bằng dải giấy"],
+  "needs": ["Giấy ăn mỏng", "Băng giấy"],
+  "without": ["thiết bị đo chuyên dụng"],
+  "alternative": "Nếu giấy không lay, thử ở mép khác vào lúc có gió nhẹ ngoài trời.",
+  "limit": "Giấy lay chỉ gợi ý có luồng khí tại chỗ đó. Gió ngoài trời và quạt có thể làm kết quả đổi.",
+  "why": "Luồng khí nhỏ có thể làm dải giấy nhẹ rung hoặc nghiêng.",
+  "source": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/2908/2908-9017/BSE-304.pdf#page=2",
+  "publisher": "Virginia Cooperative Extension · BSE-304",
+  "reviewed": "2026-12-23",
+  "title": "Tìm khe gió lùa bằng giấy ăn",
+  "use": "Dò gió lùa quanh cửa sổ, cửa ra ban công hoặc chân cửa phòng.",
+  "benefit": "Dải giấy cho thấy chỗ nào có luồng khí mà không cần dùng khói.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xé một dải mỏng",
+      "body": "Cầm một đầu dải giấy. Để đầu kia buông tự do.",
+      "alt": "Hai tay giữ dải giấy trắng mỏng",
+      "image": "/lessons/s1-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Khép cửa",
+      "body": "Tắt quạt trong phòng. Nhờ người lớn đóng cửa sổ như mọi ngày.",
+      "alt": "Cửa gỗ đã cài chốt",
+      "image": "/lessons/s1-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Dò từng đoạn",
+      "body": "Đưa dải giấy mỏng đến gần khe giữa cánh cửa và khung. Dừng vài giây ở mỗi chỗ.",
+      "alt": "Một đầu dải giấy được giữ giữa hai ngón tay",
+      "image": "/lessons/s1-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhìn đầu giấy",
+      "body": "Nếu giấy nghiêng, đưa tay ra xa rồi thử lại. Đừng thổi vào giấy.",
+      "alt": "Giấy lệch sang bên ở chân cửa",
+      "image": "/lessons/s1-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đánh dấu khe",
+      "body": "Dán mẩu băng giấy ở nơi dải giấy cứ lay. Thử lại sau khi bịt khe.",
+      "alt": "Băng xanh đánh dấu góc vừa thử",
+      "image": "/lessons/s1-1/5.webp"
+    }
+  ]
+}

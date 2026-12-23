@@ -1,0 +1,54 @@
+{
+  "key": "s3-2",
+  "slug": "s3-2",
+  "status": "published",
+  "keywords": ["Tìm chỗ cao bằng nét chì khi chà gỗ"],
+  "needs": ["Bút chì", "Giấy nhám", "Miếng kê phẳng"],
+  "without": ["máy chà nhám"],
+  "alternative": "Dùng giấy nhám quấn quanh miếng gỗ phẳng, sạch.",
+  "limit": "Trẻ chỉ vẽ dấu. Người lớn chà gỗ sạch chưa sơn, đeo kính và khẩu trang lọc bụi, làm xa trẻ.",
+  "why": "Nét chì còn lại cho thấy vùng giấy nhám chưa chạm đều.",
+  "source": "https://www.homebuilding.co.uk/advice/sanding-wood",
+  "publisher": "Homebuilding & Renovating · Sanding wood",
+  "reviewed": "2026-12-23",
+  "title": "Dò chỗ chà chưa tới bằng nét chì",
+  "use": "Làm phẳng sơ bộ mặt bảng nhỏ, miếng kê hoặc tấm gỗ cho mô hình.",
+  "benefit": "Vệt chì giúp biết khi nào nên dừng để đỡ chà mất quá nhiều gỗ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn mặt gỗ",
+      "body": "Đặt miếng gỗ sạch, chưa sơn trên bàn chắc. Gạt sạch vụn gỗ ở dưới.",
+      "alt": "Tấm ván nhỏ đặt phẳng",
+      "image": "/lessons/s3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Vẽ nét thật nhẹ",
+      "body": "Vẽ một đường răng cưa đi khắp mặt ván. Đừng ấn sâu thành rãnh.",
+      "alt": "Đường chì răng cưa trên gỗ",
+      "image": "/lessons/s3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chà bằng miếng kê phẳng",
+      "body": "Người lớn bọc giấy nhám quanh miếng kê, đặt phẳng và đẩy dọc thớ gỗ vài lượt.",
+      "alt": "Tay đẩy miếng chà nhám phẳng",
+      "image": "/lessons/s3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đọc vết còn sót",
+      "body": "Chỗ cao thường mất nét trước. Vùng còn chì có thể thấp hơn vùng xung quanh.",
+      "alt": "Vết chì mờ còn giữa ván",
+      "image": "/lessons/s3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chà đều rồi kiểm tra",
+      "body": "Giữ miếng kê phẳng, chà trên cả vùng rộng. Dừng khi nét vừa hết đều. Đừng khoét riêng chỗ còn chì.",
+      "alt": "Mặt ván sạch nét chì",
+      "image": "/lessons/s3-2/5.webp"
+    }
+  ]
+}

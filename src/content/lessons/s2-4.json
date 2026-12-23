@@ -1,0 +1,54 @@
+{
+  "key": "s2-4",
+  "slug": "s2-4",
+  "status": "published",
+  "keywords": ["Trồng gừng từ khúc thân rễ có mắt"],
+  "needs": ["Khúc gừng có mắt", "Chậu sâu có lỗ thoát", "Đất trồng tơi xốp"],
+  "without": ["hạt giống"],
+  "alternative": "Có thể trồng nguyên củ nếu không đủ mắt để chia.",
+  "limit": "Gừng cần đất ấm và ẩm vừa, không úng. Không dùng khúc nhũn hoặc có dấu hiệu thối.",
+  "why": "Mắt là điểm phát triển chồi mới trên thân rễ.",
+  "source": "https://hort.extension.wisc.edu/articles/ginger-zingiber-officinale/",
+  "publisher": "University of Wisconsin–Madison Extension · Ginger",
+  "reviewed": "2026-12-23",
+  "title": "Chia gừng theo mắt mầm",
+  "use": "Ươm cây gừng mới từ một khúc thân rễ còn mắt sống.",
+  "benefit": "Khúc gừng có mắt xanh có thể mọc chồi trong chậu.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm mắt gừng",
+      "body": "Nhìn các chỗ nhô tròn trên củ. Mắt còn căng, có chồi nhú là chỗ có thể mọc cây.",
+      "alt": "Mắt xanh nhô trên củ gừng",
+      "image": "/lessons/s2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chia giữa các mắt",
+      "body": "Nhờ người lớn dùng dao sạch cắt ở đoạn thắt. Mỗi khúc giữ ít nhất hai mắt khỏe. Xoay khúc gừng để kiểm tra cả mặt sau.",
+      "alt": "Hai khúc gừng đều có mầm",
+      "image": "/lessons/s2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đợi mặt cắt khô",
+      "body": "Để khúc gừng trong bóng râm thoáng gió vài ngày cho mặt cắt se lại.",
+      "alt": "Mặt cắt khúc gừng đã se",
+      "image": "/lessons/s2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt nằm ngang",
+      "body": "Đặt gừng nằm trên đất, mắt hướng lên. Phủ lớp đất tơi dày khoảng 2 cm.",
+      "alt": "Gừng nằm ngang với mầm hướng lên",
+      "image": "/lessons/s2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chờ chồi xuyên đất",
+      "body": "Để chậu ở nơi ấm. Giữ đất hơi ẩm và để nước thừa thoát ra đáy. Chồi có thể mất vài tuần mới nhú.",
+      "alt": "Chồi gừng xanh trong chậu",
+      "image": "/lessons/s2-4/5.webp"
+    }
+  ]
+}

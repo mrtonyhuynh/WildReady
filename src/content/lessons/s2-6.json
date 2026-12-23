@@ -1,0 +1,58 @@
+{
+  "key": "s2-6",
+  "slug": "s2-6",
+  "status": "published",
+  "keywords": ["Dẫn dây dưa leo nhà kính xoắn quanh dây treo"],
+  "needs": [
+    "Dây treo chắc đã lắp",
+    "Kẹp cây mềm hoặc dây buộc mềm",
+    "Cây dưa leo đang lớn"
+  ],
+  "without": ["cọc chống"],
+  "alternative": "Có thể nhờ người lớn gắn kẹp mềm chuyên dùng cho cây thay vì quấn dây.",
+  "limit": "Chỉ dùng dây treo đã được người lớn lắp chắc. Không kéo giật thân hoặc treo vật nặng lên dây.",
+  "why": "Dây treo tạo đường dẫn thẳng đứng cho thân leo.",
+  "source": "https://www.aces.edu/blog/topics/crop-production/greenhouse-cucumber-production/",
+  "publisher": "Alabama Cooperative Extension System · Greenhouse Cucumber Production",
+  "reviewed": "2026-12-23",
+  "title": "Dẫn dây dưa leo quanh dây treo",
+  "use": "Cho dưa leo leo lên giàn thẳng đứng để tiết kiệm chỗ ở vườn hẹp.",
+  "benefit": "Cây dùng không gian phía trên và thân được đỡ khi lớn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn thân chính",
+      "body": "Tìm ngọn đang vươn lên. Đừng nhầm phần thân mang lá với tua nhỏ xoăn như lò xo.",
+      "alt": "Cây dưa leo còn thấp",
+      "image": "/lessons/s2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Thả dây cạnh cây",
+      "body": "Nhờ người lớn treo dây từ giàn chắc xuống sát thân cây. Để dây vừa tầm với.",
+      "alt": "Dây trắng thả sát cây",
+      "image": "/lessons/s2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chừa vòng rộng",
+      "body": "Buộc dây thành vòng lỏng ở phần thân dưới. Chừa khoảng trống cho thân to lên.",
+      "alt": "Vòng dây rộng quanh gốc",
+      "image": "/lessons/s2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Quấn một vòng nhẹ",
+      "body": "Một tay đỡ thân. Tay kia đưa dây vòng quanh đoạn giữa hai lá, tránh quấn vào lá hoặc ngọn.",
+      "alt": "Tay dẫn dây quanh thân",
+      "image": "/lessons/s2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dẫn tiếp khi cây cao",
+      "body": "Cứ vài ngày, kiểm tra vòng dưới có siết thân không. Dẫn phần mới mọc theo cùng chiều.",
+      "alt": "Thân dưa leo vươn theo dây",
+      "image": "/lessons/s2-6/5.webp"
+    }
+  ]
+}

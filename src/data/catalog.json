@@ -4980,5 +4980,341 @@
     "risk": "screen",
     "requires": "Phiến đất sét ẩm, Hai tấm bìa ép phẳng, hút ẩm, Thước thẳng",
     "need": "Hong các phiến đất nhỏ để làm miếng lót, bảng tên hoặc bộ phận phẳng cho món nặn."
+  },
+  {
+    "id": "s1-1",
+    "title": "Tìm khe gió lùa bằng giấy ăn",
+    "topic": 2,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy ăn mỏng, Băng giấy",
+    "need": "Dò gió lùa quanh cửa sổ, cửa ra ban công hoặc chân cửa phòng."
+  },
+  {
+    "id": "s1-2",
+    "title": "Dán mút bịt khe cửa sổ",
+    "topic": 2,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dải mút dán làm kín, Khăn khô, Kéo",
+    "need": "Bịt khe nhỏ ở cửa sổ mở quay, cửa phòng hoặc cửa tủ bị lọt bụi."
+  },
+  {
+    "id": "s1-3",
+    "title": "Làm ống chặn gió từ tất cũ",
+    "topic": 2,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Một chiếc tất dài sạch, Vải vụn sạch, Dây buộc mềm",
+    "need": "Chặn khe dưới cửa phòng, cửa kho hoặc cửa sổ thấp khi cửa không cần mở."
+  },
+  {
+    "id": "s1-4",
+    "title": "Tạo đường gió qua phòng bằng hai cửa",
+    "topic": 2,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dải vải mỏng, Hai cửa ở hai phía",
+    "need": "So sánh cách mở cửa trong phòng học, phòng khách hoặc phòng ngủ có cửa ở hai phía."
+  },
+  {
+    "id": "s1-5",
+    "title": "Che nắng từ ngoài cửa bằng mành tre",
+    "topic": 2,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mành tre cuốn nhẹ, Điểm treo chắc do người lớn chọn",
+    "need": "Tạo bóng cho cửa sổ đón nắng trực tiếp ở phòng học, ban công hoặc hiên nhà."
+  },
+  {
+    "id": "s1-6",
+    "title": "Thử làm mát bằng hai chậu đất và cát ẩm",
+    "topic": 2,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai chậu đất nung không tráng men vừa lồng nhau, Cát sạch, Nước, Khăn cotton, Nhiệt kế phòng",
+    "need": "Thử cách làm mát nhờ nước bay hơi ở sân, hiên hoặc vườn khô thoáng."
+  },
+  {
+    "id": "s1-7",
+    "title": "Thử khả năng giữ lạnh bằng hai viên đá",
+    "topic": 2,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai lọ giống nhau có nắp, Hai viên đá cùng cỡ, Khăn khô, Đồng hồ",
+    "need": "So sánh vật liệu cách nhiệt cho hộp đựng đồ mát, bình nước hoặc túi mang đồ lạnh."
+  },
+  {
+    "id": "s1-8",
+    "title": "Phân biệt hai mặt đọng nước bằng tấm nhựa",
+    "topic": 2,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tấm nhựa trong, Băng giấy, Tường xi măng trần",
+    "need": "Quan sát giọt nước đọng trên kính và thử xem mặt nào của miếng nhựa có giọt nước."
+  },
+  {
+    "id": "s2-1",
+    "title": "Chiết cành bằng bầu rêu ẩm",
+    "topic": 5,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cành ổi khỏe, Rêu giữ ẩm, Nhựa trong, Dây buộc, Dao và kéo cho người lớn",
+    "need": "Tạo cây con từ một cành gỗ còn gắn trên cây mẹ."
+  },
+  {
+    "id": "s2-2",
+    "title": "Ghim thân bò để nhân cây dâu tây",
+    "topic": 5,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Chậu nhỏ có lỗ thoát nước, Đất trồng, Kẹp chữ U hoặc viên đá nhỏ",
+    "need": "Ươm cây dâu tây con ngay bên cây mẹ để trồng thêm chậu mới."
+  },
+  {
+    "id": "s2-3",
+    "title": "Ươm sen đá từ lá còn nguyên gốc",
+    "topic": 5,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lá sen đá nguyên vẹn, Khay nông, Giá thể sen đá thoát nước",
+    "need": "Thử tạo cây sen đá mới từ một chiếc lá rụng còn nguyên gốc."
+  },
+  {
+    "id": "s2-4",
+    "title": "Chia gừng theo mắt mầm",
+    "topic": 5,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khúc gừng có mắt, Chậu sâu có lỗ thoát, Đất trồng tơi xốp",
+    "need": "Ươm cây gừng mới từ một khúc thân rễ còn mắt sống."
+  },
+  {
+    "id": "s2-5",
+    "title": "Bấm ngọn húng quế để cây phân nhánh",
+    "topic": 5,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cây húng quế khỏe, Ngón tay sạch hoặc kéo nhỏ sạch",
+    "need": "Giúp cây húng quế mọc thêm nhánh và thu được nhiều lá non."
+  },
+  {
+    "id": "s2-6",
+    "title": "Dẫn dây dưa leo quanh dây treo",
+    "topic": 5,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây treo chắc đã lắp, Kẹp cây mềm hoặc dây buộc mềm, Cây dưa leo đang lớn",
+    "need": "Cho dưa leo leo lên giàn thẳng đứng để tiết kiệm chỗ ở vườn hẹp."
+  },
+  {
+    "id": "s2-7",
+    "title": "Vun đất từng đợt để che củ khoai tây",
+    "topic": 5,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi trồng sâu có lỗ thoát nước, Củ khoai tây giống, Đất tơi, Bay nhỏ",
+    "need": "Giữ củ khoai tây trong túi trồng, chậu sâu hoặc luống đất khỏi lộ ra nắng."
+  },
+  {
+    "id": "s2-8",
+    "title": "Tách hạt cà chua bằng rây mịn",
+    "topic": 5,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cà chua chín, Thìa và rây mịn, Nước sạch, Đĩa sứ, Phong bì giấy",
+    "need": "Giữ hạt giống để gieo vụ sau hoặc chia cho nhà khác."
+  },
+  {
+    "id": "s3-1",
+    "title": "Chép khoảng cách hai móc treo bằng băng giấy",
+    "topic": 8,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Băng keo giấy, Bút chì, Móc có lỗ khóa",
+    "need": "Đánh dấu vị trí vít cho khung ảnh nhẹ, bảng tên hoặc món trang trí có khe khóa."
+  },
+  {
+    "id": "s3-2",
+    "title": "Dò chỗ chà chưa tới bằng nét chì",
+    "topic": 8,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bút chì, Giấy nhám, Miếng kê phẳng",
+    "need": "Làm phẳng sơ bộ mặt bảng nhỏ, miếng kê hoặc tấm gỗ cho mô hình."
+  },
+  {
+    "id": "s3-3",
+    "title": "Nhìn ván bị xoắn bằng hai thanh ngắm",
+    "topic": 8,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai thanh thẳng có màu tương phản, Tấm ván",
+    "need": "Kiểm tra nhanh ván nhỏ trước khi làm hộp, khung mô hình hoặc bảng trang trí."
+  },
+  {
+    "id": "s3-4",
+    "title": "Chỉnh khung chữ nhật bằng hai đường chéo",
+    "topic": 8,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thước dây, Khung nhỏ chưa dán, Giấy và bút",
+    "need": "Căn khung ảnh, khung bìa hoặc khung mô hình trước khi dán cố định."
+  },
+  {
+    "id": "s3-5",
+    "title": "Kê hộp khỏi cập kênh bằng hai nêm",
+    "topic": 8,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai nêm gỗ cùng độ dốc, Hộp nhẹ",
+    "need": "Làm hộp bút hoặc hộp mô hình nhẹ đứng yên trên bàn hơi gồ ghề."
+  },
+  {
+    "id": "s3-6",
+    "title": "Ép hộp nhỏ bằng dây thun và miếng đệm",
+    "topic": 8,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây thun bản rộng, Miếng gỗ vụn sạch, Keo gỗ phù hợp",
+    "need": "Giữ các thanh ghép của mô hình, khung nhỏ hoặc hộp trang trí trong lúc keo se."
+  },
+  {
+    "id": "s3-7",
+    "title": "Ép nẹp gỗ bằng nhiều dải băng giấy",
+    "topic": 8,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nẹp gỗ đặc mỏng, Tấm ván, Keo gỗ, Băng keo giấy",
+    "need": "Gắn nẹp gỗ đặc mỏng vào mép kệ mô hình hoặc tấm trang trí nhỏ."
+  },
+  {
+    "id": "s3-8",
+    "title": "Dán lại lớp gỗ mỏng bị bong ở góc",
+    "topic": 8,
+    "phase": 9,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Keo PVA dùng cho gỗ, Tấm kê phẳng, Giấy nến, Kẹp nhẹ",
+    "need": "Dán lớp gỗ mỏng bị bong trên hộp, khay hoặc khung ảnh."
   }
 ]

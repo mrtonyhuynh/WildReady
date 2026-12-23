@@ -1,0 +1,54 @@
+{
+  "key": "s1-5",
+  "slug": "s1-5",
+  "status": "published",
+  "keywords": ["Che nắng ngoài cửa sổ bằng mành tre nhẹ"],
+  "needs": ["Mành tre cuốn nhẹ", "Điểm treo chắc do người lớn chọn"],
+  "without": ["máy khoan"],
+  "alternative": "Nếu không có chỗ treo an toàn, dùng mái hiên hoặc bóng râm sẵn có thay vì gắn mành.",
+  "limit": "Người lớn lắp ở cửa thấp, đứng trên nền chắc. Không leo trèo, không dùng mành có dây lòng thòng. Tháo mành trước gió mạnh.",
+  "why": "Mành bên ngoài cản nắng trước khi nắng đi qua kính. Khoảng hở giúp không khí lưu thông.",
+  "source": "https://bbsa.org.uk/do-external-blinds-reduce-room-temperature/",
+  "publisher": "BBSA · External blinds",
+  "reviewed": "2026-12-23",
+  "title": "Che nắng từ ngoài cửa bằng mành tre",
+  "use": "Tạo bóng cho cửa sổ đón nắng trực tiếp ở phòng học, ban công hoặc hiên nhà.",
+  "benefit": "Mành rời có thể cuốn lên khi cần ánh sáng hoặc khi thời tiết đổi.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm vệt nắng",
+      "body": "Nhìn vùng sáng trên kính và sàn để biết cửa nào bị nắng chiếu thẳng.",
+      "alt": "Nắng chiếu qua cửa sổ",
+      "image": "/lessons/s1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ướm mành",
+      "body": "Chọn mành nhẹ đủ rộng để che phần kính có nắng. Dùng loại không có vòng dây kéo.",
+      "alt": "Mành tre cuộn gọn",
+      "image": "/lessons/s1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Treo phía ngoài",
+      "body": "Người lớn treo mành vào móc có sẵn và kiểm tra hai đầu đều chắc.",
+      "alt": "Mành được treo ngoài cửa",
+      "image": "/lessons/s1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Hạ vừa đủ",
+      "body": "Thả mành xuống đến khi vệt nắng biến mất. Chừa phần dưới cho ánh sáng dịu lọt vào nếu được.",
+      "alt": "Mành hạ che nắng",
+      "image": "/lessons/s1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chừa khe thoáng",
+      "body": "Nhìn từ bên hông. Để một khoảng trống giữa kính và mành cho khí nóng thoát ra.",
+      "alt": "Khe giữa mành tre và cửa kính",
+      "image": "/lessons/s1-5/5.webp"
+    }
+  ]
+}

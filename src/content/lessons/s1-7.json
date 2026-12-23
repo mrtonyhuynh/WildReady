@@ -1,0 +1,59 @@
+{
+  "key": "s1-7",
+  "slug": "s1-7",
+  "status": "published",
+  "keywords": ["So sánh khăn bọc giữ đá lâu tan"],
+  "needs": [
+    "Hai lọ giống nhau có nắp",
+    "Hai viên đá cùng cỡ",
+    "Khăn khô",
+    "Đồng hồ"
+  ],
+  "without": ["nhiệt kế"],
+  "alternative": "Thử bằng hai hộp nhựa giống nhau để tránh vỡ.",
+  "limit": "Kết quả chỉ so sánh trong lần thử này. Lau nước tan ngay để tránh trơn. Giữ nước xa thiết bị điện.",
+  "why": "Khăn tạo thêm lớp cản sự truyền nhiệt từ không khí ấm sang đá.",
+  "source": "https://www.uwindsor.ca/engineering/sites/uwindsor.ca.engineering/files/grades_6_to_8_outreach_activity_-_insulated_container.pdf#page=3",
+  "publisher": "University of Windsor · Insulated Container",
+  "reviewed": "2026-12-23",
+  "title": "Thử khả năng giữ lạnh bằng hai viên đá",
+  "use": "So sánh vật liệu cách nhiệt cho hộp đựng đồ mát, bình nước hoặc túi mang đồ lạnh.",
+  "benefit": "Chỉ thay lớp bọc nên dễ thấy khăn có giúp đá lâu tan hơn không.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chia đá đều",
+      "body": "Đặt hai lọ giống nhau cạnh nhau trong bóng râm. Cho mỗi lọ một viên đá cùng cỡ.",
+      "alt": "Hai lọ có hai viên đá cùng cỡ",
+      "image": "/lessons/s1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đậy cả hai lọ",
+      "body": "Đậy nắp cùng lúc. Ghi lại giờ bắt đầu.",
+      "alt": "Hai lọ đều đã đậy nắp",
+      "image": "/lessons/s1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chỉ bọc một lọ",
+      "body": "Quấn khăn khô quanh một lọ, che cả đáy. Lọ kia để trần để so sánh.",
+      "alt": "Tay quấn khăn xanh quanh lọ trái",
+      "image": "/lessons/s1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chờ 15 phút",
+      "body": "Để hai lọ cạnh nhau. Sau 15 phút, mở khăn ra xem. Nếu cả hai viên còn lớn, thử lâu hơn.",
+      "alt": "Lọ bọc khăn cạnh lọ để trần",
+      "image": "/lessons/s1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So phần đá còn lại",
+      "body": "Lọ nào còn nhiều đá hơn thì nhận ít nhiệt hơn. Lần sau thử thay khăn bằng vải khác.",
+      "alt": "Lọ trái còn đá, lọ phải chủ yếu là nước",
+      "image": "/lessons/s1-7/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "s1-2",
+  "slug": "s1-2",
+  "status": "published",
+  "keywords": ["Dán mút kín khe cửa sổ vừa đủ"],
+  "needs": ["Dải mút dán làm kín", "Khăn khô", "Kéo"],
+  "without": ["máy khoan"],
+  "alternative": "Nếu không biết chọn độ dày, thử dán một đoạn ngắn trước.",
+  "limit": "Người lớn cắt và thử đóng cửa. Không bịt lỗ thoát nước hay lỗ thông gió.",
+  "why": "Mút mềm bị ép nhẹ khi cửa khép sẽ lấp khe hở nhỏ giữa cánh và khung.",
+  "source": "https://www.frostking.com/attachments/Product/141/documents/Instruction-Sheet-Poly-Foamtape.pdf#page=1",
+  "publisher": "Frost King · Poly Foam Tape",
+  "reviewed": "2026-12-23",
+  "title": "Dán mút bịt khe cửa sổ",
+  "use": "Bịt khe nhỏ ở cửa sổ mở quay, cửa phòng hoặc cửa tủ bị lọt bụi.",
+  "benefit": "Dải mút mềm giúp giảm gió lùa và vẫn cho phép mở cửa khi chọn đúng loại.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn mút mềm",
+      "body": "Tìm chỗ cánh cửa ép vào khung khi đóng. Chọn mút dày hơn khe một chút.",
+      "alt": "Cuộn mút trắng trên khung cửa",
+      "image": "/lessons/s1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lau sạch khung",
+      "body": "Lau bụi trên đường cần dán. Chờ khô hẳn.",
+      "alt": "Khăn lau dọc rãnh gỗ",
+      "image": "/lessons/s1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bóc từng đoạn",
+      "body": "Nhờ người lớn cắt vừa chiều dài. Bóc một đoạn giấy lót để lộ mặt dính.",
+      "alt": "Tay tách giấy lót khỏi mút",
+      "image": "/lessons/s1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Miết dọc mép",
+      "body": "Ấn mút vào khung, vừa dán vừa bóc lớp lót. Đừng kéo giãn mút.",
+      "alt": "Ngón tay ấn mút vào góc khung",
+      "image": "/lessons/s1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử khép cửa",
+      "body": "Mút phải hơi xẹp và cửa vẫn cài được. Nếu phải đẩy mạnh, đổi mút mỏng hơn.",
+      "alt": "Hai cánh cửa khép sát nhau",
+      "image": "/lessons/s1-2/5.webp"
+    }
+  ]
+}

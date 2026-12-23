@@ -1,0 +1,60 @@
+{
+  "key": "s2-8",
+  "slug": "s2-8",
+  "status": "published",
+  "keywords": ["Làm sạch hạt cà chua bằng rây mịn"],
+  "needs": [
+    "Cà chua chín",
+    "Thìa và rây mịn",
+    "Nước sạch",
+    "Đĩa sứ",
+    "Phong bì giấy"
+  ],
+  "without": ["dụng cụ tách hạt"],
+  "alternative": "Chà nhẹ hạt dưới vòi nước nhỏ nếu bã còn bám.",
+  "limit": "Chỉ giữ hạt từ cây khỏe. Cây lai có thể không cho cây con giống hệt cây mẹ. Chỉ cất khi hạt khô hoàn toàn.",
+  "why": "Hạt sạch và khô dễ gom, ghi nhãn và cất giữ hơn.",
+  "source": "https://extension.psu.edu/programs/master-gardener/counties/allegheny/news/seed-saving-simple-and-free",
+  "publisher": "Penn State Extension Master Gardener · Seed Saving - Simple and Free",
+  "reviewed": "2026-12-23",
+  "title": "Tách hạt cà chua bằng rây mịn",
+  "use": "Giữ hạt giống để gieo vụ sau hoặc chia cho nhà khác.",
+  "benefit": "Lỗ rây giữ hạt lại và cho bã mềm trôi theo nước.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn quả chín",
+      "body": "Chọn quả chín hẳn từ cây khỏe. Nhờ người lớn bổ đôi để lộ các ngăn chứa hạt.",
+      "alt": "Quả cà chua bổ đôi",
+      "image": "/lessons/s2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Múc hạt ra rây",
+      "body": "Dùng thìa nhỏ múc phần hạt và lớp nhớt vào rây có mắt nhỏ hơn hạt.",
+      "alt": "Thìa múc hạt vào rây",
+      "image": "/lessons/s2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Rửa và xoa nhẹ",
+      "body": "Để một dòng nước nhỏ chảy qua rây. Dùng đầu ngón tay xoa cho bã trôi đi, không nghiền hạt.",
+      "alt": "Tay xoa hạt dưới vòi nước",
+      "image": "/lessons/s2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Trải hạt ra đĩa",
+      "body": "Dàn hạt thành một lớp trên đĩa sứ. Để nơi râm thoáng và đảo hạt mỗi ngày cho khỏi dính.",
+      "alt": "Hạt trải rời trên đĩa trắng",
+      "image": "/lessons/s2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cất hạt khô",
+      "body": "Chờ hạt khô hẳn, rời nhau rồi cho vào phong bì giấy. Ghi tên giống và ngày lấy hạt.",
+      "alt": "Đĩa hạt khô cạnh phong bì",
+      "image": "/lessons/s2-8/5.webp"
+    }
+  ]
+}

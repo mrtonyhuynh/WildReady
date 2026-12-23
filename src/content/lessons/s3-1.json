@@ -1,0 +1,54 @@
+{
+  "key": "s3-1",
+  "slug": "s3-1",
+  "status": "published",
+  "keywords": ["Chép khoảng cách vít bằng băng keo"],
+  "needs": ["Băng keo giấy", "Bút chì", "Móc có lỗ khóa"],
+  "without": ["thước dây"],
+  "alternative": "Nếu băng quá đục, miết nhẹ bằng đầu ngón tay để thấy viền khe.",
+  "limit": "Người lớn treo vật và chọn vít phù hợp. Chỉ áp dụng cho vật nhẹ, không chịu lực.",
+  "why": "Băng keo giữ nguyên khoảng cách hai khe để chuyển dấu lên bảng.",
+  "source": "https://forum.nwwoodworkers.org/uploads/short-url/xcMxveBAe6BSq0zS8k4SEIVEiY7.pdf#page=5",
+  "publisher": "Northwest Woodworkers Guild · Keyhole Slots",
+  "reviewed": "2026-12-23",
+  "title": "Chép khoảng cách hai móc treo bằng băng giấy",
+  "use": "Đánh dấu vị trí vít cho khung ảnh nhẹ, bảng tên hoặc món trang trí có khe khóa.",
+  "benefit": "Hai dấu giữ đúng khoảng cách giữa các khe, giảm nguy cơ móc không khớp.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm chỗ vít sẽ tựa",
+      "body": "Úp khung ảnh xuống. Nhìn hai móc hình lỗ khóa. Khi treo, thân vít nằm ở đầu hẹp của mỗi khe.",
+      "alt": "Hai móc kim loại sau khung ảnh",
+      "image": "/lessons/s3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dán một dải qua hai móc",
+      "body": "Dùng một dải băng giấy liền, đủ mỏng để nhìn được khe. Miết nhẹ cho rõ hai lỗ.",
+      "alt": "Băng giấy phủ cả hai khe móc",
+      "image": "/lessons/s3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chấm hai điểm",
+      "body": "Chấm bút chì vào giữa đầu hẹp của mỗi khe. Đánh dấu mép trên của băng để khỏi lật ngược.",
+      "alt": "Bút chì chấm qua băng giấy",
+      "image": "/lessons/s3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Bóc nguyên dải",
+      "body": "Cầm hai đầu, bóc từ từ. Giữ dải giấy thẳng, đừng kéo giãn.",
+      "alt": "Dải giấy có hai chấm chì",
+      "image": "/lessons/s3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chuyển dấu lên ván",
+      "body": "Dán đúng chiều lên tấm ván thử. Nhờ người lớn ấn đầu bút qua hai chấm rồi bóc băng để thấy hai dấu.",
+      "alt": "Tay chuyển dấu lên ván",
+      "image": "/lessons/s3-1/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "s1-3",
+  "slug": "s1-3",
+  "status": "published",
+  "keywords": ["Làm ống chặn gió dưới cửa từ tất dài"],
+  "needs": ["Một chiếc tất dài sạch", "Vải vụn sạch", "Dây buộc mềm"],
+  "without": ["kim chỉ"],
+  "alternative": "Dùng ống quần cũ sạch thay tất nếu ống quần dài hơn khe cửa.",
+  "limit": "Chỉ dùng khi có người trông. Không chặn cửa thoát hiểm hay khe thông gió. Nhấc ống ra trước khi mở cửa.",
+  "why": "Vải vụn lấp phần rỗng trong tất, tạo thành ống mềm chắn khe dưới cửa.",
+  "source": "https://programme2014-20.interreg-central.eu/Content.Node/TOGETHER/Together-english-homeprinting.pdf#page=8",
+  "publisher": "Interreg Central Europe · Together, Draft Dog activity",
+  "reviewed": "2026-12-23",
+  "title": "Làm ống chặn gió từ tất cũ",
+  "use": "Chặn khe dưới cửa phòng, cửa kho hoặc cửa sổ thấp khi cửa không cần mở.",
+  "benefit": "Tận dụng tất và vải vụn để làm vật chặn có thể nhấc ra dùng lại.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn tất dài",
+      "body": "Trải tất dọc đoạn khe cần che. Chừa một khúc ở miệng tất để buộc.",
+      "alt": "Tất sọc dài và vải vụn",
+      "image": "/lessons/s1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cuộn vải vụn",
+      "body": "Gấp vải mềm thành những cuộn nhỏ lọt qua miệng tất.",
+      "alt": "Hai tay cuộn vải hoa",
+      "image": "/lessons/s1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nhồi từ đầu kín",
+      "body": "Đẩy vải xuống mũi tất trước. Nắn đều để ống tròn, mềm và không có đoạn rỗng.",
+      "alt": "Vải được nhồi qua miệng tất",
+      "image": "/lessons/s1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Buộc miệng tất",
+      "body": "Quấn dây quanh phần còn trống rồi buộc chặt. Giấu đầu dây thừa.",
+      "alt": "Dây buộc kín đầu tất",
+      "image": "/lessons/s1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Áp sát khe",
+      "body": "Đặt ống nằm sát chân cửa đã đóng. Nhìn ngang xem còn khe sáng nào phía dưới.",
+      "alt": "Ống vải nằm sát chân cửa",
+      "image": "/lessons/s1-3/5.webp"
+    }
+  ]
+}

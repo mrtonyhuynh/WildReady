@@ -1,0 +1,54 @@
+{
+  "key": "s3-6",
+  "slug": "s3-6",
+  "status": "published",
+  "keywords": ["Dùng dây thun bản rộng làm đai kẹp mô hình gỗ nhỏ"],
+  "needs": ["Dây thun bản rộng", "Miếng gỗ vụn sạch", "Keo gỗ phù hợp"],
+  "without": ["kẹp chuyên dụng"],
+  "alternative": "Dùng dây thun lớn còn đàn hồi, quấn ít vòng và kiểm tra lực trước.",
+  "limit": "Chỉ kẹp mô hình nhỏ, nhẹ. Dây thun cũ có thể đứt hoặc bật. Tránh kéo quá căng và giữ xa mặt.",
+  "why": "Dây thun co lại nên ép các cạnh hộp sát vào nhau. Miếng đệm giúp trải lực ra rộng hơn.",
+  "source": "https://www.finewoodworking.com/forum/gluing-clamping-small-boxes",
+  "publisher": "Fine Woodworking · Gluing and clamping small boxes",
+  "reviewed": "2026-12-23",
+  "title": "Ép hộp nhỏ bằng dây thun và miếng đệm",
+  "use": "Giữ các thanh ghép của mô hình, khung nhỏ hoặc hộp trang trí trong lúc keo se.",
+  "benefit": "Một vòng dây mềm ôm nhiều cạnh mà không cần kẹp cồng kềnh.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ướm hộp trước",
+      "body": "Ghép thử các mảnh hộp khi chưa có keo. Chọn dây thun bản rộng vừa ôm quanh hộp.",
+      "alt": "Hai cạnh hộp chưa khép",
+      "image": "/lessons/s3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Bôi keo mỏng",
+      "body": "Nhờ người lớn quét keo gỗ mỏng và đều lên mép cần nối.",
+      "alt": "Keo trắng dọc cạnh gỗ",
+      "image": "/lessons/s3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Khép mối ghép",
+      "body": "Áp hai mép sát nhau trên bàn phẳng. Chỉnh cho đáy các mảnh ngang nhau.",
+      "alt": "Hai tay áp sát góc hộp",
+      "image": "/lessons/s3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kê miếng đệm",
+      "body": "Đặt mẩu gỗ nhẵn bên ngoài chỗ dây sẽ ép. Đệm giúp dây ít hằn lên hộp.",
+      "alt": "Hai mẩu gỗ đệm ngoài góc",
+      "image": "/lessons/s3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lồng dây quanh hộp",
+      "body": "Người lớn lồng dây qua các miếng đệm. Chỉnh góc cho khít, chờ đủ thời gian ghi trên nhãn keo rồi tháo.",
+      "alt": "Dây đỏ ôm hộp qua miếng đệm",
+      "image": "/lessons/s3-6/5.webp"
+    }
+  ]
+}
