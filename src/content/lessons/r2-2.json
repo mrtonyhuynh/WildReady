@@ -1,0 +1,61 @@
+{
+  "key": "r2-2",
+  "slug": "r2-2",
+  "status": "published",
+  "keywords": ["máy đo gió", "anemometer", "vòng quay"],
+  "needs": [
+    "Bốn cốc giấy",
+    "Hai ống hút cứng",
+    "Bút chì có tẩy",
+    "Ghim đầu to",
+    "Băng dính",
+    "Đồng hồ"
+  ],
+  "without": ["Không cần máy đo tốc độ gió"],
+  "alternative": "Tô một chấm màu trên một cốc trắng nếu không có cốc khác màu.",
+  "limit": "Người lớn lắp, tháo và cất ghim. Chỉ thử khi trời yên, gió nhẹ. Số vòng không cho biết tốc độ chính xác.",
+  "why": "Gió đẩy các cốc đặt cùng chiều, làm hai ống quay quanh trục.",
+  "source": "https://www.physics.ox.ac.uk/system/files/file_attachments/Weather%20station%20at%20home.pdf#page=7",
+  "publisher": "University of Oxford · Weather Station at Home",
+  "reviewed": "2026-12-23",
+  "title": "So sức gió bằng chong chóng bốn cốc",
+  "use": "So sánh lúc nào sân trường hoặc góc vườn có gió mạnh hơn.",
+  "benefit": "Đếm vòng quay biến gió thành số để so sánh giữa các lần quan sát.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn một cốc làm dấu",
+      "body": "Lấy bốn cốc giấy nhỏ cùng cỡ, chọn một cốc khác màu để dễ đếm số vòng.",
+      "alt": "Một cốc đỏ, ba cốc trắng và hai ống hút",
+      "image": "/lessons/r2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm trục chữ thập",
+      "body": "Đặt hai ống hút cứng vuông góc, giao nhau đúng giữa mỗi ống. Dán chặt chỗ giao.",
+      "alt": "Hai ống hút bắt chéo ở giữa",
+      "image": "/lessons/r2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Quay miệng cốc cùng chiều",
+      "body": "Nhìn từ trên xuống. Cốc trên mở sang trái, cốc trái mở xuống, cốc dưới mở sang phải và cốc phải mở lên. Dán từng cốc nằm ngang vào đầu ống.",
+      "alt": "Bốn miệng cốc quay theo một vòng",
+      "image": "/lessons/r2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gắn vào bút chì",
+      "body": "Chỉ người lớn ghim tâm chữ thập vào cục tẩy trên bút chì. Đầu nhọn phải nằm kín. Chừa chút khe để chữ thập xoay được.",
+      "alt": "Ghim xuyên tâm vào tẩy bút chì",
+      "image": "/lessons/r2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đếm cốc màu",
+      "body": "Giữ bút thẳng ở sân thoáng. Đếm số lần cốc màu qua trước mặt trong 30 giây. Thử lại cùng chỗ lúc khác. Nhiều vòng hơn thường là gió mạnh hơn.",
+      "alt": "Cốc màu quay quanh trục",
+      "image": "/lessons/r2-2/5.webp"
+    }
+  ]
+}

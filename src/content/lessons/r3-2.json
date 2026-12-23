@@ -1,0 +1,54 @@
+{
+  "key": "r3-2",
+  "slug": "r3-2",
+  "status": "published",
+  "keywords": ["nặn đất sét", "chén đất sét", "kỹ thuật véo"],
+  "needs": ["Đất sét gốm gốc nước chưa nung, mềm", "Tấm lót sạch"],
+  "without": ["bàn xoay", "khuôn"],
+  "alternative": "Nếu đất dính tay, để đất nghỉ ngắn trên tấm lót sạch. Không rắc bột khô.",
+  "limit": "Dùng đất ẩm không độc, lau ướt để tránh bụi. Thành chén nặn tay thường không đều hoàn toàn và có thể nứt nếu quá mỏng hoặc khô nhanh. Đây là vật trang trí, không dùng đựng thức ăn hay nước.",
+  "why": "Ngón cái mở lòng đất, còn ngón tay kia đỡ bên ngoài. Vừa véo vừa xoay giúp thành chén mỏng đều hơn.",
+  "source": "https://www.wheatonarts.org/pinch-pots/",
+  "publisher": "WheatonArts · Pinch Pots",
+  "reviewed": "2026-12-23",
+  "title": "Nặn chén nhỏ bằng cách véo và xoay",
+  "use": "Làm chén nhỏ đựng kẹp giấy, hạt giống khô hoặc cúc áo.",
+  "benefit": "Không cần khuôn hay bàn xoay. Có thể sờ để sửa ngay chỗ thành còn dày.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Vo viên",
+      "body": "Lấy đất sét ẩm vừa lòng bàn tay. Vo nhẹ cho tròn, miết kín các vết rạn.",
+      "alt": "Viên đất vừa lòng bàn tay",
+      "image": "/lessons/r3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Mở lòng chén",
+      "body": "Đỡ viên đất bằng một tay. Ấn ngón cái tay kia vào giữa, dừng trước khi xuyên thủng đáy.",
+      "alt": "Ngón cái ấn vào giữa",
+      "image": "/lessons/r3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Véo từng chút",
+      "body": "Để ngón cái trong lòng chén, các ngón khác đỡ bên ngoài. Bóp nhẹ phần thành gần đáy.",
+      "alt": "Ngón tay véo thành chén",
+      "image": "/lessons/r3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xoay sau mỗi lần véo",
+      "body": "Xoay chén một chút sau mỗi lần bóp. Đi hết một vòng rồi mới nhích dần lên miệng.",
+      "alt": "Xoay chén trong tay",
+      "image": "/lessons/r3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Sờ kiểm tra",
+      "body": "Kẹp nhẹ thành chén giữa hai ngón để tìm chỗ dày. Chỉ véo thêm ở đó. Đặt xuống bàn và miết vành cho tròn.",
+      "alt": "Chén nhỏ có vành tròn",
+      "image": "/lessons/r3-2/5.webp"
+    }
+  ]
+}

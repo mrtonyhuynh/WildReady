@@ -1,0 +1,59 @@
+{
+  "key": "r3-6",
+  "slug": "r3-6",
+  "status": "published",
+  "keywords": ["tạo hình đất bằng khuôn", "úp phiến đất", "khay đất sét"],
+  "needs": [
+    "Đất sét gốm gốc nước chưa nung",
+    "Bát úp làm khuôn",
+    "Miếng vải cotton sạch",
+    "Cây cán"
+  ],
+  "without": ["khuôn chuyên dụng", "chất chống dính"],
+  "alternative": "Dùng bát nhỏ thành trơn khác làm khuôn, miễn bát sạch, ổn định và đặt được úp ngược.",
+  "limit": "Dùng đất ẩm không độc, lau ướt để tránh bụi. Chỉ dùng khuôn chắc, sạch và không dễ vỡ. Không ép đất quá mỏng. Nhấc khay ra khi đất đủ se để giữ dáng nhưng chưa khô cứng.",
+  "why": "Phiến đất mềm uốn theo mặt ngoài của bát úp. Vải ngăn đất dính trực tiếp vào khuôn và giúp nhấc phiến nhẹ nhàng.",
+  "source": "https://www.arts.nd.gov/sites/www/files/documents/folk/ArtforLife/GrowingfromGroundUp.pdf#page=10",
+  "publisher": "North Dakota Council on the Arts",
+  "reviewed": "2026-12-23",
+  "title": "Tạo khay cong bằng khuôn bát úp",
+  "use": "Làm khay để kẹp giấy, cục tẩy hoặc các chi tiết mô hình nhẹ.",
+  "benefit": "Một chiếc bát úp tạo đường cong đều mà không cần nặn thành khay từ đầu.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn khuôn",
+      "body": "Dùng bát nhựa hoặc gỗ trơn, miệng rộng hơn đáy để dễ nhấc ra. Úp bát chắc trên bàn.",
+      "alt": "Bát gỗ úp ngược",
+      "image": "/lessons/r3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Phủ vải",
+      "body": "Trải vải mỏng sạch lên bát. Vuốt phẳng vì nếp vải sẽ in vào lòng khay.",
+      "alt": "Vải mỏng phủ bát",
+      "image": "/lessons/r3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt tấm đất",
+      "body": "Cán đất ẩm thành tấm đều, rộng hơn bát. Đỡ bằng hai tay rồi đặt chính giữa khuôn.",
+      "alt": "Đất phủ trên khuôn",
+      "image": "/lessons/r3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Vuốt từ giữa ra",
+      "body": "Vuốt nhẹ từ đỉnh xuống hai bên. Nhờ người lớn dùng que dẹt đầu tù gạt phần thừa quanh mép.",
+      "alt": "Que dẹt sửa mép",
+      "image": "/lessons/r3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tháo khi đất vừa se",
+      "body": "Khi khay đã giữ dáng nhưng còn hơi mềm, đỡ cả khuôn rồi lật lại. Nhấc bát ra và bóc vải từ từ, đừng đợi đất khô cứng.",
+      "alt": "Khay đất tách khỏi khuôn",
+      "image": "/lessons/r3-6/5.webp"
+    }
+  ]
+}

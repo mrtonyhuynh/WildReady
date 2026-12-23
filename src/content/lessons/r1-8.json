@@ -1,0 +1,57 @@
+{
+  "key": "r1-8",
+  "slug": "r1-8",
+  "status": "published",
+  "keywords": [
+    "Lộn ống vải hẹp bằng ống hút và que",
+    "lộn ống vải hẹp bằng ống hút"
+  ],
+  "needs": ["Ống vải một đầu kín", "Ống hút sạch", "Que tròn đầu tù"],
+  "without": ["dụng cụ chuyên dụng"],
+  "alternative": "Nếu vải dày, thử ống rộng hơn nhưng vẫn lọt trong ống vải.",
+  "limit": "Chỉ dùng que nhẵn, đầu tù. Nếu đầu vải quá chật, không dùng sức đẩy.",
+  "why": "Ống hút tạo đường trống để đầu que đẩy đáy vải qua mà ít mắc vào đường may.",
+  "source": "https://shop.trendtexfabrics.com/tip-time-turning-thin-tubes/",
+  "publisher": "TrendTex Fabrics",
+  "reviewed": "2026-12-23",
+  "title": "Lộn ống vải hẹp bằng ống hút và que",
+  "use": "Lộn quai túi nhỏ, dây buộc tạp dề hoặc đuôi thú bông.",
+  "benefit": "Không cần móc kim loại để kéo vải qua chỗ hẹp.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai dụng cụ vừa nhau",
+      "body": "Dùng ống vải đã may kín một đầu, mặt trái ở ngoài. Chọn ống hút lọt trong vải và que tù lọt trong ống hút.",
+      "alt": "Ống vải, ống hút và que gỗ",
+      "image": "/lessons/r1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đưa ống hút vào",
+      "body": "Luồn ống hút từ đầu hở cho tới sát đáy kín của ống vải.",
+      "alt": "Ống hút đi vào lòng ống vải",
+      "image": "/lessons/r1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đẩy đáy vào trong",
+      "body": "Từ bên ngoài, đặt đầu que tù giữa đáy vải. Ấn nhẹ để vải lọt vào lòng ống hút.",
+      "alt": "Đầu que đặt sát đáy kín",
+      "image": "/lessons/r1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Trượt vải qua que",
+      "body": "Giữ que, đẩy ống hút ra từ từ và vuốt phần vải đang lộn qua đầu que. Nếu kẹt, dừng để gỡ nếp gấp.",
+      "alt": "Mặt vải hoa đỏ lộ dần",
+      "image": "/lessons/r1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Vuốt phẳng",
+      "body": "Khi mặt phải đã ra ngoài hết, rút dụng cụ. Dùng đầu que tù đẩy nhẹ hai góc cho phẳng.",
+      "alt": "Ống vải hoa đã lộn xong",
+      "image": "/lessons/r1-8/5.webp"
+    }
+  ]
+}

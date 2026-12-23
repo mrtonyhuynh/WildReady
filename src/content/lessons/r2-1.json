@@ -1,0 +1,60 @@
+{
+  "key": "r2-1",
+  "slug": "r2-1",
+  "status": "published",
+  "keywords": ["ống gió", "hướng gió", "gió"],
+  "needs": [
+    "Ống vải nhẹ hở hai đầu",
+    "Vòng nhẹ",
+    "Ba dây bằng nhau",
+    "Ruy băng",
+    "Băng dính"
+  ],
+  "without": ["Không cần máy đo gió"],
+  "alternative": "Không có vải thì cuộn giấy thành ống ngắn. Chỉ dùng khi trời khô.",
+  "limit": "Ống chỉ cho biết gió thổi về phía nào và mạnh yếu tương đối. Nó không cho số đo tốc độ chính xác. Chỗ treo bị che sẽ làm sai quan sát.",
+  "why": "Gió đi vào đầu rộng và đẩy ống cùng các dải ruy băng về phía gió thổi tới.",
+  "source": "https://www.scienceworld.ca/resource/windsock/",
+  "publisher": "Science World",
+  "reviewed": "2026-12-23",
+  "title": "Xem gió thổi về đâu bằng ống vải",
+  "use": "Quan sát hướng gió quanh vườn để chọn chỗ phơi đồ hoặc đặt chậu cây.",
+  "benefit": "Ống chuyển luồng gió khó nhìn thành hướng nghiêng dễ quan sát.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn ống nhẹ",
+      "body": "Dùng ống vải mỏng, hở hai đầu. Đầu đón gió rộng hơn đầu đuôi. Chọn vòng nhẹ vừa miệng rộng.",
+      "alt": "Ống vải đỏ và vòng tròn",
+      "image": "/lessons/r2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Giữ miệng ống mở",
+      "body": "Lồng vòng vào miệng rộng. Gấp mép vải qua vòng và cố định quanh vành để miệng không xẹp.",
+      "alt": "Vành giữ miệng ống mở",
+      "image": "/lessons/r2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chia đều ba dây",
+      "body": "Buộc ba đoạn dây dài bằng nhau quanh vành, gom ba đầu còn lại thành một nút. Thêm dải vải mỏng ở đuôi, để hở lối gió ra.",
+      "alt": "Ba dây treo và đuôi vải",
+      "image": "/lessons/r2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Treo ở chỗ thoáng",
+      "body": "Nhờ người lớn treo nút chung vào giá thấp. Chừa chỗ cho ống xoay tự do, không chạm cột hay cành cây.",
+      "alt": "Ống treo trên giá gỗ",
+      "image": "/lessons/r2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đọc hướng gió",
+      "body": "Đuôi chỉ về nơi gió thổi tới. Miệng rộng quay về nơi gió thổi từ đó. Đuôi rũ xuống thì chờ lúc gió rõ hơn.",
+      "alt": "Gió làm đuôi ống bay sang phải",
+      "image": "/lessons/r2-1/5.webp"
+    }
+  ]
+}

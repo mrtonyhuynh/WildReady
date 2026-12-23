@@ -1,6 +1,6 @@
 # WildReady
 
-Vietnamese family field guide. The current edition selects 120 transferable skills in 32 chapters from a 336-item source catalog. Only entries listed in src/data/guide.json with published status are built. Drafts remain private to the source tree and require expert review before release. The photographic illustrations are AI-generated.
+Vietnamese family field guide. The current edition selects 144 transferable skills in 38 chapters from a 360-item source catalog. Only entries listed in src/data/guide.json with published status are built. Drafts remain private to the source tree and require expert review before release. The photographic illustrations are AI-generated.
 
 ## Run locally
 
@@ -20,7 +20,7 @@ Use the built preview for offline tests. The development server does not generat
 
 ## Editorial workflow
 
-- src/data/catalog.json contains stable IDs. Catalog batch 1 is the 12-item starter set, batch 2 adds 48 items for launch, batch 3 adds 180, and batches 4 through 7 add 24 illustrated skills each. Topic numbers index src/data/topics.json. Context 0 means rural with a home, 1 means remote and 2 means minimal equipment. These are editorial tags, not safety guarantees.
+- src/data/catalog.json contains stable IDs. Catalog batch 1 is the 12-item starter set, batch 2 adds 48 items for launch, batch 3 adds 180, and batches 4 through 8 add 24 illustrated skills each. Topic numbers index src/data/topics.json. Context 0 means rural with a home, 1 means remote and 2 means minimal equipment. These are editorial tags, not safety guarantees.
 - Check need, equipment, preconditions, accessible alternatives, actual costs and local limits. Screen every entry again before publication. A review flag requires expert review before publishing. Do not commit private notes or personal details to a public repository.
 - Use src/content/lessons/wood.json as the lesson shape. Choose a specific teachable technique with several practical uses. Explain tools, applications, benefits, limitations and any adult supervision before the illustrated instructions. Keep all content visible on one page. Test comprehension with beginners separately.
 - Keep stable keys and slugs. Add selected keys to src/data/guide.json in reading order. Older source files may retain quiz data, which is excluded from the active guide. The offline build removes unused covers and lesson photos from dist.

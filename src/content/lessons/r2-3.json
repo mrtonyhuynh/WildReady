@@ -1,0 +1,61 @@
+{
+  "key": "r2-3",
+  "slug": "r2-3",
+  "status": "published",
+  "keywords": ["áp kế", "không khí", "áp suất"],
+  "needs": [
+    "Lọ cứng miệng rộng",
+    "Bóng bay",
+    "Ống hút",
+    "Bìa",
+    "Dây thun",
+    "Băng dính"
+  ],
+  "without": ["Không cần áp kế điện tử"],
+  "alternative": "Có thể dùng màng cao su mỏng sạch thay bóng bay. Cần bịt kín miệng lọ.",
+  "limit": "Chỉ người lớn cắt và lắp bóng. Cất mảnh cao su xa trẻ nhỏ, tránh dùng nếu dị ứng. Nhiệt độ cũng làm kim đổi chỗ. Không dùng để cảnh báo bão.",
+  "why": "Áp suất không khí làm mặt bóng căng trên lọ võng lên hoặc xuống, kéo đầu ống hút đổi vị trí.",
+  "source": "https://www.weather.gov/media/hun/outreach/kids/Weather_Activity_Pack_singles.pdf#page=2",
+  "publisher": "National Weather Service",
+  "reviewed": "2026-12-23",
+  "title": "Theo dõi áp suất bằng lọ và ống hút",
+  "use": "Theo dõi áp suất không khí thay đổi qua nhiều ngày trong một góc phòng.",
+  "benefit": "Ống hút khuếch đại chuyển động nhỏ của màng bóng thành dấu dễ nhìn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chuẩn bị lọ khô",
+      "body": "Dùng lọ miệng rộng, cứng, sạch và khô. Nhờ người lớn cắt bỏ phần cổ hẹp của bóng bay.",
+      "alt": "Lọ và bóng bay chưa cắt",
+      "image": "/lessons/r2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Căng màng",
+      "body": "Người lớn kéo phần rộng của bóng cho phẳng trên miệng lọ. Buộc dây thun quanh mép để không khí không lọt qua.",
+      "alt": "Màng cao su căng kín miệng lọ",
+      "image": "/lessons/r2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gắn kim chỉ",
+      "body": "Dán một đầu ống hút vào giữa màng. Để ống nằm ngang qua vành lọ, đầu dài nhô ra ngoài.",
+      "alt": "Ống hút nằm ngang trên màng",
+      "image": "/lessons/r2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt bảng theo dõi",
+      "body": "Dựng tấm bìa sau đầu ống, không để chạm nhau. Kẻ vạch ngang đúng đầu ống. Giữ lọ và bìa ở chỗ râm, nhiệt độ ít thay đổi.",
+      "alt": "Bảng vạch sau đầu ống",
+      "image": "/lessons/r2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So với vạch cũ",
+      "body": "Mỗi ngày cùng giờ, đánh dấu lại. Khi nhiệt độ ổn định, đầu ống cao lên thường là áp suất bên ngoài tăng, thấp đi là giảm.",
+      "alt": "Đầu ống bên các vạch so sánh",
+      "image": "/lessons/r2-3/5.webp"
+    }
+  ]
+}

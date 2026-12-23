@@ -1,0 +1,59 @@
+{
+  "key": "r1-2",
+  "slug": "r1-2",
+  "status": "published",
+  "keywords": [
+    "In dấu phấn để gắn hai nửa cúc bấm",
+    "cúc bấm",
+    "nút bấm",
+    "lấy dấu"
+  ],
+  "needs": ["Cúc bấm loại khâu tay", "Kim chỉ", "Phấn may", "Túi vải"],
+  "without": ["dụng cụ chuyên dụng"],
+  "alternative": "Thử phấn trên góc khuất trước. Chọn phấn dễ phủi sạch.",
+  "limit": "Chọn cúc có lỗ quanh vành để khâu tay. Người lớn cầm kim và cất các chi tiết nhỏ.",
+  "why": "Hạt nhô lên in dấu đúng vào nơi tâm hõm cần nằm.",
+  "source": "https://blog.wawak.com/post/how-to-sew-snaps-a-step-by-step-guide",
+  "publisher": "WAWAK",
+  "reviewed": "2026-12-23",
+  "title": "In dấu phấn để gắn hai nửa cúc bấm",
+  "use": "Đặt cúc bấm khớp nhau trên túi, cổ tay áo hay bìa sổ.",
+  "benefit": "Không phải đo riêng hai lần trên hai lớp vải.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tách hai nửa",
+      "body": "Một nửa có hạt tròn nhô lên. Nửa kia có hõm để hạt tròn ấn vào.",
+      "alt": "Nửa có hạt và nửa có hõm",
+      "image": "/lessons/r1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gắn nửa có hạt",
+      "body": "Đặt nửa có hạt ở mặt trong nắp túi. Nhờ người lớn khâu qua từng lỗ nhỏ quanh vành.",
+      "alt": "Chỉ đi qua lỗ quanh vành cúc",
+      "image": "/lessons/r1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tô phấn lên hạt",
+      "body": "Chà một ít phấn may khác màu vải lên đỉnh hạt tròn.",
+      "alt": "Phấn trắng chạm đỉnh hạt",
+      "image": "/lessons/r1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "In đúng tâm",
+      "body": "Đặt nắp túi ngay ngắn rồi ấn đúng chỗ có hạt. Mở thẳng lên. Chấm phấn trên thân túi là tâm cần gắn.",
+      "alt": "Chấm phấn trên thân túi cạnh nửa cúc còn lại",
+      "image": "/lessons/r1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khâu nửa còn lại",
+      "body": "Đặt tâm hõm lên chấm phấn, mặt hõm hướng ra ngoài. Người lớn khâu quanh vành. Bấm thử xem nắp có bị kéo lệch không.",
+      "alt": "Hai nửa cúc khâu đối diện",
+      "image": "/lessons/r1-2/5.webp"
+    }
+  ]
+}

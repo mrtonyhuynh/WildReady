@@ -1,0 +1,60 @@
+{
+  "key": "r3-1",
+  "slug": "r3-1",
+  "status": "published",
+  "keywords": ["tái sử dụng đất sét", "ngâm đất sét", "đất sét gốm"],
+  "needs": [
+    "Đất sét gốm sạch chưa nung",
+    "Nước",
+    "Hộp và khay",
+    "Vải bông",
+    "Người lớn giúp ngâm đất"
+  ],
+  "without": ["cối nghiền", "máy trộn"],
+  "alternative": "Để nước đục lắng trong hộp rồi thu phần đất dưới đáy. Không đổ bùn xuống cống.",
+  "limit": "Chỉ dùng đất sét gốm gốc nước sạch, chưa nung và không lẫn men. Người lớn xử lý đất khô. Tránh tạo bụi, lau ướt khi xong.",
+  "why": "Đất sét khô hút nước và mềm dần khi ngâm. Vải hút bớt nước để đất trở lại độ dẻo mà không cần nghiền.",
+  "source": "https://human.libretexts.org/Courses/Coalinga_College/Introduction_to_Ceramics_Studio/02%3A_Clay_Studio_Foundations_Safety/2.02%3A_Preparing_and_Recycling_Clay",
+  "publisher": "LibreTexts · Preparing and Recycling Clay",
+  "reviewed": "2026-12-23",
+  "title": "Làm mềm lại đất sét khô bằng nước",
+  "use": "Thu gom phần đất sét gốm gốc nước còn sống, khô và sạch để nặn món nhỏ lần nữa.",
+  "benefit": "Nước làm đất mềm lại từ từ, giúp tận dụng phần đất còn sạch mà không phải nghiền thành bụi.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn đúng đất",
+      "body": "Dùng mẩu đất sét gốm gốc nước sạch, chưa nung, chưa sơn. Nhờ người lớn đặt nhẹ vào hộp. Không đập hoặc nghiền đất khô.",
+      "alt": "Mẩu đất sét chưa nung trong hộp",
+      "image": "/lessons/r3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ngâm ngập nước",
+      "body": "Rót chậm cho nước vừa phủ đất. Để yên vài giờ hoặc qua đêm cho nước ngấm hết vào giữa.",
+      "alt": "Nước phủ lên các mẩu đất",
+      "image": "/lessons/r3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kiểm tra lõi",
+      "body": "Khi đất mềm, bóp thử một mẩu trong nước. Nếu giữa còn cứng, ngâm tiếp. Gạn nước thừa vào chậu hứng.",
+      "alt": "Bóp thử đất đã ngâm mềm",
+      "image": "/lessons/r3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rút bớt nước",
+      "body": "Trải đất nhão lên vải sạch đặt trên khay. Đợi vải hút bớt nước. Đổi vải khi quá ướt.",
+      "alt": "Vải hút bớt nước trong đất",
+      "image": "/lessons/r3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử độ dẻo",
+      "body": "Gom đất và ấn nhẹ. Nếu đất giữ dấu ngón tay mà không bết lên tay, có thể nặn. Cất phần chưa dùng vào hộp kín.",
+      "alt": "Khối đất dẻo giữ được dấu tay",
+      "image": "/lessons/r3-1/5.webp"
+    }
+  ]
+}

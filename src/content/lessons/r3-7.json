@@ -1,0 +1,58 @@
+{
+  "key": "r3-7",
+  "slug": "r3-7",
+  "status": "published",
+  "keywords": ["đo co ngót đất sét", "thanh thử đất", "đất khô"],
+  "needs": [
+    "Đất sét gốm gốc nước chưa nung",
+    "Thước có vạch mm",
+    "Que gỗ đầu tù"
+  ],
+  "without": ["lò nung", "thiết bị đo đặc biệt"],
+  "alternative": "Đặt một dải giấy cạnh thanh lúc còn ướt. Chép hai vạch lên giấy để so trực tiếp với thanh đã khô.",
+  "limit": "Dùng đất ẩm không độc, lau ướt để tránh bụi. Phép thử chỉ cho biết độ co khi khô trong điều kiện này. Loại đất, độ dày và tốc độ khô làm kết quả đổi. Không suy ra độ co sau nung.",
+  "why": "Khi nước rời đất, các hạt sít lại và thanh ngắn đi. So chiều dài ban đầu với chiều dài khô cho thấy mức thay đổi.",
+  "source": "https://greenwichhouse.org/wp-content/uploads/2020/07/WM-GHP-GLAZES-AND-CLAY-2020-web-version.pdf#page=32",
+  "publisher": "Greenwich House Pottery",
+  "reviewed": "2026-12-23",
+  "title": "Đo đất sét co bao nhiêu khi khô",
+  "use": "So sánh độ co khi khô của các loại đất trước khi làm bảng tên cây hoặc miếng ghép nhỏ.",
+  "benefit": "Một vạch chuẩn 10 cm giúp nhìn và ghi lại thay đổi chiều dài thay vì đoán bằng mắt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Làm thanh thử",
+      "body": "Dùng đúng loại đất định nặn. Tạo thanh phẳng dài hơn 10 cm, dày gần bằng món định làm.",
+      "alt": "Thanh đất dài đặt phẳng",
+      "image": "/lessons/r3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Vạch đoạn chuẩn",
+      "body": "Đặt thước sát thanh. Dùng que tù đánh dấu ở vạch 0 và 10 cm. Chỉ đo giữa hai dấu, không đo cả thanh.",
+      "alt": "Lấy hai dấu theo thước",
+      "image": "/lessons/r3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Hong cho khô đều",
+      "body": "Đặt thanh trên tấm phẳng, tránh nắng gắt. Giữ nguyên hai dấu. Đo lại đến khi chiều dài không đổi nữa.",
+      "alt": "Hai vạch trên thanh đất",
+      "image": "/lessons/r3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo khoảng mới",
+      "body": "Đặt vạch 0 trùng dấu đầu, đọc số ở dấu còn lại. Dùng thước thật của em. Ví dụ khoảng mới là 9,5 cm.",
+      "alt": "Đo lại khi thanh đất khô",
+      "image": "/lessons/r3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tính phần co",
+      "body": "Từ 10 cm còn 9,5 cm là ngắn đi 0,5 cm, tức 5 mm. Thanh thử này co 5 phần trong 100, hay 5%.",
+      "alt": "Ghi và so hai chiều dài",
+      "image": "/lessons/r3-7/5.webp"
+    }
+  ]
+}

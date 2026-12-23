@@ -4644,5 +4644,341 @@
     "risk": "screen",
     "requires": "Tấm ván sạch không dằm, Găng tay làm vườn, Sổ và bút, Người lớn hỗ trợ",
     "need": "Kiểm tra xem sên có trốn gần luống rau, cây con hoặc chậu ngoài trời không."
+  },
+  {
+    "id": "r1-1",
+    "title": "Khâu thêm cúc lót để vải khó rách",
+    "topic": 16,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải dày, Cúc chính, Cúc lót nhỏ, Phấn may, Kim chỉ",
+    "need": "Gia cố cúc trên áo khoác, nắp túi hoặc vải đan dễ giãn."
+  },
+  {
+    "id": "r1-2",
+    "title": "In dấu phấn để gắn hai nửa cúc bấm",
+    "topic": 16,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cúc bấm loại khâu tay, Kim chỉ, Phấn may, Túi vải",
+    "need": "Đặt cúc bấm khớp nhau trên túi, cổ tay áo hay bìa sổ."
+  },
+  {
+    "id": "r1-3",
+    "title": "Khâu bọc lại lỗ cài cúc bị sờn",
+    "topic": 16,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải có lỗ cài cúc bị sờn, Chỉ chắc, Kim, Kéo nhỏ",
+    "need": "Giữ mép lỗ cài cúc áo, vỏ gối hoặc túi vải không xổ thêm."
+  },
+  {
+    "id": "r1-4",
+    "title": "Thay tay kéo khóa bằng vòng dây",
+    "topic": 16,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khóa còn trượt tốt, Dây tròn mềm, nhỏ",
+    "need": "Khôi phục tay kéo trên túi bút, ba lô hoặc túi đựng dụng cụ."
+  },
+  {
+    "id": "r1-5",
+    "title": "Nối hai sợi len bằng cách giấu đuôi",
+    "topic": 16,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai sợi len nhiều tao, Kim len đầu tù, Người lớn hỗ trợ",
+    "need": "Nối len thừa khi đan khăn, móc túi hoặc đổi màu sợi."
+  },
+  {
+    "id": "r1-6",
+    "title": "Cắt vải xéo để làm viền ôm đường cong",
+    "topic": 16,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải dệt ca rô, Phấn, Thước, Kéo",
+    "need": "Viền cổ áo, mép yếm hay mép túi cong."
+  },
+  {
+    "id": "r1-7",
+    "title": "Khâu mũi chặn để góc túi khó rách",
+    "topic": 16,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Góc túi còn lành, Phấn may, Kim và chỉ chắc",
+    "need": "Gia cố miệng túi, chân đỉa quần hoặc đầu khe xẻ."
+  },
+  {
+    "id": "r1-8",
+    "title": "Lộn ống vải hẹp bằng ống hút và que",
+    "topic": 16,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống vải một đầu kín, Ống hút sạch, Que tròn đầu tù",
+    "need": "Lộn quai túi nhỏ, dây buộc tạp dề hoặc đuôi thú bông."
+  },
+  {
+    "id": "r2-1",
+    "title": "Xem gió thổi về đâu bằng ống vải",
+    "topic": 17,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống vải nhẹ hở hai đầu, Vòng nhẹ, Ba dây bằng nhau, Ruy băng, Băng dính",
+    "need": "Quan sát hướng gió quanh vườn để chọn chỗ phơi đồ hoặc đặt chậu cây."
+  },
+  {
+    "id": "r2-2",
+    "title": "So sức gió bằng chong chóng bốn cốc",
+    "topic": 17,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bốn cốc giấy, Hai ống hút cứng, Bút chì có tẩy, Ghim đầu to, Băng dính, Đồng hồ",
+    "need": "So sánh lúc nào sân trường hoặc góc vườn có gió mạnh hơn."
+  },
+  {
+    "id": "r2-3",
+    "title": "Theo dõi áp suất bằng lọ và ống hút",
+    "topic": 17,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lọ cứng miệng rộng, Bóng bay, Ống hút, Bìa, Dây thun, Băng dính",
+    "need": "Theo dõi áp suất không khí thay đổi qua nhiều ngày trong một góc phòng."
+  },
+  {
+    "id": "r2-4",
+    "title": "Nhìn vảy quả thông để nhận biết ẩm",
+    "topic": 17,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Quả thông khô đã mở, Bát nước, Giấy và bút",
+    "need": "Quan sát không khí khô hay ẩm quanh nơi phơi hạt giống."
+  },
+  {
+    "id": "r2-5",
+    "title": "Đo lượng nước bốc hơi trong một ngày",
+    "topic": 17,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khay nông thành thẳng, Nước sạch, Thước có vạch, Bút đánh dấu, Bóng râm hoặc vị trí thử cố định",
+    "need": "So lượng nước mất đi ở nơi nắng và nơi râm, hoặc giữa hai ngày nóng và mát."
+  },
+  {
+    "id": "r2-6",
+    "title": "Vẽ bản đồ nắng cho vườn",
+    "topic": 17,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy, Bút chì, Đồng hồ",
+    "need": "Chọn chỗ đặt luống rau hoặc chậu cây theo số giờ có nắng trực tiếp."
+  },
+  {
+    "id": "r2-7",
+    "title": "Đánh dấu giờ bằng bóng bút chì",
+    "topic": 17,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bìa cứng, Bút chì thẳng, Đất nặn hoặc băng dính, Đồng hồ để đối chiếu, Bút ghi",
+    "need": "Ước lượng giờ ban ngày ngoài sân trong một buổi trời quang."
+  },
+  {
+    "id": "r2-8",
+    "title": "Nhận biết mặt nghiêng bằng chai nước",
+    "topic": 14,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Chai nhựa trong thân tròn đều, Nước, Bút đánh dấu, Hai miếng chặn",
+    "need": "Thử xem mặt khay ươm, bàn làm đồ hoặc kệ thấp nghiêng về phía nào."
+  },
+  {
+    "id": "r3-1",
+    "title": "Làm mềm lại đất sét khô bằng nước",
+    "topic": 18,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đất sét gốm sạch chưa nung, Nước, Hộp và khay, Vải bông, Người lớn giúp ngâm đất",
+    "need": "Thu gom phần đất sét gốm gốc nước còn sống, khô và sạch để nặn món nhỏ lần nữa."
+  },
+  {
+    "id": "r3-2",
+    "title": "Nặn chén nhỏ bằng cách véo và xoay",
+    "topic": 18,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đất sét gốm gốc nước chưa nung, mềm, Tấm lót sạch",
+    "need": "Làm chén nhỏ đựng kẹp giấy, hạt giống khô hoặc cúc áo."
+  },
+  {
+    "id": "r3-3",
+    "title": "Cán đất đều bằng hai thanh dẫn",
+    "topic": 18,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đất sét gốm gốc nước chưa nung, Cây cán, Hai thanh gỗ sạch cùng độ dày, Tấm vải sạch",
+    "need": "Làm phiến đất đều để cắt miếng lót chậu, bảng tên cây hoặc thành hộp nhỏ."
+  },
+  {
+    "id": "r3-4",
+    "title": "Gắn hai miếng đất bằng vết xước và hồ đất",
+    "topic": 18,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đất sét gốm gốc nước chưa nung, Nước, Que gỗ đầu tù, Cọ nhỏ",
+    "need": "Gắn quai vòng vào chậu trang trí nhỏ hoặc cốc bút bằng đất sét gốm còn sống."
+  },
+  {
+    "id": "r3-5",
+    "title": "Dựng thành chậu bằng dây đất cuộn",
+    "topic": 18,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đất sét gốm gốc nước chưa nung, Tấm lót sạch, Nước, Que gỗ đầu tù",
+    "need": "Tạo chậu nhỏ để bàn hoặc ống đựng bút bằng cách xếp các dải đất quanh đáy."
+  },
+  {
+    "id": "r3-6",
+    "title": "Tạo khay cong bằng khuôn bát úp",
+    "topic": 18,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đất sét gốm gốc nước chưa nung, Bát úp làm khuôn, Miếng vải cotton sạch, Cây cán",
+    "need": "Làm khay để kẹp giấy, cục tẩy hoặc các chi tiết mô hình nhẹ."
+  },
+  {
+    "id": "r3-7",
+    "title": "Đo đất sét co bao nhiêu khi khô",
+    "topic": 18,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đất sét gốm gốc nước chưa nung, Thước có vạch mm, Que gỗ đầu tù",
+    "need": "So sánh độ co khi khô của các loại đất trước khi làm bảng tên cây hoặc miếng ghép nhỏ."
+  },
+  {
+    "id": "r3-8",
+    "title": "Hong tấm đất phẳng để ít cong mép",
+    "topic": 18,
+    "phase": 8,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Phiến đất sét ẩm, Hai tấm bìa ép phẳng, hút ẩm, Thước thẳng",
+    "need": "Hong các phiến đất nhỏ để làm miếng lót, bảng tên hoặc bộ phận phẳng cho món nặn."
   }
 ]

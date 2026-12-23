@@ -1,0 +1,54 @@
+{
+  "key": "r3-8",
+  "slug": "r3-8",
+  "status": "published",
+  "keywords": ["làm khô phiến đất", "giữ đất phẳng", "tránh cong vênh"],
+  "needs": ["Phiến đất sét ẩm", "Hai tấm bìa ép phẳng, hút ẩm", "Thước thẳng"],
+  "without": ["lò nung", "vật nặng để đè"],
+  "alternative": "Dùng bìa ép phẳng, chưa phủ bóng. Thay tấm khác nếu bìa ướt hoặc vênh.",
+  "limit": "Dùng đất ẩm không độc, lau ướt để tránh bụi. Cách này làm khô chậm hơn và hỗ trợ giữ phiến phẳng, nhưng không ngăn hoàn toàn cong hoặc nứt. Không ép bằng vật nặng. Kiểm tra và lật nhẹ khi phiến đã đủ se.",
+  "why": "Hai mặt khô với tốc độ gần nhau sẽ giảm lực kéo lệch. Tấm phẳng đỡ phiến trong lúc đất còn mềm.",
+  "source": "https://digitalfire.com/article/16",
+  "publisher": "Digitalfire",
+  "reviewed": "2026-12-23",
+  "title": "Hong tấm đất phẳng để ít cong mép",
+  "use": "Hong các phiến đất nhỏ để làm miếng lót, bảng tên hoặc bộ phận phẳng cho món nặn.",
+  "benefit": "Hai tấm hút ẩm đều từ cả hai phía, giúp góc ít vểnh lên.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn mặt đỡ",
+      "body": "Đặt tấm đất còn ẩm lên bìa ép sạch, phẳng và hút nước. Không dùng bìa phủ nhựa.",
+      "alt": "Phiến vuông trên tấm hút ẩm",
+      "image": "/lessons/r3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Sửa mép ngay lúc mềm",
+      "body": "Vuốt nhẹ các góc vểnh cho nằm xuống. Kiểm tra không có vụn đất đội phía dưới.",
+      "alt": "Vuốt mặt đất khi còn mềm",
+      "image": "/lessons/r3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đậy bằng tấm thứ hai",
+      "body": "Đặt một tấm bìa phẳng cùng loại lên trên. Không chồng sách hay vật nặng để ép.",
+      "alt": "Tấm thứ hai đặt lên trên",
+      "image": "/lessons/r3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đổi mặt khi đất đã se",
+      "body": "Nhờ người lớn giữ hai tấm như kẹp bánh rồi lật cả bộ. Thay bìa bị ẩm hoặc cong. Đừng bẻ riêng miếng đất.",
+      "alt": "Hai tấm kẹp phiến đất",
+      "image": "/lessons/r3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra độ phẳng",
+      "body": "Khi đất khô, đặt thước thẳng ngang bề mặt. Nhìn xem có khe sáng dưới thước không. Đừng cố uốn lại đất đã cứng.",
+      "alt": "Thước thẳng kiểm tra độ phẳng",
+      "image": "/lessons/r3-8/5.webp"
+    }
+  ]
+}

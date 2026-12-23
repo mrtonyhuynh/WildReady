@@ -1,0 +1,59 @@
+{
+  "key": "r3-5",
+  "slug": "r3-5",
+  "status": "published",
+  "keywords": ["nặn cuộn đất sét", "dựng thành chậu", "coil building"],
+  "needs": [
+    "Đất sét gốm gốc nước chưa nung",
+    "Tấm lót sạch",
+    "Nước",
+    "Que gỗ đầu tù"
+  ],
+  "without": ["bàn xoay", "khuôn"],
+  "alternative": "Nếu cuộn bị khô, làm ẩm nhẹ đầu ngón tay. Đừng đổ nhiều nước lên thành chậu.",
+  "limit": "Dùng đất ẩm không độc, lau ướt để tránh bụi. Các lớp cuộn dễ tách nếu không được ép liền. Thành dày mỏng không đều có thể nứt khi khô. Làm chậu nhỏ và không dùng đựng thức ăn hoặc nước.",
+  "why": "Các dải đất xếp chồng tạo thành tường chậu. Miết mối nối giúp các lớp liền nhau thay vì chỉ nằm chồng lên nhau.",
+  "source": "https://www.fpan.us/wp-content/uploads/2021/09/3_tool.pdf#page=28",
+  "publisher": "Florida Public Archaeology Network",
+  "reviewed": "2026-12-23",
+  "title": "Dựng thành chậu bằng dây đất cuộn",
+  "use": "Tạo chậu nhỏ để bàn hoặc ống đựng bút bằng cách xếp các dải đất quanh đáy.",
+  "benefit": "Có thể tạo chậu cao hoặc rộng dần bằng cách thay đổi vị trí từng dải cuộn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Làm đáy",
+      "body": "Ấn một viên đất ẩm thành đĩa tròn trên tấm lót phẳng. Giữ đáy dày đều.",
+      "alt": "Đất ép thành đĩa phẳng",
+      "image": "/lessons/r3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lăn dây đất",
+      "body": "Dùng hai lòng bàn tay lăn nhẹ qua lại. Di chuyển từ giữa ra hai đầu để dây dài và đều như nhau.",
+      "alt": "Hai tay lăn dây đất",
+      "image": "/lessons/r3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Khép vòng đầu",
+      "body": "Đặt dây men theo vành đáy. Ngắt phần dư rồi ép hai đầu khít nhau. Miết chân vòng vào đáy ở phía trong.",
+      "alt": "Dây đất ôm sát mép đáy",
+      "image": "/lessons/r3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nối từng tầng",
+      "body": "Thêm từng vòng, đổi chỗ nối giữa các tầng. Dùng ngón tay miết mặt trong qua đường tiếp giáp để các vòng dính vào nhau.",
+      "alt": "Miết mặt trong các vòng",
+      "image": "/lessons/r3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra dáng",
+      "body": "Xoay chậu, nhìn ngang xem bên nào cao hơn. Nếu thành mềm và sụp, để đất se lại rồi mới thêm vòng.",
+      "alt": "Chậu nhỏ với các lớp dây đất",
+      "image": "/lessons/r3-5/5.webp"
+    }
+  ]
+}

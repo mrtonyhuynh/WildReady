@@ -1,0 +1,59 @@
+{
+  "key": "r1-4",
+  "slug": "r1-4",
+  "status": "published",
+  "keywords": [
+    "Thay tay kéo khóa bằng vòng dây",
+    "khóa kéo",
+    "phéc mơ tuya",
+    "đầu kéo"
+  ],
+  "needs": ["Khóa còn trượt tốt", "Dây tròn mềm, nhỏ"],
+  "without": ["dụng cụ chuyên dụng"],
+  "alternative": "Có thể tận dụng đoạn dây giày mảnh còn nguyên vẹn.",
+  "limit": "Chỉ dùng nếu mất phần tay cầm. Nếu răng khóa bung hoặc con trượt kẹt, đừng kéo mạnh.",
+  "why": "Vòng dây ôm cầu kim loại. Nút cuối tạo chỗ tì cho ngón tay.",
+  "source": "https://www.ifixit.com/Guide/Quick-Fix%3A%2BReplacing%2Ba%2BZipper%2BPull/19447",
+  "publisher": "iFixit · Replacing a Zipper Pull",
+  "reviewed": "2026-12-23",
+  "title": "Thay tay kéo khóa bằng vòng dây",
+  "use": "Khôi phục tay kéo trên túi bút, ba lô hoặc túi đựng dụng cụ.",
+  "benefit": "Có điểm cầm dễ kéo mà vẫn giữ nguyên đầu khóa.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm tra cầu kim loại",
+      "body": "Nhìn chỗ tay kéo cũ từng móc vào. Cầu nhỏ trên đầu khóa phải còn nguyên và không có cạnh sắc.",
+      "alt": "Cầu trên đầu khóa còn nguyên",
+      "image": "/lessons/r1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gập đôi dây",
+      "body": "Lấy dây mềm đủ mảnh để luồn qua cầu. Gập đôi cho hai đầu dài bằng nhau.",
+      "alt": "Dây đỏ gập đôi",
+      "image": "/lessons/r1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Luồn phần gập",
+      "body": "Đẩy phần gập qua cầu kim loại. Kéo ra thành một vòng đủ rộng cho hai đầu dây đi qua.",
+      "alt": "Vòng dây luồn qua cầu",
+      "image": "/lessons/r1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xỏ cả hai đầu",
+      "body": "Đưa cả hai đầu rời qua vòng vừa tạo. Kéo đều để vòng ôm sát cầu.",
+      "alt": "Hai đầu dây qua vòng",
+      "image": "/lessons/r1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Buộc chỗ cầm",
+      "body": "Chập hai đầu, tạo một vòng rồi xỏ cả hai đuôi qua vòng và siết lại. Nút này giúp tay không trượt. Thử kéo dọc khóa, giữ dây ngắn để đỡ mắc.",
+      "alt": "Tay kéo mới có nút ở cuối",
+      "image": "/lessons/r1-4/5.webp"
+    }
+  ]
+}

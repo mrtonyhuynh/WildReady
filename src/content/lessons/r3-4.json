@@ -1,0 +1,59 @@
+{
+  "key": "r3-4",
+  "slug": "r3-4",
+  "status": "published",
+  "keywords": ["ghép đất sét", "cào và hồ đất", "gắn quai"],
+  "needs": [
+    "Đất sét gốm gốc nước chưa nung",
+    "Nước",
+    "Que gỗ đầu tù",
+    "Cọ nhỏ"
+  ],
+  "without": ["keo dán", "dụng cụ nhọn"],
+  "alternative": "Có thể dùng đầu que gỗ đầu tù để tạo vết xước nông thay cho dụng cụ tạo vân.",
+  "limit": "Dùng đất ẩm không độc, lau ướt để tránh bụi. Quai để trang trí. Đỡ cốc từ đáy. Không dùng đồ đất chưa nung để đựng thức ăn hoặc nước.",
+  "why": "Vết xước tạo chỗ bám, còn hồ đất làm ẩm hai mặt. Ép và miết kín giúp quai tiếp xúc chắc hơn với thành chậu.",
+  "source": "https://fuzzychef.org/stick-together-like-friends/",
+  "publisher": "FuzzyChef · Making Your Handles Stick",
+  "reviewed": "2026-12-23",
+  "title": "Gắn hai miếng đất bằng vết xước và hồ đất",
+  "use": "Gắn quai vòng vào chậu trang trí nhỏ hoặc cốc bút bằng đất sét gốm còn sống.",
+  "benefit": "Cào hai mặt và thêm hồ đất tạo mối ghép liền hơn so với chỉ ấn hai miếng trơn vào nhau.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ướm quai",
+      "body": "Uốn một dải đất thành chữ C. Áp thử hai đầu vào thân cốc đất còn ẩm, đánh dấu hai chỗ chạm.",
+      "alt": "Quai rời hình chữ C và cốc đất",
+      "image": "/lessons/r3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cào cả hai mặt",
+      "body": "Dùng que gỗ đầu tù vạch các đường ngang dọc nông ở hai dấu và ở cả hai đầu quai.",
+      "alt": "Vết xước ở chỗ gắn quai",
+      "image": "/lessons/r3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Quét hồ đất",
+      "body": "Hòa một mẩu đất cùng loại với ít nước thành hồ sánh. Quét một lớp mỏng lên các vết xước.",
+      "alt": "Cọ quét hồ đất",
+      "image": "/lessons/r3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ép cho khớp",
+      "body": "Một tay đỡ thành cốc từ bên trong. Tay kia ép nhẹ hai đầu quai vào dấu, nhích rất nhỏ để hai mặt bám nhau.",
+      "alt": "Hai đầu quai ép vào cốc",
+      "image": "/lessons/r3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Miết kín đường ghép",
+      "body": "Dùng đầu ngón tay miết đất qua đường nối. Hong chậm và đỡ từ đáy khi di chuyển, đừng xách bằng quai.",
+      "alt": "Ngón tay miết mối ghép",
+      "image": "/lessons/r3-4/5.webp"
+    }
+  ]
+}

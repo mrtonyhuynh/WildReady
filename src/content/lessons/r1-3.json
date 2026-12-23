@@ -1,0 +1,54 @@
+{
+  "key": "r1-3",
+  "slug": "r1-3",
+  "status": "published",
+  "keywords": ["Khâu bọc lại lỗ cài cúc bị sờn", "bọc mép khuyết sờn"],
+  "needs": ["Vải có lỗ cài cúc bị sờn", "Chỉ chắc", "Kim", "Kéo nhỏ"],
+  "without": ["dụng cụ chuyên dụng"],
+  "alternative": "Dùng chỉ khác màu khi tập. Chọn chỉ cùng màu khi sửa đồ thật.",
+  "limit": "Khâu chậm, người lớn cầm kim. Vết rách lớn cần người lớn vá.",
+  "why": "Các vòng chỉ gần nhau ôm lấy đầu sợi vải đang bung.",
+  "source": "https://www.ifixit.com/Guide/How%2BTo%2BFix%2BA%2BFrayed%2BButtonhole/140151",
+  "publisher": "iFixit · How to Fix a Frayed Buttonhole",
+  "reviewed": "2026-12-23",
+  "title": "Khâu bọc lại lỗ cài cúc bị sờn",
+  "use": "Giữ mép lỗ cài cúc áo, vỏ gối hoặc túi vải không xổ thêm.",
+  "benefit": "Dùng lại được lỗ cũ nếu vải xung quanh còn lành.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem mép rách",
+      "body": "Chọn lỗ cài cúc chỉ bị xổ chỉ quanh mép. Nếu vải đã rách lan ra ngoài, cần vá vải trước.",
+      "alt": "Lỗ cài cúc bị xổ sợi",
+      "image": "/lessons/r1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dọn sợi bung",
+      "body": "Người lớn cắt riêng những sợi đứt thừa. Đừng cắt rộng thêm khe hoặc cắt vào chỉ còn chắc.",
+      "alt": "Kéo nhỏ tỉa sợi thừa",
+      "image": "/lessons/r1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Neo vào vải lành",
+      "body": "Nhờ người lớn cố định chỉ ở mặt trái. Đưa kim từ dưới lên ở phần vải lành, sát khe.",
+      "alt": "Kim đi qua vải lành cạnh khe",
+      "image": "/lessons/r1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Bọc từng đoạn",
+      "body": "Vòng chỉ qua mép khe rồi đưa kim lên ngay cạnh mũi trước. Xếp các mũi sát nhau như hàng rào nhỏ.",
+      "alt": "Mũi chỉ vàng bọc một đoạn mép",
+      "image": "/lessons/r1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra cả hai đầu",
+      "body": "Khâu kín chỗ sờn, khóa chỉ ở mặt trái. Thử gài cúc. Nếu vải nhăn hoặc khe hẹp, nới những mũi quá chặt.",
+      "alt": "Viền chỉ ôm quanh lỗ cài cúc",
+      "image": "/lessons/r1-3/5.webp"
+    }
+  ]
+}

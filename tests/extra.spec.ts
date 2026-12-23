@@ -21,7 +21,7 @@ test("opening a page twice counts only once", async ({ page }) => {
   await page.goto(lesson);
   await page.reload();
   await page.goto("/lo-trinh/");
-  await expect(page.locator("#score")).toHaveText("1/120 bài đã xem");
+  await expect(page.locator("#score")).toHaveText("1/144 bài đã xem");
 });
 test("interrupted download keeps verified copy and no incomplete download is served", async ({
   page,

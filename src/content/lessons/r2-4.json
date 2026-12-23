@@ -1,0 +1,54 @@
+{
+  "key": "r2-4",
+  "slug": "r2-4",
+  "status": "published",
+  "keywords": ["quả thông", "độ ẩm", "quan sát"],
+  "needs": ["Quả thông khô đã mở", "Bát nước", "Giấy và bút"],
+  "without": ["Không cần cảm biến độ ẩm"],
+  "alternative": "Dùng ảnh chụp từ cùng một phía để dễ so độ mở.",
+  "limit": "Tránh quả mốc hoặc có gai sắc. Vảy đổi chậm và không cho số đo độ ẩm chính xác hay dự báo mưa.",
+  "why": "Vảy quả thông đổi hình khi hút hoặc nhả hơi nước trong không khí.",
+  "source": "https://www.metlink.org/experiment/pine-cone-weather/",
+  "publisher": "Royal Meteorological Society MetLink",
+  "reviewed": "2026-12-23",
+  "title": "Nhìn vảy quả thông để nhận biết ẩm",
+  "use": "Quan sát không khí khô hay ẩm quanh nơi phơi hạt giống.",
+  "benefit": "Vảy quả thông cho thấy độ ẩm thay đổi mà không cần dụng cụ điện.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn quả đã mở",
+      "body": "Chọn quả thông già đã rụng, khô và sạch. Dùng cùng một quả trong cả lần thử.",
+      "alt": "Quả thông khô xòe vảy",
+      "image": "/lessons/r2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Nhìn khe giữa các vảy",
+      "body": "Nhìn ngang để thấy các vảy xòe ra. Chụp hoặc vẽ lại độ mở ban đầu.",
+      "alt": "Khoảng trống giữa các vảy",
+      "image": "/lessons/r2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cho tiếp xúc với nước",
+      "body": "Đặt quả trong bát nước ở nhiệt độ phòng. Quan sát lại sau một lúc. Có quả mất vài giờ mới đổi rõ.",
+      "alt": "Quả thông đặt trong nước",
+      "image": "/lessons/r2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So với lúc khô",
+      "body": "Nhìn khe giữa các vảy. Khi hút ẩm, nhiều loại quả thông khép vảy sát vào nhau.",
+      "alt": "Vảy ẩm khép sát nhau",
+      "image": "/lessons/r2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Hong rồi so lại",
+      "body": "Đặt quả ở chỗ thoáng, tránh mưa. Khi khô, vảy dần mở ra. Sau đó đặt ở hiên để so mức mở giữa các ngày.",
+      "alt": "Quả thông lại mở sau khi hong",
+      "image": "/lessons/r2-4/5.webp"
+    }
+  ]
+}

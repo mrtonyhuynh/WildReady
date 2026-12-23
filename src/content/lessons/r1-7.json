@@ -1,0 +1,57 @@
+{
+  "key": "r1-7",
+  "slug": "r1-7",
+  "status": "published",
+  "keywords": [
+    "Khâu mũi chặn để góc túi khó rách",
+    "gia cố góc túi bằng mũi chặn"
+  ],
+  "needs": ["Góc túi còn lành", "Phấn may", "Kim và chỉ chắc"],
+  "without": ["dụng cụ chuyên dụng"],
+  "alternative": "Nếu vải mỏng, nhờ người lớn lót thêm một mảnh vải ở mặt sau.",
+  "limit": "Người lớn cầm kim. Mũi chặn giúp phòng rách, không dùng để thay miếng vá khi vải đã thủng.",
+  "why": "Các mũi nhỏ bọc ngang giữ bó chỉ không xô sang hai bên.",
+  "source": "https://www.seamwork.com/sewing-tutorials/strong-and-pretty-pockets",
+  "publisher": "Seamwork · Strong and Pretty Pockets",
+  "reviewed": "2026-12-23",
+  "title": "Khâu mũi chặn để góc túi khó rách",
+  "use": "Gia cố miệng túi, chân đỉa quần hoặc đầu khe xẻ.",
+  "benefit": "Một thanh chỉ ngắn giữ hai lớp vải tại chỗ hay bị kéo.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm điểm chịu kéo",
+      "body": "Nhìn hai đầu miệng túi, nơi lớp vải túi gặp thân áo. Tập trên góc còn nguyên vải.",
+      "alt": "Góc miệng túi vải",
+      "image": "/lessons/r1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chấm hai đầu",
+      "body": "Đánh hai chấm gần nhau ngang qua đường may. Một chấm trên túi, một chấm trên thân áo.",
+      "alt": "Hai chấm phấn cạnh đường may",
+      "image": "/lessons/r1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bắc cầu chỉ",
+      "body": "Người lớn khâu qua lại vài lượt giữa hai chấm, tạo một bó chỉ ngắn nằm ngang. Đừng kéo nhăn vải.",
+      "alt": "Chỉ xanh bắc qua góc túi",
+      "image": "/lessons/r1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Khâu bọc ngang cầu",
+      "body": "Khâu các mũi ngắn vuông góc với bó chỉ. Mỗi mũi đi qua vải ở hai bên bó, sát với mũi trước.",
+      "alt": "Kim khâu vuông góc với bó chỉ",
+      "image": "/lessons/r1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khóa chỉ",
+      "body": "Khi bó chỉ được bọc kín, khóa ở mặt trái. Kéo nhẹ miệng túi để kiểm tra. Làm tương tự ở góc kia.",
+      "alt": "Thanh chỉ xanh ngắn giữ góc túi",
+      "image": "/lessons/r1-7/5.webp"
+    }
+  ]
+}

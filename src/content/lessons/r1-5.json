@@ -1,0 +1,57 @@
+{
+  "key": "r1-5",
+  "slug": "r1-5",
+  "status": "published",
+  "keywords": [
+    "Nối hai sợi len bằng cách giấu đuôi",
+    "nối hai sợi len không thắt nút"
+  ],
+  "needs": ["Hai sợi len nhiều tao", "Kim len đầu tù", "Người lớn hỗ trợ"],
+  "without": ["dụng cụ chuyên dụng"],
+  "alternative": "Thử trên đoạn ngắn trước. Nếu len quá trơn, chọn cách nối khác.",
+  "limit": "Chỉ dùng với len có nhiều sợi nhỏ xoắn lại. Có người lớn hướng dẫn khi dùng kim. Không dùng làm dây chịu tải.",
+  "why": "Mỗi đuôi len nằm trong chính thân sợi. Hai vòng nhỏ móc nhau và giữ hai màu liền nhau.",
+  "source": "https://tutorials.knitpicks.com/russian-join/",
+  "publisher": "Knit Picks · Russian Join",
+  "reviewed": "2026-12-23",
+  "title": "Nối hai sợi len bằng cách giấu đuôi",
+  "use": "Nối len thừa khi đan khăn, móc túi hoặc đổi màu sợi.",
+  "benefit": "Mối nối mềm và ít cộm hơn một nút thắt to.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn len có nhiều tao",
+      "body": "Lấy hai sợi khác màu. Xoay nhẹ đầu sợi để thấy các sợi nhỏ xoắn vào nhau. Chọn kim len đầu tù.",
+      "alt": "Kim đầu tù và hai sợi len đỏ xanh",
+      "image": "/lessons/r1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tạo vòng đỏ",
+      "body": "Xỏ đuôi đỏ vào kim. Gập ngược lại rồi luồn kim dọc trong chính sợi đỏ vài xăng-ti-mét. Chừa một vòng nhỏ.",
+      "alt": "Đuôi len đỏ luồn vào thân tạo vòng",
+      "image": "/lessons/r1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Móc sợi xanh",
+      "body": "Luồn đầu xanh qua vòng đỏ. Kéo ra đủ dài để xỏ kim.",
+      "alt": "Sợi xanh qua vòng đỏ",
+      "image": "/lessons/r1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giấu đuôi xanh",
+      "body": "Xỏ đuôi xanh vào kim rồi luồn ngược dọc trong sợi xanh. Hai vòng nhỏ giờ móc vào nhau.",
+      "alt": "Đuôi xanh quay vào chính sợi xanh",
+      "image": "/lessons/r1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Vuốt mối nối",
+      "body": "Kéo nhẹ hai đoạn len dài để hai vòng khép sát. Vuốt phẳng, thử kéo. Nếu đuôi trượt ra, luồn sâu hơn.",
+      "alt": "Hai sợi khác màu nối liền",
+      "image": "/lessons/r1-5/5.webp"
+    }
+  ]
+}

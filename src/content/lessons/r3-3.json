@@ -1,0 +1,59 @@
+{
+  "key": "r3-3",
+  "slug": "r3-3",
+  "status": "published",
+  "keywords": ["cán phiến đất sét", "thanh dẫn độ dày", "làm phiến đều"],
+  "needs": [
+    "Đất sét gốm gốc nước chưa nung",
+    "Cây cán",
+    "Hai thanh gỗ sạch cùng độ dày",
+    "Tấm vải sạch"
+  ],
+  "without": ["máy cán đất"],
+  "alternative": "Nếu không có thanh gỗ, dùng hai thanh bìa cứng phẳng, dày bằng nhau.",
+  "limit": "Dùng đất ẩm không độc, lau ướt để tránh bụi. Thanh dẫn giúp phiến đều độ dày, nhưng không làm đất hết cong hoặc nứt. Dùng đất mềm dẻo và không để phiến khô trước khi tạo hình.",
+  "why": "Hai thanh gỗ làm điểm dừng cho cây cán. Khi cây cán lăn trên cả hai thanh, phiến đất giữ độ dày gần bằng nhau.",
+  "source": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Pottery.pdf#page=50",
+  "publisher": "Scouting America · Pottery",
+  "reviewed": "2026-12-23",
+  "title": "Cán đất đều bằng hai thanh dẫn",
+  "use": "Làm phiến đất đều để cắt miếng lót chậu, bảng tên cây hoặc thành hộp nhỏ.",
+  "benefit": "Hai thanh dẫn hai bên giúp cây cán không ép một vùng mỏng hơn vùng còn lại.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ghép cặp thanh",
+      "body": "Đặt hai thanh gỗ cạnh nhau, sờ xem có cao bằng nhau không. Độ dày hai thanh sẽ là độ dày tấm đất.",
+      "alt": "Đất ẩm và hai thanh gỗ",
+      "image": "/lessons/r3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt đất vào giữa",
+      "body": "Xếp thanh song song, gần nhau hơn chiều dài cây cán. Dùng lòng bàn tay ấn đất dẹt ở giữa.",
+      "alt": "Đất nằm giữa hai thanh song song",
+      "image": "/lessons/r3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bắc cây cán qua hai thanh",
+      "body": "Đặt cây cán ngang qua đất. Cả hai đầu phải vươn qua hai thanh gỗ.",
+      "alt": "Cây cán bắc qua hai thanh",
+      "image": "/lessons/r3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cán tới khi chạm cả hai bên",
+      "body": "Lăn nhẹ từ giữa ra ngoài. Lăn sang phía còn lại. Dừng khi cây cán lăn trên cả hai thanh cùng lúc.",
+      "alt": "Cây cán lăn trên hai thanh dẫn",
+      "image": "/lessons/r3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So mép tấm",
+      "body": "Nhìn ngang mặt bàn. Mép đất phải cao gần bằng thanh gỗ. Chỗ bị hụt cần thêm đất rồi cán lại.",
+      "alt": "Tấm đất phẳng dày đều",
+      "image": "/lessons/r3-3/5.webp"
+    }
+  ]
+}

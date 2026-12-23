@@ -1,0 +1,60 @@
+{
+  "key": "r2-7",
+  "slug": "r2-7",
+  "status": "published",
+  "keywords": ["đồng hồ mặt trời", "bóng nắng", "giờ địa phương"],
+  "needs": [
+    "Bìa cứng",
+    "Bút chì thẳng",
+    "Đất nặn hoặc băng dính",
+    "Đồng hồ để đối chiếu",
+    "Bút ghi"
+  ],
+  "without": ["Không cần pin hoặc đồng hồ điện tử"],
+  "alternative": "Nếu không có bìa, vẽ vòng và vạch giờ trên nền phẳng bằng phấn.",
+  "limit": "Chỉ nhìn bóng trên bìa, không nhìn lên Mặt Trời. Vạch giờ đổi theo mùa và phụ thuộc nơi đặt đĩa.",
+  "why": "Bóng của bút chì đổi hướng và độ dài khi Mặt Trời di chuyển trên bầu trời.",
+  "source": "https://science.nasa.gov/wp-content/uploads/2023/10/Create-A-Sundial-Activity.pdf#page=1",
+  "publisher": "NASA Science",
+  "reviewed": "2026-12-23",
+  "title": "Đánh dấu giờ bằng bóng bút chì",
+  "use": "Ước lượng giờ ban ngày ngoài sân trong một buổi trời quang.",
+  "benefit": "Chỉ cần nhìn bóng bút để ước lượng giờ tại chỗ đã làm dấu.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm chỗ nắng lâu",
+      "body": "Đặt đĩa bìa trên bề mặt phẳng, ngoài tầm bóng cây. Đánh dấu vị trí và hướng của đĩa để khỏi xê dịch.",
+      "alt": "Bút chì và đĩa bìa trên nền phẳng",
+      "image": "/lessons/r2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dựng bút ở tâm",
+      "body": "Nhờ người lớn gắn bút chì đầu tù thẳng đứng ở tâm bằng đất nặn. Kiểm tra bút không nghiêng.",
+      "alt": "Bút đứng giữa bìa",
+      "image": "/lessons/r2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi giờ đầu",
+      "body": "Đúng một giờ tròn, nhìn bóng bút trên bìa. Kẻ từ chân bút dọc theo bóng và ghi giờ bên cạnh.",
+      "alt": "Đánh dấu bóng theo giờ đồng hồ",
+      "image": "/lessons/r2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lặp mỗi giờ",
+      "body": "Mỗi giờ quay lại, kẻ và ghi giờ mới. Giữ nguyên hướng đĩa. Các vạch không nhất thiết cách đều nhau.",
+      "alt": "Thêm vạch khi bóng đổi hướng",
+      "image": "/lessons/r2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử đoán giờ",
+      "body": "Ngày nắng kế tiếp, xem bóng nằm gần vạch nào rồi đối chiếu đồng hồ. Nếu bóng quá ngắn hoặc mờ, chờ lúc khác.",
+      "alt": "Bóng bút trên những vạch giờ",
+      "image": "/lessons/r2-7/5.webp"
+    }
+  ]
+}

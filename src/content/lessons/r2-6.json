@@ -1,0 +1,54 @@
+{
+  "key": "r2-6",
+  "slug": "r2-6",
+  "status": "published",
+  "keywords": ["bản đồ nắng", "ánh sáng", "vườn"],
+  "needs": ["Giấy", "Bút chì", "Đồng hồ"],
+  "without": ["Không cần ứng dụng đo ánh sáng"],
+  "alternative": "Có thể kẻ bảng, mỗi cột là một giờ và mỗi hàng là một luống. Đánh dấu ô có nắng.",
+  "limit": "Bản đồ chỉ đúng cho ngày, mùa và thời tiết đã quan sát. Mây và bóng cây thay đổi theo giờ.",
+  "why": "Mặt trời di chuyển trên bầu trời nên bóng nhà, cây và hàng rào đổi vị trí trong ngày.",
+  "source": "https://www.gardeningknowhow.com/garden-how-to/info/making-a-sun-map.htm",
+  "publisher": "Gardening Know How",
+  "reviewed": "2026-12-23",
+  "title": "Vẽ bản đồ nắng cho vườn",
+  "use": "Chọn chỗ đặt luống rau hoặc chậu cây theo số giờ có nắng trực tiếp.",
+  "benefit": "Ghi theo giờ giúp phân biệt nơi nắng lâu với nơi chỉ sáng thoáng qua.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn ngày trời quang",
+      "body": "Tìm vài vị trí định trồng cây, phơi đồ hoặc đặt giàn. Chọn ngày có thể quan sát từ sáng đến chiều.",
+      "alt": "Các luống nhận nắng khác nhau",
+      "image": "/lessons/r2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Vẽ sơ đồ nhìn từ trên",
+      "body": "Vẽ lối đi, bờ tường, gốc cây và các luống. Chia khoảng rộng thành ô nhỏ nếu một phần bị che.",
+      "alt": "Sơ đồ bốn luống trên giấy",
+      "image": "/lessons/r2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi lần đầu",
+      "body": "Mỗi ô có nắng chiếu thẳng thì thêm một gạch. Chỗ trong bóng râm để trống. Ghi giờ quan sát.",
+      "alt": "Tô màu ô có nắng",
+      "image": "/lessons/r2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Quay lại mỗi giờ",
+      "body": "Đứng ở cùng chỗ để dễ so. Cứ một giờ lại thêm một gạch cho mỗi ô có nắng trực tiếp.",
+      "alt": "Quan sát lại khi nắng đổi chỗ",
+      "image": "/lessons/r2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đếm gạch",
+      "body": "Sáu gạch trong ngày gợi ý khoảng sáu giờ nắng. So các ô để chọn nơi phù hợp. Vẽ lại khi đổi mùa.",
+      "alt": "Sơ đồ màu phân biệt vùng nắng và râm",
+      "image": "/lessons/r2-6/5.webp"
+    }
+  ]
+}

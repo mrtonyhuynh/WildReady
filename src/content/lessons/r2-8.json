@@ -1,0 +1,59 @@
+{
+  "key": "r2-8",
+  "slug": "r2-8",
+  "status": "published",
+  "keywords": ["thước thủy", "mặt nước", "cân bằng"],
+  "needs": [
+    "Chai nhựa trong thân tròn đều",
+    "Nước",
+    "Bút đánh dấu",
+    "Hai miếng chặn"
+  ],
+  "without": ["Không cần thước thủy có bọt khí"],
+  "alternative": "Có thể dùng chai trong hình trụ khác, miễn thành thẳng và nắp đóng kín.",
+  "limit": "Chỉ ước lượng trên đoạn ngắn. Đừng dùng để lắp đồ chịu lực hoặc xây dựng.",
+  "why": "Mặt nước đứng yên luôn nằm ngang. Thân chai đi theo mặt bàn nên đường chuẩn sẽ lệch so với nước nếu bàn nghiêng.",
+  "source": "https://timbuild.co.za/hints-tips/homemade-level/",
+  "publisher": "TimBuild",
+  "reviewed": "2026-12-23",
+  "title": "Nhận biết mặt nghiêng bằng chai nước",
+  "use": "Thử xem mặt khay ươm, bàn làm đồ hoặc kệ thấp nghiêng về phía nào.",
+  "benefit": "Chai trong và nước tạo vạch tham chiếu ngang dễ quan sát.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chai lăn thẳng",
+      "body": "Lấy chai nhựa trong, thân tròn đều, không móp. Đặt nằm để kiểm tra thân chai tì đều, nắp không đội chai lên.",
+      "alt": "Chai trong nằm trên tấm gỗ",
+      "image": "/lessons/r2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đổ nước và đậy kín",
+      "body": "Cho nước vào khoảng nửa chai. Vặn chặt nắp. Đặt chai nằm ngang trên mặt bàn đã biết là phẳng và cân bằng.",
+      "alt": "Nước màu trong chai đậy kín",
+      "image": "/lessons/r2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lấy đường chuẩn",
+      "body": "Chặn hai bên để chai không lăn. Chờ nước yên rồi dùng bút đánh dấu hai điểm ngang mặt nước gần hai đầu phần thân thẳng. Nối hai điểm.",
+      "alt": "Đánh dấu theo đường mặt nước",
+      "image": "/lessons/r2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kiểm tra hai chiều",
+      "body": "Đặt chai lên mặt cần thử, dấu hướng ra ngoài. Nhìn ngang tầm nước. Đổi đầu chai trên đúng chỗ đó và nhìn từ phía bên kia.",
+      "alt": "Đổi đầu chai để kiểm tra",
+      "image": "/lessons/r2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tìm bên thấp",
+      "body": "Nếu nước luôn cao hơn vạch ở cùng một phía của mặt bàn, phía đó thấp hơn. Nếu kết quả thay đổi, kiểm tra lại chai và mốc.",
+      "alt": "Mực nước nằm ngang trên mặt nghiêng",
+      "image": "/lessons/r2-8/5.webp"
+    }
+  ]
+}

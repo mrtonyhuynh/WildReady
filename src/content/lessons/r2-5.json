@@ -1,0 +1,60 @@
+{
+  "key": "r2-5",
+  "slug": "r2-5",
+  "status": "published",
+  "keywords": ["bay hơi", "đo nước", "thời tiết"],
+  "needs": [
+    "Khay nông thành thẳng",
+    "Nước sạch",
+    "Thước có vạch",
+    "Bút đánh dấu",
+    "Bóng râm hoặc vị trí thử cố định"
+  ],
+  "without": ["Không cần cân điện tử"],
+  "alternative": "Nếu không có thước, đánh dấu mực nước ban đầu và cuối bằng bút trên thành khay.",
+  "limit": "Dùng khay nông, đặt xa trẻ nhỏ, đổ sạch sau thử nghiệm. Số đo trong khay không phải lượng nước cây cần.",
+  "why": "Nước lỏng chuyển thành hơi và rời khỏi mặt khay. Mức giảm phản ánh lượng nước mất trong thời gian thử.",
+  "source": "https://www.sydneywater.com.au/content/dam/sydneywater/documents/education/make-evaporation-experiment-postcard.pdf#page=1",
+  "publisher": "Sydney Water",
+  "reviewed": "2026-12-23",
+  "title": "Đo lượng nước bốc hơi trong một ngày",
+  "use": "So lượng nước mất đi ở nơi nắng và nơi râm, hoặc giữa hai ngày nóng và mát.",
+  "benefit": "Vạch mực nước cho thấy lượng nước giảm rõ ràng theo thời gian.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chỗ cố định",
+      "body": "Đặt khay đáy phẳng, thành thẳng trên nền ngang. Chọn nơi thoáng, không bị mưa tạt hoặc nước tưới bắn vào.",
+      "alt": "Khay thành thẳng và thước",
+      "image": "/lessons/r2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Rót nước",
+      "body": "Rót một lớp nước đủ sâu để hôm sau vẫn còn nước. Không di chuyển khay khi đang thử.",
+      "alt": "Nước được rót vào khay",
+      "image": "/lessons/r2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghi mức đầu",
+      "body": "Đặt thước đứng sát đáy ở một góc. Chờ nước yên, đọc ngang tầm mắt. Ghi giờ và số milimét.",
+      "alt": "Đo mực nước đầu tiên",
+      "image": "/lessons/r2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo lại cùng giờ",
+      "body": "Hôm sau đo ở đúng góc đó. Nếu nước bị đổ, vật nuôi uống hoặc mưa lọt vào, làm lại.",
+      "alt": "Đo lại cùng vị trí",
+      "image": "/lessons/r2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tính phần hao",
+      "body": "Lấy số ban đầu trừ số sau. Ví dụ từ 25 mm xuống 21 mm thì mất 4 mm trong một ngày. Đổ nước và cất khay.",
+      "alt": "Sổ ghi mức nước cạnh khay",
+      "image": "/lessons/r2-5/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "key": "r1-6",
+  "slug": "r1-6",
+  "status": "published",
+  "keywords": [
+    "Cắt vải xéo để làm viền ôm đường cong",
+    "gấp dải vải xéo làm băng viền"
+  ],
+  "needs": ["Vải dệt ca rô", "Phấn", "Thước", "Kéo"],
+  "without": ["dụng cụ chuyên dụng"],
+  "alternative": "Tập gấp trên băng giấy kẻ ô trước khi cắt vải.",
+  "limit": "Người lớn cầm kéo. Đừng kéo mạnh dải xéo vì vải dễ bị dài và méo.",
+  "why": "Cắt xiên qua cả hai hướng sợi giúp dải vải dễ uốn hơn khi kéo nhẹ.",
+  "source": "https://fabricland.ca/howto/2023/bias-tape/",
+  "publisher": "Fabricland",
+  "reviewed": "2026-12-23",
+  "title": "Cắt vải xéo để làm viền ôm đường cong",
+  "use": "Viền cổ áo, mép yếm hay mép túi cong.",
+  "benefit": "Dải vải dễ ôm đường cong, ít bị nhăn ở chỗ uốn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn vải dệt",
+      "body": "Tập với vải ca rô. Hàng ô ngang và dọc cho biết hai hướng sợi vải.",
+      "alt": "Vải kẻ ô vuông",
+      "image": "/lessons/r1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gấp thành tam giác",
+      "body": "Gấp một cạnh ngang trùng với cạnh dọc. Miết rồi mở ra. Nếp chéo nằm giữa hai hướng sợi.",
+      "alt": "Gấp chéo vải thành tam giác",
+      "image": "/lessons/r1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kẻ dải rộng đều",
+      "body": "Dùng thước kẻ các đường song song với nếp chéo. Ví dụ mỗi dải rộng 4 cm.",
+      "alt": "Thước kẻ các đường song song",
+      "image": "/lessons/r1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cắt theo đường chéo",
+      "body": "Người lớn cắt theo nét đã kẻ. Kéo thật nhẹ hai đầu để cảm nhận dải xéo co giãn hơn dải cắt thẳng.",
+      "alt": "Kéo cắt theo đường chéo",
+      "image": "/lessons/r1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Gấp hai mép vào giữa",
+      "body": "Gấp đôi dọc dải rồi mở ra. Gấp từng mép dài tới nếp giữa. Gập đôi lại để kẹp quanh mép vải cần viền.",
+      "alt": "Dải viền có hai mép gấp vào trong",
+      "image": "/lessons/r1-6/5.webp"
+    }
+  ]
+}

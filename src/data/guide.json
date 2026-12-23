@@ -126,5 +126,29 @@
   {
     "title": "Ươm cây và kiểm soát cỏ, sên",
     "ids": ["p3-5", "p3-6", "p3-7", "p3-8"]
+  },
+  {
+    "title": "Gia cố cúc và sửa khóa kéo",
+    "ids": ["r1-1", "r1-2", "r1-3", "r1-4"]
+  },
+  {
+    "title": "Nối len và xử lý mép vải",
+    "ids": ["r1-5", "r1-6", "r1-7", "r1-8"]
+  },
+  {
+    "title": "Đọc gió, áp suất và độ ẩm",
+    "ids": ["r2-1", "r2-2", "r2-3", "r2-4"]
+  },
+  {
+    "title": "Theo dõi nắng, nước và mặt phẳng",
+    "ids": ["r2-5", "r2-6", "r2-7", "r2-8"]
+  },
+  {
+    "title": "Chuẩn bị đất sét và ghép chi tiết",
+    "ids": ["r3-1", "r3-2", "r3-3", "r3-4"]
+  },
+  {
+    "title": "Tạo dáng và hong đất sét",
+    "ids": ["r3-5", "r3-6", "r3-7", "r3-8"]
   }
 ]
