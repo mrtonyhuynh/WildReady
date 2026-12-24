@@ -1,0 +1,54 @@
+{
+  "key": "x2-8",
+  "slug": "x2-8",
+  "status": "published",
+  "keywords": ["So sánh lượng nước từ các đầu nhỏ giọt"],
+  "needs": ["Các cốc giống nhau", "Đồng hồ bấm giờ", "Bút ghi"],
+  "without": ["đồng hồ đo lưu lượng"],
+  "alternative": "Nếu cốc không có vạch, đánh dấu mực nước sau cùng để so sánh.",
+  "limit": "Người lớn bật hệ thống ở áp suất thường. So đầu tưới cùng kiểu trên cùng một nhánh. Phép đo chỉ báo chênh lệch đầu ra.",
+  "why": "Cùng thời gian hứng giúp thấy đầu nào cho ít nước hơn.",
+  "source": "https://ask.ifas.ufl.edu/publication/ae094",
+  "publisher": "UF/IFAS Extension · Field Evaluation of Microirrigation Water Application Uniformity",
+  "reviewed": "2026-12-24",
+  "title": "So sánh lượng nước từ các đầu nhỏ giọt",
+  "use": "Kiểm tra đầu nhỏ giọt có cấp lượng nước gần giống nhau không.",
+  "benefit": "Cốc đo cùng lúc giúp nhận ra đầu ra yếu bất thường.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn bốn cốc giống nhau",
+      "body": "Chọn bốn đầu tưới cùng loại và cùng mức nhỏ nước. Ghi nhớ thứ tự từ đầu đến cuối ống.",
+      "alt": "Bốn cốc trong giống nhau",
+      "image": "/lessons/x2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt cốc đúng chỗ",
+      "body": "Đặt mỗi cốc dưới một đầu tưới. Căn để nước rơi vào giữa cốc.",
+      "alt": "Mỗi cốc dưới một đầu tưới đỏ",
+      "image": "/lessons/x2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Hứng cùng lúc",
+      "body": "Người lớn mở nước. Hứng cả bốn cốc cùng lúc trong 5 phút rồi khóa nước.",
+      "alt": "Đồng hồ cạnh bốn cốc hứng nước",
+      "image": "/lessons/x2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So trên mặt phẳng",
+      "body": "Xếp cốc theo thứ tự cũ trên mặt bàn ngang. Cúi xuống nhìn ngang mực nước.",
+      "alt": "Mực nước bốn cốc trên mặt phẳng",
+      "image": "/lessons/x2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đo lại cốc ít nước",
+      "body": "Đổi chỗ hai cốc rồi đo lại. Nếu cùng một đầu vẫn cho ít nước, nhờ người lớn kiểm tra chỗ tắc hoặc rò.",
+      "alt": "Ngón tay chỉ cốc ít nước",
+      "image": "/lessons/x2-8/5.webp"
+    }
+  ]
+}

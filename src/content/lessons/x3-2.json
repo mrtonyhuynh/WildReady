@@ -1,0 +1,54 @@
+{
+  "key": "x3-2",
+  "slug": "x3-2",
+  "status": "published",
+  "keywords": ["Dập hoa văn lặp bằng một con dấu"],
+  "needs": ["Da đã làm ẩm vừa", "Một con dấu da", "Búa nhựa", "Tấm kê chắc"],
+  "without": ["máy ép"],
+  "alternative": "Vẽ nhẹ một đường dẫn để các dấu nằm thẳng hàng.",
+  "limit": "Người lớn cầm búa và con dấu. Đeo kính bảo hộ. Chỉ dập mẩu da cho đồ trang trí nhẹ, không chịu lực.",
+  "why": "Đặt lại cùng một con dấu theo khoảng cách đều tạo hoa văn lặp.",
+  "source": "https://www.youtube.com/watch?v=TeOBCwIAzPM",
+  "publisher": "Tandy Leather · How to Stamp Leather",
+  "reviewed": "2026-12-24",
+  "title": "Dập hoa văn lặp bằng một con dấu",
+  "use": "Trang trí miếng da nhỏ làm thẻ tên hoặc miếng treo nhẹ.",
+  "benefit": "Một con dấu có thể tạo hàng hoa văn cùng kiểu và cách đều.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kê da lên đế",
+      "body": "Đặt da đã làm ẩm trên tấm kê chắc, phẳng. Chọn một con dấu đơn giản.",
+      "alt": "Con dấu cạnh da trên tấm đá",
+      "image": "/lessons/x3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt dấu thẳng",
+      "body": "Người lớn đặt mặt con dấu lên da, giữ thân dấu thẳng đứng.",
+      "alt": "Tay giữ con dấu thẳng đứng",
+      "image": "/lessons/x3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gõ tạo dấu đầu",
+      "body": "Người lớn đeo kính bảo hộ và gõ một nhịp chắc bằng búa nhựa. Giữ tay khỏi mặt búa.",
+      "alt": "Búa gõ lên cán dấu",
+      "image": "/lessons/x3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhấc dấu thẳng lên",
+      "body": "Nhìn xem bông hoa đã rõ hết các cánh chưa. Tập trên mẩu vụn để chọn lực gõ trước khi dập hàng dài.",
+      "alt": "Một bông hoa in trên da",
+      "image": "/lessons/x3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Canh đều từng bông",
+      "body": "Đặt dấu bên cạnh bông trước, luôn chừa cùng một khoảng trống. Người lớn gõ từng bông rồi kiểm tra lại.",
+      "alt": "Hàng năm bông hoa",
+      "image": "/lessons/x3-2/5.webp"
+    }
+  ]
+}

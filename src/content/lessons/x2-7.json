@@ -1,0 +1,54 @@
+{
+  "key": "x2-7",
+  "slug": "x2-7",
+  "status": "published",
+  "keywords": ["Xả cặn khỏi cuối đường ống nhỏ giọt"],
+  "needs": ["Ống tưới có nắp tháo được", "Xô"],
+  "without": ["máy bơm tăng áp"],
+  "alternative": "Nếu đầu cuối không tháo được dễ dàng, nhờ người lớn kiểm tra phụ kiện đúng loại.",
+  "limit": "Người lớn thao tác đầu ống. Chỉ mở một nhánh ở mức nước thấp. Tránh làm xói đất hoặc bắn vào ổ điện.",
+  "why": "Nước chảy ra đầu mở có thể cuốn cặn lỏng khỏi đường ống.",
+  "source": "https://www.uaex.uada.edu/publications/pdf/FSA6178.pdf#page=2",
+  "publisher": "University of Arkansas System Division of Agriculture · Drip Irrigation Fundamentals: Maintaining a Drip Irrigation System",
+  "reviewed": "2026-12-24",
+  "title": "Xả cặn khỏi cuối đường ống nhỏ giọt",
+  "use": "Đẩy bụi đất lỏng ra khỏi cuối nhánh tưới nhỏ giọt.",
+  "benefit": "Xả bằng nước sạch giúp giảm cặn tích lại trong đường ống.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm nắp cuối ống",
+      "body": "Người lớn khóa vòi, đợi đầu tưới ngừng nhỏ và ống hết căng.",
+      "alt": "Nắp đen bịt cuối ống",
+      "image": "/lessons/x2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tháo nắp",
+      "body": "Hướng đầu ống ra xa mặt. Người lớn tháo nắp và cất vào chỗ sạch.",
+      "alt": "Tay tháo nắp",
+      "image": "/lessons/x2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Hứng bằng xô",
+      "body": "Giữ đầu ống trên miệng xô. Đừng để đầu ống ngập trong nước.",
+      "alt": "Đầu ống hướng xuống xô",
+      "image": "/lessons/x2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xả đến khi nước trong",
+      "body": "Người lớn mở nước từ từ. Nhìn dòng nước chảy ra đến khi không còn thấy cặn.",
+      "alt": "Nước trong chảy vào xô",
+      "image": "/lessons/x2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đóng và lắp lại",
+      "body": "Người lớn khóa nước, đóng đầu cuối đúng khớp rồi mở nhẹ để kiểm tra rò.",
+      "alt": "Tay đậy nắp cuối ống",
+      "image": "/lessons/x2-7/5.webp"
+    }
+  ]
+}

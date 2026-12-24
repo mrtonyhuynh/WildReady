@@ -1,0 +1,54 @@
+{
+  "key": "x1-8",
+  "slug": "x1-8",
+  "status": "published",
+  "keywords": ["Cắt giấy nến thành vòng tròn cho khuôn"],
+  "needs": ["Giấy nến", "Kéo đầu tròn", "Khuôn bánh tròn"],
+  "without": ["khuôn cắt"],
+  "alternative": "Đặt đáy khuôn lên giấy nến, vẽ theo viền rồi nhờ người lớn cắt.",
+  "limit": "Người lớn cầm kéo. Chỉ đo trên khuôn nguội. Dùng giấy nến dành cho lò nướng theo giới hạn nhiệt ghi trên hộp.",
+  "why": "Gấp giấy thành tam giác giúp cắt theo bán kính để mở ra thành hình tròn.",
+  "source": "https://academiepatisserie.com/wp-content/uploads/2019/11/pasrty.pdf",
+  "publisher": "Academie Patisserie · To line the bottom of round pans with baking paper",
+  "reviewed": "2026-12-24",
+  "title": "Gấp giấy để cắt đáy tròn vừa khuôn bánh",
+  "use": "Lót đáy khuôn bánh tròn để bánh dễ lấy ra.",
+  "benefit": "Miếng giấy tròn nằm phẳng dưới đáy khuôn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy tờ giấy vuông",
+      "body": "Chọn tờ giấy nến có cạnh dài hơn bề ngang khuôn tròn.",
+      "alt": "Giấy nến vuông cạnh khuôn tròn",
+      "image": "/lessons/x1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gấp làm tư",
+      "body": "Gấp đôi tờ giấy. Gấp đôi lần nữa theo chiều vuông góc để có hình vuông nhỏ.",
+      "alt": "Tay gấp giấy thành hình vuông nhỏ",
+      "image": "/lessons/x1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gấp thành múi",
+      "body": "Tìm góc kín nơi hai nếp gấp gặp nhau. Giữ góc đó làm đỉnh, gấp chéo hai lần thành múi hẹp.",
+      "alt": "Giấy gấp thành tam giác hẹp",
+      "image": "/lessons/x1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo từ tâm ra mép",
+      "body": "Úp khuôn. Đặt đỉnh kín vào giữa đáy và đánh dấu chỗ chạm vành. Người lớn nhấc giấy ra, cắt hơi cong theo dấu.",
+      "alt": "Kéo cắt giấy theo mép đáy khuôn",
+      "image": "/lessons/x1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Mở ra thử",
+      "body": "Trải hình tròn vào khuôn. Nếu mép giấy vểnh lên, gấp lại theo nếp cũ và tỉa bớt một chút.",
+      "alt": "Miếng giấy tròn vừa đáy khuôn",
+      "image": "/lessons/x1-8/5.webp"
+    }
+  ]
+}

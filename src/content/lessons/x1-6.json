@@ -1,0 +1,54 @@
+{
+  "key": "x1-6",
+  "slug": "x1-6",
+  "status": "published",
+  "keywords": ["Chia bột thành phần đều nhau"],
+  "needs": ["Cân bếp", "Tô nhẹ", "Dụng cụ chia bột của người lớn"],
+  "without": ["khuôn"],
+  "alternative": "Chia khối bột thành các phần nhỏ gần bằng nhau rồi cân lại từng phần.",
+  "limit": "Rửa tay và dụng cụ trước và sau khi làm. Không nếm bột sống. Dùng số trên cân thật, không đọc số trong ảnh.",
+  "why": "Cân từng phần giúp bánh nhỏ có kích thước gần bằng nhau.",
+  "source": "https://www.homebaking.org/wp-content/uploads/2019/07/doughsculpting101online-1.pdf",
+  "publisher": "Home Baking Association · Dough Sculpting 101",
+  "reviewed": "2026-12-24",
+  "title": "Chia bột đều bằng cân có nút trừ bì",
+  "use": "Chia bột bánh mì thành các phần bằng nhau để nướng.",
+  "benefit": "Các phần đều nhau thường chín gần cùng thời điểm.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Trừ khối lượng tô",
+      "body": "Đặt tô rỗng lên cân. Nhấn nút TARE hoặc nút đưa cân về 0. Chờ màn hình hiện 0 g.",
+      "alt": "Tô rỗng trên cân",
+      "image": "/lessons/x1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cân cả khối bột",
+      "body": "Đặt bột vào tô. Ghi số gam rồi chia cho số bánh. Ví dụ, 800 g chia 4 là 200 g mỗi bánh.",
+      "alt": "Cả khối bột trong tô cân",
+      "image": "/lessons/x1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chia thử",
+      "body": "Dùng miếng cắt bột bằng nhựa chia khối bột thành bốn phần gần bằng nhau.",
+      "alt": "Tấm cắt chia đôi khối bột",
+      "image": "/lessons/x1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chỉnh từng phần",
+      "body": "Cân lại từng phần trong chính chiếc tô đã trừ bì. Bớt chút bột ở phần nặng để bù cho phần nhẹ.",
+      "alt": "Một phần bột nhỏ trong tô",
+      "image": "/lessons/x1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So lại cả mẻ",
+      "body": "Đặt các phần đã cân cạnh nhau rồi che lại cho khỏi khô. Bánh bằng cân nặng sẽ dễ chín đều hơn.",
+      "alt": "Bốn phần bột đều nhau",
+      "image": "/lessons/x1-6/5.webp"
+    }
+  ]
+}

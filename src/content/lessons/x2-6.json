@@ -1,0 +1,54 @@
+{
+  "key": "x2-6",
+  "slug": "x2-6",
+  "status": "published",
+  "keywords": ["Đục lỗ và gắn đầu nhỏ giọt"],
+  "needs": ["Ống tưới PE", "Dụng cụ đục lỗ đúng cỡ", "Đầu nhỏ giọt gai"],
+  "without": ["máy khoan"],
+  "alternative": "Dùng đúng dụng cụ theo cỡ đầu nhỏ giọt của bộ tưới.",
+  "limit": "Người lớn khóa nước lạnh và xả áp trước khi đục ống. Không dùng đinh vì có thể làm rách ống.",
+  "why": "Lỗ đúng cỡ giữ đầu gai khít và hạn chế rò nước.",
+  "source": "https://extension.umaine.edu/york/wp-content/uploads/sites/28/2018/06/Why-consider-drip-irrigation.pdf#page=7",
+  "publisher": "University of Maine Cooperative Extension · Why Consider Drip Irrigation?",
+  "reviewed": "2026-12-24",
+  "title": "Đục lỗ và gắn đầu nhỏ giọt",
+  "use": "Gắn một đầu nhỏ giọt tại vị trí cần tưới trong luống.",
+  "benefit": "Đầu tưới đưa nước chậm đến gần gốc cây.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt ống cạnh cây",
+      "body": "Dùng bộ tưới đã có lọc và bộ giảm áp. Người lớn khóa nước rồi mở cuối ống cho nước thoát hết.",
+      "alt": "Ống đen cạnh gốc rau",
+      "image": "/lessons/x2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn chỗ đục",
+      "body": "Chọn đoạn thẳng gần gốc cây. Đặt ống lên nền chắc. Rút ngón tay khỏi chỗ vừa chỉ.",
+      "alt": "Ngón tay chỉ vị trí trên ống",
+      "image": "/lessons/x2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chỉ đục một bên",
+      "body": "Người lớn đặt dụng cụ vuông góc với ống. Ấn vừa thủng mặt trên rồi rút ra.",
+      "alt": "Dụng cụ đục thẳng xuống ống",
+      "image": "/lessons/x2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ấn đầu gai vào",
+      "body": "Ấn thẳng đầu gai của đầu nhỏ giọt vào lỗ cho đến khi khít.",
+      "alt": "Tay ấn đầu nhỏ giọt đỏ vào ống",
+      "image": "/lessons/x2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử đầu tưới",
+      "body": "Người lớn đóng cuối ống rồi mở nước. Nước phải nhỏ từ miệng đầu tưới, không rỉ quanh lỗ vừa đục.",
+      "alt": "Giọt nước dưới đầu tưới",
+      "image": "/lessons/x2-6/5.webp"
+    }
+  ]
+}

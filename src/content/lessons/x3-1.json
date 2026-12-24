@@ -1,0 +1,54 @@
+{
+  "key": "x3-1",
+  "slug": "x3-1",
+  "status": "published",
+  "keywords": ["Làm ẩm da thuộc trước khi dập dấu"],
+  "needs": ["Miếng da bò thuộc thực vật", "Miếng bọt biển", "Nước sạch"],
+  "without": ["bình phun"],
+  "alternative": "Thử trên mẩu da cùng loại trước để xem màu và độ ẩm.",
+  "limit": "Người lớn làm ẩm và xử lý da. Đeo kính bảo hộ khi dùng dụng cụ. Chỉ làm đồ thủ công nhẹ, không chịu lực.",
+  "why": "Da ẩm vừa phải nhận dấu rõ hơn da quá khô hoặc sũng nước.",
+  "source": "https://co4h.colostate.edu/wp-content/uploads/sites/27/2025/11/Leathercraft.pdf#page=21",
+  "publisher": "Colorado State University Extension · Leathercraft",
+  "reviewed": "2026-12-24",
+  "title": "Nhìn màu da để biết lúc nào dập hoa văn",
+  "use": "Chuẩn bị mẩu da thuộc thực vật trước khi dập hoa văn.",
+  "benefit": "Chờ màu da gần trở lại màu ban đầu giúp dấu in rõ và ít nhòe.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn da phù hợp",
+      "body": "Chọn mẩu da thuộc thực vật sạch, màu sáng. Da đã phủ bóng hoặc nhuộm có thể không nhận dấu tốt.",
+      "alt": "Miếng da sáng cạnh bọt biển và nước",
+      "image": "/lessons/x3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Vắt bọt biển",
+      "body": "Nhúng miếng bọt biển sạch vào nước rồi vắt đến khi không còn nhỏ giọt.",
+      "alt": "Tay vắt bọt biển",
+      "image": "/lessons/x3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lau một lượt",
+      "body": "Lau đều mặt nhẵn của mẩu da, từ đầu này sang đầu kia. Đừng để đọng nước.",
+      "alt": "Bọt biển lướt trên da",
+      "image": "/lessons/x3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đợi màu sẫm nhạt dần",
+      "body": "Khi mới lau, da sẫm màu. Đặt nằm phẳng trong bóng râm, chưa dập lúc bề mặt còn bóng nước.",
+      "alt": "Da sẫm màu khi ẩm",
+      "image": "/lessons/x3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So với màu ban đầu",
+      "body": "Khi màu gần như lúc khô nhưng da còn mát, nhờ người lớn dập thử trên mẩu thừa. Dấu rõ, không nhòe là vừa.",
+      "alt": "Da nhạt màu dần",
+      "image": "/lessons/x3-1/5.webp"
+    }
+  ]
+}

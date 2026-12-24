@@ -1,0 +1,54 @@
+{
+  "key": "x2-2",
+  "slug": "x2-2",
+  "status": "published",
+  "keywords": ["Rửa lưới lọc đầu vòi nước"],
+  "needs": ["Khăn mềm", "Bàn chải nhỏ sạch", "Bát nhỏ"],
+  "without": ["hóa chất tẩy rửa"],
+  "alternative": "Nếu đầu vòi không tháo dễ dàng, nhờ thợ hoặc người lớn xem hướng dẫn của vòi.",
+  "limit": "Người lớn làm với đầu vòi ren ngoài dễ tháo bằng tay. Khóa nước trước khi tháo. Không cố vặn nếu kẹt. Làm sạch lưới không làm nước an toàn để uống.",
+  "why": "Cặn nhỏ bám trên lưới có thể làm tia nước yếu hoặc lệch.",
+  "source": "https://www.clevelandwater.com/sites/default/files/2023-06/CleanAerators_FINAL.pdf#page=2",
+  "publisher": "Cleveland Water · How To Clean Aerators",
+  "reviewed": "2026-12-24",
+  "title": "Rửa lưới lọc ở đầu vòi nước",
+  "use": "Làm sạch lưới đầu vòi khi dòng nước yếu hoặc phun lệch.",
+  "benefit": "Rửa và chải lưới giúp cặn rời ra mà không cần dung dịch.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chặn lỗ thoát",
+      "body": "Khóa vòi, đậy lỗ thoát nước để không rơi mất chi tiết. Nhìn phần vòng kim loại có lưới ở đầu vòi.",
+      "alt": "Lưới nằm ở miệng vòi",
+      "image": "/lessons/x2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Vặn bằng tay",
+      "body": "Người lớn quấn khăn mềm quanh vòng rồi vặn tháo nhẹ. Đỡ bên dưới để hứng các miếng nhỏ.",
+      "alt": "Tay vặn đầu vòi",
+      "image": "/lessons/x2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xếp đúng thứ tự",
+      "body": "Xếp từng miếng ra theo thứ tự lấy ra. Nhớ mặt trên của vòng cao su và lưới, vì mỗi loại vòi có thể khác nhau.",
+      "alt": "Vòng cao su, lưới và vỏ xếp cạnh nhau",
+      "image": "/lessons/x2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chải nhẹ lưới",
+      "body": "Dùng bàn chải sạch và nước rửa cặn trên hai mặt. Không chọc kim qua lỗ lưới.",
+      "alt": "Bàn chải cọ lưới dưới nước",
+      "image": "/lessons/x2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lắp ngược thứ tự",
+      "body": "Đặt từng phần trở lại đúng chiều và vặn bằng tay. Mở nước lạnh nhẹ, kiểm tra xem nước còn rỉ quanh mép không.",
+      "alt": "Tay lắp lại đầu vòi",
+      "image": "/lessons/x2-2/5.webp"
+    }
+  ]
+}

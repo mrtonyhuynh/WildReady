@@ -1,0 +1,54 @@
+{
+  "key": "x2-5",
+  "slug": "x2-5",
+  "status": "published",
+  "keywords": ["Duỗi ống PE tưới nhỏ giọt dưới nắng nhẹ"],
+  "needs": ["Cuộn ống nhựa PE", "Ghim giữ ống"],
+  "without": ["máy sấy"],
+  "alternative": "Duỗi theo từng đoạn ngắn và ghim tạm bằng cọc nhựa.",
+  "limit": "Để ống ấm bằng nắng tự nhiên, không hơ lửa hoặc dùng nước nóng. Tránh để lâu dưới nắng gắt.",
+  "why": "Ống ấm mềm hơn nên dễ nằm thẳng và ít xoắn.",
+  "source": "https://www.raindrip.com/sites/default/files/2023-07/drip-watering-made-easy.pdf#page=45",
+  "publisher": "Raindrip · Drip Watering Made Easy",
+  "reviewed": "2026-12-24",
+  "title": "Duỗi ống PE tưới nhỏ giọt dưới nắng nhẹ",
+  "use": "Làm ống PE cuộn nằm thẳng hơn trước khi bố trí đường tưới.",
+  "benefit": "Ống thẳng giúp đặt đường tưới gọn và giảm chỗ gập.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt cuộn trên đất",
+      "body": "Đặt cuộn ống PE trên mặt đất phẳng, tránh lối đi. Không kéo mạnh từ lõi cuộn.",
+      "alt": "Ống đen cuộn tròn",
+      "image": "/lessons/x2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ấm cuộn ống",
+      "body": "Đặt cuộn trên cỏ dưới nắng nhẹ. Khi ống mềm hơn, bạn sẽ dễ uốn thẳng.",
+      "alt": "Cuộn ống trên cỏ dưới nắng",
+      "image": "/lessons/x2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lăn như bánh xe",
+      "body": "Người lớn giữ chặt cuộn khi tháo dây buộc. Dựng cuộn lên, giữ đầu ống rồi lăn cuộn đi tới.",
+      "alt": "Cuộn dựng đứng như bánh xe",
+      "image": "/lessons/x2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đi dọc theo ống",
+      "body": "Đi cạnh ống và nắn vòng cong nhẹ bằng tay. Không kéo căng hoặc bẻ gập.",
+      "alt": "Ống trải dọc luống rau",
+      "image": "/lessons/x2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghim dọc luống",
+      "body": "Đặt ghim hình chữ U vắt qua ống. Ấn hai chân xuống đất, chừa khoảng để ống không bị bóp dẹt.",
+      "alt": "Ghim chữ U giữ ống",
+      "image": "/lessons/x2-5/5.webp"
+    }
+  ]
+}

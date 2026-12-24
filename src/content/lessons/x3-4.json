@@ -1,0 +1,60 @@
+{
+  "key": "x3-4",
+  "slug": "x3-4",
+  "status": "published",
+  "keywords": ["Đục lỗ khâu da cách đều"],
+  "needs": [
+    "Mẩu da",
+    "Đường khâu đã kẻ",
+    "Đục lỗ kim cương",
+    "Búa nhựa",
+    "Tấm kê"
+  ],
+  "without": ["máy may"],
+  "alternative": "Nếu đục có nhiều răng, tập nối hai lượt trên da thừa trước.",
+  "limit": "Người lớn cầm đục và búa, đeo kính bảo hộ. Giữ tay khỏi đầu đục. Chỉ làm đồ thủ công nhẹ, không chịu lực.",
+  "why": "Đục nhiều răng tạo khe cách đều. Cài răng đầu vào lỗ cuối để giữ nhịp.",
+  "source": "https://skillsalberta.com/wp-content/uploads/2021/01/Leather-Pouch-Instructions.pdf#page=2",
+  "publisher": "Skills Alberta · Leather Pouch Instructions",
+  "reviewed": "2026-12-24",
+  "title": "Dùng lỗ cuối làm mốc để đục hàng lỗ đều",
+  "use": "Tạo hàng lỗ trước khi khâu tay một miếng da nhỏ.",
+  "benefit": "Canh răng cuối vào lỗ trước giúp khoảng cách không bị ngắt quãng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt da lên tấm kê",
+      "body": "Đặt mẩu da trên tấm kê phù hợp. Kẻ sẵn đường lỗ song song mép.",
+      "alt": "Da trên tấm kê trắng",
+      "image": "/lessons/x3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt răng đúng nét",
+      "body": "Người lớn đặt các răng đục lên nét đã kẻ. Giữ thân đục vuông góc với mặt da.",
+      "alt": "Răng đục đặt dọc đường kẻ",
+      "image": "/lessons/x3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đục nhóm lỗ đầu",
+      "body": "Người lớn đeo kính bảo hộ rồi gõ búa nhựa để đục vài lỗ đầu tiên.",
+      "alt": "Búa gõ lên cán đục",
+      "image": "/lessons/x3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chồng đúng một lỗ",
+      "body": "Rút thẳng đục lên. Đặt răng đầu của lượt mới vào lỗ cuối vừa đục. Các răng còn lại nằm trên phần chưa có lỗ.",
+      "alt": "Răng đục nối tiếp hàng lỗ",
+      "image": "/lessons/x3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đục tiếp theo hàng",
+      "body": "Kiểm tra hướng răng trước mỗi lần gõ. Khoảng cách ở chỗ nối hai lượt phải bằng các khoảng còn lại.",
+      "alt": "Hàng lỗ đều sát mép",
+      "image": "/lessons/x3-4/5.webp"
+    }
+  ]
+}

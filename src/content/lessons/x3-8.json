@@ -1,0 +1,54 @@
+{
+  "key": "x3-8",
+  "slug": "x3-8",
+  "status": "published",
+  "keywords": ["Đục lỗ tròn mới theo mẫu dây da"],
+  "needs": ["Dây da có lỗ sẵn", "Thước", "Bút", "Kìm đục xoay"],
+  "without": ["máy khoan"],
+  "alternative": "So lỗ mới với mẫu cũ để chọn đúng cỡ đầu đục.",
+  "limit": "Người lớn dùng kìm đục, đeo kính bảo hộ và kiểm tra cỡ lỗ. Chỉ làm dây trang trí nhẹ. Không dùng để đỡ, kéo hoặc giữ vật nặng.",
+  "why": "Mẫu lỗ cũ giúp chọn cùng cỡ và giữ khoảng cách mới đều nhau.",
+  "source": "https://www.maunindustries.com/knowledge-base/how-to-punch-an-extra-hole-in-a-belt/",
+  "publisher": "Maun Industries · How to Punch an Extra Hole in a Belt",
+  "reviewed": "2026-12-24",
+  "title": "Đục lỗ tròn mới theo mẫu dây da",
+  "use": "Thêm lỗ trên dải da thủ công để điều chỉnh độ vừa của món đồ nhẹ.",
+  "benefit": "Lỗ mới cùng cỡ, thẳng hàng và cách đều các lỗ cũ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn lỗ mẫu",
+      "body": "Tìm một lỗ còn tròn, chưa bị kéo dài. Dùng lỗ này để chọn cỡ đục.",
+      "alt": "Dãy lỗ trên dây da",
+      "image": "/lessons/x3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "So khoảng cách lỗ",
+      "body": "Dùng thước xem khoảng cách giữa các tâm lỗ cũ. Chọn vị trí mới tiếp theo trên cùng đường giữa.",
+      "alt": "Thước nối tâm hai lỗ",
+      "image": "/lessons/x3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đánh dấu tâm mới",
+      "body": "Dùng bút đánh dấu tâm lỗ mới sao cho thẳng hàng và cách đều như mẫu.",
+      "alt": "Bút đánh dấu chỗ đục",
+      "image": "/lessons/x3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Bấm đúng dấu",
+      "body": "Người lớn chọn đầu đục vừa lỗ mẫu, xoay đến khi khóa. Đặt đầu đục lên dấu rồi bóp kìm, giữ tay kia xa hàm kìm.",
+      "alt": "Kìm xoay bấm trên dây",
+      "image": "/lessons/x3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So lại hàng lỗ",
+      "body": "Mở kìm và nhìn dọc dây. Lỗ mới cần tròn, thẳng hàng, không rách mép.",
+      "alt": "Các lỗ tròn thẳng hàng",
+      "image": "/lessons/x3-8/5.webp"
+    }
+  ]
+}

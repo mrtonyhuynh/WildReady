@@ -1,0 +1,54 @@
+{
+  "key": "x3-5",
+  "slug": "x3-5",
+  "status": "published",
+  "keywords": ["Khâu da bằng hai kim kiểu yên ngựa"],
+  "needs": ["Hai kim da đầu tù", "Chỉ sáp", "Mẩu da đã đục lỗ"],
+  "without": ["máy may"],
+  "alternative": "Tập trên da thừa để quen luồn hai kim qua cùng một lỗ.",
+  "limit": "Người lớn xỏ kim và giám sát. Đeo kính bảo hộ khi thao tác. Dùng kim da đầu tù, giữ kim xa mắt và ngón tay. Chỉ làm đồ nhẹ, không chịu lực.",
+  "why": "Hai kim đi ngược chiều qua từng lỗ tạo mũi khâu đan chắc.",
+  "source": "https://co4h.colostate.edu/wp-content/uploads/sites/27/2025/11/Leathercraft.pdf#page=105",
+  "publisher": "Colorado State University 4-H · Leathercraft",
+  "reviewed": "2026-12-24",
+  "title": "Khâu hai kim ngược chiều qua cùng một lỗ",
+  "use": "Nối hai lớp da mỏng cho món thủ công nhỏ.",
+  "benefit": "Hai hàng chỉ đan qua từng lỗ giúp đường may giữ đều.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xỏ hai đầu chỉ",
+      "body": "Chồng hai mảnh da đã đục lỗ trùng nhau. Xỏ mỗi đầu của một sợi chỉ sáp vào một kim đầu tù.",
+      "alt": "Hai kim và chỉ cạnh da đục sẵn",
+      "image": "/lessons/x3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chia đều chỉ",
+      "body": "Luồn một kim qua lỗ đầu tiên. Kéo cho hai đầu dài bằng nhau. Mỗi bên mảnh da có một kim.",
+      "alt": "Hai đầu chỉ hai bên lỗ đầu",
+      "image": "/lessons/x3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đi qua lỗ kế tiếp",
+      "body": "Đưa kim bên trái qua lỗ thứ hai sang bên phải. Kéo sợi vừa luồn sát một bên lỗ.",
+      "alt": "Kim bên trái đi qua lỗ tiếp theo",
+      "image": "/lessons/x3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Trở lại qua chính lỗ đó",
+      "body": "Đưa kim bên phải qua phần trống của lỗ thứ hai theo chiều ngược lại. Không xuyên vào sợi chỉ đang có trong lỗ.",
+      "alt": "Kim còn lại xuyên ngược chiều",
+      "image": "/lessons/x3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kéo đều hai phía",
+      "body": "Kéo hai đầu vừa khít rồi lặp lại ở mỗi lỗ. Khâu lùi qua hai lỗ cuối để giữ chỉ. Nhờ người lớn cắt chỉ thừa.",
+      "alt": "Hàng chỉ nâu đều trên da",
+      "image": "/lessons/x3-5/5.webp"
+    }
+  ]
+}

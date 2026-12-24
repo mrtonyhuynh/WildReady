@@ -1,0 +1,54 @@
+{
+  "key": "x2-3",
+  "slug": "x2-3",
+  "status": "published",
+  "keywords": ["Thay vòng đệm cao su trong đầu nối vòi tưới"],
+  "needs": ["Vòng đệm cao su đúng cỡ", "Khăn khô", "Bát nhỏ"],
+  "without": ["băng tan"],
+  "alternative": "Mang vòng đệm cũ đến cửa hàng để chọn đúng kích cỡ.",
+  "limit": "Người lớn tắt nguồn nước lạnh trước khi tháo đầu nối và xả hết áp lực. Chỉ thay vòng đệm ở ống tưới vườn.",
+  "why": "Vòng đệm phẳng ép kín khe trong khớp xoay để nước không rỉ.",
+  "source": "https://www.dripworks.com/hose-washer",
+  "publisher": "DripWorks · Hose Washer",
+  "reviewed": "2026-12-24",
+  "title": "Thay vòng đệm cao su trong đầu nối vòi tưới",
+  "use": "Khắc phục chỗ rỉ ở đầu nối xoay của ống tưới vườn.",
+  "benefit": "Vòng cao su mới tạo mặt kín khi đầu nối được vặn lại.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tắt nước trước",
+      "body": "Người lớn tắt vòi nước lạnh và bóp cò đầu phun để xả áp lực còn lại.",
+      "alt": "Tay khóa vòi tưới",
+      "image": "/lessons/x2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Nhìn vào đầu nối",
+      "body": "Người lớn vặn đầu ống ra. Tìm vòng cao su nằm dưới phần ren.",
+      "alt": "Vòng cao su trong đầu nối",
+      "image": "/lessons/x2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lấy vòng cũ ra",
+      "body": "Dùng ngón tay lấy vòng cao su cũ khỏi lòng đầu nối. Xem vòng có dẹt hoặc nứt không.",
+      "alt": "Tay lấy vòng đệm cũ ra",
+      "image": "/lessons/x2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt vòng mới vào",
+      "body": "Đặt vòng cao su đúng cỡ nằm phẳng trong rãnh. Không chồng thêm vòng.",
+      "alt": "Vòng mới nằm phẳng trong đầu nối",
+      "image": "/lessons/x2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Vặn lại và thử",
+      "body": "Người lớn vặn đầu nối bằng tay rồi mở nước nhẹ. Quan sát xem khớp còn rỉ không.",
+      "alt": "Tay vặn đầu nối vào vòi",
+      "image": "/lessons/x2-3/5.webp"
+    }
+  ]
+}

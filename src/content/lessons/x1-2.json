@@ -1,0 +1,54 @@
+{
+  "key": "x1-2",
+  "slug": "x1-2",
+  "status": "published",
+  "keywords": ["Miết bơ lạnh vào bột mì"],
+  "needs": ["Bơ lạnh", "Bột mì", "Tô trộn"],
+  "without": ["máy trộn"],
+  "alternative": "Dùng dụng cụ cắt bơ vào bột nếu người lớn có sẵn.",
+  "limit": "Chỉ dùng khi công thức cần hỗn hợp vụn. Không nếm bột sống. Rửa sạch tay, mặt bàn và dụng cụ sau khi làm.",
+  "why": "Đầu ngón tay làm bơ vỡ thành hạt nhỏ phủ bột, tạo vụn cho bột bánh.",
+  "source": "https://www.bbcgoodfood.com/videos/techniques/how-rub-butter-and-flour-video",
+  "publisher": "BBC Good Food · How to rub in butter and flour",
+  "reviewed": "2026-12-24",
+  "title": "Dùng đầu ngón tay bóp bơ lạnh với bột",
+  "use": "Trộn bơ lạnh vào bột khi làm bánh quy hoặc vỏ bánh.",
+  "benefit": "Bơ được chia nhỏ đều trong bột mà hỗn hợp vẫn mát.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn bơ còn lạnh",
+      "body": "Nhờ người lớn cắt bơ lạnh thành hạt nhỏ. Rải các hạt bơ lên bột mì.",
+      "alt": "Bơ lạnh cắt hạt nằm trên bột",
+      "image": "/lessons/x1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Áo bột quanh bơ",
+      "body": "Đảo nhẹ để từng miếng bơ dính một lớp bột mỏng và không dính lại với nhau.",
+      "alt": "Hai tay phủ bột quanh bơ",
+      "image": "/lessons/x1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bóp bằng đầu ngón tay",
+      "body": "Dùng ngón cái và các đầu ngón tay miết nhẹ bơ với bột. Tránh nắm trong lòng bàn tay vì bơ dễ chảy.",
+      "alt": "Đầu ngón tay miết bơ với bột",
+      "image": "/lessons/x1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhấc lên rồi thả",
+      "body": "Nhấc một nhúm nhỏ lên, xoa nhẹ để vụn bơ và bột rơi xuống tô. Làm tiếp với chỗ còn miếng bơ to.",
+      "alt": "Vụn bột rơi giữa các ngón tay",
+      "image": "/lessons/x1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dừng khi giống vụn bánh",
+      "body": "Hỗn hợp tơi như vụn bánh, chưa dính thành khối. Nếu bơ mềm và bóng, cho tô vào ngăn mát trước khi làm tiếp.",
+      "alt": "Bột và bơ tơi như cát",
+      "image": "/lessons/x1-2/5.webp"
+    }
+  ]
+}

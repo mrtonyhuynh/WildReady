@@ -6324,5 +6324,341 @@
     "risk": "screen",
     "requires": "Túi vải đã may cạnh, Thước, Bút vải, Kim và chỉ",
     "need": "Tạo đáy phẳng cho túi vải nhỏ hoặc túi đựng đồ thủ công."
+  },
+  {
+    "id": "x1-1",
+    "title": "Đong bột mì bằng cách múc rồi gạt ngang",
+    "topic": 23,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cốc đo nguyên liệu khô, Thìa, Que gạt thẳng",
+    "need": "Đong bột mì cho bánh hoặc món bột theo công thức."
+  },
+  {
+    "id": "x1-2",
+    "title": "Dùng đầu ngón tay bóp bơ lạnh với bột",
+    "topic": 23,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bơ lạnh, Bột mì, Tô trộn",
+    "need": "Trộn bơ lạnh vào bột khi làm bánh quy hoặc vỏ bánh."
+  },
+  {
+    "id": "x1-3",
+    "title": "Nhồi bột bằng gốc bàn tay",
+    "topic": 23,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khối bột đã trộn, Mặt bàn sạch",
+    "need": "Nhào bột bánh mì hoặc bột men bằng tay."
+  },
+  {
+    "id": "x1-4",
+    "title": "Kéo màng bột để thử độ dai",
+    "topic": 23,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bột đã nhào, Tay sạch",
+    "need": "Kiểm tra độ đàn hồi của bột bánh mì sau khi nhào."
+  },
+  {
+    "id": "x1-5",
+    "title": "Dùng dây thun đánh dấu mức bột nở",
+    "topic": 23,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hộp trong suốt thành thẳng, Dây thun, Nắp đậy lỏng",
+    "need": "Theo dõi bột bánh mì tăng thể tích khi để nghỉ."
+  },
+  {
+    "id": "x1-6",
+    "title": "Chia bột đều bằng cân có nút trừ bì",
+    "topic": 23,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cân bếp, Tô nhẹ, Dụng cụ chia bột của người lớn",
+    "need": "Chia bột bánh mì thành các phần bằng nhau để nướng."
+  },
+  {
+    "id": "x1-7",
+    "title": "Gom mép và vê bột thành viên căng tròn",
+    "topic": 23,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Phần bột đã chia, Mặt bàn sạch",
+    "need": "Tạo hình viên bột bánh mì hoặc bánh cuộn."
+  },
+  {
+    "id": "x1-8",
+    "title": "Gấp giấy để cắt đáy tròn vừa khuôn bánh",
+    "topic": 23,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giấy nến, Kéo đầu tròn, Khuôn bánh tròn",
+    "need": "Lót đáy khuôn bánh tròn để bánh dễ lấy ra."
+  },
+  {
+    "id": "x2-1",
+    "title": "Đo số lít nước chảy qua vòi trong một phút",
+    "topic": 24,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ca có vạch lít, Đồng hồ bấm giờ",
+    "need": "Biết vòi cấp nước nhanh hay chậm cho việc tưới vườn."
+  },
+  {
+    "id": "x2-2",
+    "title": "Rửa lưới lọc ở đầu vòi nước",
+    "topic": 24,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khăn mềm, Bàn chải nhỏ sạch, Bát nhỏ",
+    "need": "Làm sạch lưới đầu vòi khi dòng nước yếu hoặc phun lệch."
+  },
+  {
+    "id": "x2-3",
+    "title": "Thay vòng đệm cao su trong đầu nối vòi tưới",
+    "topic": 24,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vòng đệm cao su đúng cỡ, Khăn khô, Bát nhỏ",
+    "need": "Khắc phục chỗ rỉ ở đầu nối xoay của ống tưới vườn."
+  },
+  {
+    "id": "x2-4",
+    "title": "Nối lại ống tưới bị nứt bằng khớp gai",
+    "topic": 24,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khớp gai đúng cỡ, Hai kẹp ống, Kéo cắt ống, Tua vít",
+    "need": "Sửa đoạn ống tưới bị chẻ hoặc nứt ở giữa."
+  },
+  {
+    "id": "x2-5",
+    "title": "Duỗi ống PE tưới nhỏ giọt dưới nắng nhẹ",
+    "topic": 24,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cuộn ống nhựa PE, Ghim giữ ống",
+    "need": "Làm ống PE cuộn nằm thẳng hơn trước khi bố trí đường tưới."
+  },
+  {
+    "id": "x2-6",
+    "title": "Đục lỗ và gắn đầu nhỏ giọt",
+    "topic": 24,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống tưới PE, Dụng cụ đục lỗ đúng cỡ, Đầu nhỏ giọt gai",
+    "need": "Gắn một đầu nhỏ giọt tại vị trí cần tưới trong luống."
+  },
+  {
+    "id": "x2-7",
+    "title": "Xả cặn khỏi cuối đường ống nhỏ giọt",
+    "topic": 24,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống tưới có nắp tháo được, Xô",
+    "need": "Đẩy bụi đất lỏng ra khỏi cuối nhánh tưới nhỏ giọt."
+  },
+  {
+    "id": "x2-8",
+    "title": "So sánh lượng nước từ các đầu nhỏ giọt",
+    "topic": 24,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Các cốc giống nhau, Đồng hồ bấm giờ, Bút ghi",
+    "need": "Kiểm tra đầu nhỏ giọt có cấp lượng nước gần giống nhau không."
+  },
+  {
+    "id": "x3-1",
+    "title": "Nhìn màu da để biết lúc nào dập hoa văn",
+    "topic": 25,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Miếng da bò thuộc thực vật, Miếng bọt biển, Nước sạch",
+    "need": "Chuẩn bị mẩu da thuộc thực vật trước khi dập hoa văn."
+  },
+  {
+    "id": "x3-2",
+    "title": "Dập hoa văn lặp bằng một con dấu",
+    "topic": 25,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Da đã làm ẩm vừa, Một con dấu da, Búa nhựa, Tấm kê chắc",
+    "need": "Trang trí miếng da nhỏ làm thẻ tên hoặc miếng treo nhẹ."
+  },
+  {
+    "id": "x3-3",
+    "title": "Dùng compa hai mũi vạch đường khâu trên da",
+    "topic": 25,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mẩu da, Compa hai mũi, Thước có vạch",
+    "need": "Đánh dấu đường chỉ đều quanh miếng da làm ví đựng thẻ hoặc thẻ treo."
+  },
+  {
+    "id": "x3-4",
+    "title": "Dùng lỗ cuối làm mốc để đục hàng lỗ đều",
+    "topic": 25,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mẩu da, Đường khâu đã kẻ, Đục lỗ kim cương, Búa nhựa, Tấm kê",
+    "need": "Tạo hàng lỗ trước khi khâu tay một miếng da nhỏ."
+  },
+  {
+    "id": "x3-5",
+    "title": "Khâu hai kim ngược chiều qua cùng một lỗ",
+    "topic": 25,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai kim da đầu tù, Chỉ sáp, Mẩu da đã đục lỗ",
+    "need": "Nối hai lớp da mỏng cho món thủ công nhỏ."
+  },
+  {
+    "id": "x3-6",
+    "title": "Miết mép da bằng vải bố cho bớt xơ",
+    "topic": 25,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mẩu da thuộc thực vật, Nước sạch, Vải bố hoặc vải canvas",
+    "need": "Làm mượt mép cắt của miếng da thuộc thực vật nhỏ."
+  },
+  {
+    "id": "x3-7",
+    "title": "Ghép hai miếng da bằng đinh tán hai nắp",
+    "topic": 25,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai lớp da mỏng, Đinh tán hai nắp đúng cỡ, Dụng cụ đặt đinh tán, Đe, Búa nhựa",
+    "need": "Gắn hai miếng da nhỏ cho nhãn treo hoặc mẫu trang trí."
+  },
+  {
+    "id": "x3-8",
+    "title": "Đục lỗ tròn mới theo mẫu dây da",
+    "topic": 25,
+    "phase": 13,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây da có lỗ sẵn, Thước, Bút, Kìm đục xoay",
+    "need": "Thêm lỗ trên dải da thủ công để điều chỉnh độ vừa của món đồ nhẹ."
   }
 ]

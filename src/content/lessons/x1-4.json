@@ -1,0 +1,54 @@
+{
+  "key": "x1-4",
+  "slug": "x1-4",
+  "status": "published",
+  "keywords": ["Thử màng mỏng của bột"],
+  "needs": ["Bột đã nhào", "Tay sạch"],
+  "without": ["máy đo chuyên dụng"],
+  "alternative": "Nếu bột rách ngay, nhào thêm một lúc theo công thức rồi thử lại.",
+  "limit": "Dành cho bột bánh mì có gluten. Bột nhiều cám có thể dễ rách. Không nếm bột sống. Rửa tay và dụng cụ sau khi làm.",
+  "why": "Bột đủ đàn hồi có thể kéo thành màng mỏng trước khi rách.",
+  "source": "https://www.kingarthurbaking.com/blog/2022/10/14/what-is-the-windowpane-test-for-bread-dough",
+  "publisher": "King Arthur Baking · The windowpane test",
+  "reviewed": "2026-12-24",
+  "title": "Kéo màng bột để thử độ dai",
+  "use": "Kiểm tra độ đàn hồi của bột bánh mì sau khi nhào.",
+  "benefit": "Thử một miếng nhỏ giúp biết bột còn cần nhào thêm hay chưa.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Ngắt một mẩu nhỏ",
+      "body": "Lấy mẩu bột cỡ quả nho. Nếu bột co ngay khi kéo, để nghỉ vài phút.",
+      "alt": "Tay ngắt một mẩu bột",
+      "image": "/lessons/x1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ấn thành miếng tròn",
+      "body": "Dùng các đầu ngón tay ấn nhẹ từ giữa ra ngoài để tạo miếng dẹt.",
+      "alt": "Mẩu bột dẹt giữa hai ngón cái",
+      "image": "/lessons/x1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kéo quanh viền",
+      "body": "Giữ hai mép đối diện. Kéo nhẹ, xoay miếng bột rồi kéo tiếp. Tránh chọc ngón tay vào giữa.",
+      "alt": "Hai tay kéo rộng miếng bột",
+      "image": "/lessons/x1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đưa ra chỗ sáng",
+      "body": "Giữ miếng bột trước cửa sổ sáng dịu. Nhìn phần màng mỏng ở giữa.",
+      "alt": "Màng bột mỏng trước cửa sổ",
+      "image": "/lessons/x1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xem màng có rách không",
+      "body": "Nếu ánh sáng xuyên qua mà màng vẫn liền, bột đã khá dai. Nếu rách ngay, để nghỉ rồi thử lại trước khi nhồi thêm.",
+      "alt": "Bóng ngón tay hiện qua màng bột",
+      "image": "/lessons/x1-4/5.webp"
+    }
+  ]
+}

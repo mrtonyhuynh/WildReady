@@ -1,0 +1,54 @@
+{
+  "key": "x2-4",
+  "slug": "x2-4",
+  "status": "published",
+  "keywords": ["Nối lại ống tưới bị nứt bằng khớp gai"],
+  "needs": ["Khớp gai đúng cỡ", "Hai kẹp ống", "Kéo cắt ống", "Tua vít"],
+  "without": ["ống tưới mới"],
+  "alternative": "Nếu ống phồng, nứt dài hoặc không khớp cỡ, thay cả đoạn ống.",
+  "limit": "Người lớn thực hiện toàn bộ: khóa nguồn nước lạnh, xả áp lực, cắt ống và siết kẹp. Chỉ sửa ống tưới cây, không dùng cho nước uống.",
+  "why": "Khớp gai nằm bên trong hai đầu ống và kẹp giữ chặt mối nối.",
+  "source": "https://plumbuniversity.com/repair-a-garden-hose/",
+  "publisher": "Plumb University · Repair a garden hose",
+  "reviewed": "2026-12-24",
+  "title": "Nối lại ống tưới bị nứt bằng khớp gai",
+  "use": "Sửa đoạn ống tưới bị chẻ hoặc nứt ở giữa.",
+  "benefit": "Cắt bỏ chỗ hỏng và nối hai đầu giúp nước tiếp tục đi qua ống.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Khóa vòi và xả áp",
+      "body": "Người lớn khóa nguồn nước lạnh, mở đầu phun để nước còn lại thoát ra.",
+      "alt": "Vết nứt trên ống xanh",
+      "image": "/lessons/x2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cắt bỏ chỗ nứt",
+      "body": "Người lớn dùng kéo cắt ống bỏ đoạn hỏng. Tạo hai đầu cắt thẳng.",
+      "alt": "Kéo cắt ngang ống",
+      "image": "/lessons/x2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Luồn kẹp vào ống",
+      "body": "Luồn một kẹp lên mỗi đầu ống trước khi lắp khớp.",
+      "alt": "Hai kẹp và khớp gai giữa hai đầu ống",
+      "image": "/lessons/x2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ấn khớp gai vào",
+      "body": "Người lớn ấn một đầu khớp gai vào mỗi đầu ống cho đến hết phần gai.",
+      "alt": "Hai đầu ống bọc kín phần gai",
+      "image": "/lessons/x2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Siết cả hai kẹp",
+      "body": "Người lớn siết mỗi kẹp trên phần ống bọc gai. Mở nước nhẹ để thử. Nếu rỉ, khóa nước và xả hết nước trước khi chỉnh.",
+      "alt": "Tua vít siết đai kẹp",
+      "image": "/lessons/x2-4/5.webp"
+    }
+  ]
+}

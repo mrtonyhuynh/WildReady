@@ -1,0 +1,54 @@
+{
+  "key": "x1-3",
+  "slug": "x1-3",
+  "status": "published",
+  "keywords": ["Nhào bột bằng tay"],
+  "needs": ["Khối bột đã trộn", "Mặt bàn sạch"],
+  "without": ["máy nhồi"],
+  "alternative": "Nếu công thức cho phép, dùng máy trộn có móc nhào theo hướng dẫn của người lớn.",
+  "limit": "Dùng với bột bánh mì có thể nhồi tay. Không nếm bột sống. Rửa sạch tay, mặt bàn và dụng cụ trước và sau khi làm.",
+  "why": "Đẩy, gập và xoay giúp bột trở nên đàn hồi hơn.",
+  "source": "https://git.macropus.org/bbc-food/www.bbc.co.uk/food/techniques/kneading.html",
+  "publisher": "BBC Food · How to knead bread dough",
+  "reviewed": "2026-12-24",
+  "title": "Nhồi bột bằng gốc bàn tay",
+  "use": "Nhào bột bánh mì hoặc bột men bằng tay.",
+  "benefit": "Bột nhào đều sẽ mịn và co giãn tốt hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt bột lên bàn sạch",
+      "body": "Dùng khối bột đã trộn theo công thức. Gạt bột dính trên bàn về cùng một chỗ.",
+      "alt": "Khối bột thô trên bàn",
+      "image": "/lessons/x1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gập về giữa",
+      "body": "Nhấc mép bột phía xa và gập về giữa khối bột.",
+      "alt": "Mép bột gấp vào giữa",
+      "image": "/lessons/x1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đẩy bằng gốc bàn tay",
+      "body": "Dùng phần bàn tay sát cổ tay đẩy bột ra xa. Dừng trước khi bột rách.",
+      "alt": "Gốc bàn tay đẩy bột ra xa",
+      "image": "/lessons/x1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xoay một phần tư vòng",
+      "body": "Xoay khối bột một góc vuông như xoay quyển vở từ dọc sang ngang. Gập rồi đẩy tiếp.",
+      "alt": "Bàn tay xoay khối bột",
+      "image": "/lessons/x1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử độ đàn hồi",
+      "body": "Khi mặt bột mịn hơn, ấn nhẹ rồi nhấc ngón tay. Nếu bột bật lại, thử kéo màng theo công thức.",
+      "alt": "Khối bột mịn sau khi nhồi",
+      "image": "/lessons/x1-3/5.webp"
+    }
+  ]
+}

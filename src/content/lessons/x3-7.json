@@ -1,0 +1,60 @@
+{
+  "key": "x3-7",
+  "slug": "x3-7",
+  "status": "published",
+  "keywords": ["Đóng đinh tán hai nắp vào da"],
+  "needs": [
+    "Hai lớp da mỏng",
+    "Đinh tán hai nắp đúng cỡ",
+    "Dụng cụ đặt đinh tán",
+    "Đe",
+    "Búa nhựa"
+  ],
+  "without": ["máy ép"],
+  "alternative": "Thử bộ đinh trên mẩu da thừa có cùng độ dày.",
+  "limit": "Người lớn dùng dùi, búa và bộ đặt. Đeo kính bảo hộ. Chỉ gắn chi tiết trang trí nhỏ, không dùng làm quai chịu lực.",
+  "why": "Dụng cụ đặt ép hai nắp vào trụ để giữ các lớp da với nhau.",
+  "source": "https://leathersmithdesigns.com/blogs/how-to-rivet-leather/",
+  "publisher": "Leathersmith Designs · How To Rivet Leather",
+  "reviewed": "2026-12-24",
+  "title": "Ghép hai miếng da bằng đinh tán hai nắp",
+  "use": "Gắn hai miếng da nhỏ cho nhãn treo hoặc mẫu trang trí.",
+  "benefit": "Hai đầu nắp che gọn trụ đinh ở cả hai mặt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Canh hai lỗ",
+      "body": "Đặt hai miếng da đã đục lỗ chồng lên nhau. Chọn đinh có chân vừa độ dày hai lớp theo bảng của bộ đinh.",
+      "alt": "Hai dải da có lỗ và đinh hai nắp",
+      "image": "/lessons/x3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Luồn chân đinh",
+      "body": "Đẩy phần có chân qua cả hai lỗ từ dưới lên. Chân đinh nhô lên vừa đủ gắn nắp.",
+      "alt": "Chân đinh xuyên qua da",
+      "image": "/lessons/x3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ấn nắp vào",
+      "body": "Đặt nắp lên đầu chân đinh. Ấn nhẹ và kiểm tra hai lớp da vẫn nằm khít.",
+      "alt": "Tay đặt nắp lên chân đinh",
+      "image": "/lessons/x3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đỡ nắp rồi gõ",
+      "body": "Người lớn đeo kính, đặt nắp dưới vào hõm đe. Giữ cây đóng thẳng trên nắp trên rồi gõ bằng búa nhựa.",
+      "alt": "Cây đóng đinh trên đe nhỏ",
+      "image": "/lessons/x3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử mối ghép",
+      "body": "Kéo nhẹ hai mảnh. Nếu nắp lung lay, nghiêng hoặc có cạnh sắc, dừng dùng và nhờ người lớn thay đinh.",
+      "alt": "Nắp đinh nằm sát mặt da",
+      "image": "/lessons/x3-7/5.webp"
+    }
+  ]
+}

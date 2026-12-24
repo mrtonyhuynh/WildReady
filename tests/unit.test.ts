@@ -11,7 +11,7 @@ describe("catalog data", () => {
   it("keeps unique IDs and the expected phase counts", () => {
     const ids = catalog.map((entry) => entry.id);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(catalog).toHaveLength(456);
+    expect(catalog).toHaveLength(480);
     expect(catalog.filter((entry) => entry.phase === 1)).toHaveLength(12);
     expect(catalog.filter((entry) => entry.phase === 2)).toHaveLength(48);
     expect(catalog.filter((entry) => entry.phase === 3)).toHaveLength(180);
@@ -40,8 +40,8 @@ describe("catalog data", () => {
 
 it("builds a curated guide with complete illustrated instructions and no quiz", () => {
   const ids = stages.flatMap((s) => s.ids);
-  expect(ids).toHaveLength(240);
-  for (const phase of [4, 5, 6, 7, 8, 9, 10, 11, 12]) {
+  expect(ids).toHaveLength(264);
+  for (const phase of [4, 5, 6, 7, 8, 9, 10, 11, 12, 13]) {
     const additions = catalog.filter((entry) => entry.phase === phase);
     expect(additions).toHaveLength(24);
     for (const entry of additions) expect(ids).toContain(entry.id);

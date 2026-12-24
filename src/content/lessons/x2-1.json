@@ -1,0 +1,54 @@
+{
+  "key": "x2-1",
+  "slug": "x2-1",
+  "status": "published",
+  "keywords": ["Đo lượng nước vòi chảy trong một phút"],
+  "needs": ["Ca có vạch lít", "Đồng hồ bấm giờ"],
+  "without": ["đồng hồ nước"],
+  "alternative": "Dùng chai có vạch dung tích nếu không có ca đo.",
+  "limit": "Dùng vòi nước lạnh và ca nhẹ. Tránh ổ điện, lau ngay nước đổ. Đọc vạch trên ca thật, không dùng số trong ảnh.",
+  "why": "Đo thể tích trong một khoảng thời gian cho biết lưu lượng vòi.",
+  "source": "https://antelco.com/eu/support/flow-rate-test",
+  "publisher": "Antelco · Flow Rate Test",
+  "reviewed": "2026-12-24",
+  "title": "Đo số lít nước chảy qua vòi trong một phút",
+  "use": "Biết vòi cấp nước nhanh hay chậm cho việc tưới vườn.",
+  "benefit": "Con số lít mỗi phút giúp ước lượng lượng nước chảy ra.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn ca có vạch",
+      "body": "Lấy ca có vạch lít và đủ lớn để hứng nước. Đặt ca trống cạnh bồn.",
+      "alt": "Ca rỗng có vạch dưới vòi",
+      "image": "/lessons/x2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chuẩn bị đồng hồ",
+      "body": "Đặt đồng hồ về 0. Nhờ một người bấm giờ để người kia giữ ca.",
+      "alt": "Đồng hồ bấm giờ trước khi đo",
+      "image": "/lessons/x2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Hứng đúng 10 giây",
+      "body": "Mở vòi ở mức cần đo. Khi nước chảy đều, đưa ca vào và bắt đầu bấm giờ cùng lúc.",
+      "alt": "Nước chảy vào ca",
+      "image": "/lessons/x2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lấy ca ra",
+      "body": "Hết 10 giây, đưa ca ra ngay rồi khóa vòi. Nếu ca bị tràn, đổi ca lớn hơn và đo lại.",
+      "alt": "Tay khóa vòi nước",
+      "image": "/lessons/x2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nhân số lít với 6",
+      "body": "Đặt ca trên mặt phẳng và nhìn ngang mực nước. Ví dụ, 1,5 lít trong 10 giây là 9 lít trong một phút.",
+      "alt": "Vạch chia ngang mặt nước",
+      "image": "/lessons/x2-1/5.webp"
+    }
+  ]
+}

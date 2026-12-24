@@ -1,0 +1,54 @@
+{
+  "key": "x1-7",
+  "slug": "x1-7",
+  "status": "published",
+  "keywords": ["Vo tròn khối bột nhỏ"],
+  "needs": ["Phần bột đã chia", "Mặt bàn sạch"],
+  "without": ["khuôn"],
+  "alternative": "Gấp mép bột xuống dưới vài lần rồi vê tròn nhẹ.",
+  "limit": "Dùng bột bánh mì mềm, không quá nhão. Rửa tay và mặt bàn sạch. Không nếm bột sống.",
+  "why": "Gấp mép xuống dưới làm mặt trên căng và giữ khối bột tròn hơn.",
+  "source": "https://www.americastestkitchen.com/how-tos/6497-how-to-create-a-perfectly-round-loaf-of-bread",
+  "publisher": "America's Test Kitchen · How to Create a Perfectly Round Loaf of Bread",
+  "reviewed": "2026-12-24",
+  "title": "Gom mép và vê bột thành viên căng tròn",
+  "use": "Tạo hình viên bột bánh mì hoặc bánh cuộn.",
+  "benefit": "Mặt bột căng giúp viên bột giữ dáng khi nghỉ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt một phần bột lên bàn",
+      "body": "Chọn mặt bàn sạch, không rắc quá nhiều bột khô. Bột cần bám nhẹ vào bàn để vê được.",
+      "alt": "Miếng bột vừa chia",
+      "image": "/lessons/x1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gom về giữa",
+      "body": "Kéo nhẹ từng mép bột vào giữa như túm miệng túi. Xoay và gom lần lượt quanh viên bột.",
+      "alt": "Các mép bột được gom lại",
+      "image": "/lessons/x1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bóp kín chỗ nối",
+      "body": "Chụm các mép lại rồi bóp nhẹ cho dính. Đừng kéo mạnh làm rách mặt bên kia.",
+      "alt": "Hai ngón tay bóp kín nếp gấp",
+      "image": "/lessons/x1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Úp chỗ nối xuống",
+      "body": "Khum bàn tay như chiếc cốc úp. Vê bột theo vòng tròn nhỏ, để mép bàn tay dẫn bột.",
+      "alt": "Lòng bàn tay khum quanh bột",
+      "image": "/lessons/x1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dừng khi mặt căng",
+      "body": "Khi viên bột tròn, mặt mịn và phần nối ở dưới đã khép, dừng vê. Che bột theo công thức.",
+      "alt": "Viên bột tròn mặt nhẵn",
+      "image": "/lessons/x1-7/5.webp"
+    }
+  ]
+}

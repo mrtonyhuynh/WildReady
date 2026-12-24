@@ -1,0 +1,54 @@
+{
+  "key": "x3-3",
+  "slug": "x3-3",
+  "status": "published",
+  "keywords": ["Kẻ đường khâu song song mép da"],
+  "needs": ["Mẩu da", "Compa hai mũi", "Thước có vạch"],
+  "without": ["thước dài"],
+  "alternative": "Thử khoảng cách trên mẩu da thừa trước khi kẻ món chính.",
+  "limit": "Người lớn chỉnh compa, đeo kính bảo hộ và thao tác đầu nhọn. Chỉ kẻ đồ thủ công nhẹ, không chịu lực.",
+  "why": "Một chân compa trượt dọc mép, chân kia tạo vạch cách mép đều.",
+  "source": "https://marcellinony.com/marking-a-stitch-line-with-wing-dividers/",
+  "publisher": "Marcellino NY · Marking a Stitch Line With Wing Dividers on Leather",
+  "reviewed": "2026-12-24",
+  "title": "Dùng compa hai mũi vạch đường khâu trên da",
+  "use": "Đánh dấu đường chỉ đều quanh miếng da làm ví đựng thẻ hoặc thẻ treo.",
+  "benefit": "Đường dấu giữ các lỗ khâu cách mép cùng một khoảng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn đoạn mép",
+      "body": "Đặt mẩu da phẳng. Chọn một cạnh thẳng làm cạnh cần kẻ đường may.",
+      "alt": "Compa hai mũi cạnh miếng da",
+      "image": "/lessons/x3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn khoảng cách",
+      "body": "Người lớn đặt hai mũi compa lên thước. Mở bằng khoảng muốn chừa từ mép da đến đường khâu rồi khóa vít.",
+      "alt": "Thước đo khoảng cách hai mũi",
+      "image": "/lessons/x3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tựa một mũi ở ngoài",
+      "body": "Để một mũi tì vào cạnh ngoài mảnh da. Mũi kia chạm nhẹ lên mặt da.",
+      "alt": "Một mũi tựa ngoài mép da",
+      "image": "/lessons/x3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kéo dọc theo mép",
+      "body": "Kéo chậm. Luôn giữ hai mũi nằm ngang qua mép như hình chữ T. Không ấn sâu thành vết cắt.",
+      "alt": "Compa trượt dọc mép",
+      "image": "/lessons/x3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra đường dấu",
+      "body": "Nhìn xem đường có chạy đều và song song mép không. Nếu lệch, thử lại trên phần da thừa.",
+      "alt": "Đường mảnh song song với cạnh da",
+      "image": "/lessons/x3-3/5.webp"
+    }
+  ]
+}

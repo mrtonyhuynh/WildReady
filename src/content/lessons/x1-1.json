@@ -1,0 +1,54 @@
+{
+  "key": "x1-1",
+  "slug": "x1-1",
+  "status": "published",
+  "keywords": ["Đong bột bằng cốc đo"],
+  "needs": ["Cốc đo nguyên liệu khô", "Thìa", "Que gạt thẳng"],
+  "without": ["cân"],
+  "alternative": "Dùng cân bếp để cân lượng bột theo công thức.",
+  "limit": "Dùng cốc đong nguyên liệu khô đúng cỡ công thức. Không nếm bột sống. Rửa tay, dụng cụ và mặt bàn sau khi làm.",
+  "why": "Bột nén chặt làm lượng bột trong cốc nhiều hơn dự định.",
+  "source": "https://bookstore.ksre.k-state.edu/download/essential-living-skills-essential-food-nutrition-and-physical-activity-skills_S134B",
+  "publisher": "Kansas State University Research and Extension · Essential Living Skills",
+  "reviewed": "2026-12-24",
+  "title": "Đong bột mì bằng cách múc rồi gạt ngang",
+  "use": "Đong bột mì cho bánh hoặc món bột theo công thức.",
+  "benefit": "Lượng bột đều giúp công thức dễ thành công hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xới cho tơi",
+      "body": "Dùng thìa đảo nhẹ lớp bột trong tô để tách những chỗ bị nén.",
+      "alt": "Thìa xới tơi bột trong tô thủy tinh",
+      "image": "/lessons/x1-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Múc từng thìa",
+      "body": "Múc bột từ tô rồi để bột rơi nhẹ vào cốc đong. Đừng dùng cốc xúc thẳng vào bao bột.",
+      "alt": "Thìa đưa bột vào cốc đong",
+      "image": "/lessons/x1-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Để bột hơi cao hơn miệng",
+      "body": "Cho thêm đến khi bột vun cao hơn mép cốc. Không lắc, gõ hay ấn xuống.",
+      "alt": "Bột vun cao hơn miệng cốc",
+      "image": "/lessons/x1-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gạt một lượt",
+      "body": "Đặt cạnh thẳng của que gạt lên hai mép cốc. Kéo ngang một lượt để bột thừa rơi lại vào tô.",
+      "alt": "Cạnh thẳng gạt phần bột dư",
+      "image": "/lessons/x1-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Nhìn ngang miệng cốc",
+      "body": "Mặt bột phẳng bằng mép cốc là đủ. Nếu còn chỗ lõm, thêm một ít bột rồi gạt lại.",
+      "alt": "Mặt bột ngang miệng cốc",
+      "image": "/lessons/x1-1/5.webp"
+    }
+  ]
+}

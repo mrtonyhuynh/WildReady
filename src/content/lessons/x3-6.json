@@ -1,0 +1,54 @@
+{
+  "key": "x3-6",
+  "slug": "x3-6",
+  "status": "published",
+  "keywords": ["Đánh bóng mép da bằng vải bố"],
+  "needs": ["Mẩu da thuộc thực vật", "Nước sạch", "Vải bố hoặc vải canvas"],
+  "without": ["máy đánh bóng"],
+  "alternative": "Dùng mảnh vải canvas sạch, khô để chà mép đã làm ẩm nhẹ.",
+  "limit": "Người lớn kiểm tra mép da trước khi chà. Đeo kính bảo hộ khi dùng dụng cụ. Nước có thể làm đổi màu. Thử trên mẩu vụn. Chỉ làm đồ nhẹ, không chịu lực.",
+  "why": "Chà qua lại ép sợi mép nằm sát nhau để bề mặt mượt hơn.",
+  "source": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Leatherwork.pdf#page=52",
+  "publisher": "Scouting America · Leatherwork Merit Badge Pamphlet",
+  "reviewed": "2026-12-24",
+  "title": "Miết mép da bằng vải bố cho bớt xơ",
+  "use": "Làm mượt mép cắt của miếng da thuộc thực vật nhỏ.",
+  "benefit": "Mép da bớt xù và trông gọn hơn sau khi chà.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem mép da",
+      "body": "Đặt mẩu da phẳng và kiểm tra mép cắt. Chỉ chà khi mép đã gọn, không có mảnh thừa lớn.",
+      "alt": "Xơ nhỏ dựng trên cạnh da",
+      "image": "/lessons/x3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chấm nước vào cạnh",
+      "body": "Thử trên da thừa trước. Dùng miếng bọt biển hơi ẩm chấm dọc cạnh cắt, đừng làm ướt cả mặt da.",
+      "alt": "Bọt biển chạm cạnh da",
+      "image": "/lessons/x3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ôm mép bằng vải bố",
+      "body": "Gập vải bố sạch quanh mép da. Giữ chắc mảnh da để không bị trượt.",
+      "alt": "Vải bố ôm mép da",
+      "image": "/lessons/x3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chà qua lại",
+      "body": "Quấn vải bố quanh ngón tay và chà nhanh qua lại dọc mép. Giữ mẩu da nằm yên.",
+      "alt": "Tay chà vải dọc mép",
+      "image": "/lessons/x3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra độ mượt",
+      "body": "Dừng lại khi mép mượt và sợi nằm gọn. Để da khô tự nhiên.",
+      "alt": "Cạnh da nhẵn bóng",
+      "image": "/lessons/x3-6/5.webp"
+    }
+  ]
+}

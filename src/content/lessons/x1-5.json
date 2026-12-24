@@ -1,0 +1,54 @@
+{
+  "key": "x1-5",
+  "slug": "x1-5",
+  "status": "published",
+  "keywords": ["Đánh dấu mức bột nở"],
+  "needs": ["Hộp trong suốt thành thẳng", "Dây thun", "Nắp đậy lỏng"],
+  "without": ["máy đo thể tích"],
+  "alternative": "Dùng băng giấy dán bên ngoài hộp để ghi mức bột ban đầu.",
+  "limit": "Dùng hộp sạch có thành thẳng, nắp đậy hờ. Làm theo công thức và không nếm bột sống.",
+  "why": "Vạch ban đầu giúp so sánh độ cao của bột sau khi ủ.",
+  "source": "https://extension.usu.edu/boxelder/files/fn283.pdf",
+  "publisher": "Utah State University Extension · Yeast Breads Plain and Fancy",
+  "reviewed": "2026-12-24",
+  "title": "Dùng dây thun đánh dấu mức bột nở",
+  "use": "Theo dõi bột bánh mì tăng thể tích khi để nghỉ.",
+  "benefit": "Vạch mốc giúp nhìn rõ bột đã nở lên bao nhiêu.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hộp thành thẳng",
+      "body": "Cho bột vừa nhồi vào hộp trong, thành thẳng từ đáy lên. Chừa đủ chỗ cho bột nở.",
+      "alt": "Bột ở đáy lọ thành thẳng",
+      "image": "/lessons/x1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt dây thun",
+      "body": "Vuốt nhẹ mặt bột cho đều. Vòng dây thun bên ngoài hộp ngang với mặt bột.",
+      "alt": "Vòng thun đỏ ngang mặt bột",
+      "image": "/lessons/x1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đậy hờ",
+      "body": "Che mặt hộp để bột không khô. Để ở nơi có nhiệt độ phù hợp với công thức.",
+      "alt": "Phần trống phía trên bột trong lọ",
+      "image": "/lessons/x1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So với dây thun",
+      "body": "Giữ dây ở vị trí cũ. Nhìn ngang để xem mặt bột đã cao hơn dây bao nhiêu.",
+      "alt": "Mặt bột cao hơn vòng thun",
+      "image": "/lessons/x1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đọc mức nở",
+      "body": "Nếu công thức yêu cầu nở gấp đôi, phần bột phía trên dây cần cao bằng phần bên dưới. Ví dụ, từ 3 cm lên 6 cm.",
+      "alt": "Lớp bột đã nở cao so với vạch đỏ",
+      "image": "/lessons/x1-5/5.webp"
+    }
+  ]
+}
