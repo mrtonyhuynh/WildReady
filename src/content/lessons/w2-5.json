@@ -1,0 +1,54 @@
+{
+  "key": "w2-5",
+  "slug": "w2-5",
+  "status": "published",
+  "keywords": ["Đếm vòng trên gốc cây đã có sẵn"],
+  "needs": ["Gốc cây đã cắt", "Chổi mềm", "Thước", "Giấy và bút"],
+  "without": ["kính lúp"],
+  "alternative": "Nếu vòng mờ, nhờ người lớn soi bằng kính lúp.",
+  "limit": "Chỉ dùng gốc đã cắt. Ở vùng nhiệt đới, vòng gỗ có thể không ứng với từng năm. Không suy ra tuổi chính xác từ số vòng.",
+  "why": "Nhiều cây tạo thêm một vòng gỗ theo mùa sinh trưởng.",
+  "source": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-age-tree",
+  "publisher": "National Institute of Standards and Technology · How Do You Measure the Age of a Tree?",
+  "reviewed": "2026-12-24",
+  "title": "Đếm vòng gỗ để ước lượng tuổi cây",
+  "use": "Ước lượng số mùa sinh trưởng của cây từ mặt gốc đã cắt.",
+  "benefit": "Các vòng tròn cho thấy dấu vết cây lớn lên qua nhiều mùa.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm gốc đã cắt",
+      "body": "Chọn gốc cây đã có sẵn ở nơi an toàn. Không đào hay cắt thêm gỗ.",
+      "alt": "Mặt cắt ngang gốc cây",
+      "image": "/lessons/w2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Quét sạch bụi",
+      "body": "Dùng chổi mềm quét lá vụn để lộ các vòng gỗ. Không dùng dao cạo.",
+      "alt": "Chổi quét bụi trên gốc",
+      "image": "/lessons/w2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm tâm gốc",
+      "body": "Xác định gần đúng tâm của các vòng. Chọn một đường từ tâm ra mép.",
+      "alt": "Ngón tay chỉ tâm vòng gỗ",
+      "image": "/lessons/w2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đếm mỗi cặp một lần",
+      "body": "Ở cây có vòng năm rõ, một dải sáng và một dải tối liền nhau thường là một năm. Chỉ đếm các dải tối.",
+      "alt": "Dải sáng xen kẽ dải tối",
+      "image": "/lessons/w2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đếm lại theo hướng khác",
+      "body": "Đặt thước từ tâm ra mép để khỏi đếm lặp. Đổi hướng rồi đếm lại. Nếu vòng mờ, chỉ ghi số nhìn rõ.",
+      "alt": "Thước đặt từ tâm ra mép",
+      "image": "/lessons/w2-5/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "w3-1",
+  "slug": "w3-1",
+  "status": "published",
+  "keywords": ["Cắt vải lanh thẳng theo khe sợi"],
+  "needs": ["Vải lanh dệt thưa", "Nhíp", "Kéo cắt vải"],
+  "without": ["thước dài"],
+  "alternative": "Nếu sợi đứt, dùng nhíp tìm lại đầu sợi ở cuối khe.",
+  "limit": "Chỉ dùng với vải dệt có sợi ngang dọc rõ. Người lớn cầm kéo. Nếu vải nhăn, dừng kéo và vuốt phẳng.",
+  "why": "Rút một sợi ngang để lại khe thẳng làm đường dẫn cắt.",
+  "source": "https://support.fabrics-store.com/hc/en-us/articles/4414492600333-How-to-Cut-Your-Linen-Straight-and-On-Grain",
+  "publisher": "Fabrics-store.com · How to Cut Your Linen Straight and On Grain",
+  "reviewed": "2026-12-24",
+  "title": "Rút một sợi để cắt vải thẳng",
+  "use": "Cắt vải lanh cho khăn bàn, khăn ăn hoặc miếng lót.",
+  "benefit": "Khe sợi giúp mép cắt đi thẳng theo đường dệt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Trải phẳng vải",
+      "body": "Đặt vải lanh lên bàn sạch. Vuốt phẳng nếp nhăn mà không kéo giãn vải.",
+      "alt": "Miếng vải lanh dệt thưa",
+      "image": "/lessons/w3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Bấm ở mép",
+      "body": "Đánh dấu chỗ cần cắt. Nhờ người lớn bấm một nhát nhỏ vào mép vải ở đó.",
+      "alt": "Mũi kéo bấm mép vải",
+      "image": "/lessons/w3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kẹp đúng một sợi",
+      "body": "Dùng nhíp nhấc một sợi chạy ngang ngay cạnh vết bấm. Kéo từng chút cho vải nhún lại.",
+      "alt": "Nhíp kéo sợi làm vải nhún",
+      "image": "/lessons/w3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Vuốt cho lộ khe",
+      "body": "Giữ đầu sợi và vuốt vải ra. Nếu sợi đứt, tìm đầu sợi ở cuối khe rồi kéo tiếp.",
+      "alt": "Khe ngang lộ ra khi vuốt phẳng",
+      "image": "/lessons/w3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cắt theo khe",
+      "body": "Người lớn cắt dọc khe trống bằng kéo vải. Giữ vải phẳng để mép không xéo.",
+      "alt": "Kéo cắt theo khe",
+      "image": "/lessons/w3-1/5.webp"
+    }
+  ]
+}

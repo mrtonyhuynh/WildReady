@@ -1,0 +1,54 @@
+{
+  "key": "w3-7",
+  "slug": "w3-7",
+  "status": "published",
+  "keywords": ["May góc chéo gọn cho khăn ăn"],
+  "needs": ["Vải lanh vuông", "Thước", "Kéo vải", "Kim và chỉ"],
+  "without": ["khuôn cắt"],
+  "alternative": "Dùng khăn vuông nhỏ để tập gấp trước khi khâu khăn thật.",
+  "limit": "Người lớn cắt góc và dùng kim. Gấp hai mép cùng bề rộng để góc chéo gặp đúng điểm.",
+  "why": "Nếp gấp chéo bọc mép vải và giảm chỗ dày ở góc khăn.",
+  "source": "https://www.applegreencottage.com/how-to-sew-mitered-corners/",
+  "publisher": "AppleGreen Cottage · How to Sew Mitered Corners",
+  "reviewed": "2026-12-24",
+  "title": "Gấp góc chéo để viền khăn bớt cộm",
+  "use": "Làm viền gọn cho khăn ăn, khăn bàn hoặc khăn tay bằng vải lanh.",
+  "benefit": "Mép thô được giấu kín và góc ít dày cộm.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Gấp hai lần",
+      "body": "Ở mỗi cạnh, gấp mép vào mặt trái 1 cm rồi gấp thêm 1 cm. Miết từng nếp cho rõ.",
+      "alt": "Hai cạnh khăn đã gấp",
+      "image": "/lessons/w3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Mở góc khăn",
+      "body": "Mở cả hai cạnh. Tìm ô vuông nhỏ ở sát góc và hai nếp gấp chạy dọc mỗi cạnh.",
+      "alt": "Nếp gấp vuông góc ở góc khăn",
+      "image": "/lessons/w3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cắt chéo góc",
+      "body": "Từ góc, đo 2 cm dọc mỗi cạnh. Nối hai dấu rồi nhờ người lớn cắt bỏ tam giác theo đường nối.",
+      "alt": "Kéo tỉa phần tam giác ở góc",
+      "image": "/lessons/w3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giấu mép vừa cắt",
+      "body": "Gập mép chéo vào trong đến chỗ hai nếp gấp trong cùng gặp nhau. Gấp lại hai cạnh theo nếp cũ để chúng gặp nhau theo đường chéo.",
+      "alt": "Tay gấp hai viền gặp nhau",
+      "image": "/lessons/w3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Khâu giữ góc",
+      "body": "Ghim nếp cho khỏi trượt. Người lớn khâu dọc mép gấp để giữ góc chéo phẳng.",
+      "alt": "Kim khâu giữ góc chéo",
+      "image": "/lessons/w3-7/5.webp"
+    }
+  ]
+}

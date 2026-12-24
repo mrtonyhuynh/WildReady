@@ -1,0 +1,54 @@
+{
+  "key": "w1-1",
+  "slug": "w1-1",
+  "status": "published",
+  "keywords": ["Đóng túi khô cuộn miệng"],
+  "needs": ["Túi khô cuộn miệng", "Đồ cần giữ khô"],
+  "without": ["máy hút chân không"],
+  "alternative": "Dùng túi nhỏ kín riêng cho điện thoại hoặc giấy tờ.",
+  "limit": "Túi cuộn chỉ chống nước bắn khi đóng đúng cách. Không ngâm túi dưới nước.",
+  "why": "Ba vòng cuộn ép kín miệng túi và giúp nước khó lọt vào.",
+  "source": "https://support.seatosummit.com/hc/en-us/articles/19361653630996-How-should-I-correctly-close-a-dry-bag-roll-top-closure",
+  "publisher": "Sea to Summit · Roll-top closure",
+  "reviewed": "2026-12-24",
+  "title": "Cuộn kín miệng túi để tránh nước bắn",
+  "use": "Giữ quần áo dự phòng hoặc đồ dùng khô khi đi dã ngoại.",
+  "benefit": "Miệng cuộn kín giúp hạn chế nước bắn và bụi lọt vào túi.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm tra miệng túi",
+      "body": "Mở túi. Lau sạch cát và bụi trên hai mép để chúng áp khít vào nhau.",
+      "alt": "Miệng túi màu cam mở rộng",
+      "image": "/lessons/w1-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chừa chỗ để cuộn",
+      "body": "Cho quần áo khô vào. Chừa đủ phần túi trống phía trên để cuộn ít nhất ba lần.",
+      "alt": "Áo gấp gọn nằm dưới miệng túi",
+      "image": "/lessons/w1-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ép khí ra ngoài",
+      "body": "Ép nhẹ túi để đẩy bớt không khí. Khép hai mép cứng cho bằng nhau.",
+      "alt": "Hai tay ép khí ra ngoài",
+      "image": "/lessons/w1-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cuộn thật đều",
+      "body": "Vuốt phẳng chỗ nhăn. Cuộn chặt mép túi xuống ít nhất ba vòng hoặc nhiều hơn theo nhãn túi.",
+      "alt": "Hai mép túi được cuộn phẳng",
+      "image": "/lessons/w1-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cài hai đầu khóa",
+      "body": "Uốn hai đầu lại gần nhau. Cài khóa đến khi nghe tiếng tách. Kéo nhẹ hai bên xem khóa đã giữ chưa.",
+      "alt": "Khóa đen đã cài trên miệng túi cuộn",
+      "image": "/lessons/w1-1/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "w1-6",
+  "slug": "w1-6",
+  "status": "published",
+  "keywords": ["Căng dây lều bằng khóa trượt"],
+  "needs": ["Dây néo đã luồn qua khóa hai lỗ", "Cọc lều"],
+  "without": ["nút dây phức tạp"],
+  "alternative": "Nếu khóa bị mất hoặc dây sờn, nhờ người lớn thay dây trước khi dựng lều.",
+  "limit": "Chỉ áp dụng với khóa hai lỗ luồn sẵn như hình. Người lớn cố định cọc xa lối đi. Đánh dấu dây để tránh vấp.",
+  "why": "Khóa trượt giữ độ căng của dây sau khi dây được buộc vào cọc.",
+  "source": "https://support.cascadedesigns.com/hc/en-us/articles/35377028075027-How-do-I-guy-out-my-tent-with-the-included-tensioners",
+  "publisher": "Cascade Designs · Tent tensioners",
+  "reviewed": "2026-12-24",
+  "title": "Trượt khóa để căng dây néo lều",
+  "use": "Chỉnh dây néo đã lắp sẵn trên lều cắm trại.",
+  "benefit": "Dây vừa căng giúp lều đứng ổn định hơn khi trời yên.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm dây bị chùng",
+      "body": "Nhìn đoạn dây nối từ lều ra cọc. Dây võng xuống là dấu hiệu cần chỉnh.",
+      "alt": "Dây cam bị chùng",
+      "image": "/lessons/w1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm khóa hai lỗ",
+      "body": "Cầm miếng khóa nhỏ trên dây. Để nguyên đường dây đã luồn qua hai lỗ.",
+      "alt": "Khóa đen hai lỗ trên dây",
+      "image": "/lessons/w1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Móc vòng vào cọc",
+      "body": "Người lớn đặt cọc chắc theo hướng dẫn của lều. Móc vòng dây có sẵn vào rãnh giữ trên cọc.",
+      "alt": "Vòng dây ôm cọc",
+      "image": "/lessons/w1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Trượt khóa",
+      "body": "Khi dây còn chùng, đẩy khóa dọc theo dây về phía lều từng chút một rồi buông tay cho khóa giữ lại.",
+      "alt": "Tay trượt khóa dọc dây",
+      "image": "/lessons/w1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra độ căng",
+      "body": "Dây nên căng vừa, không kéo méo vải. Nới khóa nếu góc lều bị kéo lệch.",
+      "alt": "Dây kéo thẳng từ lều ra cọc",
+      "image": "/lessons/w1-6/5.webp"
+    }
+  ]
+}

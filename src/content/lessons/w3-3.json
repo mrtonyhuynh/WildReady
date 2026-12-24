@@ -1,0 +1,54 @@
+{
+  "key": "w3-3",
+  "slug": "w3-3",
+  "status": "published",
+  "keywords": ["đường may Pháp", "giấu mép vải"],
+  "needs": ["Hai miếng vải mỏng", "Kim khâu", "Chỉ", "Kéo vải"],
+  "without": ["máy vắt sổ"],
+  "alternative": "Tập trên hai mảnh vải vụn có mép thẳng.",
+  "limit": "Người lớn dùng kéo, kim và máy may. Tập trên hai miếng vải mỏng có chừa mép rộng, tránh vải dày.",
+  "why": "Đường may thứ hai bọc kín mép vải thô bên trong.",
+  "source": "https://blog.closetcorepatterns.com/how-to-sew-a-french-seam-with-video/",
+  "publisher": "Closet Core Patterns · How to Sew a French Seam",
+  "reviewed": "2026-12-24",
+  "title": "May hai lần để giấu mép vải vào trong",
+  "use": "Nối vải mỏng cho túi nhỏ, khăn hoặc áo có mặt trái gọn.",
+  "benefit": "Méр cắt được bọc bên trong, ít xổ sợi.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Để mặt đẹp quay ra",
+      "body": "Áp hai mặt trái vào nhau, tức là cả hai mặt đẹp đều quay ra ngoài. Xếp hai mép bằng nhau.",
+      "alt": "Hai mảnh vải xanh xếp khít",
+      "image": "/lessons/w3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "May lần đầu",
+      "body": "Người lớn may một đường thẳng cách mép 5 mm.",
+      "alt": "Đường may đầu gần mép",
+      "image": "/lessons/w3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tỉa gọn",
+      "body": "Tỉa phần vải thừa còn rộng khoảng 3 mm. Cắt bỏ các sợi tưa, tránh đường chỉ.",
+      "alt": "Kéo tỉa phần thừa",
+      "image": "/lessons/w3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gập ngược lại",
+      "body": "Mở hai mảnh rồi gập hai mặt đẹp vào nhau. Vuốt sao cho đường chỉ đầu nằm ở sống nếp gấp.",
+      "alt": "Tay gấp lại theo đường may",
+      "image": "/lessons/w3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "May lần hai",
+      "body": "May cách nếp gấp 6 mm. Lần này đường chỉ bao hết phần mép đã tỉa. Mở ra xem có sợi vải nào thò ra không.",
+      "alt": "Máy may đường thứ hai",
+      "image": "/lessons/w3-3/5.webp"
+    }
+  ]
+}

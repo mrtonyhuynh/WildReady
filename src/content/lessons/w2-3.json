@@ -1,0 +1,54 @@
+{
+  "key": "w2-3",
+  "slug": "w2-3",
+  "status": "published",
+  "keywords": ["Soi mặt dưới lá bằng kính lúp"],
+  "needs": ["Kính lúp cầm tay", "Lá cây còn trên cành"],
+  "without": ["kính hiển vi"],
+  "alternative": "Nếu lá cao, nhờ người lớn chọn một lá thấp để quan sát.",
+  "limit": "Chọn cây quen thuộc không có gai, đứng trong bóng râm. Không nhìn mặt trời qua kính, không chạm côn trùng hay tự phun thuốc.",
+  "why": "Nhiều trứng và côn trùng nhỏ ẩn ở mặt dưới lá.",
+  "source": "https://blogs.ifas.ufl.edu/lakeco/2021/12/16/scouting-for-pests-in-the-home-landscape/",
+  "publisher": "UF/IFAS Extension Lake County · Scouting for Pests in the Home Landscape",
+  "reviewed": "2026-12-24",
+  "title": "Soi dọc gân lá để tìm rệp nhỏ",
+  "use": "Tìm dấu chấm, trứng hoặc côn trùng nhỏ trên lá.",
+  "benefit": "Kính lúp giúp nhìn rõ phần lá thường bị bỏ sót.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn lá thấp",
+      "body": "Chọn một chiếc lá còn nguyên trên cành, ở nơi dễ đứng quan sát.",
+      "alt": "Một lá xanh còn trên cành",
+      "image": "/lessons/w2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lật nhẹ lá",
+      "body": "Đỡ cuống, từ từ xoay mặt dưới lá lên. Đừng bẻ cuống hoặc gập lá.",
+      "alt": "Tay lật mặt dưới lá",
+      "image": "/lessons/w2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chỉnh kính cho rõ",
+      "body": "Giữ kính lúp trên lá. Dịch kính lên xuống thật chậm đến khi thấy rõ các đường gân.",
+      "alt": "Kính lúp đặt trên gân lá",
+      "image": "/lessons/w2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Dò theo đường gân",
+      "body": "Bắt đầu ở cuống rồi nhìn dọc gân chính và các nhánh. Rệp có thể tụ thành cụm chấm nhỏ như trong ảnh.",
+      "alt": "Cụm rệp nhỏ màu xanh sát gân",
+      "image": "/lessons/w2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Vẽ chỗ vừa thấy",
+      "body": "Vẽ chiếc lá và chấm vào nơi có cụm rệp. So với vài lá bên cạnh và nhờ người lớn kiểm tra.",
+      "alt": "Hình chiếc lá ghi vào sổ",
+      "image": "/lessons/w2-3/5.webp"
+    }
+  ]
+}

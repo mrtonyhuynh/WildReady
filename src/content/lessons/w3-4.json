@@ -1,0 +1,59 @@
+{
+  "key": "w3-4",
+  "slug": "w3-4",
+  "status": "published",
+  "keywords": ["May đường phủ phẳng kiểu quần jean"],
+  "needs": [
+    "Hai mảnh vải bò mỏng",
+    "Kim và chỉ",
+    "Kéo vải",
+    "Bàn ủi cho người lớn"
+  ],
+  "without": ["máy vắt sổ"],
+  "alternative": "Tập trên vải vụn. Denim dày cần người lớn hỗ trợ khâu qua nhiều lớp.",
+  "limit": "Người lớn cắt, ủi và may. Tập trên vải vừa phải. Dùng kim phù hợp với độ dày vải.",
+  "why": "Dải mép rộng gập quanh mép hẹp rồi được khâu phẳng xuống.",
+  "source": "https://www.sewing.org/files/guidelines/11_330_flat_fell_seams.pdf#page=1",
+  "publisher": "Sewing.org · Flat Fell Seams",
+  "reviewed": "2026-12-24",
+  "title": "May mép bọc phẳng như đường may quần bò",
+  "use": "Nối hai mảnh vải thẳng cho túi vải dày hoặc đường trong ống quần.",
+  "benefit": "Hai mép sống được giấu trong nếp, đường may nằm phẳng và bền.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nối hai mảnh",
+      "body": "Áp hai mặt trái vào nhau. May cách mép 1,5 cm rồi mở hai mảnh ra để thấy hai mép thừa.",
+      "alt": "Hai mép thừa trên vải bò",
+      "image": "/lessons/w3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tỉa một bên",
+      "body": "Người lớn tỉa một mép thừa còn rộng khoảng 5 mm. Giữ nguyên mép bên kia.",
+      "alt": "Kéo tỉa một mép hẹp",
+      "image": "/lessons/w3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bọc mép hẹp",
+      "body": "Gập mép rộng qua mép hẹp rồi quấn đầu vải xuống dưới. Giấu cả hai cạnh vừa cắt.",
+      "alt": "Tay gập mép rộng lên mép hẹp",
+      "image": "/lessons/w3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ép nếp nằm phẳng",
+      "body": "Vuốt dải vừa gập nằm sát mặt vải. Người lớn ủi theo nhãn vải để giữ nếp.",
+      "alt": "Bàn ủi ép nếp",
+      "image": "/lessons/w3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "May sát nếp gấp",
+      "body": "May dọc sát mép gập còn tự do. Hai hàng chỉ song song giữ dải vải nằm phẳng.",
+      "alt": "Hai hàng chỉ song song",
+      "image": "/lessons/w3-4/5.webp"
+    }
+  ]
+}

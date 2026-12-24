@@ -1,0 +1,54 @@
+{
+  "key": "w1-3",
+  "slug": "w1-3",
+  "status": "published",
+  "keywords": ["Chỉnh ba lô đi bộ vừa người"],
+  "needs": ["Ba lô có đai hông", "Đồ nhẹ để thử"],
+  "without": ["thước dây"],
+  "alternative": "Nhờ người lớn hoặc nhân viên cửa hàng chỉnh ba lô cho vừa thân người.",
+  "limit": "Chỉ chỉnh ba lô có các dây phù hợp. Dừng lại nếu tê, đau hoặc khó thở.",
+  "why": "Đai hông mang phần lớn sức nặng. Các dây khác giữ ba lô ổn định.",
+  "source": "https://www.deuter.com/int-en/advice/how-to-adjust-a-backpack",
+  "publisher": "Deuter · How to adjust a backpack",
+  "reviewed": "2026-12-24",
+  "title": "Chỉnh ba lô để hông đỡ bớt sức nặng",
+  "use": "Chỉnh ba lô đi bộ trước khi bắt đầu chuyến đi.",
+  "benefit": "Ba lô vừa người sẽ ổn định và dễ mang hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nới lỏng dây",
+      "body": "Nới dây vai, đai hông và dây ngực trước khi đeo ba lô nhẹ.",
+      "alt": "Dây vai còn lỏng",
+      "image": "/lessons/w1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cài đai ngang hông",
+      "body": "Chạm tay vào hai xương nhô ở hông. Đặt giữa phần đệm của đai ngang đó rồi cài vừa ôm.",
+      "alt": "Hai tay cài đai ở hông",
+      "image": "/lessons/w1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chỉnh dây vai",
+      "body": "Kéo dây vai cho ôm sát vai, nhưng để phần lớn sức nặng ở hông.",
+      "alt": "Hai tay kéo dây vai",
+      "image": "/lessons/w1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chỉnh hai dây nhỏ phía trên",
+      "body": "Nếu có dây nối đỉnh vai với ba lô, kéo nhẹ hai bên để ba lô gần lưng. Dừng trước khi dây vai nhấc lên.",
+      "alt": "Dây nhỏ ở đỉnh vai được kéo nhẹ",
+      "image": "/lessons/w1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cài dây ngực",
+      "body": "Cài dây ngực ở độ cao dễ chịu, dưới xương đòn. Hít thở thử.",
+      "alt": "Đai ngực cài dưới xương đòn",
+      "image": "/lessons/w1-3/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "w3-6",
+  "slug": "w3-6",
+  "status": "published",
+  "keywords": ["Tỉa nêm nhỏ ở đường cong lồi"],
+  "needs": ["Hai lớp vải cong lồi", "Kim chỉ", "Kéo nhỏ"],
+  "without": ["kéo răng cưa"],
+  "alternative": "Cắt nêm nông và cách đều để mép cong bớt dồn vải.",
+  "limit": "Người lớn dùng kéo nhọn. Để lại khoảng cách an toàn tới đường chỉ. Không tỉa mất đường khâu.",
+  "why": "Các nêm nhỏ bỏ bớt vải thừa ở phía ngoài đường cong.",
+  "source": "https://www.seamwork.com/sewing-tutorials/clipping-and-notching",
+  "publisher": "Seamwork · Clipping and Notching",
+  "reviewed": "2026-12-24",
+  "title": "Tỉa hình chữ V ở đường cong lồi",
+  "use": "Làm phẳng góc lồi của cổ áo, ve áo hoặc chi tiết cong trên túi.",
+  "benefit": "Bớt lớp vải dồn cộm khi lật đường cong ra ngoài.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhận ra chỗ lồi",
+      "body": "Đặt hai mảnh vải khớp nhau. Mép lồi tròn ra ngoài như góc túi bo tròn.",
+      "alt": "Góc vải vàng bo tròn",
+      "image": "/lessons/w3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "May theo mép cong",
+      "body": "Người lớn may theo đường cong, chừa khoảng 1 cm vải ở ngoài đường chỉ.",
+      "alt": "Đường chỉ cong phía trong",
+      "image": "/lessons/w3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cắt một chữ V",
+      "body": "Từ mép ngoài, cắt bỏ một tam giác nhỏ. Đỉnh tam giác hướng về đường chỉ và dừng cách chỉ khoảng 2 mm.",
+      "alt": "Kéo tỉa một chữ V",
+      "image": "/lessons/w3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tỉa dọc chỗ cong",
+      "body": "Cắt thêm các chữ V, giữ khoảng vải nguyên giữa hai vết cắt. Khi lộn, các khoảng trống giúp vải không dồn cục.",
+      "alt": "Dãy tam giác nhỏ được cắt bỏ",
+      "image": "/lessons/w3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lật mặt phải",
+      "body": "Lật đường cong ra ngoài rồi vuốt phẳng. Mép cong bớt cộm và không bị nhăn.",
+      "alt": "Góc tròn mượt khi lộn",
+      "image": "/lessons/w3-6/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "w1-8",
+  "slug": "w1-8",
+  "status": "published",
+  "keywords": ["Chôn ngang que làm neo bạt trong cát"],
+  "needs": ["Que gỗ nhẵn", "Dây bạt", "Xẻng nhỏ", "Cát tơi"],
+  "without": ["cọc kim loại"],
+  "alternative": "Dùng cọc cát bản rộng hoặc điểm neo do người lớn chọn.",
+  "limit": "Chỉ thử với bạt thấp, nhẹ khi trời lặng. Không dùng để chịu tải, giữ người hay chống gió mạnh. Tránh lối đi và mép nước.",
+  "why": "Que nằm ngang dưới cát giữ dây tốt hơn một que cắm thẳng trong cát rời.",
+  "source": "https://oregonwhitewater.org/application/files/1816/0625/3063/OWA_February_2013.pdf#page=7",
+  "publisher": "Oregon Whitewater Association · Deadman anchor · trang 7",
+  "reviewed": "2026-12-24",
+  "title": "Neo bạt nhẹ trên cát bằng que chôn ngang",
+  "use": "Làm điểm neo tạm cho một mép bạt nhẹ ở bãi cát yên gió.",
+  "benefit": "Que nằm ngang giúp dây giữ bạt thấp trong cát tơi.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chỗ cát chắc",
+      "body": "Người lớn chọn chỗ cát ổn định, xa mép nước và nơi có người đi lại.",
+      "alt": "Que gỗ và dây trên cát",
+      "image": "/lessons/w1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Buộc dây vào que",
+      "body": "Buộc dây bạt quanh giữa một que gỗ nhẵn, không dùng que nứt hoặc nhọn.",
+      "alt": "Dây buộc giữa que",
+      "image": "/lessons/w1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tạo rãnh chữ T",
+      "body": "Người lớn đào một rãnh ngang vừa que và một rãnh nhỏ từ giữa rãnh ngang hướng về bạt.",
+      "alt": "Rãnh hình chữ T",
+      "image": "/lessons/w1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt que ngang hướng kéo",
+      "body": "Đặt que ở phần ngang chữ T. Cho dây chạy dọc rãnh nhỏ, sát mặt đất.",
+      "alt": "Que nằm ngang rãnh, dây hướng ra ngoài",
+      "image": "/lessons/w1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lấp cát rồi thử",
+      "body": "Nén cát và kéo thử nhẹ. Nếu que xê dịch thì dừng. Dùng xong nhớ lấy cả que lẫn dây ra và lấp hố.",
+      "alt": "Cát nén kín trên que",
+      "image": "/lessons/w1-8/5.webp"
+    }
+  ]
+}

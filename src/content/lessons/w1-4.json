@@ -1,0 +1,54 @@
+{
+  "key": "w1-4",
+  "slug": "w1-4",
+  "status": "published",
+  "keywords": ["Nẹp tạm cọc lều bị gãy"],
+  "needs": ["Ống nẹp đúng cỡ thanh khung", "Băng dính chắc", "Găng bảo hộ"],
+  "without": ["cọc lều dự phòng"],
+  "alternative": "Thay thanh hỏng sớm. Nếu không có nẹp vừa cỡ, không cố dựng bằng thanh nứt.",
+  "limit": "Người lớn chỉ làm khi khung đã hết căng. Không nắn thanh, không dùng thanh có cạnh sắc. Không dựa vào nẹp tạm khi gió mạnh.",
+  "why": "Ống cứng tựa lên phần thanh còn nguyên ở cả hai bên vết nứt.",
+  "source": "https://www.aventurenordique.com/media/catalog/product/m/o/mode-emploi-reparation-arceaux-hillebergpolerepair_2.pdf#page=1",
+  "publisher": "Hilleberg · Tent pole repair",
+  "reviewed": "2026-12-24",
+  "title": "Nẹp tạm thanh khung lều bị nứt",
+  "use": "Giữ thẳng đoạn khung nhôm bị nứt trong lúc chờ thay thanh mới.",
+  "benefit": "Ống nẹp giúp giữ thẳng chỗ nứt mà không cần khoan vào thanh.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tháo lực căng",
+      "body": "Người lớn hạ lều, tháo thanh khung nhôm theo hướng dẫn của lều. Đặt thanh nằm thẳng để xem vết nứt.",
+      "alt": "Vết nứt ở thanh khung lều",
+      "image": "/lessons/w1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chọn ống vừa cỡ",
+      "body": "Dùng ống nẹp đi kèm bộ sửa lều. Ống phải trượt qua thanh mà không cần đóng mạnh.",
+      "alt": "Ống bạc rộng hơn thanh khung",
+      "image": "/lessons/w1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Luồn từ đầu thanh",
+      "body": "Đeo găng và luồn ống qua đầu thanh. Đẩy dần đến chỗ nứt. Nếu mắc, dừng lại.",
+      "alt": "Tay luồn ống vào thanh",
+      "image": "/lessons/w1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Canh vết nứt vào giữa",
+      "body": "Để hai bên ống phủ lên phần thanh còn lành dài ngang nhau.",
+      "alt": "Ống nằm giữa đoạn bị nứt",
+      "image": "/lessons/w1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ hai đầu nẹp",
+      "body": "Quấn băng dính từ mỗi đầu ống sang phần thanh bên cạnh. Nếu nẹp trượt hoặc thanh vẫn gập, ngừng dùng.",
+      "alt": "Băng đen quấn hai đầu ống nẹp",
+      "image": "/lessons/w1-4/5.webp"
+    }
+  ]
+}

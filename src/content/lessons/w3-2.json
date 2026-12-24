@@ -1,0 +1,54 @@
+{
+  "key": "w3-2",
+  "slug": "w3-2",
+  "status": "published",
+  "keywords": ["Canh sọc vải trùng nhau ở đường may"],
+  "needs": ["Hai miếng vải sọc", "Kim khâu", "Chỉ khâu", "Kim ghim"],
+  "without": ["máy may"],
+  "alternative": "Bắt đầu canh tại đường may, không canh theo mép cắt cong.",
+  "limit": "Người lớn dùng kim và ghim. Gỡ từng ghim trước khi đường kim đi tới. Đếm và cất đủ ghim sau khi làm.",
+  "why": "Ghim và khâu lược giữ các sọc ở đúng điểm giao trước khi khâu chắc.",
+  "source": "https://www.seamwork.com/sewing-tutorials/matching-stripes-like-a-pro",
+  "publisher": "Seamwork · Matching Stripes Like a Pro",
+  "reviewed": "2026-12-24",
+  "title": "Canh sọc vải trùng nhau ở đường may",
+  "use": "Nối hai mảnh vải sọc cho áo, túi hoặc vỏ gối.",
+  "benefit": "Các sọc liền nhau trông cân hơn qua đường nối.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn một sọc làm mốc",
+      "body": "Đặt hai mảnh cạnh nhau. Chọn một sọc dễ thấy và nhìn chỗ sọc chạm đường định may.",
+      "alt": "Hai mảnh vải sọc xanh trắng",
+      "image": "/lessons/w3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Úp hai mặt đẹp vào nhau",
+      "body": "Chồng hai mảnh lên nhau. Lật hé mép trên để xem hai sọc có trùng ngay chỗ định khâu không.",
+      "alt": "Mép trên lật hé để so sọc",
+      "image": "/lessons/w3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ghim theo sọc",
+      "body": "Người lớn xuyên ghim qua mép sọc ở lớp trên. Nhìn mặt dưới xem ghim có ra đúng mép sọc cùng màu không.",
+      "alt": "Ghim giữ các sọc cùng hàng",
+      "image": "/lessons/w3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Khâu tạm",
+      "body": "Người lớn khâu mũi dài để giữ hai lớp. Tháo từng ghim trước khi kim đến gần.",
+      "alt": "Mũi khâu tạm dọc đường nối",
+      "image": "/lessons/w3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Mở ra xem",
+      "body": "Nếu các sọc nối liền nhau, may cố định rồi tháo chỉ tạm. Nếu lệch, gỡ vài mũi và canh lại.",
+      "alt": "Các sọc nối liền qua đường may",
+      "image": "/lessons/w3-2/5.webp"
+    }
+  ]
+}

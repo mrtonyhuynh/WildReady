@@ -1,0 +1,62 @@
+{
+  "key": "w2-2",
+  "slug": "w2-2",
+  "status": "published",
+  "keywords": [
+    "Tìm côn trùng rơi lên khay trắng"
+  ],
+  "needs": [
+    "Khay trắng",
+    "Que nhỏ",
+    "Giấy và bút"
+  ],
+  "without": [
+    "vợt bắt côn trùng"
+  ],
+  "alternative": "Dùng tấm giấy trắng cứng nếu không có khay.",
+  "limit": "Nhờ người lớn chọn cành thấp, an toàn. Không chạm, bắt hoặc làm đau côn trùng. Tránh tổ ong và cành gai.",
+  "why": "Côn trùng nhỏ có thể rơi xuống khay khi cành rung nhẹ.",
+  "source": "https://blog.countrylife.ie/news-events/operation-wildnation/make-a-beating-tray/",
+  "publisher": "Operation WildNation · Make a Beating Tray",
+  "reviewed": "2026-12-24",
+  "title": "Gõ nhẹ cành để tìm côn trùng trên khay trắng",
+  "use": "Quan sát côn trùng sống trên một cành cây thấp.",
+  "benefit": "Mặt khay trắng làm con nhỏ dễ nhìn hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chuẩn bị khay",
+      "body": "Lấy khay trắng sạch, không có hoa văn. Chấm nhỏ màu sẫm sẽ dễ thấy trên nền trắng.",
+      "alt": "Khay trắng trống",
+      "image": "/lessons/w2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Hứng dưới cành",
+      "body": "Nhờ người lớn chọn cành thấp không có gai hay tổ ong. Giữ khay ngang ngay dưới tán lá.",
+      "alt": "Khay hứng dưới cành thấp",
+      "image": "/lessons/w2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gõ thật nhẹ",
+      "body": "Người lớn gõ nhẹ vào cành bằng que nhỏ. Giữ mặt tránh xa, không quật vào lá.",
+      "alt": "Que nhỏ gõ vào cành",
+      "image": "/lessons/w2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhìn những chấm biết bò",
+      "body": "Để khay yên. Nhìn xem chấm nào tự di chuyển. Ghi lại số con và màu sắc.",
+      "alt": "Côn trùng trên nền khay trắng",
+      "image": "/lessons/w2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Trả về chỗ cũ",
+      "body": "Nghiêng khay sát cây để các con vật tự rời đi. Không chạm tay vào chúng. Rửa tay sau khi làm.",
+      "alt": "Khay nghiêng sát bụi cây",
+      "image": "/lessons/w2-2/5.webp"
+    }
+  ]
+}

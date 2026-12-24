@@ -1,0 +1,58 @@
+{
+  "key": "w1-5",
+  "slug": "w1-5",
+  "status": "published",
+  "keywords": ["Dán vá vết rách nhỏ trên lều nylon"],
+  "needs": [
+    "Miếng vá tự dính hợp với vải lều",
+    "Khăn sạch",
+    "Kéo cho người lớn"
+  ],
+  "without": ["kim chỉ"],
+  "alternative": "Với vết rách dài hoặc đường may bung, nhờ người lớn sửa bằng bộ vá phù hợp.",
+  "limit": "Chỉ vá tạm vết nhỏ trên vải nylon sạch, khô và phẳng. Không vá gần lửa hoặc khi lều đang ướt.",
+  "why": "Miếng vá bo góc bám phẳng hơn và ít bị mép bong lên.",
+  "source": "https://www.mastertent.com/assets/pdf/manuals/Mastertent-Repair-Kit-Manual.pdf",
+  "publisher": "Mastertent · Repair Kit Manual",
+  "reviewed": "2026-12-24",
+  "title": "Bo tròn góc miếng vá để mép ít bong",
+  "use": "Vá tạm lỗ nhỏ trên tấm lều nylon khi đi cắm trại.",
+  "benefit": "Miếng vá phẳng giúp che vết rách và hạn chế nước bắn lọt qua.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xếp hai mép rách",
+      "body": "Trải vải lên mặt phẳng. Đưa hai mép vết rách nhỏ sát nhau, đừng kéo chồng mép.",
+      "alt": "Vết rách nhỏ trên vải xanh",
+      "image": "/lessons/w1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lau sạch nhẹ nhàng",
+      "body": "Dùng khăn sạch lau bụi quanh vết rách rồi chờ vải khô hẳn.",
+      "alt": "Khăn lau quanh vết rách",
+      "image": "/lessons/w1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bo tròn bốn góc",
+      "body": "Chọn miếng vá phủ rộng ra mọi phía theo hướng dẫn trên gói. Nhờ người lớn cắt tròn các góc để ít bị móc.",
+      "alt": "Kéo cắt tròn góc miếng vá",
+      "image": "/lessons/w1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Bóc đến đâu dán đến đó",
+      "body": "Bóc một ít giấy lót. Dán một đầu xuống trước, từ từ kéo lớp lót ra trong lúc miết miếng vá.",
+      "alt": "Tay bóc lớp giấy lót",
+      "image": "/lessons/w1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Miết từ giữa ra",
+      "body": "Miết đẩy bọt khí ra cạnh. Ép kỹ bốn góc và chờ đủ thời gian ghi trên gói trước khi dùng.",
+      "alt": "Hai ngón tay miết miếng vá",
+      "image": "/lessons/w1-5/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "w3-5",
+  "slug": "w3-5",
+  "status": "published",
+  "keywords": ["Xẻ khe ngắn ở mép cong lõm"],
+  "needs": ["Hai lớp vải cong lõm", "Kim chỉ", "Kéo nhỏ"],
+  "without": ["kéo răng cưa"],
+  "alternative": "Tạo vài khe ngắn cách đều để mép cong mở ra khi lật.",
+  "limit": "Người lớn cầm kéo nhọn. Chỉ xẻ phần mép chừa. Dừng trước đường chỉ để đường may không bung.",
+  "why": "Các khe nhỏ giúp mép trong cong mở rộng khi lật mặt vải.",
+  "source": "https://www.seamwork.com/sewing-tutorials/clipping-and-notching",
+  "publisher": "Seamwork · Clipping and Notching",
+  "reviewed": "2026-12-24",
+  "title": "Bấm khe thẳng ở đường cong lõm",
+  "use": "Làm phẳng cổ áo, vòng nách hoặc mép túi có đường cong lõm.",
+  "benefit": "Mép vải bớt kéo nhăn khi được lật sang mặt kia.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhận ra chỗ lõm",
+      "body": "Xếp hai lớp vải trùng nhau. Mép lõm cong vào trong như miệng cổ áo.",
+      "alt": "Mép vải cong lõm như cổ áo",
+      "image": "/lessons/w3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chừa mép để bấm",
+      "body": "Người lớn may theo đường cong, chừa khoảng 1 cm từ mép cắt đến đường chỉ.",
+      "alt": "Đường chỉ trắng uốn theo mép",
+      "image": "/lessons/w3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bấm một khe",
+      "body": "Bấm một đường thẳng từ mép vải hướng tới đường chỉ. Dừng cách chỉ khoảng 2 mm.",
+      "alt": "Kéo bấm một khe thẳng",
+      "image": "/lessons/w3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Bấm thêm quanh chỗ cong",
+      "body": "Bấm nhiều khe cách nhau khoảng một đốt ngón tay. Chỗ cong gấp thì bấm gần nhau hơn. Đừng cắt bỏ tam giác.",
+      "alt": "Dãy khe ngắn dừng trước đường may",
+      "image": "/lessons/w3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lật và vuốt phẳng",
+      "body": "Lật vải sang mặt phải rồi vuốt nhẹ đường cong. Các khe mở ra để mép nằm phẳng.",
+      "alt": "Cổ áo sau khi lật mặt",
+      "image": "/lessons/w3-5/5.webp"
+    }
+  ]
+}

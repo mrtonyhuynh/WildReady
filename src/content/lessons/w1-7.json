@@ -1,0 +1,54 @@
+{
+  "key": "w1-7",
+  "slug": "w1-7",
+  "status": "published",
+  "keywords": ["Buộc dây góc bạt bằng viên sỏi"],
+  "needs": ["Viên sỏi tròn nhẵn", "Dây buộc", "Bạt nhẹ"],
+  "without": ["khoen bạt"],
+  "alternative": "Dùng vòng buộc hoặc miếng vá góc bạt có sẵn nếu bạt được trang bị.",
+  "limit": "Chỉ làm điểm buộc tạm cho bạt nhẹ trong thời tiết yên. Không dùng làm neo chịu gió mạnh hoặc treo người.",
+  "why": "Viên sỏi được bọc trong góc bạt tạo chỗ để buộc dây mà không đục lỗ.",
+  "source": "https://www.cmc.org/community/front-range-groups/denver/course-templates/wilderness-trekking-school-denver/course-materials/wts-emergency-situations/learn-more-2013-moderate-weather-survival-shelter-construction-2016-051.pdf/%40%40download/file/Learn-More-%E2%80%93-Moderate-Weather-Survival-Shelter-Construction-2016-051.pdf#page=3",
+  "publisher": "Colorado Mountain Club · Tarp shelters",
+  "reviewed": "2026-12-24",
+  "title": "Tạo điểm buộc bạt bằng sỏi, không đục lỗ",
+  "use": "Buộc tạm một góc bạt nhẹ khi thiếu vòng buộc.",
+  "benefit": "Góc bạt có thể giữ dây mà không cần cắt hay đục thủng vải.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn sỏi tròn",
+      "body": "Lấy một viên sỏi nhẵn không có cạnh sắc. Trải góc bạt sạch ra bàn.",
+      "alt": "Viên sỏi tròn cạnh góc bạt",
+      "image": "/lessons/w1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt sỏi vào trong",
+      "body": "Luồn sỏi dưới bạt, cách góc khoảng một bàn tay để có đủ vải bọc kín.",
+      "alt": "Sỏi nằm dưới góc bạt",
+      "image": "/lessons/w1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Túm vải quanh sỏi",
+      "body": "Nhấc phần bạt có viên sỏi lên thành núm tròn. Bóp gọn phần vải ngay dưới núm.",
+      "alt": "Hai tay túm vải quanh sỏi",
+      "image": "/lessons/w1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Buộc dưới núm",
+      "body": "Quấn dây quanh chỗ thắt nhỏ ngay dưới viên sỏi, thắt hai lần ngược chiều.",
+      "alt": "Dây buộc dưới núm vải",
+      "image": "/lessons/w1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử lực nhẹ",
+      "body": "Giữ bạt rồi kéo nhẹ dây. Viên sỏi chặn vòng dây tuột ra. Nếu vải bị kéo giãn hoặc tuột, tháo ra.",
+      "alt": "Dây giữ góc bạt khi kéo nhẹ",
+      "image": "/lessons/w1-7/5.webp"
+    }
+  ]
+}

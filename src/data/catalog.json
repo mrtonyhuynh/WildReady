@@ -5988,5 +5988,341 @@
     "risk": "screen",
     "requires": "Giá giữ xe chắc chắn, Dây rút nhựa, Kìm cắt cho người lớn",
     "need": "Quan sát nhanh vành bánh xe đạp có lệch sang trái hoặc phải khi quay không."
+  },
+  {
+    "id": "w1-1",
+    "title": "Cuộn kín miệng túi để tránh nước bắn",
+    "topic": 21,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi khô cuộn miệng, Đồ cần giữ khô",
+    "need": "Giữ quần áo dự phòng hoặc đồ dùng khô khi đi dã ngoại."
+  },
+  {
+    "id": "w1-2",
+    "title": "Xếp đồ nặng gần lưng ba lô",
+    "topic": 21,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ba lô đi bộ, Đồ dùng chuyến đi",
+    "need": "Xếp ba lô cho chuyến đi bộ hoặc cắm trại ngắn."
+  },
+  {
+    "id": "w1-3",
+    "title": "Chỉnh ba lô để hông đỡ bớt sức nặng",
+    "topic": 21,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ba lô có đai hông, Đồ nhẹ để thử",
+    "need": "Chỉnh ba lô đi bộ trước khi bắt đầu chuyến đi."
+  },
+  {
+    "id": "w1-4",
+    "title": "Nẹp tạm thanh khung lều bị nứt",
+    "topic": 21,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Ống nẹp đúng cỡ thanh khung, Băng dính chắc, Găng bảo hộ",
+    "need": "Giữ thẳng đoạn khung nhôm bị nứt trong lúc chờ thay thanh mới."
+  },
+  {
+    "id": "w1-5",
+    "title": "Bo tròn góc miếng vá để mép ít bong",
+    "topic": 21,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Miếng vá tự dính hợp với vải lều, Khăn sạch, Kéo cho người lớn",
+    "need": "Vá tạm lỗ nhỏ trên tấm lều nylon khi đi cắm trại."
+  },
+  {
+    "id": "w1-6",
+    "title": "Trượt khóa để căng dây néo lều",
+    "topic": 21,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dây néo đã luồn qua khóa hai lỗ, Cọc lều",
+    "need": "Chỉnh dây néo đã lắp sẵn trên lều cắm trại."
+  },
+  {
+    "id": "w1-7",
+    "title": "Tạo điểm buộc bạt bằng sỏi, không đục lỗ",
+    "topic": 21,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Viên sỏi tròn nhẵn, Dây buộc, Bạt nhẹ",
+    "need": "Buộc tạm một góc bạt nhẹ khi thiếu vòng buộc."
+  },
+  {
+    "id": "w1-8",
+    "title": "Neo bạt nhẹ trên cát bằng que chôn ngang",
+    "topic": 21,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Que gỗ nhẵn, Dây bạt, Xẻng nhỏ, Cát tơi",
+    "need": "Làm điểm neo tạm cho một mép bạt nhẹ ở bãi cát yên gió."
+  },
+  {
+    "id": "w2-1",
+    "title": "Dùng lưới ô vuông để ước lượng cây che đất",
+    "topic": 22,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khung vuông có lưới, Giấy ghi kết quả",
+    "need": "So độ phủ của cỏ, rau hoặc cây phủ đất ở các luống khác nhau."
+  },
+  {
+    "id": "w2-2",
+    "title": "Gõ nhẹ cành để tìm côn trùng trên khay trắng",
+    "topic": 22,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khay trắng, Que nhỏ, Giấy và bút",
+    "need": "Quan sát côn trùng sống trên một cành cây thấp."
+  },
+  {
+    "id": "w2-3",
+    "title": "Soi dọc gân lá để tìm rệp nhỏ",
+    "topic": 22,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Kính lúp cầm tay, Lá cây còn trên cành",
+    "need": "Tìm dấu chấm, trứng hoặc côn trùng nhỏ trên lá."
+  },
+  {
+    "id": "w2-4",
+    "title": "Thử cành còn sống bằng một chấm nhỏ dưới vỏ",
+    "topic": 22,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cành nhỏ trên cây quen thuộc, Móng tay người lớn",
+    "need": "Kiểm tra một cành nhỏ trông khô để xem bên trong còn xanh không."
+  },
+  {
+    "id": "w2-5",
+    "title": "Đếm vòng gỗ để ước lượng tuổi cây",
+    "topic": 22,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Gốc cây đã cắt, Chổi mềm, Thước, Giấy và bút",
+    "need": "Ước lượng số mùa sinh trưởng của cây từ mặt gốc đã cắt."
+  },
+  {
+    "id": "w2-6",
+    "title": "Đo vòng thân cây ở cùng độ cao mỗi lần",
+    "topic": 22,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thước dây mềm, Thước đo chiều cao",
+    "need": "Ghi chu vi thân cây để so sánh kích thước hoặc theo dõi tăng trưởng."
+  },
+  {
+    "id": "w2-7",
+    "title": "Ước lượng độ rộng tán cây từ hai hướng",
+    "topic": 22,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thước dây dài, Hai que đánh dấu, Giấy ghi",
+    "need": "Ước lượng độ rộng của tán cây nhìn từ trên xuống."
+  },
+  {
+    "id": "w2-8",
+    "title": "Ép lá rụng để làm sổ nhận biết cây",
+    "topic": 22,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lá rụng sạch còn mềm, Giấy thấm, Sách nặng, Nhãn và bút",
+    "need": "Giữ hình dáng lá rụng để quan sát hoặc làm bộ sưu tập."
+  },
+  {
+    "id": "w3-1",
+    "title": "Rút một sợi để cắt vải thẳng",
+    "topic": 16,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải lanh dệt thưa, Nhíp, Kéo cắt vải",
+    "need": "Cắt vải lanh cho khăn bàn, khăn ăn hoặc miếng lót."
+  },
+  {
+    "id": "w3-2",
+    "title": "Canh sọc vải trùng nhau ở đường may",
+    "topic": 16,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai miếng vải sọc, Kim khâu, Chỉ khâu, Kim ghim",
+    "need": "Nối hai mảnh vải sọc cho áo, túi hoặc vỏ gối."
+  },
+  {
+    "id": "w3-3",
+    "title": "May hai lần để giấu mép vải vào trong",
+    "topic": 16,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai miếng vải mỏng, Kim khâu, Chỉ, Kéo vải",
+    "need": "Nối vải mỏng cho túi nhỏ, khăn hoặc áo có mặt trái gọn."
+  },
+  {
+    "id": "w3-4",
+    "title": "May mép bọc phẳng như đường may quần bò",
+    "topic": 16,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai mảnh vải bò mỏng, Kim và chỉ, Kéo vải, Bàn ủi cho người lớn",
+    "need": "Nối hai mảnh vải thẳng cho túi vải dày hoặc đường trong ống quần."
+  },
+  {
+    "id": "w3-5",
+    "title": "Bấm khe thẳng ở đường cong lõm",
+    "topic": 16,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai lớp vải cong lõm, Kim chỉ, Kéo nhỏ",
+    "need": "Làm phẳng cổ áo, vòng nách hoặc mép túi có đường cong lõm."
+  },
+  {
+    "id": "w3-6",
+    "title": "Tỉa hình chữ V ở đường cong lồi",
+    "topic": 16,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai lớp vải cong lồi, Kim chỉ, Kéo nhỏ",
+    "need": "Làm phẳng góc lồi của cổ áo, ve áo hoặc chi tiết cong trên túi."
+  },
+  {
+    "id": "w3-7",
+    "title": "Gấp góc chéo để viền khăn bớt cộm",
+    "topic": 16,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải lanh vuông, Thước, Kéo vải, Kim và chỉ",
+    "need": "Làm viền gọn cho khăn ăn, khăn bàn hoặc khăn tay bằng vải lanh."
+  },
+  {
+    "id": "w3-8",
+    "title": "May hai góc tam giác để túi có đáy phẳng",
+    "topic": 16,
+    "phase": 12,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi vải đã may cạnh, Thước, Bút vải, Kim và chỉ",
+    "need": "Tạo đáy phẳng cho túi vải nhỏ hoặc túi đựng đồ thủ công."
   }
 ]

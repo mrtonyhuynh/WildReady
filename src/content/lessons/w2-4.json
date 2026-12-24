@@ -1,0 +1,54 @@
+{
+  "key": "w2-4",
+  "slug": "w2-4",
+  "status": "published",
+  "keywords": ["Kiểm tra cành nhỏ bằng vết cạo rất nhẹ"],
+  "needs": ["Cành nhỏ trên cây quen thuộc", "Móng tay người lớn"],
+  "without": ["dao"],
+  "alternative": "Quan sát chồi và độ dẻo của cành nếu không thể thử an toàn.",
+  "limit": "Người lớn chỉ thử trên một cành nhỏ của cây quen thuộc được phép chăm. Không cạo thân, không bóc thành vòng.",
+  "why": "Lớp bên trong còn xanh thường là dấu hiệu phần cành đó còn sống.",
+  "source": "https://caswell.ces.ncsu.edu/news/is-my-tree-dying/",
+  "publisher": "N.C. Cooperative Extension · Is My Tree Dying?",
+  "reviewed": "2026-12-24",
+  "title": "Thử cành còn sống bằng một chấm nhỏ dưới vỏ",
+  "use": "Kiểm tra một cành nhỏ trông khô để xem bên trong còn xanh không.",
+  "benefit": "Một chấm cạo nhỏ cho thấy màu mô ngay dưới vỏ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn cành chưa ra lá",
+      "body": "Chọn một cành nhỏ trông khô trên cây đã biết. Cành ít lá chưa chắc đã chết.",
+      "alt": "Cành nhỏ chưa ra lá",
+      "image": "/lessons/w2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cạo một chấm",
+      "body": "Người lớn đỡ cành rồi dùng móng tay cạo nhẹ một chấm ở lớp vỏ ngoài. Dừng ngay khi lộ lớp bên dưới.",
+      "alt": "Móng tay cạo nhẹ vỏ",
+      "image": "/lessons/w2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nhìn lớp xanh",
+      "body": "Nếu bên dưới xanh và còn ẩm, đoạn cành ấy có dấu hiệu còn sống. Đừng cạo thêm.",
+      "alt": "Chấm xanh dưới lớp vỏ",
+      "image": "/lessons/w2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So với gỗ khô",
+      "body": "Nếu chỉ thấy màu nâu khô, đoạn đó có thể đã chết. Ảnh cho thấy mẫu khô để so, không cần cắt cành.",
+      "alt": "Mẫu cành nâu khô",
+      "image": "/lessons/w2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chỉ kết luận ở chỗ thử",
+      "body": "Ghi lại vị trí và màu vừa thấy. Đừng vội bỏ cả cây vì một đoạn cành khô.",
+      "alt": "Hai cành có màu khác nhau dưới vỏ",
+      "image": "/lessons/w2-4/5.webp"
+    }
+  ]
+}

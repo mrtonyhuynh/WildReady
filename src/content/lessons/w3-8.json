@@ -1,0 +1,54 @@
+{
+  "key": "w3-8",
+  "slug": "w3-8",
+  "status": "published",
+  "keywords": ["May góc đáy hộp cho túi vải"],
+  "needs": ["Túi vải đã may cạnh", "Thước", "Bút vải", "Kim và chỉ"],
+  "without": ["rập may"],
+  "alternative": "Dùng đường đáy và đường cạnh làm mốc để gấp tam giác đều.",
+  "limit": "Người lớn dùng kim và máy may. Tập trên túi nhỏ đựng đồ nhẹ. Giữ nguyên hai góc thừa để còn sửa nếu bị lệch.",
+  "why": "Đường khâu ngang ở góc gấp tạo đáy phẳng cho túi đứng vững hơn.",
+  "source": "https://www.fairfieldworld.com/boxing-corners-bagtote-purse/",
+  "publisher": "Fairfield World · Boxing the Corners of a Bag",
+  "reviewed": "2026-12-24",
+  "title": "May hai góc tam giác để túi có đáy phẳng",
+  "use": "Tạo đáy phẳng cho túi vải nhỏ hoặc túi đựng đồ thủ công.",
+  "benefit": "Hai góc đáy được tạo giống nhau và túi có thể đứng rộng hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lộn mặt trái ra ngoài",
+      "body": "Lộn túi sang mặt trái và đặt đáy phẳng trên bàn.",
+      "alt": "Túi vải đặt phẳng",
+      "image": "/lessons/w3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ép góc thành tam giác",
+      "body": "Tách hai lớp ở một góc. Đặt đường may hông chồng đúng lên đường may đáy. Ép phẳng để có tam giác.",
+      "alt": "Hai đường may trùng giữa tam giác",
+      "image": "/lessons/w3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kẻ ngang tam giác",
+      "body": "Kẻ đường vuông góc với đường may ở giữa. Muốn đáy rộng 6 cm, dịch thước đến khi vạch ngang dài đúng 6 cm.",
+      "alt": "Vạch ngang vuông góc đường may giữa",
+      "image": "/lessons/w3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "May cả hai góc",
+      "body": "Người lớn may theo vạch, khâu lại hai đầu cho chắc. Làm góc kia với vạch dài bằng hệt góc đầu.",
+      "alt": "Đường may chạy ngang góc túi",
+      "image": "/lessons/w3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lộn túi ra",
+      "body": "Gập hai đầu tam giác về phía đáy. Lộn mặt đẹp ra ngoài, vuốt phẳng rồi đặt túi lên bàn để kiểm tra.",
+      "alt": "Túi lộn mặt đẹp với đáy rộng",
+      "image": "/lessons/w3-8/5.webp"
+    }
+  ]
+}

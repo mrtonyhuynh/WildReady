@@ -1,0 +1,54 @@
+{
+  "key": "w2-7",
+  "slug": "w2-7",
+  "status": "published",
+  "keywords": ["Ước lượng độ rộng tán cây từ hai hướng"],
+  "needs": ["Thước dây dài", "Hai que đánh dấu", "Giấy ghi"],
+  "without": ["máy đo khoảng cách"],
+  "alternative": "Nếu tán quá rộng, nhờ người lớn đo bằng thước dây dài.",
+  "limit": "Đo từ mặt đất, không đi vào đường xe hoặc khu vực cành rơi. Không trèo để chạm đầu cành.",
+  "why": "Hai đường ngang vuông góc ghi được tán rộng nhất và chiều ngang còn lại.",
+  "source": "https://www.ncagr.gov/divisions/nc-forest-service/how-to-measure-champion-tree-basic/download?attachment=",
+  "publisher": "North Carolina Forest Service · How to Measure a Champion Tree",
+  "reviewed": "2026-12-24",
+  "title": "Ước lượng độ rộng tán cây từ hai hướng",
+  "use": "Ước lượng độ rộng của tán cây nhìn từ trên xuống.",
+  "benefit": "Lấy trung bình hai chiều cho con số đỡ lệch với tán không tròn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm chỗ tán rộng nhất",
+      "body": "Nhìn cây từ xa. Chọn hai đầu tán cách xa nhau nhất.",
+      "alt": "Cây đứng riêng có tán rộng",
+      "image": "/lessons/w2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đánh dấu dưới mép lá",
+      "body": "Nhìn thẳng lên từ mặt đất, nhờ người lớn đặt mốc ngay dưới mỗi đầu tán. Không dùng bóng cây làm mốc.",
+      "alt": "Mốc đặt dưới đầu cành",
+      "image": "/lessons/w2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đo ngang lần đầu",
+      "body": "Căng thước từ mốc này đến mốc kia sát mặt đất. Ghi số đo.",
+      "alt": "Thước trải dưới tán",
+      "image": "/lessons/w2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đo theo hướng chữ thập",
+      "body": "Đổi hướng vuông góc với đường đầu. Đo từ mép tán bên này sang bên kia theo hướng mới.",
+      "alt": "Thước đo theo hướng thứ hai",
+      "image": "/lessons/w2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chia đều hai số",
+      "body": "Cộng hai số đo rồi chia hai. Ví dụ, tán rộng 6 m và 4 m theo hai hướng thì trung bình là 5 m.",
+      "alt": "Hai đường đo cắt nhau trên mặt đất",
+      "image": "/lessons/w2-7/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "w2-8",
+  "slug": "w2-8",
+  "status": "published",
+  "keywords": ["Ép lá rụng khô giữa hai tờ giấy"],
+  "needs": ["Lá rụng sạch còn mềm", "Giấy thấm", "Sách nặng", "Nhãn và bút"],
+  "without": ["máy ép"],
+  "alternative": "Dùng giấy thấm sạch khác thay khi giấy đang ép bị ẩm.",
+  "limit": "Chỉ nhặt lá rụng. Tránh lá mốc, bẩn hoặc không rõ có gây kích ứng. Rửa tay sau khi làm.",
+  "why": "Giấy thấm hút ẩm, còn sức nặng giữ lá phẳng khi khô.",
+  "source": "https://www.rhs.org.uk/education-learning/school-gardening/resources/gardening-club/pressing-flowers-and-leaves",
+  "publisher": "Royal Horticultural Society · Pressing Flowers and Leaves",
+  "reviewed": "2026-12-24",
+  "title": "Ép lá rụng để làm sổ nhận biết cây",
+  "use": "Giữ hình dáng lá rụng để quan sát hoặc làm bộ sưu tập.",
+  "benefit": "Lá phẳng, khô nên dễ so sánh hình và gân lá.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn lá rụng",
+      "body": "Lấy lá sạch, còn mềm và nguyên vẹn. Thấm khô nước trên bề mặt. Không hái lá trên cây.",
+      "alt": "Lá rụng nhiều màu",
+      "image": "/lessons/w2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Xếp lá",
+      "body": "Trải giấy thấm sạch. Xếp từng lá lên giấy, vuốt phẳng phần mép bị cuộn. Để các lá cách nhau.",
+      "alt": "Lá xếp rời nhau trên giấy",
+      "image": "/lessons/w2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Phủ giấy lên trên",
+      "body": "Hạ tờ giấy thấm thứ hai từ từ để lá không xê dịch.",
+      "alt": "Tờ giấy phủ lên lá",
+      "image": "/lessons/w2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Ép bằng sách",
+      "body": "Đặt chồng sách lên trên ở nơi khô. Hôm sau kiểm tra, thay giấy nếu ẩm rồi ép tiếp đến khi lá khô.",
+      "alt": "Chồng sách đè phẳng gói giấy",
+      "image": "/lessons/w2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Ghi nhãn cho lá",
+      "body": "Nhấc lá khô bằng cách đỡ cả phiến lá. Đặt trong sổ và ghi ngày, nơi nhặt, tên cây nếu biết.",
+      "alt": "Lá ép cạnh nhãn trong sổ",
+      "image": "/lessons/w2-8/5.webp"
+    }
+  ]
+}

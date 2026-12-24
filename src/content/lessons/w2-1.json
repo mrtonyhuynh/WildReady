@@ -1,0 +1,54 @@
+{
+  "key": "w2-1",
+  "slug": "w2-1",
+  "status": "published",
+  "keywords": ["Ước lượng độ phủ cây bằng khung lưới"],
+  "needs": ["Khung vuông có lưới", "Giấy ghi kết quả"],
+  "without": ["máy đo diện tích"],
+  "alternative": "Muốn so cả luống, đặt khung ở vài điểm cách đều nhau. Đừng chỉ chọn chỗ nhiều lá nhất.",
+  "limit": "Đặt khung trên mặt đất, không giẫm lên cây nhỏ. Ước lượng này chỉ đại diện cho ô được quan sát.",
+  "why": "Mỗi ô bị cây che là một phần diện tích phủ cây.",
+  "source": "https://activeteach-prod.resource.pearson-intl.com/r00/r0092/r009260/r00926086/current/int_esws_at_ue13_using_quadrats.pdf#page=3",
+  "publisher": "Pearson · Using Quadrats",
+  "reviewed": "2026-12-24",
+  "title": "Dùng lưới ô vuông để ước lượng cây che đất",
+  "use": "So độ phủ của cỏ, rau hoặc cây phủ đất ở các luống khác nhau.",
+  "benefit": "Đếm ô giúp biến quan sát thành tỉ lệ phần trăm dễ so sánh.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đếm số ô",
+      "body": "Khung trong ảnh có 5 hàng, mỗi hàng 5 ô. Tất cả là 25 ô bằng nhau.",
+      "alt": "Khung có năm hàng và năm cột",
+      "image": "/lessons/w2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt khung",
+      "body": "Chọn một loại cây cần theo dõi. Đặt khung nhẹ lên luống, tránh ép nát lá.",
+      "alt": "Khung đặt lên luống",
+      "image": "/lessons/w2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nhìn từ trên xuống",
+      "body": "Nhìn thẳng xuống. Chỉ tính phần lá của cây đã chọn nằm trong khung.",
+      "alt": "Lá và đất trống nhìn từ trên",
+      "image": "/lessons/w2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gộp các phần nhỏ",
+      "body": "Nhìn phần lá che trong từng ô. Ghép hai phần nửa ô thành một ô đầy.",
+      "alt": "Ngón tay chỉ ô chỉ có một phần lá",
+      "image": "/lessons/w2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đổi ra phần trăm",
+      "body": "Mỗi ô trong 25 ô bằng 4% diện tích khung. Ví dụ, nếu gộp được 10 ô thì cây che khoảng 40%.",
+      "alt": "Sổ ghi kết quả bên khung",
+      "image": "/lessons/w2-1/5.webp"
+    }
+  ]
+}

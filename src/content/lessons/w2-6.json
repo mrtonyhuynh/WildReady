@@ -1,0 +1,54 @@
+{
+  "key": "w2-6",
+  "slug": "w2-6",
+  "status": "published",
+  "keywords": ["Đo chu vi thân cây ở độ cao 1,3 mét"],
+  "needs": ["Thước dây mềm", "Thước đo chiều cao"],
+  "without": ["máy đo đường kính"],
+  "alternative": "Nhờ người lớn đánh dấu độ cao bằng một que dài 1,3 mét.",
+  "limit": "Đo cây nhỏ, an toàn và đứng trên đất bằng. Người lớn hỗ trợ. Không leo, không siết thước, không đo sát đường xe.",
+  "why": "Đo cùng một độ cao giúp so sánh chu vi các thân cây.",
+  "source": "https://www.nsw.gov.au/regional-and-primary-industries/native-vegetation-land-management/resources-and-guides/measuring-stem-diameter",
+  "publisher": "NSW Government · Measuring Stem Diameter",
+  "reviewed": "2026-12-24",
+  "title": "Đo vòng thân cây ở cùng độ cao mỗi lần",
+  "use": "Ghi chu vi thân cây để so sánh kích thước hoặc theo dõi tăng trưởng.",
+  "benefit": "Vị trí 1,3 m tạo mốc đo nhất quán.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn thân cây an toàn",
+      "body": "Chọn cây đứng ở nơi bằng phẳng, không sát xe chạy. Đứng cạnh thân, không trèo.",
+      "alt": "Thân cây thẳng trên đất bằng",
+      "image": "/lessons/w2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lấy mốc 1,3 m",
+      "body": "Đo từ mặt đất lên 1 m 30 cm. Nhờ người lớn giữ tay ở đó, không khắc lên thân.",
+      "alt": "Thước đặt dọc thân",
+      "image": "/lessons/w2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Vòng thước quanh cây",
+      "body": "Đưa thước dây quanh thân tại mốc vừa chọn. Giữ một đầu, đưa đầu kia về chỗ bắt đầu.",
+      "alt": "Hai tay vòng thước quanh cây",
+      "image": "/lessons/w2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kiểm tra phía sau",
+      "body": "Nhờ bạn nhìn phía bên kia. Chỉnh cho thước ngang, không xoắn và vừa chạm vỏ.",
+      "alt": "Thước áp ngang vỏ cây",
+      "image": "/lessons/w2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đọc tại vạch 0",
+      "body": "Đọc số nơi dây gặp vạch 0. Ghi vòng thân, ngày và độ cao đo để lần sau so đúng chỗ.",
+      "alt": "Hai đầu thước chồng lên nhau",
+      "image": "/lessons/w2-6/5.webp"
+    }
+  ]
+}

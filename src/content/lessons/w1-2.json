@@ -1,0 +1,54 @@
+{
+  "key": "w1-2",
+  "slug": "w1-2",
+  "status": "published",
+  "keywords": ["Xếp ba lô đi bộ"],
+  "needs": ["Ba lô đi bộ", "Đồ dùng chuyến đi"],
+  "without": ["cân"],
+  "alternative": "Với ba lô nhỏ, đặt vật nặng ở giữa và sát tấm lưng.",
+  "limit": "Đồ nặng cần được xếp chắc, không vượt sức mang của trẻ. Người lớn kiểm tra ba lô trước khi đi.",
+  "why": "Đặt vật nặng gần lưng giúp ba lô cân bằng hơn khi bước đi.",
+  "source": "https://www.deuter.com/uk-en/advice/how-to-pack-a-backpack/",
+  "publisher": "Deuter · How to pack a backpack",
+  "reviewed": "2026-12-24",
+  "title": "Xếp đồ nặng gần lưng ba lô",
+  "use": "Xếp ba lô cho chuyến đi bộ hoặc cắm trại ngắn.",
+  "benefit": "Đồ được xếp cân bằng giúp ba lô ít nghiêng và ít xóc.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chia đồ thành nhóm",
+      "body": "Đặt đồ nặng, đồ mềm và đồ cần lấy nhanh thành ba nhóm. Để lại những thứ không cần.",
+      "alt": "Đồ được chia thành các nhóm",
+      "image": "/lessons/w1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lót đáy",
+      "body": "Đặt túi ngủ hoặc chăn nhẹ ở đáy. Chọn món chỉ cần lấy khi đã đến nơi.",
+      "alt": "Chăn cuộn nằm dưới đáy",
+      "image": "/lessons/w1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đưa đồ nặng về sát lưng",
+      "body": "Đặt gói nặng vào giữa ba lô, sát phía có dây đeo. Bọc các góc cứng để khỏi cấn lưng.",
+      "alt": "Gói nặng sát tấm lưng",
+      "image": "/lessons/w1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chèn kín khoảng trống",
+      "body": "Chèn áo mềm hai bên để gói nặng khỏi lắc khi bước. Đừng dồn hết đồ sang một bên.",
+      "alt": "Áo mềm lấp khoảng trống hai bên",
+      "image": "/lessons/w1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cân hai bên",
+      "body": "Chia nước đều hai bên, để áo mưa trên cùng. Đeo thử vài bước, nếu thấy nghiêng thì xếp lại.",
+      "alt": "Bình nước hai bên và áo vàng phía trên",
+      "image": "/lessons/w1-2/5.webp"
+    }
+  ]
+}
