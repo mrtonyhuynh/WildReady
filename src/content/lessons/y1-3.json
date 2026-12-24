@@ -1,0 +1,61 @@
+{
+  "key": "y1-3",
+  "slug": "y1-3",
+  "status": "published",
+  "keywords": ["Chấm màu qua khuôn"],
+  "needs": [
+    "Khuôn khoét hình",
+    "Băng giấy",
+    "Bìa hoặc gỗ mới",
+    "Mút sạch",
+    "Sơn gốc nước",
+    "Giấy nháp"
+  ],
+  "without": ["máy phun"],
+  "alternative": "Dùng đầu mút cọ chấm nếu không có miếng mút rời.",
+  "limit": "Cùng người lớn dùng sơn thủ công gốc nước ở nơi thoáng. Làm theo nhãn và rửa tay sau khi sơn.",
+  "why": "Miếng mút gần khô đưa ít sơn vào khe khuôn hơn miếng mút đẫm sơn.",
+  "source": "https://blog.balzerdesigns.com/2023/09/21/acrylic-paint-stencils/",
+  "publisher": "Julie Fei-Fan Balzer · Balzer Designs",
+  "reviewed": "2026-12-24",
+  "title": "Chấm mút gần khô để in hình qua khuôn",
+  "use": "In ký hiệu lên hộp đựng, thẻ cây hoặc bìa sổ.",
+  "benefit": "Chấm thẳng giúp hình rõ và bớt sơn tràn dưới khuôn.",
+  "steps": [
+    {
+      "image": "/lessons/y1-3/1.webp",
+      "body": "Đặt khuôn phẳng lên bìa hoặc gỗ mới. Người lớn giữ khuôn hoặc dán băng giấy.",
+      "title": "Đặt khuôn",
+      "alt": "Khuôn sao được dán bốn góc",
+      "id": "step-1"
+    },
+    {
+      "image": "/lessons/y1-3/2.webp",
+      "body": "Chạm nhẹ một mặt mút vào ít sơn.",
+      "title": "Chấm mút vào sơn",
+      "alt": "Đầu mút chạm sơn vàng",
+      "id": "step-2"
+    },
+    {
+      "image": "/lessons/y1-3/3.webp",
+      "body": "Chấm mút vài lần lên khăn giấy đến khi mút gần khô, không còn giọt.",
+      "title": "Thấm bớt sơn",
+      "alt": "Mút nhả bớt sơn trên giấy",
+      "id": "step-3"
+    },
+    {
+      "image": "/lessons/y1-3/4.webp",
+      "body": "Dùng mút chấm lên lỗ khuôn theo chiều lên xuống. Không kéo ngang.",
+      "title": "Chấm thẳng đứng",
+      "alt": "Đầu mút chấm thẳng vào khuôn",
+      "id": "step-4"
+    },
+    {
+      "image": "/lessons/y1-3/5.webp",
+      "body": "Nhấc khuôn thẳng lên khi xong. Để hình khô trước khi chạm.",
+      "title": "Nhấc khuôn",
+      "alt": "Ngôi sao vàng khi nhấc khuôn lên",
+      "id": "step-5"
+    }
+  ]
+}

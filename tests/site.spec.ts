@@ -124,6 +124,9 @@ test("each full-width photo keeps its aspect ratio with instructions below", asy
       "x1-4",
       "x2-6",
       "x3-4",
+      "y1-3",
+      "y2-4",
+      "y3-1",
     ]) {
       await page.goto("/bai-hoc/" + slug + "/");
       const geometry = await page.locator("#deck li").evaluateAll((cards) =>

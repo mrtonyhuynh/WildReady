@@ -1,0 +1,54 @@
+{
+  "key": "y2-2",
+  "slug": "y2-2",
+  "status": "published",
+  "keywords": ["Chụp trang giấy thẳng từ trên xuống"],
+  "needs": ["Điện thoại có camera", "Trang vở", "Bàn phẳng"],
+  "without": ["máy quét"],
+  "alternative": "Nếu trang giấy cong, nhờ người lớn giữ nhẹ các góc ngoài khung chữ.",
+  "limit": "Ảnh điện thoại có thể làm lệch màu hoặc mất chữ nhỏ. Kiểm tra ảnh phóng to trước khi gửi. Không dùng bản ảnh thay cho tài liệu gốc khi cần bản chính thức.",
+  "why": "Camera song song với trang giấy giúp các cạnh và chữ ít bị méo.",
+  "source": "https://gss.lawrencehallofscience.org/dew2-4-how-to-take-the-best-digital-photos/",
+  "publisher": "Lawrence Hall of Science, University of California, Berkeley · Global Systems Science",
+  "reviewed": "2026-12-24",
+  "title": "Canh lưới để chụp trang giấy không bị xiên",
+  "use": "Lưu bài tập, ghi chú sửa chữa, sơ đồ lắp ráp hoặc trang hướng dẫn.",
+  "benefit": "Bốn góc trang dễ nhìn và chữ trên ảnh dễ đọc hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Làm phẳng trang vở",
+      "body": "Mở trang cần chụp trên bàn. Dọn bút và đồ vật đang che giấy.",
+      "alt": "Trang sổ có hình chiếc lá",
+      "image": "/lessons/y2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Giữ bốn góc phẳng",
+      "body": "Nếu giấy cong, chặn nhẹ ngoài vùng cần chụp. Đừng che chữ hoặc hình.",
+      "alt": "Trang giấy được giữ phẳng",
+      "image": "/lessons/y2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nhìn từ trên xuống",
+      "body": "Bật lưới trong máy ảnh. Đưa điện thoại lên giữa trang, giữ mặt điện thoại song song với giấy.",
+      "alt": "Điện thoại ở trên giữa trang",
+      "image": "/lessons/y2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So cạnh giấy với lưới",
+      "body": "Chỉnh máy để cạnh giấy chạy dọc đường lưới và thấy cả bốn góc. Chạm vào nét vẽ để lấy nét rồi chụp.",
+      "alt": "Cạnh trang thẳng với lưới trên màn hình",
+      "image": "/lessons/y2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra nét nhỏ",
+      "body": "Phóng to hình. Nếu một đầu trang hẹp hơn đầu kia, chỉnh lại độ nghiêng của máy rồi chụp lại.",
+      "alt": "Bốn góc trang và nét vẽ hiện rõ",
+      "image": "/lessons/y2-2/5.webp"
+    }
+  ]
+}

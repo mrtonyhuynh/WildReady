@@ -1,0 +1,60 @@
+{
+  "key": "y1-6",
+  "slug": "y1-6",
+  "status": "published",
+  "keywords": ["Lăn hình chữ W và nối lớp sơn ướt"],
+  "needs": [
+    "Con lăn mini",
+    "Khay sơn",
+    "Sơn thủ công gốc nước",
+    "Tấm bìa lớn hoặc gỗ mới",
+    "Khăn lót"
+  ],
+  "without": ["máy phun"],
+  "alternative": "Chia mẫu thành từng vùng nhỏ để con lăn luôn nối vào vùng sơn còn ướt.",
+  "limit": "Cùng người lớn dùng sơn thủ công gốc nước ở nơi thoáng. Làm theo nhãn và rửa tay sau khi sơn.",
+  "why": "Lớp sơn còn ướt dễ hòa vào lượt lăn kế bên hơn lớp đã khô.",
+  "source": "https://www.thisoldhouse.com/painting/how-to-roll-paint-onto-a-wall",
+  "publisher": "This Old House",
+  "reviewed": "2026-12-24",
+  "title": "Lăn chữ W để phủ đều mảng rộng",
+  "use": "Phủ mặt kệ, tấm bảng hoặc nắp thùng gỗ mới.",
+  "benefit": "Các đường lăn chồng nhẹ khi còn ướt giúp bề mặt ít vệt nối.",
+  "steps": [
+    {
+      "image": "/lessons/y1-6/1.webp",
+      "body": "Chọn một ô mẫu vừa tầm con lăn. Chỉ dùng trên gỗ mới hoặc bìa.",
+      "title": "Chọn vùng nhỏ",
+      "alt": "Con lăn chạm tấm nền trắng",
+      "id": "step-1"
+    },
+    {
+      "image": "/lessons/y1-6/2.webp",
+      "body": "Lăn nhẹ đường zích zắc giống chữ W trong ô. Đừng ấn mạnh.",
+      "title": "Tạo chữ W",
+      "alt": "Vệt sơn xanh hình chữ W",
+      "id": "step-2"
+    },
+    {
+      "image": "/lessons/y1-6/3.webp",
+      "body": "Lăn qua các khoảng trống bằng những đường lên xuống ngắn.",
+      "title": "Lấp khoảng trống",
+      "alt": "Con lăn lấp phần trắng ở giữa",
+      "id": "step-3"
+    },
+    {
+      "image": "/lessons/y1-6/4.webp",
+      "body": "Lăn nhẹ sang mép vùng sơn còn bóng ướt để hai vùng chạm nhau.",
+      "title": "Nối mép còn ướt",
+      "alt": "Vệt sơn mới nối vào phần còn ướt",
+      "id": "step-4"
+    },
+    {
+      "image": "/lessons/y1-6/5.webp",
+      "body": "Kết thúc bằng vài đường nhẹ cùng một chiều. Dừng và để khô theo nhãn.",
+      "title": "Vuốt một chiều",
+      "alt": "Mảng màu xanh phủ đều sau lượt cuối",
+      "id": "step-5"
+    }
+  ]
+}

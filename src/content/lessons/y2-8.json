@@ -1,0 +1,54 @@
+{
+  "key": "y2-8",
+  "slug": "y2-8",
+  "status": "published",
+  "keywords": ["Chụp cây con lặp lại từ cùng vị trí"],
+  "needs": ["Chậu cây", "Điện thoại", "Giá đỡ thấp", "Băng giấy"],
+  "without": ["máy quay chuyên dụng"],
+  "alternative": "Nếu không thể để điện thoại cố định, đánh dấu vị trí đặt máy và chụp từ đúng dấu đó mỗi lần.",
+  "limit": "Ảnh lặp cho thấy thay đổi nhìn thấy được nhưng không thay phép đo chiều cao hay kiểm tra sức khỏe cây. Không để điện thoại ở nơi trẻ có thể vấp, nơi ẩm ướt hoặc dưới nắng nóng.",
+  "why": "Giữ nguyên vị trí và khung hình giúp so sánh cây qua nhiều ngày dễ hơn.",
+  "source": "https://extension.usu.edu/rangelands/research/repeat-photography-monitoring-made-easy.pdf",
+  "publisher": "Utah State University Extension · Repeat Photography Monitoring Made Easy",
+  "reviewed": "2026-12-24",
+  "title": "Đánh dấu chỗ đặt máy để chụp lại đúng góc",
+  "use": "Theo dõi cây con, sửa chữa đang tiến hành hoặc thay đổi trong khu vườn.",
+  "benefit": "Một chuỗi ảnh cùng góc chụp giúp nhìn thấy sự thay đổi qua thời gian.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chỗ chụp cố định",
+      "body": "Đặt chậu cây trên một mặt phẳng vững, nơi không cần dời chậu mỗi ngày.",
+      "alt": "Chậu cây nhỏ cạnh cửa sổ",
+      "image": "/lessons/y2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đánh dấu chỗ đặt chậu",
+      "body": "Dán hai mẩu băng giấy sát đáy chậu. Đặt chậu lại đúng dấu mỗi lần chụp.",
+      "alt": "Băng dán đánh dấu đáy chậu",
+      "image": "/lessons/y2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đánh dấu chân giá",
+      "body": "Dán băng cạnh mỗi chân giá. Giữ nguyên độ cao, hướng máy và mức phóng to.",
+      "alt": "Chân giá điện thoại đặt đúng mốc",
+      "image": "/lessons/y2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chọn mốc trong ảnh",
+      "body": "Lấy mép chậu làm mốc ở gần đáy ảnh. Chừa chỗ trên ngọn để cây lớn. Ghi ngày chụp.",
+      "alt": "Cây non trong khung ảnh đầu tiên",
+      "image": "/lessons/y2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chụp lại cùng giờ",
+      "body": "Vài ngày sau, đặt chậu và máy đúng dấu vào cùng giờ. So hai ảnh để thấy lá mới mọc.",
+      "alt": "Cây cao hơn ở cùng góc chụp",
+      "image": "/lessons/y2-8/5.webp"
+    }
+  ]
+}

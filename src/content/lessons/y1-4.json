@@ -1,0 +1,60 @@
+{
+  "key": "y1-4",
+  "slug": "y1-4",
+  "status": "published",
+  "keywords": ["Lấy lượng sơn vừa đủ cho cọ"],
+  "needs": [
+    "Cọ nhỏ",
+    "Sơn thủ công gốc nước",
+    "Khay sơn nhỏ",
+    "Mẫu gỗ mới hoặc bìa",
+    "Khăn lót"
+  ],
+  "without": ["bình phun"],
+  "alternative": "Dùng cọ đầu nhỏ và chấm ít sơn nhiều lần thay vì nhúng cọ sâu.",
+  "limit": "Cùng người lớn dùng sơn thủ công gốc nước ở nơi thoáng. Làm theo nhãn và rửa tay sau khi sơn.",
+  "why": "Nhúng quá sâu làm cọ quá tải, dễ nhỏ giọt và khó rửa sạch.",
+  "source": "https://www.nmffa.org/uploads/4/1/0/7/41075673/a3_14_selecting_applicators_and_applying_finishes.pdf",
+  "publisher": "New Mexico FFA Association · Ag Mechanics",
+  "reviewed": "2026-12-24",
+  "title": "Nhúng cọ một phần ba để sơn ít nhỏ giọt",
+  "use": "Sơn cạnh hộp, nan gỗ và các góc hẹp.",
+  "benefit": "Cọ ít nhỏ giọt và dễ điều khiển hơn.",
+  "steps": [
+    {
+      "image": "/lessons/y1-4/1.webp",
+      "body": "Đặt cọ cạnh hộp sơn nhỏ. Nhìn phần lông từ đầu cọ đến vòng kim loại.",
+      "title": "Chọn cọ phẳng",
+      "alt": "Cọ dẹt cạnh sơn xanh và ván gỗ",
+      "id": "step-1"
+    },
+    {
+      "image": "/lessons/y1-4/2.webp",
+      "body": "Chạm khoảng một phần ba chiều dài lông cọ vào sơn.",
+      "title": "Nhúng một phần ba",
+      "alt": "Đầu lông cọ nhúng vào sơn",
+      "id": "step-2"
+    },
+    {
+      "image": "/lessons/y1-4/3.webp",
+      "body": "Gõ nhẹ từng mặt cọ vào thành trong hộp. Đừng miết cọ lên miệng hộp.",
+      "title": "Gõ nhẹ hai mặt",
+      "alt": "Cọ chạm thành trong hộp",
+      "id": "step-3"
+    },
+    {
+      "image": "/lessons/y1-4/4.webp",
+      "body": "Đặt mặt rộng của cọ xuống mẫu và kéo nhẹ theo chiều thớ gỗ hoặc một hướng trên bìa.",
+      "title": "Quét theo thớ",
+      "alt": "Cọ trải sơn theo chiều dài ván",
+      "id": "step-4"
+    },
+    {
+      "image": "/lessons/y1-4/5.webp",
+      "body": "Khi sơn còn ướt, lướt đầu cọ thật nhẹ dọc thớ gỗ để san các vệt dày.",
+      "title": "Vuốt dọc thớ",
+      "alt": "Vệt sơn xanh đều dọc thớ gỗ",
+      "id": "step-5"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "y3-1",
+  "slug": "y3-1",
+  "status": "published",
+  "keywords": ["Cấp đông việt quất", "Đông lạnh trái cây"],
+  "needs": ["Việt quất", "Khay nướng", "Túi dùng cho ngăn đá"],
+  "without": ["đường"],
+  "alternative": "Nếu ngăn đá nhỏ, dùng nhiều đĩa phẳng chịu lạnh và làm từng mẻ.",
+  "limit": "Nhờ người lớn giúp lấy khay khỏi ngăn đá. Rửa quả dưới vòi nước sạch và để ráo thật khô trước khi cấp đông.",
+  "why": "Quả khô và được đông riêng sẽ ít dính thành một khối.",
+  "source": "https://extension.psu.edu/canning-and-freezing-blueberries",
+  "publisher": "Penn State Extension · Canning and Freezing Blueberries",
+  "reviewed": "2026-12-24",
+  "title": "Trải quả thành một lớp để đông rời",
+  "use": "Lấy một ít việt quất đông cho sinh tố, cháo yến mạch hoặc bánh.",
+  "benefit": "Có thể lấy đúng số quả cần dùng mà không phải rã đông cả túi.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rửa quả",
+      "body": "Rửa việt quất dưới vòi nước mát. Nhặt bỏ quả dập.",
+      "alt": "Rửa việt quất trong rổ",
+      "image": "/lessons/y3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Để thật khô",
+      "body": "Trải quả lên khăn sạch và thấm nhẹ. Chờ đến khi không còn giọt nước.",
+      "alt": "Khăn sạch thấm nước trên quả",
+      "image": "/lessons/y3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xếp một lớp",
+      "body": "Đặt quả rời nhau trên khay sạch, không chồng lên nhau.",
+      "alt": "Các quả cách nhau trên khay",
+      "image": "/lessons/y3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đông cho cứng",
+      "body": "Nhờ người lớn đặt khay phẳng trong ngăn đá đến khi quả cứng.",
+      "alt": "Khay nằm ngang trong ngăn đá",
+      "image": "/lessons/y3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cho vào túi",
+      "body": "Đổ quả đông vào túi dùng cho ngăn đá, ép bớt khí, ghi tên và ngày rồi cất lại.",
+      "alt": "Quả đông rời được đổ vào túi",
+      "image": "/lessons/y3-1/5.webp"
+    }
+  ]
+}

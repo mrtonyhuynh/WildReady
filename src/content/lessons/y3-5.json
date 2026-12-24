@@ -1,0 +1,54 @@
+{
+  "key": "y3-5",
+  "slug": "y3-5",
+  "status": "published",
+  "keywords": ["Chần đậu que", "Đông lạnh rau củ"],
+  "needs": ["Đậu que", "Nồi nước sôi", "Rổ chần", "Tô nước đá"],
+  "without": ["nồi hấp"],
+  "alternative": "Dùng đậu que đã chần để nấu món xào hoặc súp sau khi rã đông an toàn.",
+  "limit": "Người lớn phải làm toàn bộ việc với nước sôi và rổ nóng. Đậu que cần chần trong nước sôi đúng 3 phút, rồi làm lạnh nhanh trong nước đá.",
+  "why": "Chần đúng cách giúp giữ màu, mùi vị và chất lượng của rau khi cấp đông.",
+  "source": "https://nchfp.uga.edu/how/freeze/freeze-general-information/blanching-vegetables/",
+  "publisher": "National Center for Home Food Preservation · University of Georgia",
+  "reviewed": "2026-12-24",
+  "title": "Chần đậu que rồi làm lạnh ngay trước khi trữ đông",
+  "use": "Chuẩn bị đậu que để cất trong ngăn đá và nấu món ăn sau này.",
+  "benefit": "Thời gian chần được đo rõ ràng để rau giữ chất lượng tốt hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rửa sạch",
+      "body": "Rửa đậu dưới vòi nước sạch. Đặt sẵn tô nước đá để làm lạnh đậu ngay sau khi chần.",
+      "alt": "Đậu que được rửa trong rổ",
+      "image": "/lessons/y3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cắt đều",
+      "body": "Người lớn bỏ hai đầu, cắt đậu thành khúc đều nhau và chia thành mẻ nhỏ.",
+      "alt": "Đậu cắt thành các khúc đều",
+      "image": "/lessons/y3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chần đúng 3 phút",
+      "body": "Người lớn thả đậu vào nước sôi, đậy nắp và tính 3 phút khi nước sôi trở lại.",
+      "alt": "Đậu trong nồi nước sôi",
+      "image": "/lessons/y3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Làm lạnh ngay",
+      "body": "Người lớn vớt đậu và thả ngay vào nước đá. Để lạnh đủ 3 phút rồi để ráo.",
+      "alt": "Đậu được chuyển sang tô nước đá",
+      "image": "/lessons/y3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Để ráo và cất đông",
+      "body": "Trải đậu lên khăn sạch. Khi ráo, cho vào túi ngăn đá, ép bớt khí, ghi ngày rồi cấp đông.",
+      "alt": "Đậu ráo nước trên khăn sạch",
+      "image": "/lessons/y3-5/5.webp"
+    }
+  ]
+}

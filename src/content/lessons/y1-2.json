@@ -1,0 +1,59 @@
+{
+  "key": "y1-2",
+  "slug": "y1-2",
+  "status": "published",
+  "keywords": ["Khóa mép băng keo bằng màu nền"],
+  "needs": [
+    "Tấm mẫu đã sơn khô",
+    "Băng keo giấy dùng khi sơn",
+    "Cọ",
+    "Sơn nền và màu mới"
+  ],
+  "without": ["thước kẻ"],
+  "alternative": "Nếu không có màu nền, ép kỹ mép băng keo và dùng ít sơn tương phản mỗi lượt.",
+  "limit": "Cùng người lớn dùng sơn thủ công gốc nước ở nơi thoáng. Làm theo nhãn và rửa tay sau khi sơn.",
+  "why": "Một lớp sơn nền mỏng ở mép băng giúp hạn chế màu mới len xuống dưới băng.",
+  "source": "https://www.youtube.com/watch?v=I40P7N9KeXg",
+  "publisher": "FrogTape · Paint Like a Pro",
+  "reviewed": "2026-12-24",
+  "title": "Chặn sơn lem bằng một lớp màu nền",
+  "use": "Tạo sọc thẳng trên nắp hộp, biển gỗ hoặc khung ảnh.",
+  "benefit": "Lớp màu nền lấp khe nhỏ ở mép băng keo trước khi thêm màu tương phản.",
+  "steps": [
+    {
+      "image": "/lessons/y1-2/1.webp",
+      "body": "Dán băng lên nền đã khô hẳn. Miết kỹ mép phía định đổi màu.",
+      "title": "Dán và miết mép",
+      "alt": "Băng giấy xanh trên nền trắng",
+      "id": "step-1"
+    },
+    {
+      "image": "/lessons/y1-2/2.webp",
+      "body": "Nền trắng thì quét một lớp trắng thật mỏng dọc mép băng. Sơn trắng sẽ lấp khe nhỏ bên dưới.",
+      "title": "Bịt khe bằng màu cũ",
+      "alt": "Cọ quét sơn trắng dọc mép trái của băng",
+      "id": "step-2"
+    },
+    {
+      "image": "/lessons/y1-2/3.webp",
+      "body": "Đợi đủ thời gian ghi trên nhãn trước khi phủ lớp kế tiếp.",
+      "title": "Chờ lớp mỏng khô",
+      "alt": "Lớp trắng đã khô cạnh băng",
+      "id": "step-3"
+    },
+    {
+      "image": "/lessons/y1-2/4.webp",
+      "body": "Từ mép băng, kéo cọ ra phía cần tô. Dùng ít sơn để tránh đọng vũng.",
+      "title": "Quét màu mới",
+      "alt": "Màu xanh phủ chạm mép băng",
+      "id": "step-4"
+    },
+    {
+      "image": "/lessons/y1-2/5.webp",
+      "body": "Nhờ người lớn bóc đúng lúc theo hướng dẫn của loại băng. Kéo ngược băng chéo xuống, sát mặt tấm.",
+      "title": "Bóc chậm",
+      "alt": "Băng được bóc chéo để lộ đường phân màu",
+      "id": "step-5"
+    }
+  ]
+}

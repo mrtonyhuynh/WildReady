@@ -1,0 +1,59 @@
+{
+  "key": "y1-7",
+  "slug": "y1-7",
+  "status": "published",
+  "keywords": ["Rửa cọ và giữ dáng lông"],
+  "needs": [
+    "Cọ vừa dùng sơn gốc nước",
+    "Giấy nháp",
+    "Chậu riêng",
+    "Nước và xà phòng dịu"
+  ],
+  "without": ["dung môi"],
+  "alternative": "Nếu vẫn còn màu, nhờ người lớn dùng chút xà phòng dịu rồi xả lại nước sạch.",
+  "limit": "Chỉ rửa cọ sơn gốc nước theo nhãn. Nhờ người lớn thu gom nước rửa, không đổ ra vườn hay cống thoát nước mưa.",
+  "why": "Sơn khô mắc trong lông cọ làm cọ cứng và xòe.",
+  "source": "https://www.zahn-pinsel.com/en/materials-care/brush-care",
+  "publisher": "Zahn Brush Manufacture",
+  "reviewed": "2026-12-24",
+  "title": "Rửa và hong cọ để lông không cong",
+  "use": "Làm sạch cọ sau khi vẽ mẫu bằng sơn thủ công gốc nước.",
+  "benefit": "Cọ sạch, khô đúng cách giữ được dáng để dùng lần sau.",
+  "steps": [
+    {
+      "image": "/lessons/y1-7/1.webp",
+      "body": "Khi vừa sơn xong, quét phần còn trên cọ vào chỗ cần tô. Đừng để sơn khô trên lông.",
+      "title": "Quét nốt phần còn dùng được",
+      "alt": "Cọ quét nốt sơn lên mép chậu",
+      "id": "step-1"
+    },
+    {
+      "image": "/lessons/y1-7/2.webp",
+      "body": "Quét nhẹ hai mặt cọ lên giấy nháp đến khi chỉ còn vệt mờ.",
+      "title": "Lau trên giấy",
+      "alt": "Cọ nhả sơn thừa lên giấy nâu",
+      "id": "step-2"
+    },
+    {
+      "image": "/lessons/y1-7/3.webp",
+      "body": "Cùng người lớn rửa lông cọ trong chậu nước pha ít xà phòng. Xả lại bằng nước sạch.",
+      "title": "Rửa riêng phần lông",
+      "alt": "Lông cọ trong chậu nước xà phòng",
+      "id": "step-3"
+    },
+    {
+      "image": "/lessons/y1-7/4.webp",
+      "body": "Dùng ngón tay vuốt lông cọ về dáng ban đầu. Người lớn hỗ trợ nếu cần.",
+      "title": "Nắn lại đầu cọ",
+      "alt": "Tay vuốt lại lông cọ đã rửa",
+      "id": "step-4"
+    },
+    {
+      "image": "/lessons/y1-7/5.webp",
+      "body": "Đặt cọ nằm ngang, để phần lông nhô khỏi mép bàn. Lông sẽ khô mà không bị ép cong.",
+      "title": "Hong nằm ngang",
+      "alt": "Cọ nằm ngang với đầu lông nhô khỏi mép bàn",
+      "id": "step-5"
+    }
+  ]
+}

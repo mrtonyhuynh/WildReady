@@ -1,0 +1,54 @@
+{
+  "key": "y2-7",
+  "slug": "y2-7",
+  "status": "published",
+  "keywords": ["Giữ điện thoại yên khi chụp"],
+  "needs": ["Điện thoại", "Sách nhẹ", "Vít nhỏ", "Chế độ hẹn giờ camera"],
+  "without": ["chân máy"],
+  "alternative": "Nếu không có hẹn giờ, nhờ người lớn bấm chụp khi điện thoại đã tựa chắc.",
+  "limit": "Nhờ người lớn kiểm tra máy đứng vững trên chồng sách thấp giữa bàn. Cất vít xa em bé.",
+  "why": "Điện thoại ít rung giúp ảnh chiếc vít nhỏ rõ hơn.",
+  "source": "https://www.samsungphotographyacademy.com/blog/samsung-macro-photography",
+  "publisher": "Samsung Photography Academy · Macro Photography",
+  "reviewed": "2026-12-24",
+  "title": "Kê máy và hẹn giờ để chụp vật nhỏ ít rung",
+  "use": "Chụp vít, ốc, vết nứt nhỏ hoặc ảnh cần lặp lại từ cùng vị trí.",
+  "benefit": "Điện thoại đứng yên giúp giảm nhòe do tay rung.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt vít trên bàn",
+      "body": "Đặt vít nhỏ trên nền phẳng, cách mép bàn. Chọn nền khác màu để dễ nhìn.",
+      "alt": "Vít nhỏ cạnh chồng sách",
+      "image": "/lessons/y2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kê chắc máy",
+      "body": "Đặt máy nằm trên vài cuốn sách phẳng. Chỉ để phần có mắt camera nhô ra vừa đủ nhìn xuống vít.",
+      "alt": "Điện thoại nằm trên sách và hướng xuống vít",
+      "image": "/lessons/y2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chọn hẹn giờ",
+      "body": "Chạm vào hình vít để lấy nét. Chọn chụp sau 3 giây hoặc lâu hơn.",
+      "alt": "Tay chọn hẹn giờ trên màn hình",
+      "image": "/lessons/y2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Rời tay khỏi máy",
+      "body": "Bấm chụp rồi buông tay. Đừng chạm bàn hoặc sách cho đến khi máy chụp xong.",
+      "alt": "Điện thoại nằm yên khi tay rời máy",
+      "image": "/lessons/y2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Phóng to xem ren",
+      "body": "Xem các đường xoắn trên thân vít có tách rõ không. Nếu mờ, chỉnh độ cao chồng sách và lấy nét lại.",
+      "alt": "Ảnh cận cảnh đường ren vít",
+      "image": "/lessons/y2-7/5.webp"
+    }
+  ]
+}

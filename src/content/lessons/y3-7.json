@@ -1,0 +1,54 @@
+{
+  "key": "y3-7",
+  "slug": "y3-7",
+  "status": "published",
+  "keywords": ["Bọc bánh mì", "Giấy bọc ngăn đá", "Gấp kiểu nhà thuốc"],
+  "needs": ["Bánh mì đã nguội", "Giấy bọc ngăn đá", "Băng dán ngăn đá"],
+  "without": ["máy hút chân không"],
+  "alternative": "Nếu không có giấy chuyên dụng, dùng túi ngăn đá vừa ổ bánh và ép bớt khí trước khi khóa.",
+  "limit": "Chỉ dùng giấy bọc ghi rõ dùng cho ngăn đá, không dùng giấy sáp thường. Người lớn giúp cắt giấy và dán băng keo.",
+  "why": "Lớp bọc kín giúp giảm không khí và hạn chế bánh bị khô trong ngăn đá.",
+  "source": "https://extension.usu.edu/files-ou/publications/publication/fn501.pdf",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-24",
+  "title": "Gấp mép giấy hai lần để bọc kín bánh mì",
+  "use": "Bọc kín cả ổ bánh mì để cất ngăn đá.",
+  "benefit": "Các nếp gấp giữ lớp bọc sát quanh ổ bánh.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt bánh giữa giấy",
+      "body": "Người lớn cắt giấy chuyên dùng cho ngăn đá. Đặt ổ bánh nguội lên mặt tráng, chừa giấy dư hai đầu.",
+      "alt": "Ổ bánh nằm giữa giấy bọc",
+      "image": "/lessons/y3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chụm hai mép dài",
+      "body": "Nhấc hai cạnh dài lên trên ổ bánh. Áp hai mép vào nhau cho bằng.",
+      "alt": "Hai cạnh giấy chụm trên bánh",
+      "image": "/lessons/y3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Gấp hai lần",
+      "body": "Gấp cả hai mép xuống cùng lúc. Gấp tiếp đến khi giấy ôm sát bánh, không ép bẹp bánh.",
+      "alt": "Nếp gấp dọc ôm sát ổ bánh",
+      "image": "/lessons/y3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gói hai đầu",
+      "body": "Ấn hai góc giấy vào trong như gói quà. Gập phần còn lại sát đầu bánh. Làm tương tự ở đầu kia.",
+      "alt": "Hai góc giấy gập vào đầu ổ",
+      "image": "/lessons/y3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Dán kín",
+      "body": "Dán băng dùng cho ngăn đá lên các nếp gấp. Ghi ngày rồi cho bánh vào ngăn đá.",
+      "alt": "Ổ bánh bọc kín có băng dán",
+      "image": "/lessons/y3-7/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "y2-5",
+  "slug": "y2-5",
+  "status": "published",
+  "keywords": ["Giảm phản chiếu trên khung ảnh bóng"],
+  "needs": ["Khung ảnh nhỏ", "Điện thoại", "Đèn bàn"],
+  "without": ["kính lọc"],
+  "alternative": "Nếu vẫn thấy phản chiếu, đổi vị trí điện thoại hoặc chụp khi ánh sáng cửa sổ dịu hơn.",
+  "limit": "Không tháo kính hoặc di chuyển khung ảnh nặng khi chưa có người lớn giúp. Ảnh chụp có thể không ghi lại hết vết xước rất nhỏ.",
+  "why": "Đèn chiếu thẳng vào mặt bóng thường tạo đốm phản chiếu che mất hình bên dưới.",
+  "source": "https://www.swgde.org/wp-content/uploads/2023/11/2019-07-16-SWGDE-General-Photography-Guidelines.pdf",
+  "publisher": "Scientific Working Group on Digital Evidence · General Photography Guidelines",
+  "reviewed": "2026-12-24",
+  "title": "Dời đèn sang bên để chụp qua kính ít lóa",
+  "use": "Lưu hình ảnh trong khung, chụp mặt kính hoặc ghi lại đồ vật có bề mặt bóng.",
+  "benefit": "Đổi góc và ánh sáng giúp giảm vùng phản chiếu che khuất nội dung.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm đốm lóa",
+      "body": "Đặt khung nằm phẳng, xa mép bàn. Tìm chỗ đèn phản chiếu thành đốm sáng trên kính.",
+      "alt": "Mặt kính khung ảnh phản chiếu đèn",
+      "image": "/lessons/y2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tắt đèn chớp",
+      "body": "Tắt đèn chớp trên điện thoại. Nhờ người lớn xoay đèn bàn và nhìn xem đốm sáng trên kính chạy về đâu.",
+      "alt": "Tay xoay chân đèn cạnh khung ảnh",
+      "image": "/lessons/y2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Dời đèn sang bên",
+      "body": "Nhờ người lớn chuyển đèn sang một bên. Quan sát đến khi đốm sáng rời khỏi ảnh.",
+      "alt": "Đèn được đưa sang một bên",
+      "image": "/lessons/y2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giữ máy song song",
+      "body": "Đưa điện thoại ngay trên giữa khung. Chỉnh cho các cạnh khung thẳng và không thấy bóng đèn.",
+      "alt": "Máy ảnh song song với khung",
+      "image": "/lessons/y2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra nội dung",
+      "body": "Chụp ảnh và xem hình bên trong khung có rõ không. Thử lại ở góc khác nếu còn vùng trắng chói.",
+      "alt": "Màn hình hiện rõ cánh đồng không bị lóa",
+      "image": "/lessons/y2-5/5.webp"
+    }
+  ]
+}

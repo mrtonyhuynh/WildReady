@@ -1,0 +1,54 @@
+{
+  "key": "y2-6",
+  "slug": "y2-6",
+  "status": "published",
+  "keywords": ["Chụp gần đường gân lá"],
+  "needs": ["Điện thoại", "Ống kính kẹp chụp gần", "Lá có gân rõ"],
+  "without": ["kính hiển vi"],
+  "alternative": "Nếu không có ống kính gắn ngoài, dùng chế độ cận cảnh của điện thoại hoặc lùi ra một chút rồi cắt ảnh.",
+  "limit": "Ống kính gắn ngoài không hợp với mọi điện thoại. Không bẻ lá để chụp. Ảnh cận cảnh chỉ cho thấy một phần nhỏ của lá.",
+  "why": "Ống kính macro giúp camera ghi lại các chi tiết nhỏ như đường gân lá.",
+  "source": "https://www.samsungphotographyacademy.com/blog/samsung-macro-photography",
+  "publisher": "Samsung Photography Academy · Macro Photography",
+  "reviewed": "2026-12-24",
+  "title": "Dịch máy tới lui để lấy nét khi chụp sát",
+  "use": "Quan sát gân lá, bề mặt gỗ, vải hoặc chi tiết nhỏ cần ghi lại.",
+  "benefit": "Các đường nhỏ trên lá hiện rõ hơn để so sánh hoặc chia sẻ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm mắt camera",
+      "body": "Mở máy ảnh ở mức 1×. Nhờ người lớn kiểm tra xem máy đang dùng mắt camera nào.",
+      "alt": "Điện thoại và ống kính kẹp",
+      "image": "/lessons/y2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kẹp đúng tâm",
+      "body": "Đặt giữa ống kính chụp gần trùng với mắt camera đang dùng. Nếu ảnh có góc đen, chỉnh lại kẹp.",
+      "alt": "Ống kính kẹp vào camera sau",
+      "image": "/lessons/y2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xem viền ống kính",
+      "body": "Kiểm tra kẹp đã chắc, không bịt mắt camera. Đặt lá nằm phẳng ở nơi đủ sáng.",
+      "alt": "Ống kính đã nằm đúng trên mắt camera",
+      "image": "/lessons/y2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Dịch máy thật chậm",
+      "body": "Hướng máy vào gân lá. Dịch tới lui từng chút đến khi nét gân rõ nhất. Không để kính chạm lá.",
+      "alt": "Gân lá hiện trên màn hình",
+      "image": "/lessons/y2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chụp và xem độ nét",
+      "body": "Chụp vài ảnh rồi phóng to kiểm tra. Nếu đường gân mờ, lau ống kính bằng khăn mềm và thử lại.",
+      "alt": "Các nhánh gân nhỏ trên mặt lá",
+      "image": "/lessons/y2-6/5.webp"
+    }
+  ]
+}

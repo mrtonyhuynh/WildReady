@@ -1,0 +1,59 @@
+{
+  "key": "y3-3",
+  "slug": "y3-3",
+  "status": "published",
+  "keywords": ["Cấp đông súp", "Túi súp đông lạnh"],
+  "needs": [
+    "Súp đã làm lạnh",
+    "Túi khóa kín dùng cho ngăn đá",
+    "Ca thành cao",
+    "Khay có gờ"
+  ],
+  "without": ["máy hút chân không"],
+  "alternative": "Rã đông một túi súp trong tủ lạnh rồi hâm nóng trước khi ăn.",
+  "limit": "Người lớn chia súp mới nấu vào hộp nông, cho vào ngăn mát ngay. Không để ngoài quá 2 giờ, hoặc quá 1 giờ nếu trời trên 32 °C.",
+  "why": "Túi dẹt chiếm ít chỗ và có thể xếp chồng sau khi đông cứng.",
+  "source": "https://extension.oregonstate.edu/sites/extd8/files/documents/pnw296.pdf",
+  "publisher": "Oregon State University Extension Service · Pacific Northwest Extension",
+  "reviewed": "2026-12-24",
+  "title": "Ép túi súp nằm phẳng trước khi đông",
+  "use": "Cất từng phần súp để dùng vào bữa sau.",
+  "benefit": "Các túi dẹt dễ xếp gọn khi đã đông cứng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Dựng túi trong ca",
+      "body": "Ghi tên món và ngày lên túi. Đặt túi mở miệng trong ca cao để túi không đổ.",
+      "alt": "Túi mở trong ca cao",
+      "image": "/lessons/y3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Múc súp lạnh",
+      "body": "Nhờ người lớn múc một phần súp đã lạnh vào túi. Chừa chỗ cho súp nở khi đông.",
+      "alt": "Muôi đưa súp vào túi",
+      "image": "/lessons/y3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Khóa kín",
+      "body": "Vuốt nhẹ để đẩy bớt khí ra ngoài. Lau sạch miệng túi rồi miết kín từ đầu này đến đầu kia.",
+      "alt": "Tay ép khí và đóng khóa",
+      "image": "/lessons/y3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Dàn mỏng",
+      "body": "Đặt túi nằm ngang trên khay có gờ. Nếu không rỉ, cho cả khay vào ngăn đá.",
+      "alt": "Túi súp dàn phẳng trên khay",
+      "image": "/lessons/y3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xếp khi đã cứng",
+      "body": "Khi túi cứng như một tấm bảng, mới xếp chồng các túi. Để túi cũ lên trên.",
+      "alt": "Các túi súp đông dẹt xếp chồng",
+      "image": "/lessons/y3-3/5.webp"
+    }
+  ]
+}

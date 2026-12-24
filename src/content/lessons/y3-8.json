@@ -1,0 +1,54 @@
+{
+  "key": "y3-8",
+  "slug": "y3-8",
+  "status": "published",
+  "keywords": ["Cháy lạnh", "Rau củ đông lạnh", "An toàn thực phẩm"],
+  "needs": ["Túi rau đông lạnh", "Nhiệt kế ngăn đá"],
+  "without": ["máy hút chân không"],
+  "alternative": "Ép bớt khí ra khỏi túi trước khi đóng kín để rau ít bị khô.",
+  "limit": "Màu rau và nhiệt độ hiện tại không cho biết rau từng tan đá bao lâu. Nếu không rõ cách bảo quản, đừng nếm thử. Nhờ người lớn kiểm tra.",
+  "why": "Không khí lọt vào gói có thể làm bề mặt rau khô, nhạt màu và kém ngon.",
+  "source": "https://extension.usu.edu/preserve-the-harvest/freezing-basics",
+  "publisher": "Utah State University Extension",
+  "reviewed": "2026-12-24",
+  "title": "Nhận ra chỗ rau bị khô trong ngăn đá",
+  "use": "Kiểm tra gói rau để nhận ra dấu hiệu giảm chất lượng do cháy lạnh.",
+  "benefit": "Tìm được chỗ rau bị khô để kiểm tra lại cách đóng túi.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Xem túi còn kín không",
+      "body": "Tìm lỗ thủng hoặc mép túi bị hở. Không khí lọt vào dễ làm rau mất nước.",
+      "alt": "Túi đậu trong ngăn đá",
+      "image": "/lessons/y3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đưa ra chỗ sáng",
+      "body": "Nhìn qua túi trong. Tìm hạt hoặc miếng rau có màu nhạt hơn các miếng bên cạnh.",
+      "alt": "Túi đậu dưới ánh sáng",
+      "image": "/lessons/y3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm hạt nhăn khô",
+      "body": "Chỗ nhạt màu, khô và nhăn có thể bị cháy lạnh. Đá bám bên ngoài chưa đủ để kết luận.",
+      "alt": "Hạt nhạt màu giữa các hạt xanh",
+      "image": "/lessons/y3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "So hai hạt",
+      "body": "Hạt khô thường teo hơn hạt còn căng. Nếu luôn giữ đông đúng cách, vết khô chỉ làm rau kém ngon.",
+      "alt": "Hạt khô và hạt xanh trên đĩa",
+      "image": "/lessons/y3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đọc nhiệt kế thật",
+      "body": "Nhờ người lớn xem nhiệt kế của nhà mình. Ngăn đá cần ở −18 °C hoặc lạnh hơn. Số trên ảnh chỉ để minh họa.",
+      "alt": "Nhiệt kế trong ngăn đá",
+      "image": "/lessons/y3-8/5.webp"
+    }
+  ]
+}

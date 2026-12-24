@@ -40,6 +40,9 @@ import {
   Wheat,
   ShowerHead,
   Briefcase,
+  PaintRoller,
+  Camera,
+  Snowflake,
   ChevronRight,
 } from "@lucide/astro";
 import stages from "../data/guide.json";
@@ -129,6 +132,9 @@ const icons = [
   Wheat,
   ShowerHead,
   Briefcase,
+  PaintRoller,
+  Camera,
+  Snowflake,
 ];
 const heading =
   lesson?.title || nav.find(([path]) => path === route)?.[1] || "WildReady";
@@ -403,7 +409,7 @@ const isGuide = route === "cam-nang",
             )}
           </div>
           <div class="picks">
-            {["x1-4", "x2-6", "x3-4"].map((k) => {
+            {["y1-3", "y2-4", "y3-1"].map((k) => {
               const item = lessons.find((l) => l.key === k)!;
               return (
                 <a href={item.url}>

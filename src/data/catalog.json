@@ -6660,5 +6660,341 @@
     "risk": "screen",
     "requires": "Dây da có lỗ sẵn, Thước, Bút, Kìm đục xoay",
     "need": "Thêm lỗ trên dải da thủ công để điều chỉnh độ vừa của món đồ nhẹ."
+  },
+  {
+    "id": "y1-1",
+    "title": "Thử hai màu sơn khi đã khô",
+    "topic": 26,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mẩu gỗ cùng loại với đồ cần sơn, Hai màu sơn thủ công gốc nước, Cọ sạch",
+    "need": "So màu cho khung ảnh, hộp gỗ hoặc bảng tên."
+  },
+  {
+    "id": "y1-2",
+    "title": "Chặn sơn lem bằng một lớp màu nền",
+    "topic": 26,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Tấm mẫu đã sơn khô, Băng keo giấy dùng khi sơn, Cọ, Sơn nền và màu mới",
+    "need": "Tạo sọc thẳng trên nắp hộp, biển gỗ hoặc khung ảnh."
+  },
+  {
+    "id": "y1-3",
+    "title": "Chấm mút gần khô để in hình qua khuôn",
+    "topic": 26,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khuôn khoét hình, Băng giấy, Bìa hoặc gỗ mới, Mút sạch, Sơn gốc nước, Giấy nháp",
+    "need": "In ký hiệu lên hộp đựng, thẻ cây hoặc bìa sổ."
+  },
+  {
+    "id": "y1-4",
+    "title": "Nhúng cọ một phần ba để sơn ít nhỏ giọt",
+    "topic": 26,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cọ nhỏ, Sơn thủ công gốc nước, Khay sơn nhỏ, Mẫu gỗ mới hoặc bìa, Khăn lót",
+    "need": "Sơn cạnh hộp, nan gỗ và các góc hẹp."
+  },
+  {
+    "id": "y1-5",
+    "title": "Dùng gân khay để con lăn thấm sơn đều",
+    "topic": 26,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Con lăn mini, Khay có gân, Sơn thủ công gốc nước, Mẫu gỗ mới hoặc bìa, Khăn lót",
+    "need": "Lấy vừa đủ sơn để phủ bìa cứng hoặc tấm gỗ."
+  },
+  {
+    "id": "y1-6",
+    "title": "Lăn chữ W để phủ đều mảng rộng",
+    "topic": 26,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Con lăn mini, Khay sơn, Sơn thủ công gốc nước, Tấm bìa lớn hoặc gỗ mới, Khăn lót",
+    "need": "Phủ mặt kệ, tấm bảng hoặc nắp thùng gỗ mới."
+  },
+  {
+    "id": "y1-7",
+    "title": "Rửa và hong cọ để lông không cong",
+    "topic": 26,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Cọ vừa dùng sơn gốc nước, Giấy nháp, Chậu riêng, Nước và xà phòng dịu",
+    "need": "Làm sạch cọ sau khi vẽ mẫu bằng sơn thủ công gốc nước."
+  },
+  {
+    "id": "y1-8",
+    "title": "Lọc vảy sơn khô bằng lưới mịn",
+    "topic": 26,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Sơn gốc nước, Lưới lọc sơn, Hộp sạch, Que khuấy",
+    "need": "Lọc sơn thủ công gốc nước trước khi dùng trên mẫu gỗ mới hoặc bìa."
+  },
+  {
+    "id": "y2-1",
+    "title": "Đặt thước cùng mặt vật để chụp lại kích thước",
+    "topic": 27,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Điện thoại có camera, Thước có vạch chia, Chìa khóa kim loại",
+    "need": "Ghi lại kích thước một con ốc, vết xước, món đồ nhỏ hoặc chi tiết cần sửa."
+  },
+  {
+    "id": "y2-2",
+    "title": "Canh lưới để chụp trang giấy không bị xiên",
+    "topic": 27,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Điện thoại có camera, Trang vở, Bàn phẳng",
+    "need": "Lưu bài tập, ghi chú sửa chữa, sơ đồ lắp ráp hoặc trang hướng dẫn."
+  },
+  {
+    "id": "y2-3",
+    "title": "Làm dịu bóng nắng bằng rèm mỏng",
+    "topic": 27,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Điện thoại có camera, Màn vải mỏng màu sáng, Cốc sứ nhỏ",
+    "need": "Chụp đồ gốm, món đồ sửa chữa hoặc vật nhỏ cạnh cửa sổ có nắng gắt."
+  },
+  {
+    "id": "y2-4",
+    "title": "Hắt sáng bằng bìa trắng để thấy rõ mặt tối",
+    "topic": 27,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Điện thoại có camera, Tấm bìa trắng sạch, Quả táo",
+    "need": "Chụp trái cây, đồ sửa chữa nhỏ hoặc vật có một bên bị bóng tối."
+  },
+  {
+    "id": "y2-5",
+    "title": "Dời đèn sang bên để chụp qua kính ít lóa",
+    "topic": 27,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khung ảnh nhỏ, Điện thoại, Đèn bàn",
+    "need": "Lưu hình ảnh trong khung, chụp mặt kính hoặc ghi lại đồ vật có bề mặt bóng."
+  },
+  {
+    "id": "y2-6",
+    "title": "Dịch máy tới lui để lấy nét khi chụp sát",
+    "topic": 27,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Điện thoại, Ống kính kẹp chụp gần, Lá có gân rõ",
+    "need": "Quan sát gân lá, bề mặt gỗ, vải hoặc chi tiết nhỏ cần ghi lại."
+  },
+  {
+    "id": "y2-7",
+    "title": "Kê máy và hẹn giờ để chụp vật nhỏ ít rung",
+    "topic": 27,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Điện thoại, Sách nhẹ, Vít nhỏ, Chế độ hẹn giờ camera",
+    "need": "Chụp vít, ốc, vết nứt nhỏ hoặc ảnh cần lặp lại từ cùng vị trí."
+  },
+  {
+    "id": "y2-8",
+    "title": "Đánh dấu chỗ đặt máy để chụp lại đúng góc",
+    "topic": 27,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Chậu cây, Điện thoại, Giá đỡ thấp, Băng giấy",
+    "need": "Theo dõi cây con, sửa chữa đang tiến hành hoặc thay đổi trong khu vườn."
+  },
+  {
+    "id": "y3-1",
+    "title": "Trải quả thành một lớp để đông rời",
+    "topic": 28,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Việt quất, Khay nướng, Túi dùng cho ngăn đá",
+    "need": "Lấy một ít việt quất đông cho sinh tố, cháo yến mạch hoặc bánh."
+  },
+  {
+    "id": "y3-2",
+    "title": "Chia rau thơm thành viên đá để nấu từng bữa",
+    "topic": 28,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Rau thơm tươi, Dao, Khay đá, Nước, Túi dùng cho ngăn đá",
+    "need": "Thêm một viên rau thơm vào súp, món hầm hoặc nước sốt."
+  },
+  {
+    "id": "y3-3",
+    "title": "Ép túi súp nằm phẳng trước khi đông",
+    "topic": 28,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Súp đã làm lạnh, Túi khóa kín dùng cho ngăn đá, Ca thành cao, Khay có gờ",
+    "need": "Cất từng phần súp để dùng vào bữa sau."
+  },
+  {
+    "id": "y3-4",
+    "title": "Chừa chỗ cho nước dùng nở khi đông",
+    "topic": 28,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Nước dùng đã nguội, Hộp nhựa chuyên dùng cho ngăn đá, Nhãn",
+    "need": "Đông một phần nước dùng để thêm vào súp hoặc món hầm."
+  },
+  {
+    "id": "y3-5",
+    "title": "Chần đậu que rồi làm lạnh ngay trước khi trữ đông",
+    "topic": 28,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Đậu que, Nồi nước sôi, Rổ chần, Tô nước đá",
+    "need": "Chuẩn bị đậu que để cất trong ngăn đá và nấu món ăn sau này."
+  },
+  {
+    "id": "y3-6",
+    "title": "Chần bông cải xanh bằng hơi nước",
+    "topic": 28,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bông cải xanh, Nồi có nắp kín, Rổ hấp, Tô nước đá",
+    "need": "Chuẩn bị bông cải xanh để cất đông và dùng trong món nấu."
+  },
+  {
+    "id": "y3-7",
+    "title": "Gấp mép giấy hai lần để bọc kín bánh mì",
+    "topic": 28,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bánh mì đã nguội, Giấy bọc ngăn đá, Băng dán ngăn đá",
+    "need": "Bọc kín cả ổ bánh mì để cất ngăn đá."
+  },
+  {
+    "id": "y3-8",
+    "title": "Nhận ra chỗ rau bị khô trong ngăn đá",
+    "topic": 28,
+    "phase": 14,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi rau đông lạnh, Nhiệt kế ngăn đá",
+    "need": "Kiểm tra gói rau để nhận ra dấu hiệu giảm chất lượng do cháy lạnh."
   }
 ]

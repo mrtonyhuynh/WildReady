@@ -1,0 +1,54 @@
+{
+  "key": "y2-1",
+  "slug": "y2-1",
+  "status": "published",
+  "keywords": ["Chụp vật nhỏ có thước làm chuẩn"],
+  "needs": ["Điện thoại có camera", "Thước có vạch chia", "Chìa khóa kim loại"],
+  "without": ["máy ảnh chuyên dụng"],
+  "alternative": "Nếu không có thước, đặt cạnh vật một món đồ có kích thước đã biết và ghi rõ đó là món gì.",
+  "limit": "Chỉ dùng ảnh để ước lượng. Đo trực tiếp khi cần kích thước chính xác. Không chia sẻ ảnh chìa khóa đang dùng.",
+  "why": "Thước nằm cạnh vật và cùng độ cao giúp người xem so sánh kích thước dễ hơn.",
+  "source": "https://www.swgde.org/wp-content/uploads/2023/11/2019-07-16-SWGDE-General-Photography-Guidelines.pdf",
+  "publisher": "Scientific Working Group on Digital Evidence · General Photography Guidelines",
+  "reviewed": "2026-12-24",
+  "title": "Đặt thước cùng mặt vật để chụp lại kích thước",
+  "use": "Ghi lại kích thước một con ốc, vết xước, món đồ nhỏ hoặc chi tiết cần sửa.",
+  "benefit": "Người khác dễ hình dung vật lớn nhỏ ra sao trước khi tìm đồ thay thế.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt vật nằm phẳng",
+      "body": "Chọn nền trơn để thấy rõ viền vật. Thử với chìa khóa cũ không còn dùng.",
+      "alt": "Chìa khóa trên nền phẳng",
+      "image": "/lessons/y2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt thước sát bên",
+      "body": "Cho thước và chìa khóa cùng nằm trên mặt bàn. Đặt thước dọc chiều dài chìa khóa.",
+      "alt": "Thước đặt dọc chìa khóa",
+      "image": "/lessons/y2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chụp từ trên xuống",
+      "body": "Đưa máy lên giữa vật. Giữ điện thoại song song với bàn.",
+      "alt": "Điện thoại nằm song song với bàn",
+      "image": "/lessons/y2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Giữ đủ hai đầu",
+      "body": "Lấy cả chìa khóa và các vạch thước vào ảnh. Chạm vào thước để lấy nét rồi chụp.",
+      "alt": "Cả hai đầu chìa khóa và vạch thước trong khung",
+      "image": "/lessons/y2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Xem lại vạch thước",
+      "body": "Phóng to ảnh xem có đọc được vạch ở hai đầu không. Dùng thước thật để đo, đừng lấy số từ ảnh minh họa.",
+      "alt": "Ảnh chụp thẳng chìa khóa cạnh thước",
+      "image": "/lessons/y2-1/5.webp"
+    }
+  ]
+}

@@ -270,5 +270,29 @@
   {
     "title": "Khâu, làm mịn và ghép đồ da",
     "ids": ["x3-5", "x3-6", "x3-7", "x3-8"]
+  },
+  {
+    "title": "Thử màu, chặn lem và quét sơn",
+    "ids": ["y1-1", "y1-2", "y1-3", "y1-4"]
+  },
+  {
+    "title": "Lăn sơn, rửa cọ và lọc cặn",
+    "ids": ["y1-5", "y1-6", "y1-7", "y1-8"]
+  },
+  {
+    "title": "Chụp đúng tỉ lệ và làm dịu bóng",
+    "ids": ["y2-1", "y2-2", "y2-3", "y2-4"]
+  },
+  {
+    "title": "Giảm lóa và chụp rõ chi tiết",
+    "ids": ["y2-5", "y2-6", "y2-7", "y2-8"]
+  },
+  {
+    "title": "Cấp đông rời và chia phần đồ lỏng",
+    "ids": ["y3-1", "y3-2", "y3-3", "y3-4"]
+  },
+  {
+    "title": "Chần rau, gói kín và nhận ra chỗ khô",
+    "ids": ["y3-5", "y3-6", "y3-7", "y3-8"]
   }
 ]

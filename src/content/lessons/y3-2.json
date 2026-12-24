@@ -1,0 +1,54 @@
+{
+  "key": "y3-2",
+  "slug": "y3-2",
+  "status": "published",
+  "keywords": ["Rau thơm đông lạnh", "Viên rau thơm"],
+  "needs": ["Rau thơm tươi", "Dao", "Khay đá", "Nước", "Túi dùng cho ngăn đá"],
+  "without": ["dầu"],
+  "alternative": "Làm riêng từng loại rau và ghi tên lên túi để khỏi nhầm.",
+  "limit": "Người lớn dùng dao. Dùng rau sạch và nước uống được. Cất đông ngay. Viên rau dùng cho món nấu chín.",
+  "why": "Các viên nhỏ giúp chia rau thơm thành từng phần dễ dùng.",
+  "source": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/five-ways-preserve-fresh-herbs.pdf",
+  "publisher": "Oregon State University Extension Service",
+  "reviewed": "2026-12-24",
+  "title": "Chia rau thơm thành viên đá để nấu từng bữa",
+  "use": "Thêm một viên rau thơm vào súp, món hầm hoặc nước sốt.",
+  "benefit": "Rau thơm được chia thành phần nhỏ để dùng dần.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rửa rau",
+      "body": "Rửa rau thơm dưới vòi nước sạch. Để ráo.",
+      "alt": "Rau thơm được rửa dưới vòi",
+      "image": "/lessons/y3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cắt nhỏ",
+      "body": "Nhờ người lớn cắt lá thành miếng nhỏ trên thớt.",
+      "alt": "Người lớn cắt rau trên thớt",
+      "image": "/lessons/y3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chia vào khay",
+      "body": "Cho rau vào từng ô khay đá, chỉ đầy khoảng hai phần ba.",
+      "alt": "Rau chia vào từng ô khay đá",
+      "image": "/lessons/y3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Thêm nước và đông",
+      "body": "Rót nước sạch vào từng ô vừa đủ phủ rau. Đặt khay phẳng trong ngăn đá đến khi đông cứng.",
+      "alt": "Khay rau có nước trong ngăn đá",
+      "image": "/lessons/y3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Cất các viên",
+      "body": "Lấy viên đông ra, cho vào túi kín dùng cho ngăn đá. Ghi tên rau và ngày.",
+      "alt": "Viên đá rau thơm rơi vào túi",
+      "image": "/lessons/y3-2/5.webp"
+    }
+  ]
+}

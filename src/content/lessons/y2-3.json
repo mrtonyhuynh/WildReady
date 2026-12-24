@@ -1,0 +1,54 @@
+{
+  "key": "y2-3",
+  "slug": "y2-3",
+  "status": "published",
+  "keywords": ["Làm dịu ánh nắng khi chụp"],
+  "needs": ["Điện thoại có camera", "Màn vải mỏng màu sáng", "Cốc sứ nhỏ"],
+  "without": ["đèn chụp ảnh"],
+  "alternative": "Nếu không có rèm mỏng, chuyển cốc vào chỗ sáng râm gần cửa sổ.",
+  "limit": "Chỉ dùng rèm đã lắp chắc và khô. Trẻ không trèo, không kéo rèm và không tự mở cửa sổ.",
+  "why": "Vải mỏng làm ánh sáng cửa sổ dịu hơn, nên bóng đậm trên cốc thường nhẹ đi.",
+  "source": "https://www.replicasurfaces.com/blogs/q-as/how-do-i-use-reflectors-or-diffusers-in-food-photography",
+  "publisher": "Replica Surfaces · Reflectors and diffusers",
+  "reviewed": "2026-12-24",
+  "title": "Làm dịu bóng nắng bằng rèm mỏng",
+  "use": "Chụp đồ gốm, món đồ sửa chữa hoặc vật nhỏ cạnh cửa sổ có nắng gắt.",
+  "benefit": "Ánh sáng bớt gắt giúp màu và hình dáng của cốc dễ nhìn hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn đường viền bóng",
+      "body": "Đặt cốc trên bàn gần cửa sổ. Nhìn viền bóng đậm và sắc trên bàn.",
+      "alt": "Bóng đậm của cốc trong nắng",
+      "image": "/lessons/y2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Che nắng trực tiếp",
+      "body": "Nhờ người lớn kéo rèm trắng mỏng vào giữa cửa sổ và cốc.",
+      "alt": "Tay kéo rèm mỏng che nắng",
+      "image": "/lessons/y2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm bóng mềm",
+      "body": "Nhìn lại chỗ bóng cốc. Viền bóng mờ dần vì ánh sáng tỏa qua cả tấm rèm.",
+      "alt": "Ánh sáng xuyên qua rèm trắng",
+      "image": "/lessons/y2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt cốc trong ánh sáng dịu",
+      "body": "Để cốc cạnh cửa sổ sau rèm, không đặt sát kính nóng hoặc nơi có thể rơi.",
+      "alt": "Cốc bên cửa sổ có rèm",
+      "image": "/lessons/y2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chụp và so bóng",
+      "body": "Chụp cốc rồi xem phần sáng và bóng. Nếu ảnh vẫn chói, lùi cốc vào vùng râm và thử lại.",
+      "alt": "Bóng dưới cốc có mép mềm",
+      "image": "/lessons/y2-3/5.webp"
+    }
+  ]
+}

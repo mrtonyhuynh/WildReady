@@ -1,0 +1,60 @@
+{
+  "key": "y1-5",
+  "slug": "y1-5",
+  "status": "published",
+  "keywords": ["Nạp sơn đều lên con lăn mini"],
+  "needs": [
+    "Con lăn mini",
+    "Khay có gân",
+    "Sơn thủ công gốc nước",
+    "Mẫu gỗ mới hoặc bìa",
+    "Khăn lót"
+  ],
+  "without": ["máy phun"],
+  "alternative": "Dùng cọ bản rộng nếu không có con lăn mini.",
+  "limit": "Cùng người lớn dùng sơn thủ công gốc nước ở nơi thoáng. Làm theo nhãn và rửa tay sau khi sơn.",
+  "why": "Lăn qua gân khay giúp phân bố sơn đều trên mặt lăn.",
+  "source": "https://vitools.co.uk/product/paint-tray/",
+  "publisher": "Vi Tools",
+  "reviewed": "2026-12-24",
+  "title": "Dùng gân khay để con lăn thấm sơn đều",
+  "use": "Lấy vừa đủ sơn để phủ bìa cứng hoặc tấm gỗ.",
+  "benefit": "Con lăn có lượng sơn vừa phải sẽ ít tạo vệt đậm và giọt sơn.",
+  "steps": [
+    {
+      "image": "/lessons/y1-5/1.webp",
+      "body": "Đặt khay nằm vững. Tìm phần sâu đựng sơn và phần dốc có gân.",
+      "title": "Nhìn hai phần khay",
+      "alt": "Con lăn trên khay trống có gân",
+      "id": "step-1"
+    },
+    {
+      "image": "/lessons/y1-5/2.webp",
+      "body": "Nhờ người lớn rót ít sơn vào phần sâu. Đừng để sơn ngập các gân.",
+      "title": "Để phần gân trống",
+      "alt": "Sơn xanh nhạt rót vào phần sâu",
+      "id": "step-2"
+    },
+    {
+      "image": "/lessons/y1-5/3.webp",
+      "body": "Cho một mặt con lăn chạm sơn rồi kéo lên dốc. Không nhấn chìm cả con lăn.",
+      "title": "Chạm nhẹ vào sơn",
+      "alt": "Con lăn chạm sơn trong lòng khay",
+      "id": "step-3"
+    },
+    {
+      "image": "/lessons/y1-5/4.webp",
+      "body": "Lăn tới lui trên dốc để cả vòng thấm đều. Nếu còn mảng khô, lấy thêm chút sơn.",
+      "title": "Lăn trên gân",
+      "alt": "Con lăn đi trên các gân nổi",
+      "id": "step-4"
+    },
+    {
+      "image": "/lessons/y1-5/5.webp",
+      "body": "Mặt lăn đều màu và không nhỏ giọt là vừa. Nếu còn giọt, lăn thêm vài lượt trên gân.",
+      "title": "Nhấc lên xem",
+      "alt": "Mặt lăn đều màu khi nhấc lên",
+      "id": "step-5"
+    }
+  ]
+}

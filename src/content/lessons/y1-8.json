@@ -1,0 +1,54 @@
+{
+  "key": "y1-8",
+  "slug": "y1-8",
+  "status": "published",
+  "keywords": ["Lọc vụn sơn khô"],
+  "needs": ["Sơn gốc nước", "Lưới lọc sơn", "Hộp sạch", "Que khuấy"],
+  "without": ["máy khuấy"],
+  "alternative": "Nếu sơn không có vụn và nhãn không yêu cầu lọc, khuấy nhẹ rồi lấy lượng nhỏ dùng ngay.",
+  "limit": "Người lớn lọc sơn gốc nước còn tốt. Không dùng lại sơn mốc, hôi hoặc đông cứng. Dụng cụ sơn phải để riêng với đồ ăn.",
+  "why": "Vảy sơn khô có thể bám vào cọ hoặc làm bề mặt sơn lợn cợn.",
+  "source": "https://trimaco.com/blog/how-to-use-paint-strainers/amp/",
+  "publisher": "Trimaco",
+  "reviewed": "2026-12-24",
+  "title": "Lọc vảy sơn khô bằng lưới mịn",
+  "use": "Lọc sơn thủ công gốc nước trước khi dùng trên mẫu gỗ mới hoặc bìa.",
+  "benefit": "Loại bỏ vụn khô để nét sơn trên mẫu mịn hơn.",
+  "steps": [
+    {
+      "image": "/lessons/y1-8/1.webp",
+      "body": "Nhìn mặt sơn. Vài vảy khô nhỏ có thể mắc vào cọ và để lại cục trên mặt gỗ.",
+      "title": "Tìm vảy khô",
+      "alt": "Vảy khô nổi trên sơn vàng",
+      "id": "step-1"
+    },
+    {
+      "image": "/lessons/y1-8/2.webp",
+      "body": "Người lớn đặt lưới lên miệng cốc, giữ cho lưới không trượt.",
+      "title": "Cố định lưới",
+      "alt": "Lưới lọc nằm trong hộp sạch",
+      "id": "step-2"
+    },
+    {
+      "image": "/lessons/y1-8/3.webp",
+      "body": "Người lớn khuấy phần sơn lỏng bằng que sạch. Không cạo lớp khô quanh miệng hộp.",
+      "title": "Khuấy nhẹ",
+      "alt": "Que gỗ khuấy sơn",
+      "id": "step-3"
+    },
+    {
+      "image": "/lessons/y1-8/4.webp",
+      "body": "Người lớn rót chậm từng ít một. Đợi sơn chảy xuống rồi mới rót thêm.",
+      "title": "Rót vào giữa lưới",
+      "alt": "Dòng sơn đổ vào giữa lưới",
+      "id": "step-4"
+    },
+    {
+      "image": "/lessons/y1-8/5.webp",
+      "body": "Để vảy khô nằm lại trên lưới. Không ép chúng qua mắt lưới. Quét thử sơn vừa lọc lên bìa.",
+      "title": "Nhấc lưới",
+      "alt": "Các vảy khô còn trên lưới",
+      "id": "step-5"
+    }
+  ]
+}

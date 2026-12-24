@@ -1,0 +1,54 @@
+{
+  "key": "y3-4",
+  "slug": "y3-4",
+  "status": "published",
+  "keywords": ["Chừa khoảng trống", "Đông nước dùng", "Nở khi đông"],
+  "needs": ["Nước dùng đã nguội", "Hộp nhựa chuyên dùng cho ngăn đá", "Nhãn"],
+  "without": ["hộp thủy tinh"],
+  "alternative": "Dùng nước dùng đông lạnh để nấu súp hoặc cơm.",
+  "limit": "Dùng nước dùng đã được người lớn chia vào hộp nông và làm lạnh ngay sau khi nấu. Dùng hộp nhựa chuyên cho ngăn đá.",
+  "why": "Khoảng trống giúp nước dùng có chỗ nở mà không làm bật nắp hoặc nứt hộp.",
+  "source": "https://extension.oregonstate.edu/sites/extd8/files/documents/pnw296.pdf",
+  "publisher": "Oregon State University Extension Service · Pacific Northwest Extension",
+  "reviewed": "2026-12-24",
+  "title": "Chừa chỗ cho nước dùng nở khi đông",
+  "use": "Đông một phần nước dùng để thêm vào súp hoặc món hầm.",
+  "benefit": "Hộp có chỗ cho nước dùng nở khi thành đá.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hộp thành thẳng",
+      "body": "Chọn hộp miệng rộng có nắp kín. Tìm vạch tối đa khi cấp đông, nếu có.",
+      "alt": "Hộp thành thẳng và nắp",
+      "image": "/lessons/y3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Rót khi đã lạnh",
+      "body": "Người lớn rót nước dùng lạnh. Dừng khi còn một khoảng dưới miệng hộp.",
+      "alt": "Nước dùng được rót vào hộp",
+      "image": "/lessons/y3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nhìn ngang khoảng trống",
+      "body": "Không vượt vạch cấp đông. Với hộp miệng rộng gần 1 lít, chừa ít nhất 2,5 cm dưới nắp.",
+      "alt": "Khoảng trống giữa mặt nước và miệng hộp",
+      "image": "/lessons/y3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đóng nắp và ghi nhãn",
+      "body": "Lau mép hộp, đóng nắp chắc rồi ghi tên món và ngày.",
+      "alt": "Nắp được ấn kín",
+      "image": "/lessons/y3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giữ hộp đứng",
+      "body": "Đặt hộp thẳng đứng trên mặt phẳng trong ngăn đá. Khi nước dùng đã đông cứng, mới xếp chồng.",
+      "alt": "Hộp nước dùng đông đặt đứng",
+      "image": "/lessons/y3-4/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "key": "y1-1",
+  "slug": "y1-1",
+  "status": "published",
+  "keywords": ["Thử màu trên miếng mẫu"],
+  "needs": [
+    "Mẩu gỗ cùng loại với đồ cần sơn",
+    "Hai màu sơn thủ công gốc nước",
+    "Cọ sạch"
+  ],
+  "without": ["bảng màu"],
+  "alternative": "Nếu chưa có miếng gỗ, dùng bìa mẫu sạch và ghi tên màu ở mặt sau.",
+  "limit": "Cùng người lớn dùng sơn thủ công gốc nước ở nơi thoáng. Làm theo nhãn và rửa tay sau khi sơn.",
+  "why": "Màu trên màn hình có thể khác màu sơn thật. Ánh sáng cũng làm màu trông khác đi.",
+  "source": "https://www.sherwin-williams.com/homeowners/products/color-to-go?colorPartNumber=SW6208",
+  "publisher": "Sherwin-Williams",
+  "reviewed": "2026-12-24",
+  "title": "Thử hai màu sơn khi đã khô",
+  "use": "So màu cho khung ảnh, hộp gỗ hoặc bảng tên.",
+  "benefit": "Nhìn màu thật dưới ánh sáng ban ngày giúp con chọn màu hợp mắt.",
+  "steps": [
+    {
+      "image": "/lessons/y1-1/1.webp",
+      "body": "Chọn một mẩu gỗ giống mặt hộp hoặc khung muốn sơn. Nhờ người lớn khuấy riêng từng màu.",
+      "title": "Chọn đúng nền",
+      "alt": "Hai lọ sơn xanh cạnh mẩu gỗ sáng",
+      "id": "step-1"
+    },
+    {
+      "image": "/lessons/y1-1/2.webp",
+      "body": "Quét một ô mỏng bên trái. Chừa chỗ bên phải để thử màu còn lại.",
+      "title": "Quét ô thứ nhất",
+      "alt": "Cọ quét ô xanh nhạt bên trái",
+      "id": "step-2"
+    },
+    {
+      "image": "/lessons/y1-1/3.webp",
+      "body": "Dùng cọ sạch cho màu thứ hai. Giữ hai ô cách nhau một khe nhỏ.",
+      "title": "Quét ô bên cạnh",
+      "alt": "Ô xanh đậm ngay cạnh ô nhạt",
+      "id": "step-3"
+    },
+    {
+      "image": "/lessons/y1-1/4.webp",
+      "body": "Đặt mẫu nằm yên cho khô theo nhãn sơn. Đừng chạm vào lớp sơn ướt.",
+      "title": "Đợi khô",
+      "alt": "Hai ô sơn đã khô trên cùng nền gỗ",
+      "id": "step-4"
+    },
+    {
+      "image": "/lessons/y1-1/5.webp",
+      "body": "Đưa tấm mẫu tới nơi đặt món đồ. So hai ô dưới ánh sáng ban ngày rồi thử lại dưới đèn.",
+      "title": "So màu ở nơi dùng",
+      "alt": "Tấm mẫu đặt sát tường gần cửa sổ",
+      "id": "step-5"
+    }
+  ]
+}

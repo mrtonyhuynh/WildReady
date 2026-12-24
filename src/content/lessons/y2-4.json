@@ -1,0 +1,54 @@
+{
+  "key": "y2-4",
+  "slug": "y2-4",
+  "status": "published",
+  "keywords": ["Hắt sáng bằng bìa trắng"],
+  "needs": ["Điện thoại có camera", "Tấm bìa trắng sạch", "Quả táo"],
+  "without": ["đèn phụ"],
+  "alternative": "Có thể dùng một tờ giấy trắng cứng thay cho bìa.",
+  "limit": "Bìa chỉ hắt lại một phần ánh sáng. Nó không làm ảnh sáng đều trong mọi tình huống. Để bìa tựa chắc, không che lối đi hoặc chạm vào đồ nóng.",
+  "why": "Bìa trắng phản chiếu ánh sáng cửa sổ vào phía đang tối của quả táo.",
+  "source": "https://www.samsungphotographyacademy.com/blog/samsung-macro-photography",
+  "publisher": "Samsung Photography Academy · Macro Photography",
+  "reviewed": "2026-12-24",
+  "title": "Hắt sáng bằng bìa trắng để thấy rõ mặt tối",
+  "use": "Chụp trái cây, đồ sửa chữa nhỏ hoặc vật có một bên bị bóng tối.",
+  "benefit": "Chi tiết ở phía tối dễ thấy hơn mà không cần thêm đèn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đặt táo cạnh cửa sổ",
+      "body": "Đặt quả táo trên bàn, để ánh sáng cửa sổ chiếu từ một bên.",
+      "alt": "Quả táo đỏ với một bên tối",
+      "image": "/lessons/y2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm bên tối",
+      "body": "Nếu nắng từ bên trái, nhìn nửa phải của quả táo. Chuẩn bị một tấm bìa trắng lớn hơn táo.",
+      "alt": "Tấm bìa trắng bên phải quả táo",
+      "image": "/lessons/y2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt bìa phía đối diện",
+      "body": "Dựng bìa trắng đối diện cửa sổ, gần phía tối của táo. Để bìa tựa vững.",
+      "alt": "Bìa dựng đối diện cửa sổ",
+      "image": "/lessons/y2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xoay bìa để hắt sáng",
+      "body": "Xoay mặt bìa về phía cửa sổ và quả táo. Di chuyển bìa gần hơn một chút nếu bóng còn đậm.",
+      "alt": "Bìa gần mặt tối của táo",
+      "image": "/lessons/y2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chụp thử rồi kiểm tra",
+      "body": "Chụp ảnh và xem hai phía quả táo. Dời bìa nếu nó che táo hoặc làm nền ảnh quá sáng.",
+      "alt": "Mặt bên phải quả táo sáng hơn",
+      "image": "/lessons/y2-4/5.webp"
+    }
+  ]
+}

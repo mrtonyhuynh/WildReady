@@ -1,0 +1,54 @@
+{
+  "key": "y3-6",
+  "slug": "y3-6",
+  "status": "published",
+  "keywords": ["Chần hơi nước", "Bông cải xanh đông lạnh"],
+  "needs": ["Bông cải xanh", "Nồi có nắp kín", "Rổ hấp", "Tô nước đá"],
+  "without": ["nồi hấp điện"],
+  "alternative": "Cho bông cải đã chần đông vào món xào hoặc súp.",
+  "limit": "Người lớn làm mọi việc gần nước sôi và hơi nóng. Với bông cải cắt theo cỡ hướng dẫn, hấp đúng 5 phút rồi làm lạnh nhanh trong nước đá.",
+  "why": "Chần giúp làm chậm thay đổi màu, mùi vị và kết cấu khi rau được cất đông.",
+  "source": "https://nchfp.uga.edu/how/freeze/freeze-general-information/blanching-vegetables/",
+  "publisher": "National Center for Home Food Preservation · University of Georgia",
+  "reviewed": "2026-12-24",
+  "title": "Chần bông cải xanh bằng hơi nước",
+  "use": "Chuẩn bị bông cải xanh để cất đông và dùng trong món nấu.",
+  "benefit": "Rau giữ màu và ít bị mềm nhũn khi nấu sau này.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Rửa bông cải",
+      "body": "Rửa bông cải dưới vòi nước sạch. Chuẩn bị tô nước đá để cạnh bồn rửa.",
+      "alt": "Bông cải được rửa trong rổ",
+      "image": "/lessons/y3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Cắt thành cụm đều",
+      "body": "Nhờ người lớn cắt thành cụm rộng không quá 3,8 cm để hơi nóng làm chín đều phần ngoài.",
+      "alt": "Các cụm bông cải xếp trên thớt",
+      "image": "/lessons/y3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt rổ trên nước",
+      "body": "Người lớn đặt rổ hấp phía trên mặt nước rồi đun sôi. Nước không chạm đáy rổ.",
+      "alt": "Rổ hấp ở trên mặt nước trong nồi",
+      "image": "/lessons/y3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xếp một lớp rồi đậy nắp",
+      "body": "Người lớn xếp bông cải thành một lớp như hình. Đậy kín ngay và tính 5 phút từ lúc đậy. Giữ nước sôi.",
+      "alt": "Bông cải xếp trong rổ trước khi đậy nắp",
+      "image": "/lessons/y3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Làm lạnh ngay",
+      "body": "Người lớn chuyển rau vào nước đá khoảng 5 phút. Để ráo, đóng túi, ghi ngày và cất đông.",
+      "alt": "Muôi chuyển bông cải sang tô nước đá",
+      "image": "/lessons/y3-6/5.webp"
+    }
+  ]
+}
