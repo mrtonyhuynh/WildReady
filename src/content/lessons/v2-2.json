@@ -1,0 +1,54 @@
+{
+  "key": "v2-2",
+  "slug": "v2-2",
+  "status": "published",
+  "keywords": ["Dò đất chặt bằng que đầu tù"],
+  "needs": ["Que đầu tù", "Đất vườn hơi ẩm"],
+  "without": ["máy đo độ nén"],
+  "alternative": "Một viên đá cũng có thể chặn que. Thử bên cạnh trước khi kết luận.",
+  "limit": "Người lớn thử nông trong luống đã biết rõ không có dây, ống hay rễ lớn. Không dùng búa, không cố ấn qua vật cứng.",
+  "why": "Que khó đi xuống hơn ở chỗ đất bị nén chặt.",
+  "source": "https://extension.rutgers.edu/fs1313",
+  "publisher": "Rutgers Cooperative Extension · Assessing and Addressing Soil Compaction in Your Yard",
+  "reviewed": "2026-12-23",
+  "title": "Dò chỗ đất bị nén bằng que đầu tù",
+  "use": "So sánh độ cứng của đất ở vài điểm trong luống trồng.",
+  "benefit": "Tìm vùng đất khó ấn que xuống để biết chỗ cần xem xét trước khi trồng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chỗ đất hơi ẩm",
+      "body": "Thử khi đất vừa ẩm, không khô cứng và không sũng nước.",
+      "alt": "Mặt đất ẩm cạnh luống",
+      "image": "/lessons/v2-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dùng que đầu tù",
+      "body": "Cầm que chắc và hướng thẳng xuống đất. Không dùng que nhọn.",
+      "alt": "Que kim loại đầu tù",
+      "image": "/lessons/v2-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ấn nhẹ xuống đất",
+      "body": "Người lớn đặt que thẳng đứng và ấn nhẹ bằng tay. Dừng ngay khi gặp sức cản rõ.",
+      "alt": "Tay đeo găng ấn que xuống đất",
+      "image": "/lessons/v2-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đánh dấu bằng ngón tay",
+      "body": "Giữ ngón tay ở chỗ que chạm mặt đất. Rút que ra để nhìn đoạn vừa đi vào đất.",
+      "alt": "Ngón tay đánh dấu độ sâu",
+      "image": "/lessons/v2-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So với chỗ khác",
+      "body": "Dùng cùng lực ấn ở vài chỗ ẩm như nhau. Nếu que thường xuyên dừng sớm ở một vùng, đất ở đó có thể bị nén.",
+      "alt": "Thử que ở chỗ khác",
+      "image": "/lessons/v2-2/5.webp"
+    }
+  ]
+}

@@ -5652,5 +5652,341 @@
     "risk": "screen",
     "requires": "Hai que gỗ thẳng, Bút chì, Thước",
     "need": "Đo chiều ngang bên trong hộp nhỏ, khay hoặc ngăn kéo mô hình."
+  },
+  {
+    "id": "v1-1",
+    "title": "Thử vải có ra màu bằng khăn trắng",
+    "topic": 19,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Khăn trắng sạch, Nước, Đường may khuất",
+    "need": "Kiểm tra áo mới, vải may hoặc đồ màu đậm trước khi giặt chung với đồ sáng."
+  },
+  {
+    "id": "v1-2",
+    "title": "Đo độ co của vải trước khi cắt",
+    "topic": 19,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mảnh vải thừa cùng loại, Thước, Bút đánh dấu vải không trôi, Giấy ghi số đo",
+    "need": "Thử vải vụn trước khi may áo, túi vải hoặc khăn cần giữ đúng kích thước."
+  },
+  {
+    "id": "v1-3",
+    "title": "Thấm vết dầu mỡ mới bằng bột bắp",
+    "topic": 19,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Vải cotton giặt được, Khăn trắng sạch, Bột bắp, Bàn chải mềm",
+    "need": "Xử lý giọt dầu ăn mới trên áo cotton, khăn bàn hoặc tạp dề giặt được."
+  },
+  {
+    "id": "v1-4",
+    "title": "Gỡ kẹo cao su khỏi vải bằng đá lạnh",
+    "topic": 19,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Túi kín, Đá lạnh, Thìa cạnh tròn",
+    "need": "Gỡ kẹo cao su dính trên quần, áo hoặc khăn giặt được."
+  },
+  {
+    "id": "v1-5",
+    "title": "Tách bùn khô rồi xả từ mặt trái",
+    "topic": 19,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bàn chải mềm sạch, Nước mát, Bồn giặt",
+    "need": "Làm sạch bùn khô trên quần, áo khoác hoặc giày vải giặt được."
+  },
+  {
+    "id": "v1-6",
+    "title": "Thấm sáp nến khỏi vải bằng giấy",
+    "topic": 19,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Thìa cạnh tròn, Giấy thấm trắng không in, Bàn ủi và cầu ủi",
+    "need": "Gỡ sáp nến không màu khỏi áo cotton, khăn ăn hoặc khăn trải bàn giặt được."
+  },
+  {
+    "id": "v1-7",
+    "title": "Cuộn khăn hút nước để áo len giữ dáng",
+    "topic": 19,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Áo len giặt theo nhãn, Hai khăn sạch, Mặt phẳng khô",
+    "need": "Làm áo len dệt kim khô phẳng sau khi giặt, để tay áo và thân áo nằm cân đối."
+  },
+  {
+    "id": "v1-8",
+    "title": "Gỡ xù vải bằng lược áo len",
+    "topic": 19,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lược gỡ xù dùng cho len, Áo len khô, Mặt bàn phẳng",
+    "need": "Gỡ những búi xơ nổi trên áo len, khăn len hoặc đồ dệt kim."
+  },
+  {
+    "id": "v2-1",
+    "title": "Thử xem đất có dễ rã trong nước",
+    "topic": 5,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Hai viên đất khô, Hai lọ trong, Hai giỏ lưới nhỏ, Nước",
+    "need": "So sánh đất ở hai chỗ trong vườn bằng cách quan sát viên đất trong nước."
+  },
+  {
+    "id": "v2-2",
+    "title": "Dò chỗ đất bị nén bằng que đầu tù",
+    "topic": 5,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Que đầu tù, Đất vườn hơi ẩm",
+    "need": "So sánh độ cứng của đất ở vài điểm trong luống trồng."
+  },
+  {
+    "id": "v2-3",
+    "title": "Lấy mẫu đất đại diện cho cả luống",
+    "topic": 5,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Xẻng nhỏ sạch, Xô nhựa sạch, Túi đựng mẫu, Nhãn ghi",
+    "need": "Chuẩn bị mẫu đất vườn để gửi phòng thử nghiệm."
+  },
+  {
+    "id": "v2-4",
+    "title": "So màu giấy thử để biết đất chua hay kiềm",
+    "topic": 5,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Mẫu đất, Nước cất, Cốc sạch, Giấy thử pH, Bảng màu",
+    "need": "Ước lượng đất có tính chua hay kiềm trước khi trồng."
+  },
+  {
+    "id": "v2-5",
+    "title": "Trộn lá khô với rau vụn để ủ phân",
+    "topic": 5,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lá khô, Rau củ vụn, Nước, Găng tay, Dụng cụ đảo",
+    "need": "Ủ lá khô và phần cây xanh để tạo vật liệu cải tạo đất."
+  },
+  {
+    "id": "v2-6",
+    "title": "Kiểm tra và chỉnh độ ẩm đống ủ",
+    "topic": 5,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Găng tay làm vườn, Nước, Lá khô",
+    "need": "Kiểm tra đống ủ đang khô, vừa ẩm hay quá ướt."
+  },
+  {
+    "id": "v2-7",
+    "title": "Ủ lá rụng thành mùn lá trong bao thoáng",
+    "topic": 5,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lá rụng, Bao có lỗ thoáng, Nước",
+    "need": "Biến lá rụng thành vật liệu tơi để phủ hoặc trộn đất."
+  },
+  {
+    "id": "v2-8",
+    "title": "Sàng phân ủ chín qua lưới",
+    "topic": 5,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Phân ủ đã chín, Lưới sàng, Xe rùa hoặc khay, Găng tay",
+    "need": "Tách phần phân ủ mịn khỏi cành và mảnh chưa mục."
+  },
+  {
+    "id": "v3-1",
+    "title": "Đọc mã trên lốp để chọn săm xe đạp",
+    "topic": 20,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Lốp xe đạp, Khăn sạch, Hộp săm có bảng cỡ",
+    "need": "Tìm săm thay thế phù hợp trước khi người lớn sửa bánh xe."
+  },
+  {
+    "id": "v3-2",
+    "title": "Mở và khóa van Presta khi bơm xe",
+    "topic": 20,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Van Presta có núm vặn nhỏ, Bơm đúng đầu, có đồng hồ, Hướng dẫn áp suất của xe",
+    "need": "Bơm bánh xe đạp có van Presta khi xe đứng yên."
+  },
+  {
+    "id": "v3-3",
+    "title": "Kiểm tra băng lót vành xe để tránh thủng săm",
+    "topic": 20,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Bánh xe đã tháo lốp và săm, Đèn pin, Băng vành đúng loại",
+    "need": "Kiểm tra mặt trong vành khi bánh đã tháo lốp và săm."
+  },
+  {
+    "id": "v3-4",
+    "title": "Lần từ lỗ thủng trên săm đến gai trong lốp",
+    "topic": 20,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Săm đã tìm được lỗ thủng, Lốp, Phấn, Khăn dày, Nhíp",
+    "need": "Tìm vật nhọn còn mắc trong lốp sau khi đã tháo săm."
+  },
+  {
+    "id": "v3-5",
+    "title": "Đo độ mòn xích qua 24 khoảng chốt",
+    "topic": 20,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Xe đạp thường đã cố định, Thước thép dài hơn 31 cm, Giấy ghi số đo",
+    "need": "Theo dõi xích cũ để phát hiện sớm dấu hiệu mòn trước khi mang xe đi bảo dưỡng."
+  },
+  {
+    "id": "v3-6",
+    "title": "Chải bụi giữa các mắt xích xe đạp",
+    "topic": 20,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Xe đạp thường được giữ vững, Bàn chải nhỏ, Giẻ sạch khô",
+    "need": "Làm sạch bụi bẩn trên xích xe đạp khi xe đứng yên."
+  },
+  {
+    "id": "v3-7",
+    "title": "Nhỏ dầu vào từng con lăn của xích",
+    "topic": 20,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Dầu xích xe đạp, Giẻ sạch, Xích đã lau khô",
+    "need": "Bôi trơn xích đã được làm sạch và để khô."
+  },
+  {
+    "id": "v3-8",
+    "title": "Dùng dây rút làm mốc xem vành có đảo ngang",
+    "topic": 20,
+    "phase": 11,
+    "contexts": [
+      0,
+      1,
+      2
+    ],
+    "risk": "screen",
+    "requires": "Giá giữ xe chắc chắn, Dây rút nhựa, Kìm cắt cho người lớn",
+    "need": "Quan sát nhanh vành bánh xe đạp có lệch sang trái hoặc phải khi quay không."
   }
 ]

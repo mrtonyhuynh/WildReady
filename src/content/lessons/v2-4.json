@@ -1,0 +1,54 @@
+{
+  "key": "v2-4",
+  "slug": "v2-4",
+  "status": "published",
+  "keywords": ["Thử pH đất bằng giấy chỉ thị"],
+  "needs": ["Mẫu đất", "Nước cất", "Cốc sạch", "Giấy thử pH", "Bảng màu"],
+  "without": ["máy đo điện tử"],
+  "alternative": "Nếu màu khó đọc, lặp lại bằng mẫu mới hoặc gửi đất đi thử ở phòng xét nghiệm.",
+  "limit": "Dùng cốc riêng, không dùng lại để uống. Pha và đọc theo bộ thử của bạn. Không lấy bảng màu trong ảnh làm chuẩn.",
+  "why": "Màu giấy chỉ thị đổi theo độ chua hoặc kiềm của nước đất.",
+  "source": "https://www.preclaboratories.com/epa-science-experiment-measuring-soil-ph/",
+  "publisher": "Precision Laboratories Test Strips · EPA Science Experiment: Measuring Soil pH",
+  "reviewed": "2026-12-23",
+  "title": "So màu giấy thử để biết đất chua hay kiềm",
+  "use": "Ước lượng đất có tính chua hay kiềm trước khi trồng.",
+  "benefit": "Bảng màu cho một con số pH gần đúng để tham khảo.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Cho đất vào cốc",
+      "body": "Cho một ít đất vào cốc sạch. Dùng mẫu đại diện đã trộn đều.",
+      "alt": "Mẫu đất, thìa, cốc và nước",
+      "image": "/lessons/v2-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Thêm nước cất",
+      "body": "Thêm nước cất theo tỉ lệ trên hướng dẫn bộ thử. Khuấy nhẹ.",
+      "alt": "Thìa khuấy đất trong nước",
+      "image": "/lessons/v2-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đợi đất lắng",
+      "body": "Đặt cốc yên để hạt đất nặng lắng xuống. Chờ theo hướng dẫn.",
+      "alt": "Lớp đất lắng ở đáy",
+      "image": "/lessons/v2-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhúng giấy thử",
+      "body": "Nhúng đầu giấy pH vào phần nước phía trên. Lấy ra sau thời gian ghi trên nhãn.",
+      "alt": "Nhúng giấy vào lớp nước trên",
+      "image": "/lessons/v2-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đọc màu đúng lúc",
+      "body": "Đặt que cạnh bảng màu của bộ thử vào đúng lúc nhãn chỉ dẫn. Số dưới 7 là chua, 7 là trung tính, trên 7 là kiềm.",
+      "alt": "Que thử đặt cạnh bảng màu",
+      "image": "/lessons/v2-4/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "key": "v1-3",
+  "slug": "v1-3",
+  "status": "published",
+  "keywords": ["Thấm vết dầu mỡ mới bằng bột bắp"],
+  "needs": [
+    "Vải cotton giặt được",
+    "Khăn trắng sạch",
+    "Bột bắp",
+    "Bàn chải mềm"
+  ],
+  "without": ["thuốc tẩy"],
+  "alternative": "Dùng một ít bột mì sạch nếu không có bột bắp.",
+  "limit": "Chỉ thử với dầu ăn trên đồ cotton giặt được. Thấm nhẹ, không chà. Không dùng máy sấy khi vải còn dầu.",
+  "why": "Bột khô hút một phần dầu mỡ trên mặt vải trước khi giặt.",
+  "source": "https://agrilifeextension.tamu.edu/wp-content/uploads/2025/04/Removing-Stains-From-Washable-Fabric.pdf#page=1",
+  "publisher": "Texas A&M AgriLife Extension · Removing Stains From Washable Fabrics",
+  "reviewed": "2026-12-23",
+  "title": "Thấm vết dầu mỡ mới bằng bột bắp",
+  "use": "Xử lý giọt dầu ăn mới trên áo cotton, khăn bàn hoặc tạp dề giặt được.",
+  "benefit": "Bột hút bớt dầu trên mặt vải trước khi món đồ được giặt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Kiểm tra nhãn vải",
+      "body": "Xem nhãn để chắc rằng món đồ giặt được. Đặt phần dính mỡ lên khăn trắng sạch.",
+      "alt": "Vết dầu tròn trên áo trắng",
+      "image": "/lessons/v1-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Thấm dầu dư",
+      "body": "Ấn nhẹ khăn trắng lên vết mỡ để thấm dầu trên mặt. Dùng phần khăn sạch khác khi cần.",
+      "alt": "Khăn giấy thấm dầu",
+      "image": "/lessons/v1-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Phủ bột bắp",
+      "body": "Dùng thìa đặt bột lên vết dầu, tránh làm bột bay. Chờ đến khi bột thấm dầu và vón lại.",
+      "alt": "Lớp bột trắng che vết dầu",
+      "image": "/lessons/v1-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Phủi bột nhẹ",
+      "body": "Dùng bàn chải mềm phủi bột vào thùng rác. Không miết bột sâu vào sợi vải.",
+      "alt": "Bàn chải phủi bột",
+      "image": "/lessons/v1-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giặt rồi kiểm tra",
+      "body": "Giặt với nước giặt theo nhãn. Hong tự nhiên và kiểm tra lại dưới ánh sáng.",
+      "alt": "Áo được giặt trong chậu",
+      "image": "/lessons/v1-3/5.webp"
+    }
+  ]
+}

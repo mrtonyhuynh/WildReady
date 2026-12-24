@@ -1,0 +1,54 @@
+{
+  "key": "v3-7",
+  "slug": "v3-7",
+  "status": "published",
+  "keywords": ["Tra dầu đúng từng con lăn xích"],
+  "needs": ["Dầu xích xe đạp", "Giẻ sạch", "Xích đã lau khô"],
+  "without": ["máy tra dầu"],
+  "alternative": "Chọn dầu xích phù hợp điều kiện thời tiết theo hướng dẫn trên nhãn.",
+  "limit": "Người lớn thao tác trên xe đạp thường dùng xích tra dầu. Không để dầu dính phanh, vành hoặc lốp. Nếu dính phanh, ngừng dùng xe và nhờ thợ.",
+  "why": "Một giọt nhỏ vào mỗi mắt xích bôi trơn khớp xích. Lau thừa để bụi ít bám.",
+  "source": "https://bike.bikegremlin.com/44/best-bicycle-chain-lube/",
+  "publisher": "BikeGremlin · Bicycle chain lubrication",
+  "reviewed": "2026-12-23",
+  "title": "Nhỏ dầu vào từng con lăn của xích",
+  "use": "Bôi trơn xích đã được làm sạch và để khô.",
+  "benefit": "Tra từng giọt giúp dầu vào khớp xích mà không làm ướt cả bánh xe.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn dầu đúng loại",
+      "body": "Dùng chai dầu nhỏ giọt dành cho xích xe đạp. Chỉ làm khi xích đã sạch, khô và đứng yên.",
+      "alt": "Chai dầu đầu nhỏ cạnh xích",
+      "image": "/lessons/v3-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm ống tròn nhỏ",
+      "body": "Nhìn giữa hai miếng kim loại hai bên mắt xích. Ống tròn ở giữa là con lăn. Nhỏ một giọt nhỏ vào đó.",
+      "alt": "Giọt dầu trên con lăn",
+      "image": "/lessons/v3-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đi lần lượt từng mắt",
+      "body": "Nhỏ từng con lăn trên đoạn thẳng. Đưa tay và chai ra xa rồi xoay bàn đạp bằng tay. Chờ xích dừng mới nhỏ tiếp.",
+      "alt": "Đầu chai di chuyển giữa các mắt xích",
+      "image": "/lessons/v3-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chờ cho dầu ngấm",
+      "body": "Để yên theo thời gian ghi trên chai dầu. Không thêm dầu chỉ vì mặt ngoài trông khô.",
+      "alt": "Đoạn xích để yên",
+      "image": "/lessons/v3-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Lau dầu thừa",
+      "body": "Dùng giẻ sạch lau bên ngoài đoạn xích đang đứng yên. Nhấc giẻ và tay ra trước khi chuyển sang đoạn khác.",
+      "alt": "Giẻ lau phần dầu dư",
+      "image": "/lessons/v3-7/5.webp"
+    }
+  ]
+}

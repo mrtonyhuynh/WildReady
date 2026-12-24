@@ -1,0 +1,54 @@
+{
+  "key": "v1-8",
+  "slug": "v1-8",
+  "status": "published",
+  "keywords": ["Gỡ xù vải bằng lược áo len"],
+  "needs": ["Lược gỡ xù dùng cho len", "Áo len khô", "Mặt bàn phẳng"],
+  "without": ["máy cắt xù"],
+  "alternative": "Dừng lại nếu sợi bị kéo lên. Nhờ người lớn kiểm tra trước khi chải tiếp.",
+  "limit": "Chỉ dùng lược phù hợp với loại len trên nhãn. Không chải len đan thưa, ren hoặc sợi đã tuột.",
+  "why": "Răng lược gom các búi xơ nổi trên mặt vải để nhấc chúng khỏi áo.",
+  "source": "https://depill.ca/blog/how-to-use-a-sweater-comb-on-wool",
+  "publisher": "Depill · How to Use a Sweater Comb on Wool",
+  "reviewed": "2026-12-23",
+  "title": "Gỡ xù vải bằng lược áo len",
+  "use": "Gỡ những búi xơ nổi trên áo len, khăn len hoặc đồ dệt kim.",
+  "benefit": "Lược gỡ xù loại bỏ búi xơ nổi mà không cần cắt bằng dao.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm chỗ xù",
+      "body": "Nhìn sát mặt áo khô. Chỉ gỡ những viên xơ tròn nổi lên. Đừng kéo các vòng len dài.",
+      "alt": "Viên xơ nổi trên len xám",
+      "image": "/lessons/v1-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Thử ở chỗ khuất",
+      "body": "Chọn một vùng nhỏ phía trong áo. Chải thử nhẹ để xem lược có mắc sợi không.",
+      "alt": "Lược gỡ xù trên áo",
+      "image": "/lessons/v1-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Giữ mặt áo phẳng",
+      "body": "Đặt áo lên bàn. Một tay giữ vùng cần chải phẳng, không kéo giãn mắt len.",
+      "alt": "Bàn tay giữ áo phẳng",
+      "image": "/lessons/v1-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chải từng đoạn ngắn",
+      "body": "Đặt lược nghiêng nhẹ. Chải cùng một chiều, nhấc lược sau mỗi lượt. Dừng ngay nếu lược móc sợi.",
+      "alt": "Lược chải nhẹ trên mặt len",
+      "image": "/lessons/v1-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Gom xơ đã gỡ",
+      "body": "Nhặt búi xơ đã rời khỏi áo. Cất lược và kiểm tra lại mặt vải.",
+      "alt": "Búi xơ rời cạnh lược",
+      "image": "/lessons/v1-8/5.webp"
+    }
+  ]
+}

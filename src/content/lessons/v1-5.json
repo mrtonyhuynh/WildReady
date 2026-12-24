@@ -1,0 +1,54 @@
+{
+  "key": "v1-5",
+  "slug": "v1-5",
+  "status": "published",
+  "keywords": ["Chải bùn khô khỏi quần áo"],
+  "needs": ["Bàn chải mềm sạch", "Nước mát", "Bồn giặt"],
+  "without": ["thuốc tẩy"],
+  "alternative": "Dùng mặt sau của một chiếc thìa cùn để gạt cục bùn lớn trước khi chải.",
+  "limit": "Chỉ dùng cho bùn đất vườn thông thường trên quần áo giặt được. Không áp dụng cho bùn nước lũ hoặc nước thải.",
+  "why": "Bùn khô dễ rời khỏi mặt vải trước khi nước làm phần đất còn lại mềm ra.",
+  "source": "https://www.purex.com/stain-lab/outdoor-stains/how-to-remove-mud-stains.html",
+  "publisher": "Purex · Removing mud stains",
+  "reviewed": "2026-12-23",
+  "title": "Tách bùn khô rồi xả từ mặt trái",
+  "use": "Làm sạch bùn khô trên quần, áo khoác hoặc giày vải giặt được.",
+  "benefit": "Chải đất khô trước giúp bùn ít bị miết sâu vào vải khi giặt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đừng chà bùn ướt",
+      "body": "Đặt phần vải dính bùn hướng lên ở chỗ thoáng. Giữ cho bùn không chạm vào phần sạch.",
+      "alt": "Bùn ướt trên quần kaki",
+      "image": "/lessons/v1-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đợi bùn khô",
+      "body": "Khi mảng bùn khô, nứt và dễ bong, gạt nhẹ các cục lớn bằng thìa cùn.",
+      "alt": "Bùn khô nứt thành mảng",
+      "image": "/lessons/v1-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chải nhẹ hai mặt",
+      "body": "Chải mặt ngoài rồi lộn trái, chải mặt trong. Làm ngoài trời, tránh hít bụi.",
+      "alt": "Bàn chải gạt đất vụn",
+      "image": "/lessons/v1-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Xả từ mặt sau",
+      "body": "Giữ mặt sau vết dưới vòi nước mát để nước đẩy đất ra ngoài, không đẩy sâu vào vải.",
+      "alt": "Nước xả qua mặt trái",
+      "image": "/lessons/v1-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giặt theo nhãn",
+      "body": "Giặt món đồ theo hướng dẫn trên nhãn. Kiểm tra vết còn lại trước khi sấy.",
+      "alt": "Quần sau khi giặt",
+      "image": "/lessons/v1-5/5.webp"
+    }
+  ]
+}

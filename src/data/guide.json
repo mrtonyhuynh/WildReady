@@ -198,5 +198,29 @@
   {
     "title": "Chia góc và đo khoảng cách khó đặt thước",
     "ids": ["u3-5", "u3-6", "u3-7", "u3-8"]
+  },
+  {
+    "title": "Thử vải và xử lý vết bám",
+    "ids": ["v1-1", "v1-2", "v1-3", "v1-4"]
+  },
+  {
+    "title": "Làm sạch và giữ dáng áo",
+    "ids": ["v1-5", "v1-6", "v1-7", "v1-8"]
+  },
+  {
+    "title": "Kiểm tra đất trước khi trồng",
+    "ids": ["v2-1", "v2-2", "v2-3", "v2-4"]
+  },
+  {
+    "title": "Ủ và sàng vật liệu hữu cơ",
+    "ids": ["v2-5", "v2-6", "v2-7", "v2-8"]
+  },
+  {
+    "title": "Chọn săm và kiểm tra lốp xe",
+    "ids": ["v3-1", "v3-2", "v3-3", "v3-4"]
+  },
+  {
+    "title": "Chăm sóc xích và kiểm tra vành xe",
+    "ids": ["v3-5", "v3-6", "v3-7", "v3-8"]
   }
 ]

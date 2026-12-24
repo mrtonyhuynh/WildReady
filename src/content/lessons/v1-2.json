@@ -1,0 +1,59 @@
+{
+  "key": "v1-2",
+  "slug": "v1-2",
+  "status": "published",
+  "keywords": ["Đo vải co lại sau khi giặt"],
+  "needs": [
+    "Mảnh vải thừa cùng loại",
+    "Thước",
+    "Bút đánh dấu vải không trôi",
+    "Giấy ghi số đo"
+  ],
+  "without": ["máy đo chuyên dụng"],
+  "alternative": "Nếu mẫu co nhiều, giặt và làm khô cả tấm theo nhãn rồi mới cắt.",
+  "limit": "Chỉ thử trên mẫu vải thừa. Giặt và làm khô đúng nhãn vải. Dùng thước thật của bạn, hình chỉ minh họa vị trí đặt thước.",
+  "why": "So sánh cùng một ô trước và sau khi giặt cho thấy chiều dài vải có đổi không.",
+  "source": "https://www.testextextile.com/fabric-dimensional-stability-shrinkage-test/",
+  "publisher": "TESTEX · Fabric Dimensional Stability: Shrinkage Test",
+  "reviewed": "2026-12-23",
+  "title": "Đo độ co của vải trước khi cắt",
+  "use": "Thử vải vụn trước khi may áo, túi vải hoặc khăn cần giữ đúng kích thước.",
+  "benefit": "Đo lại dấu cũ giúp nhìn thấy vải co theo chiều ngang hay chiều dọc.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Lấy mẫu",
+      "body": "Lấy vải thừa từ chính tấm định may. Trải phẳng, đừng kéo căng.",
+      "alt": "Vải mẫu đặt trên thước",
+      "image": "/lessons/v1-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Vẽ ô vuông",
+      "body": "Vẽ ô vuông cách mép vải. Đo và ghi độ dài hai cạnh, một ngang và một dọc.",
+      "alt": "Ô vuông vẽ trên vải",
+      "image": "/lessons/v1-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Giặt như đồ thật",
+      "body": "Giặt mẫu theo cách bạn sẽ giặt quần áo từ tấm vải này. Làm đúng theo nhãn.",
+      "alt": "Hai tay giặt mẫu trong chậu",
+      "image": "/lessons/v1-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Để khô hẳn",
+      "body": "Làm khô theo nhãn. Trải mẫu lên bàn, vuốt phẳng nhẹ tay, đừng kéo giãn các cạnh.",
+      "alt": "Vải mẫu được trải phẳng",
+      "image": "/lessons/v1-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đo lại hai chiều",
+      "body": "Đo đúng hai cạnh cũ. Ví dụ, cạnh dài 10 cm còn 9 cm là đã co 1 cm. So cả chiều kia.",
+      "alt": "Thước đặt dưới cạnh ô vuông",
+      "image": "/lessons/v1-2/5.webp"
+    }
+  ]
+}

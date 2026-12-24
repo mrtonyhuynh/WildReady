@@ -1,0 +1,54 @@
+{
+  "key": "v2-8",
+  "slug": "v2-8",
+  "status": "published",
+  "keywords": ["Sàng phân ủ chín qua lưới"],
+  "needs": ["Phân ủ đã chín", "Lưới sàng", "Xe rùa hoặc khay", "Găng tay"],
+  "without": ["máy sàng"],
+  "alternative": "Dùng rổ lưới chắc nếu không có khung sàng chuyên dụng.",
+  "limit": "Người lớn dùng lưới không có cạnh sắc, đeo găng và tránh hít bụi. Không sàng khi gió mạnh. Rửa tay sau khi làm.",
+  "why": "Lưới giữ lại cành và cục lớn để phần mịn rơi xuống khay.",
+  "source": "https://rvs.umn.edu/Uploads/EducationalMaterials/f6eb616e-12dc-4e7f-9d60-b0204ea449bf..pdf#page=13",
+  "publisher": "University of Minnesota · Urban Growers Leadership Program",
+  "reviewed": "2026-12-23",
+  "title": "Sàng phân ủ chín qua lưới",
+  "use": "Tách phần phân ủ mịn khỏi cành và mảnh chưa mục.",
+  "benefit": "Phần mịn dễ rải đều lên luống. Cành và lá còn thô có thể ủ tiếp.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn phân đã ủ chín",
+      "body": "Chọn mẻ đã nguội, tơi, có mùi đất và không còn nhận ra rau vụn.",
+      "alt": "Phân ủ đã mục",
+      "image": "/lessons/v2-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Kê lưới cho chắc",
+      "body": "Đặt khung lưới ngang xe rùa hoặc khay rộng. Ấn thử các góc để chắc khung không trượt.",
+      "alt": "Khung lưới trên xe rùa",
+      "image": "/lessons/v2-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Xúc một lớp mỏng",
+      "body": "Rải một xẻng nhỏ lên lưới. Để trống một khoảng để dễ dàn đều.",
+      "alt": "Xúc phân ủ lên lưới",
+      "image": "/lessons/v2-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gạt nhẹ qua lưới",
+      "body": "Dùng tay đeo găng gạt qua lại. Để phần mịn tự rơi xuống, đừng cố ép cành cây qua lỗ.",
+      "alt": "Gạt phân qua lưới",
+      "image": "/lessons/v2-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Tách riêng hai phần",
+      "body": "Giữ phần mịn trong khay. Nhặt bỏ rác lẫn vào rồi trả cành và lá chưa mục về đống ủ.",
+      "alt": "Mảnh thô nằm trên, phần mịn rơi xuống",
+      "image": "/lessons/v2-8/5.webp"
+    }
+  ]
+}

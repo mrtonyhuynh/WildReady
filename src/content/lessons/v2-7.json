@@ -1,0 +1,54 @@
+{
+  "key": "v2-7",
+  "slug": "v2-7",
+  "status": "published",
+  "keywords": ["Ủ lá rụng thành mùn lá trong bao thoáng"],
+  "needs": ["Lá rụng", "Bao có lỗ thoáng", "Nước"],
+  "without": ["thùng chuyên dụng"],
+  "alternative": "Nếu không có bao, gom lá trong khung lưới ở góc râm.",
+  "limit": "Dùng lá sạch, không dính thuốc. Người lớn đeo găng, tránh hít bụi và rửa tay sau khi làm.",
+  "why": "Lá ẩm và có không khí sẽ mềm dần thành mùn lá.",
+  "source": "https://www.rhs.org.uk/advice/grow-your-own/features/making-leafmould",
+  "publisher": "Royal Horticultural Society · How to Make Leafmould",
+  "reviewed": "2026-12-23",
+  "title": "Ủ lá rụng thành mùn lá trong bao thoáng",
+  "use": "Biến lá rụng thành vật liệu tơi để phủ hoặc trộn đất.",
+  "benefit": "Bao có lỗ giúp lá giữ ẩm mà vẫn thông khí.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Gom lá rụng",
+      "body": "Gom lá sạch từ sân vườn. Nhặt bỏ rác và cành to.",
+      "alt": "Gom lá khô",
+      "image": "/lessons/v2-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ẩm lá",
+      "body": "Nếu lá khô, rưới ít nước cho lá ẩm đều, không sũng.",
+      "alt": "Tưới nước lên lá",
+      "image": "/lessons/v2-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Cho lá vào bao",
+      "body": "Cho lá vào bao có nhiều lỗ thoáng. Đừng nén chặt.",
+      "alt": "Đổ lá vào bao thoáng",
+      "image": "/lessons/v2-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đặt bao trong bóng râm",
+      "body": "Buộc miệng bao, để ở góc vườn thoáng. Thỉnh thoảng mở kiểm tra. Nếu lá khô giòn, rưới thêm nước.",
+      "alt": "Bao lá đặt trong bóng râm",
+      "image": "/lessons/v2-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Thử bóp lá",
+      "body": "Sau khoảng một năm hoặc lâu hơn, đeo găng bóp thử. Lá đã sẫm màu, mềm và dễ vụn có thể dùng phủ gốc.",
+      "alt": "Mùn lá sẫm trên tay",
+      "image": "/lessons/v2-7/5.webp"
+    }
+  ]
+}

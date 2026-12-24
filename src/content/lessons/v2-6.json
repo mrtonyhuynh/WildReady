@@ -1,0 +1,54 @@
+{
+  "key": "v2-6",
+  "slug": "v2-6",
+  "status": "published",
+  "keywords": ["Kiểm tra và chỉnh độ ẩm đống ủ"],
+  "needs": ["Găng tay làm vườn", "Nước", "Lá khô"],
+  "without": ["máy đo độ ẩm"],
+  "alternative": "Nếu đống ủ khô từng chỗ, trộn đều sau khi thêm nước ít một.",
+  "limit": "Người lớn đeo găng, chỉ lấy vật liệu đã nguội. Tránh hít bụi và rửa tay sau khi làm.",
+  "why": "Đống ủ cần ẩm vừa để sinh vật phân hủy hoạt động.",
+  "source": "https://www.compost.css.cornell.edu/Factsheets/FS3.html",
+  "publisher": "Cornell Waste Management Institute · Composting: Water",
+  "reviewed": "2026-12-23",
+  "title": "Kiểm tra và chỉnh độ ẩm đống ủ",
+  "use": "Kiểm tra đống ủ đang khô, vừa ẩm hay quá ướt.",
+  "benefit": "Nắm một ít vật liệu cho biết có cần thêm nước hay lá khô.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Mang găng tay",
+      "body": "Đeo găng làm vườn trước khi lấy một nắm vật liệu ở giữa đống ủ.",
+      "alt": "Găng tay lấy vật liệu ủ",
+      "image": "/lessons/v2-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Bóp nhẹ một nắm",
+      "body": "Bóp vật liệu trong lòng bàn tay. Quan sát tay có ẩm hay nước chảy ra.",
+      "alt": "Bàn tay nắm chặt vật liệu",
+      "image": "/lessons/v2-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nhìn phần vừa bóp",
+      "body": "Nếu vật liệu khô và rời như lá giòn thì thiếu nước. Nếu nước chảy thành dòng thì quá ướt.",
+      "alt": "Vật liệu rời ra khi mở tay",
+      "image": "/lessons/v2-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Chỉnh từng ít một",
+      "body": "Đống khô thì rưới chút nước như ảnh. Đống ướt thì trộn thêm lá khô. Đảo cho đều.",
+      "alt": "Rưới nước vào phần khô",
+      "image": "/lessons/v2-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Bóp thử lần nữa",
+      "body": "Lấy một nắm khác. Khi thấy ẩm như khăn đã vắt và chỉ rỉ một hai giọt là vừa.",
+      "alt": "Vật liệu tơi ẩm trên găng",
+      "image": "/lessons/v2-6/5.webp"
+    }
+  ]
+}

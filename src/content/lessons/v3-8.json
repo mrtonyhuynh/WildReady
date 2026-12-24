@@ -1,0 +1,54 @@
+{
+  "key": "v3-8",
+  "slug": "v3-8",
+  "status": "published",
+  "keywords": ["Quan sát vành đảo ngang bằng dây rút"],
+  "needs": ["Giá giữ xe chắc chắn", "Dây rút nhựa", "Kìm cắt cho người lớn"],
+  "without": ["giá cân vành"],
+  "alternative": "Không có giá giữ chắc thì nhờ cửa hàng kiểm tra. Không lật hoặc kê xe tạm để thử.",
+  "limit": "Người lớn làm trên xe đạp thường gắn chắc vào giá. Không đưa tay, tóc hoặc dây vào nan hoa. Dừng bánh trước khi chỉnh hay tháo dây.",
+  "why": "Đầu dây rút đứng yên làm mốc gần vành để thấy vành dịch sang hai bên.",
+  "source": "https://www.cyclemaintenanceacademy.com/wheels/how-to-true-a-bicycle-wheel/",
+  "publisher": "Cycle Maintenance Academy · Wheel truing",
+  "reviewed": "2026-12-23",
+  "title": "Dùng dây rút làm mốc xem vành có đảo ngang",
+  "use": "Quan sát nhanh vành bánh xe đạp có lệch sang trái hoặc phải khi quay không.",
+  "benefit": "So với một điểm đứng yên giúp mắt dễ thấy vành lệch sang bên nào.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nâng bánh trước",
+      "body": "Người lớn cố định xe vào giá để bánh trước rời đất. Kiểm tra bánh đã lắp chắc.",
+      "alt": "Bánh trước trên giá",
+      "image": "/lessons/v3-8/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gắn dây làm mốc",
+      "body": "Buộc một dây rút quanh một bên càng giữ bánh trước, ngang với thành vành kim loại.",
+      "alt": "Dây rút quấn quanh càng xe",
+      "image": "/lessons/v3-8/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chừa khe sáng",
+      "body": "Người lớn cắt ngắn đuôi dây, hướng đầu dây gần thành vành. Dây không được chạm lốp, nan hoa hay phanh.",
+      "alt": "Kìm cắt ngắn đuôi dây",
+      "image": "/lessons/v3-8/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhìn khe lúc bánh đứng",
+      "body": "Nhìn thẳng vào khoảng trống giữa đầu dây và vành. Chọn chỗ đủ sáng để nhìn rõ khe.",
+      "alt": "Khe giữa đầu dây và vành bạc",
+      "image": "/lessons/v3-8/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So khe khi bánh quay",
+      "body": "Người lớn đẩy nhẹ lốp rồi rút tay ra. Nếu khe rộng hẹp rõ rệt, nhờ thợ kiểm tra. Đợi bánh dừng rồi tháo dây.",
+      "alt": "Đầu dây làm mốc khi bánh quay",
+      "image": "/lessons/v3-8/5.webp"
+    }
+  ]
+}

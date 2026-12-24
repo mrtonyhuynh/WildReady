@@ -1,0 +1,54 @@
+{
+  "key": "v2-5",
+  "slug": "v2-5",
+  "status": "published",
+  "keywords": ["Làm đống ủ có không khí từ lá và cây xanh"],
+  "needs": ["Lá khô", "Rau củ vụn", "Nước", "Găng tay", "Dụng cụ đảo"],
+  "without": ["thùng chuyên dụng"],
+  "alternative": "Nếu ít vật liệu, bắt đầu một đống nhỏ rồi thêm dần lá khô và cây xanh.",
+  "limit": "Chỉ ủ lá sạch và rau quả sống. Không cho thịt, dầu, sữa hay phân chó mèo vào. Người lớn đảo đống ủ và rửa tay sau khi làm.",
+  "why": "Lá khô tạo khe khí và cân bằng phần cây xanh ẩm hơn.",
+  "source": "https://www.epa.gov/recycle/composting-home",
+  "publisher": "U.S. Environmental Protection Agency · Composting at Home",
+  "reviewed": "2026-12-23",
+  "title": "Trộn lá khô với rau vụn để ủ phân",
+  "use": "Ủ lá khô và phần cây xanh để tạo vật liệu cải tạo đất.",
+  "benefit": "Rau vụn cung cấp độ ẩm. Lá khô tạo khe thoáng, giúp đống ủ ít bị nhão.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn chỗ thoát nước",
+      "body": "Ở góc vườn thoáng, gom hai đến ba rổ lá khô. Để riêng một ít lá để phủ mặt.",
+      "alt": "Lá khô gom thành đống",
+      "image": "/lessons/v2-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Thêm một rổ rau vụn",
+      "body": "Dùng cùng chiếc rổ để đong một phần rau vụn hoặc vỏ quả. Bẻ nhỏ các mảnh to.",
+      "alt": "Rau vụn và vỏ quả",
+      "image": "/lessons/v2-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đảo cho tơi",
+      "body": "Nhờ người lớn trộn đều rau vụn với lá. Gỡ các mảng dính chặt để không khí lọt vào.",
+      "alt": "Dụng cụ đảo lá và rau",
+      "image": "/lessons/v2-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tưới từng ít một",
+      "body": "Vừa tưới vừa đảo. Dừng khi lá ẩm như khăn đã vắt, không có nước chảy thành dòng.",
+      "alt": "Nước tưới nhẹ lên đống ủ",
+      "image": "/lessons/v2-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giấu kín rau vụn",
+      "body": "Phủ lá khô cho kín rau vụn. Mỗi lần thêm rau, vùi vào giữa rồi phủ lại. Đảo định kỳ cho thoáng.",
+      "alt": "Lá khô phủ mặt đống",
+      "image": "/lessons/v2-5/5.webp"
+    }
+  ]
+}

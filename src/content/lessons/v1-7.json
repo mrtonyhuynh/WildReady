@@ -1,0 +1,54 @@
+{
+  "key": "v1-7",
+  "slug": "v1-7",
+  "status": "published",
+  "keywords": ["Định hình áo len sau khi giặt"],
+  "needs": ["Áo len giặt theo nhãn", "Hai khăn sạch", "Mặt phẳng khô"],
+  "without": ["máy sấy"],
+  "alternative": "Nếu áo đã sạch và gần khô, chỉ xếp phẳng lại theo dáng ban đầu.",
+  "limit": "Xem nhãn sợi trước khi làm ướt. Không vắt xoắn hoặc kéo áo. Một số sợi không chịu được ngâm nước.",
+  "why": "Ép nước bằng khăn rồi hong phẳng giúp áo khô mà không bị kéo dài do sức nặng của nước.",
+  "source": "https://tutorials.knitpicks.com/blocking-a-sweater/",
+  "publisher": "Knit Picks · Blocking a Sweater",
+  "reviewed": "2026-12-23",
+  "title": "Cuộn khăn hút nước để áo len giữ dáng",
+  "use": "Làm áo len dệt kim khô phẳng sau khi giặt, để tay áo và thân áo nằm cân đối.",
+  "benefit": "Trọng lượng áo ướt không kéo giãn phần vai khi áo nằm phẳng.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đỡ áo từ dưới",
+      "body": "Sau khi giặt theo nhãn, luồn hai tay dưới áo để nhấc cả chiếc. Đừng kéo lên bằng vai áo.",
+      "alt": "Áo len xanh trong chậu",
+      "image": "/lessons/v1-7/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Ép nhẹ bằng tay",
+      "body": "Ép áo giữa hai tay cho bớt nước. Không vặn xoắn vì áo dễ bị kéo dài.",
+      "alt": "Hai tay ép nước khỏi áo",
+      "image": "/lessons/v1-7/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Trải áo lên khăn",
+      "body": "Đặt áo lên khăn khô lớn. Duỗi tay áo, gỡ các nếp bị gấp bên dưới.",
+      "alt": "Áo nằm phẳng trên khăn",
+      "image": "/lessons/v1-7/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Cuộn cả áo lẫn khăn",
+      "body": "Cuộn từ một mép khăn. Dùng hai tay ấn nhẹ dọc cuộn để khăn hút bớt nước.",
+      "alt": "Khăn cuộn quanh áo",
+      "image": "/lessons/v1-7/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Hong áo nằm ngang",
+      "body": "Mở cuộn, chuyển áo sang khăn khô. Nắn hai tay áo dài bằng nhau, chỉnh lại vai và gấu rồi hong phẳng.",
+      "alt": "Áo được hong nằm ngang",
+      "image": "/lessons/v1-7/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "v3-4",
+  "slug": "v3-4",
+  "status": "published",
+  "keywords": ["Tìm vị trí lỗ thủng trên lốp"],
+  "needs": ["Săm đã tìm được lỗ thủng", "Lốp", "Phấn", "Khăn dày", "Nhíp"],
+  "without": ["kính lúp"],
+  "alternative": "Nếu quên chiều đặt săm, kiểm tra cả hai vị trí cách van cùng một đoạn về hai phía.",
+  "limit": "Người lớn tháo bánh và kiểm tra lốp. Không rà ngón tay bên trong. Nếu nghi có kính vỡ hoặc vết cắt sâu, dừng và nhờ thợ.",
+  "why": "Canh van giúp ghép vị trí lỗ trên săm với đúng đoạn lốp cần kiểm tra.",
+  "source": "https://www.sheldonbrown.com/flats.html",
+  "publisher": "Sheldon Brown · Flat Tires",
+  "reviewed": "2026-12-23",
+  "title": "Lần từ lỗ thủng trên săm đến gai trong lốp",
+  "use": "Tìm vật nhọn còn mắc trong lốp sau khi đã tháo săm.",
+  "benefit": "Canh theo van giúp kiểm tra đúng chỗ bên trong lốp.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Giữ hai dấu mốc",
+      "body": "Trước khi tháo, đánh dấu lên lốp ngay cạnh van và ghi nhớ chiều lắp. Sau khi tháo, khoanh lỗ thủng trên săm.",
+      "alt": "Vòng phấn quanh lỗ thủng gần van",
+      "image": "/lessons/v3-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Canh van với dấu cũ",
+      "body": "Đặt săm cạnh lốp theo đúng chiều cũ, van trùng mốc đã đánh dấu. Không kéo giãn săm.",
+      "alt": "Săm đặt cạnh lốp đúng chiều",
+      "image": "/lessons/v3-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chuyển dấu lỗ thủng",
+      "body": "Từ vòng tròn trên săm, đánh một vạch sang lốp. Nhìn kỹ rãnh cao su quanh vạch đó.",
+      "alt": "Dấu phấn trên mặt lốp",
+      "image": "/lessons/v3-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Kiểm tra mặt trong",
+      "body": "Người lớn đưa khăn dày qua đoạn tương ứng ở mặt trong, không ấn mạnh. Khăn bị mắc ở đâu thì soi kỹ chỗ đó.",
+      "alt": "Khăn dày rà bên trong lốp",
+      "image": "/lessons/v3-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Gắp gai ra",
+      "body": "Người lớn dùng nhíp gắp gai, kiểm tra lại cả vòng lốp rồi mới xử lý săm. Có thể còn gai thứ hai.",
+      "alt": "Nhíp gắp gai nhỏ",
+      "image": "/lessons/v3-4/5.webp"
+    }
+  ]
+}

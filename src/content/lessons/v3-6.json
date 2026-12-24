@@ -1,0 +1,54 @@
+{
+  "key": "v3-6",
+  "slug": "v3-6",
+  "status": "published",
+  "keywords": ["Lau sạch xích xe đạp"],
+  "needs": ["Xe đạp thường được giữ vững", "Bàn chải nhỏ", "Giẻ sạch khô"],
+  "without": ["máy rửa xích"],
+  "alternative": "Dùng bàn chải riêng chỉ dành cho xích và bộ truyền động.",
+  "limit": "Người lớn làm trên xe đạp không động cơ. Chỉ chạm xích khi đã đứng yên. Bỏ tay, giẻ và bàn chải ra trước khi chuyển đoạn xích.",
+  "why": "Giẻ và bàn chải lấy bụi bẩn khỏi các mắt xích trước khi tra dầu.",
+  "source": "https://communitycyclingcenter.org/shop-tip-how-to-clean-and-lube-your-chain/",
+  "publisher": "Community Cycling Center · Clean and lube your chain",
+  "reviewed": "2026-12-23",
+  "title": "Chải bụi giữa các mắt xích xe đạp",
+  "use": "Làm sạch bụi bẩn trên xích xe đạp khi xe đứng yên.",
+  "benefit": "Xích sạch giúp dầu mới bám vào các con lăn thay vì phủ lên lớp bẩn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm đoạn bám bụi",
+      "body": "Cố định xe. Chọn đoạn xích thẳng giữa hai bánh răng, cách xa răng nhọn.",
+      "alt": "Bụi bám ở xích",
+      "image": "/lessons/v3-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Chải mặt bên",
+      "body": "Để xích đứng yên. Dùng bàn chải khô quét lớp bụi trên hai mặt bên của từng mắt.",
+      "alt": "Bàn chải quét mặt bên",
+      "image": "/lessons/v3-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Chải khe giữa mắt xích",
+      "body": "Nghiêng đầu bàn chải để lông chạm vào khe quanh những ống tròn nhỏ. Quét bụi ra ngoài.",
+      "alt": "Lông bàn chải chạm con lăn",
+      "image": "/lessons/v3-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Lau sạch đoạn vừa chải",
+      "body": "Áp giẻ vào đoạn xích đứng yên rồi lau nhẹ. Tránh để sợi vải mắc vào mắt xích.",
+      "alt": "Giẻ lau đoạn xích thẳng",
+      "image": "/lessons/v3-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Chuyển sang đoạn kế",
+      "body": "Bỏ tay và dụng cụ khỏi xích. Người lớn xoay bàn đạp bằng tay rồi dừng hẳn. Lặp lại đến khi hết vòng.",
+      "alt": "Xích sau khi lau",
+      "image": "/lessons/v3-6/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "v1-4",
+  "slug": "v1-4",
+  "status": "published",
+  "keywords": ["Gỡ kẹo cao su khỏi vải bằng đá lạnh"],
+  "needs": ["Túi kín", "Đá lạnh", "Thìa cạnh tròn"],
+  "without": ["dung môi"],
+  "alternative": "Nếu sợi vải bị kéo theo, dừng lại và làm lạnh thêm. Đừng cố cạy mạnh.",
+  "limit": "Không cạo bằng dao hoặc kéo. Thử ở chỗ khuất nếu vải mỏng. Giặt theo nhãn và kiểm tra trước khi sấy.",
+  "why": "Kẹo cao su lạnh trở nên cứng hơn và dễ nhấc khỏi sợi vải.",
+  "source": "https://www.persil.com/uk/laundry/laundry-tips/stains/dirty-secrets-remove-chewing-gum-clothes.html",
+  "publisher": "Persil · Removing chewing gum",
+  "reviewed": "2026-12-23",
+  "title": "Gỡ kẹo cao su khỏi vải bằng đá lạnh",
+  "use": "Gỡ kẹo cao su dính trên quần, áo hoặc khăn giặt được.",
+  "benefit": "Làm cứng kẹo trước giúp gỡ ra mà không kéo lê phần dính trên vải.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Giữ nguyên chỗ dính",
+      "body": "Trải phần vải dính kẹo lên bàn. Đừng kéo kẹo khi còn mềm vì kẹo sẽ dính sâu hơn.",
+      "alt": "Kẹo màu hồng dính trên quần bò",
+      "image": "/lessons/v1-4/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Bọc đá",
+      "body": "Cho vài viên đá vào túi kín. Lau khô mặt ngoài để vải ít bị ướt.",
+      "alt": "Túi kín chứa đá viên",
+      "image": "/lessons/v1-4/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Làm lạnh kẹo",
+      "body": "Áp túi đá lên kẹo. Khi kẹo cứng và bớt dính, nhấc túi ra.",
+      "alt": "Túi đá áp lên kẹo",
+      "image": "/lessons/v1-4/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Bẩy nhẹ từ mép",
+      "body": "Luồn cạnh tròn của thìa dưới mép kẹo. Nhấc từng mảng nhỏ. Nếu kẹo mềm lại, chườm đá tiếp.",
+      "alt": "Thìa nâng mép kẹo",
+      "image": "/lessons/v1-4/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Giặt theo nhãn",
+      "body": "Xem lại chỗ dính kẹo rồi giặt theo nhãn chăm sóc. Đừng sấy nếu còn kẹo.",
+      "alt": "Mặt vải sau khi gỡ kẹo",
+      "image": "/lessons/v1-4/5.webp"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "key": "v2-1",
+  "slug": "v2-1",
+  "status": "published",
+  "keywords": ["So sánh độ bền của viên đất khi ngấm nước"],
+  "needs": ["Hai viên đất khô", "Hai lọ trong", "Hai giỏ lưới nhỏ", "Nước"],
+  "without": ["thiết bị đo chuyên dụng"],
+  "alternative": "So đất ở lối đi với đất dưới lớp lá trong cùng khu vườn. Không dùng phép thử này để kết luận đất nhiều hay ít phân.",
+  "limit": "Chỉ so sánh sơ bộ giữa hai mẫu. Viên đất khác cỡ hoặc đất nhiều cát có thể làm kết quả khó so.",
+  "why": "Viên đất bền thường giữ hình lâu hơn khi nước ngấm vào.",
+  "source": "https://www.sare.org/publications/farming-with-soil-life/observing-soil-life/",
+  "publisher": "Sustainable Agriculture Research and Education · Observing Soil Life",
+  "reviewed": "2026-12-23",
+  "title": "Thử xem đất có dễ rã trong nước",
+  "use": "So sánh đất ở hai chỗ trong vườn bằng cách quan sát viên đất trong nước.",
+  "benefit": "Thấy mẫu nào rã nhanh và làm nước đục hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn hai viên giống cỡ",
+      "body": "Lấy mỗi nơi một viên đất còn nguyên. Hong khô tự nhiên. Đừng nặn đất ướt thành viên.",
+      "alt": "Hai viên đất cùng cỡ",
+      "image": "/lessons/v2-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt lưới vào lọ",
+      "body": "Rót nước vào hai lọ đến cùng mức. Đặt lưới sao cho đáy lưới ngập nước nhưng không chạm đáy lọ.",
+      "alt": "Giỏ lưới ngập trong hai lọ",
+      "image": "/lessons/v2-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đặt đất vào cùng lúc",
+      "body": "Đặt mỗi viên vào một giỏ lưới. Để nước ngập cả hai viên. Không lắc lọ.",
+      "alt": "Mỗi giỏ chứa một viên đất",
+      "image": "/lessons/v2-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Theo dõi vài phút",
+      "body": "Nhìn đất rơi qua lưới. Lọ nào xuất hiện đám nước đục trước? Viên nào còn giữ được hình?",
+      "alt": "Đất trong lọ trái rã nhanh",
+      "image": "/lessons/v2-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So phần còn trên lưới",
+      "body": "Viên còn nguyên lâu hơn thì ít bị rã hơn trong lần thử này. Lặp lại với vài viên khác để so.",
+      "alt": "Cặn ở đáy lọ trái, viên bên phải còn nguyên",
+      "image": "/lessons/v2-1/5.webp"
+    }
+  ]
+}

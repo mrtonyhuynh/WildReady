@@ -1,0 +1,58 @@
+{
+  "key": "v3-2",
+  "slug": "v3-2",
+  "status": "published",
+  "keywords": ["Bơm van Presta đến áp suất phù hợp"],
+  "needs": [
+    "Van Presta có núm vặn nhỏ",
+    "Bơm đúng đầu, có đồng hồ",
+    "Hướng dẫn áp suất của xe"
+  ],
+  "without": ["máy nén khí"],
+  "alternative": "Đọc đúng đơn vị bar hoặc PSI trên đồng hồ. Không lấy số trong ảnh làm mức bơm.",
+  "limit": "Người lớn dùng bơm có đồng hồ và đầu Presta. Theo mức hãng khuyến nghị cho xe, không vượt giới hạn của lốp và vành. Nếu không rõ mức bơm, hỏi thợ.",
+  "why": "Mở đầu van Presta cho khí vào. Đồng hồ giúp theo dõi áp suất khi bơm.",
+  "source": "https://static.giant-bicycles.com/Manuals/Giant_Onlineversion_English_1797237918.pdf#page=28",
+  "publisher": "Giant · Owner's Manual",
+  "reviewed": "2026-12-23",
+  "title": "Mở và khóa van Presta khi bơm xe",
+  "use": "Bơm bánh xe đạp có van Presta khi xe đứng yên.",
+  "benefit": "Bơm đúng đầu van và nhìn đồng hồ để tránh bơm quá mức.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhận ra van nhỏ",
+      "body": "Nhìn chân van trên vành. Van Presta có thân thon, dưới nắp có một núm kim loại nhỏ.",
+      "alt": "Van thon có nắp đen",
+      "image": "/lessons/v3-2/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tháo nắp nhựa",
+      "body": "Vặn nắp ngược chiều kim đồng hồ. Đặt nắp vào khay để khỏi lăn mất.",
+      "alt": "Tay nhấc nắp khỏi van",
+      "image": "/lessons/v3-2/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Nới núm nhỏ",
+      "body": "Vặn núm ở tận đầu van lên đến khi dừng, không tháo rời. Ấn nhẹ một cái rồi thả.",
+      "alt": "Ngón tay nới núm nhỏ",
+      "image": "/lessons/v3-2/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Gắn bơm thẳng van",
+      "body": "Người lớn ấn đầu bơm đúng loại thẳng lên thân van rồi khóa theo hướng dẫn của bơm. Không bẻ ngang.",
+      "alt": "Đầu bơm đen gắn thẳng vào van",
+      "image": "/lessons/v3-2/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Bơm rồi khóa lại",
+      "body": "Bơm chậm, nhìn đồng hồ thật. Đến mức đã chọn, mở khóa bơm, rút thẳng ra, vặn nhẹ núm xuống rồi đậy nắp.",
+      "alt": "Đồng hồ bơm cạnh bánh xe",
+      "image": "/lessons/v3-2/5.webp"
+    }
+  ]
+}

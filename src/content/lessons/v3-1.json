@@ -1,0 +1,54 @@
+{
+  "key": "v3-1",
+  "slug": "v3-1",
+  "status": "published",
+  "keywords": ["Đối chiếu cỡ lốp và săm xe đạp"],
+  "needs": ["Lốp xe đạp", "Khăn sạch", "Hộp săm có bảng cỡ"],
+  "without": ["thước dây"],
+  "alternative": "Nhờ người lớn hỏi cửa hàng xe đạp khi hai cỡ ghi không khớp.",
+  "limit": "Mã cỡ chỉ giúp chọn bước đầu. Nhờ người lớn kiểm tra cả loại van, chiều dài van và bánh có dùng săm hay không.",
+  "why": "Mã ETRTO cho biết bề rộng lốp và đường kính vành để đối chiếu cỡ săm.",
+  "source": "https://www.schwalbe.com/en/technology-faq/tire-sizes/",
+  "publisher": "Schwalbe · Tire sizes",
+  "reviewed": "2026-12-23",
+  "title": "Đọc mã trên lốp để chọn săm xe đạp",
+  "use": "Tìm săm thay thế phù hợp trước khi người lớn sửa bánh xe.",
+  "benefit": "Đọc mã trên lốp và dải cỡ trên hộp giúp tránh chọn săm sai cỡ.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn bên hông lốp",
+      "body": "Dựng xe vững. Nhìn dải cao su giữa mặt lốp có rãnh và vành bánh.",
+      "alt": "Bánh xe đạp có lốp đen",
+      "image": "/lessons/v3-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Lau cho rõ chữ",
+      "body": "Dùng khăn lau bụi. Tìm hai số có dấu gạch nối ở giữa. Đừng nhầm với số chỉ áp suất cạnh chữ PSI.",
+      "alt": "Khăn lau hông lốp",
+      "image": "/lessons/v3-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Đọc số bên phải",
+      "body": "Ví dụ, với 37-622, số 622 là đường kính chỗ lốp ôm vào vành, tính bằng mm. Số này phải khớp.",
+      "alt": "Mã 37-622 trên cao su",
+      "image": "/lessons/v3-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đọc số bên trái",
+      "body": "Số 37 cho biết lốp rộng khoảng 37 mm. Tìm săm có dải bề rộng bao gồm số 37.",
+      "alt": "Ngón tay chỉ số 37",
+      "image": "/lessons/v3-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đối chiếu trên hộp",
+      "body": "Hộp ghi 32/47-622 dùng cho bề rộng từ 32 đến 47 mm và cùng cỡ vành 622. Số 37 nằm trong khoảng đó.",
+      "alt": "Săm và hộp ghi 32/47-622",
+      "image": "/lessons/v3-1/5.webp"
+    }
+  ]
+}

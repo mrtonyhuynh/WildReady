@@ -1,0 +1,58 @@
+{
+  "key": "v3-5",
+  "slug": "v3-5",
+  "status": "published",
+  "keywords": ["Đo độ mòn xích bằng thước"],
+  "needs": [
+    "Xe đạp thường đã cố định",
+    "Thước thép dài hơn 31 cm",
+    "Giấy ghi số đo"
+  ],
+  "without": ["thước đo mòn xích"],
+  "alternative": "Người lớn dùng dưỡng đo và làm theo hướng dẫn của hãng xích.",
+  "limit": "Người lớn đo trên đoạn xích thẳng, căng nhẹ và đứng yên. Không dùng ảnh để đọc số hay tự quyết định khi nào thay xích.",
+  "why": "Khoảng cách giữa các chốt tăng dần khi xích mòn.",
+  "source": "https://sheldonbrown.com/chain-wear.html",
+  "publisher": "Sheldon Brown · Chain Wear",
+  "reviewed": "2026-12-23",
+  "title": "Đo độ mòn xích qua 24 khoảng chốt",
+  "use": "Theo dõi xích cũ để phát hiện sớm dấu hiệu mòn trước khi mang xe đi bảo dưỡng.",
+  "benefit": "Đo một đoạn dài giúp thấy độ giãn tích lũy giữa các chốt.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn đoạn xích thẳng",
+      "body": "Tìm hàng chấm tròn nằm dọc xích. Mỗi chấm là đầu một chốt. Để bàn đạp đứng yên.",
+      "alt": "Đoạn xích thẳng trên xe",
+      "image": "/lessons/v3-5/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Đặt thước song song",
+      "body": "Đặt thước sát hàng chốt, dọc đoạn xích thẳng. Chọn thước dài hơn đoạn cần đo.",
+      "alt": "Thước dọc theo xích",
+      "image": "/lessons/v3-5/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Bắt đầu từ số 0",
+      "body": "Canh vạch 0 vào chính giữa một chốt. Gọi chốt đó là số 0. Chốt sát bên là số 1.",
+      "alt": "Đầu thước ngang tâm chốt",
+      "image": "/lessons/v3-5/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Đếm đến chốt 24",
+      "body": "Đếm từng khoảng đến tâm chốt số 24. Với xích xe đạp thông thường còn mới, đoạn này dài 12 inch, tức 30,48 cm.",
+      "alt": "Chốt xích cạnh vạch thước",
+      "image": "/lessons/v3-5/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "So số đo",
+      "body": "Nếu tâm chốt cuối vượt mốc, đo lại ở vài đoạn. Ghi phần vượt để nhờ thợ so với giới hạn của loại xích.",
+      "alt": "Đối chiếu vị trí các chốt",
+      "image": "/lessons/v3-5/5.webp"
+    }
+  ]
+}

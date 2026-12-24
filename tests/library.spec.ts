@@ -17,8 +17,8 @@ test("topic pages keep filters and resume the last lesson", async ({
   await expect(page).toHaveURL(/t9-2/);
   await expect(page.locator('[data-step="2"]')).toBeVisible();
   await page.goto("/lo-trinh/");
-  await expect(page.locator(".stage")).toHaveCount(50);
-  await page.locator("#chapter").selectOption("chang-50");
-  await expect(page.locator("#chang-50")).toBeInViewport();
-  await expect(page.locator("[data-entry]")).toHaveCount(192);
+  await expect(page.locator(".stage")).toHaveCount(56);
+  await page.locator("#chapter").selectOption("chang-56");
+  await expect(page.locator("#chang-56")).toBeInViewport();
+  await expect(page.locator("[data-entry]")).toHaveCount(216);
 });

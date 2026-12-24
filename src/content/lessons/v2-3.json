@@ -1,0 +1,54 @@
+{
+  "key": "v2-3",
+  "slug": "v2-3",
+  "status": "published",
+  "keywords": ["Gom mẫu đất đại diện để gửi phòng thử"],
+  "needs": ["Xẻng nhỏ sạch", "Xô nhựa sạch", "Túi đựng mẫu", "Nhãn ghi"],
+  "without": ["dụng cụ lấy mẫu chuyên dụng"],
+  "alternative": "Làm riêng một túi cho mỗi khu đất khác loại hoặc khác cách chăm.",
+  "limit": "Nhờ người lớn lấy mẫu. Làm theo độ sâu phòng thử yêu cầu. Tránh phân bón mới rải và mép đường.",
+  "why": "Trộn nhiều phần đất cùng độ sâu giúp mẫu phản ánh cả khu vực hơn.",
+  "source": "https://www.extension.purdue.edu/extmedia/AY/AY-368-w.pdf#page=2",
+  "publisher": "Purdue Extension · Soil Sampling Guidelines",
+  "reviewed": "2026-12-23",
+  "title": "Lấy mẫu đất đại diện cho cả luống",
+  "use": "Chuẩn bị mẫu đất vườn để gửi phòng thử nghiệm.",
+  "benefit": "Trộn nhiều lát đất giúp một chỗ quá khô hay quá màu mỡ ít làm lệch kết quả.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Chọn một khu giống nhau",
+      "body": "Chọn riêng một luống hoặc khu có đất và cách chăm tương tự. Ghi tên khu.",
+      "alt": "Luống đất giữa các hàng rau",
+      "image": "/lessons/v2-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Dọn lớp phủ",
+      "body": "Gạt lá và cành trên mặt đất sang một bên. Giữ lại lớp đất ngay bên dưới.",
+      "alt": "Gạt lá phủ mặt đất",
+      "image": "/lessons/v2-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Lấy nhiều lát bằng nhau",
+      "body": "Đi theo đường chữ Z qua luống. Người lớn lấy một lát đất mỏng ở mỗi điểm, cùng độ sâu nơi xét nghiệm yêu cầu.",
+      "alt": "Xẻng lấy một lát đất",
+      "image": "/lessons/v2-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Trộn đều trong xô",
+      "body": "Gộp các lát đất vào xô sạch. Bỏ đá, rễ to rồi trộn đều. Không dùng xô từng đựng phân bón.",
+      "alt": "Đất gom chung trong xô",
+      "image": "/lessons/v2-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đóng túi và ghi nhãn",
+      "body": "Cho lượng mẫu phòng thử yêu cầu vào túi. Ghi tên khu và ngày lấy.",
+      "alt": "Xúc đất đã trộn vào túi",
+      "image": "/lessons/v2-3/5.webp"
+    }
+  ]
+}

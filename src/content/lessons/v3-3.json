@@ -1,0 +1,54 @@
+{
+  "key": "v3-3",
+  "slug": "v3-3",
+  "status": "published",
+  "keywords": ["Kiểm tra băng vành che lỗ căm"],
+  "needs": ["Bánh xe đã tháo lốp và săm", "Đèn pin", "Băng vành đúng loại"],
+  "without": ["máy móc"],
+  "alternative": "Nhờ người lớn chọn băng vành đúng loại cho cấu tạo vành.",
+  "limit": "Chỉ kiểm tra bánh dùng săm đã được người lớn tháo lốp. Băng hỏng hoặc sai cỡ thì nhờ thợ thay trước khi lắp lại.",
+  "why": "Băng nằm giữa săm và các lỗ nan hoa. Nếu bị lệch, mép lỗ có thể cọ rách săm.",
+  "source": "https://tyre24.pirelli.com/dynamic_engine/velo/assets/images/instructions/instructions-gb.pdf#page=2",
+  "publisher": "Pirelli · Bicycle Tyre Instructions",
+  "reviewed": "2026-12-23",
+  "title": "Kiểm tra băng lót vành xe để tránh thủng săm",
+  "use": "Kiểm tra mặt trong vành khi bánh đã tháo lốp và săm.",
+  "benefit": "Phát hiện mép kim loại bị lộ trước khi lắp săm mới.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Nhìn lòng vành",
+      "body": "Khi người lớn đã tháo lốp và săm, nhìn vào rãnh chạy quanh vòng kim loại.",
+      "alt": "Vành đã tháo lốp và săm",
+      "image": "/lessons/v3-3/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Tìm dải băng",
+      "body": "Dải băng nằm giữa rãnh để ngăn săm chạm vào các lỗ gắn nan hoa. Trong ảnh, băng có màu xanh.",
+      "alt": "Dải băng xanh trong lòng vành",
+      "image": "/lessons/v3-3/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Tìm lỗ dành cho van",
+      "body": "Lỗ tròn trên băng phải trùng với lỗ luồn van trên vành. Đây là chỗ cần để hở.",
+      "alt": "Lỗ van tròn trên băng",
+      "image": "/lessons/v3-3/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Tìm chỗ hỏng",
+      "body": "Xem hết một vòng. Nếu thấy băng bị xé, trượt sang bên hoặc lộ lỗ nan hoa như ảnh, dừng lắp.",
+      "alt": "Băng rách để lộ lỗ nan hoa",
+      "image": "/lessons/v3-3/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Kiểm tra sau khi thay",
+      "body": "Băng mới phải phẳng, phủ kín hàng lỗ nan hoa và chỉ chừa đúng lỗ van. Nhờ thợ kiểm tra nếu chưa chắc.",
+      "alt": "Băng ôm phẳng lòng vành",
+      "image": "/lessons/v3-3/5.webp"
+    }
+  ]
+}

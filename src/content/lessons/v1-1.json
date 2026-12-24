@@ -1,0 +1,54 @@
+{
+  "key": "v1-1",
+  "slug": "v1-1",
+  "status": "published",
+  "keywords": ["Thử xem vải có ra màu không"],
+  "needs": ["Khăn trắng sạch", "Nước", "Đường may khuất"],
+  "without": ["máy giặt"],
+  "alternative": "Thử ở mặt trong gấu áo nếu không tìm thấy đường may khuất.",
+  "limit": "Thử ở chỗ khuất trước. Vải không ra màu trong lần thử nhỏ vẫn có thể phai khi giặt lâu hoặc giặt nóng.",
+  "why": "Màu dính lên khăn trắng cho thấy thuốc nhuộm có thể truyền sang vải khác khi ẩm.",
+  "source": "https://blog.treasurie.com/test-fabric-colorfastness-sewing/",
+  "publisher": "Treasurie · How to Test Colorfastness in Fabric",
+  "reviewed": "2026-12-23",
+  "title": "Thử vải có ra màu bằng khăn trắng",
+  "use": "Kiểm tra áo mới, vải may hoặc đồ màu đậm trước khi giặt chung với đồ sáng.",
+  "benefit": "Một miếng khăn trắng nhỏ giúp phát hiện màu dễ lem ở chỗ khuất.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Tìm chỗ khuất",
+      "body": "Chọn một đoạn đường may ở mặt trong áo. Đảm bảo chỗ đó sạch và khô.",
+      "alt": "Đường may bên trong áo đỏ",
+      "image": "/lessons/v1-1/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Làm ẩm một góc khăn",
+      "body": "Nhúng góc khăn trắng vào nước ở nhiệt độ định giặt. Vắt cho ẩm, không để nhỏ giọt.",
+      "alt": "Khăn trắng được làm ẩm",
+      "image": "/lessons/v1-1/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Ép lên đường may",
+      "body": "Đặt góc khăn lên đường may khuất. Ép nhẹ một lúc, không chà mạnh.",
+      "alt": "Tay ép khăn vào đường may",
+      "image": "/lessons/v1-1/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Nhấc khăn lên",
+      "body": "So chỗ vừa ép với phần khăn trắng còn lại. Nhìn cả những vệt màu rất nhạt.",
+      "alt": "Tay nhấc khăn khỏi vải đỏ",
+      "image": "/lessons/v1-1/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đọc vết màu",
+      "body": "Ví dụ, khăn trắng ngả hồng nghĩa là áo đỏ đã ra màu. Giặt riêng áo đó theo nhãn.",
+      "alt": "Vệt hồng mờ trên khăn trắng",
+      "image": "/lessons/v1-1/5.webp"
+    }
+  ]
+}

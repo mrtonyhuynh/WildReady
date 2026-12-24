@@ -1,0 +1,54 @@
+{
+  "key": "v1-6",
+  "slug": "v1-6",
+  "status": "published",
+  "keywords": ["Gỡ sáp nến khỏi vải cotton"],
+  "needs": ["Thìa cạnh tròn", "Giấy thấm trắng không in", "Bàn ủi và cầu ủi"],
+  "without": ["dung môi"],
+  "alternative": "Nếu giấy có dấu cháy xém hoặc sáp không chuyển sang giấy, dừng lại. Không tăng nhiệt.",
+  "limit": "Người lớn thao tác trên cầu ủi. Chỉ dùng cho sáp trắng trên vải cotton cho phép ủi. Tránh hình in, giấy phủ nhựa và sợi tổng hợp.",
+  "why": "Làm cứng giúp gỡ phần sáp nổi. Nhiệt thấp làm phần sáp còn lại thấm vào giấy.",
+  "source": "https://www.clorox.com/learn/how-to-get-wax-out-of-fabric/",
+  "publisher": "Clorox · How to Get Wax Out of Clothes and Fabric",
+  "reviewed": "2026-12-23",
+  "title": "Thấm sáp nến khỏi vải bằng giấy",
+  "use": "Gỡ sáp nến không màu khỏi áo cotton, khăn ăn hoặc khăn trải bàn giặt được.",
+  "benefit": "Gỡ phần sáp cứng trước rồi thấm phần còn lại vào giấy giúp vải sạch hơn.",
+  "steps": [
+    {
+      "id": "step-1",
+      "title": "Đợi sáp cứng",
+      "body": "Để vải nằm yên đến khi sáp nguội hẳn. Đừng lau vì sáp mềm sẽ loang ra.",
+      "alt": "Sáp trắng đông trên áo xanh",
+      "image": "/lessons/v1-6/1.webp"
+    },
+    {
+      "id": "step-2",
+      "title": "Gạt phần sáp nổi",
+      "body": "Người lớn dùng thìa cùn gạt nhẹ phần sáp dày khỏi mặt vải.",
+      "alt": "Thìa nâng mảng sáp",
+      "image": "/lessons/v1-6/2.webp"
+    },
+    {
+      "id": "step-3",
+      "title": "Kẹp giấy thấm",
+      "body": "Đặt giấy thấm trắng sạch dưới vải và một miếng khác lên trên vết sáp.",
+      "alt": "Giấy trắng kẹp hai bên vải",
+      "image": "/lessons/v1-6/3.webp"
+    },
+    {
+      "id": "step-4",
+      "title": "Người lớn ủi qua giấy",
+      "body": "Tắt hơi nước. Dùng mức nhiệt thấp nhất, áp bàn ủi lên giấy một thoáng rồi nhấc ra. Không để yên bàn ủi trên giấy.",
+      "alt": "Bàn ủi đặt trên giấy thấm",
+      "image": "/lessons/v1-6/4.webp"
+    },
+    {
+      "id": "step-5",
+      "title": "Đổi chỗ giấy",
+      "body": "Vệt trong mờ trên giấy là sáp đã thấm sang. Đổi sang giấy sạch, lặp lại nếu cần rồi giặt theo nhãn.",
+      "alt": "Dấu sáp thấm trên giấy",
+      "image": "/lessons/v1-6/5.webp"
+    }
+  ]
+}
